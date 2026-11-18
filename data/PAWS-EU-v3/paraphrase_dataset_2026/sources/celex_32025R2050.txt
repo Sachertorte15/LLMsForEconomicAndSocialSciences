@@ -1,0 +1,1162 @@
+# RELEASE celex_32025R2050
+
+## EN  http://publications.europa.eu/resource/celex/32025R2050
+TITLE: Commission Delegated Regulation (EU) 2025/2050 of 1 July 2025 supplementing Regulation (EU) 2022/2065 of the European Parliament and of the Council by laying down the technical conditions and procedures under which providers of very large online platforms and of very large online search engines are to share data with vetted researchers
+[EN-00] (heading) COMMISSION DELEGATED REGULATION (EU) 2025/2050
+[EN-01] (heading) of 1 July 2025
+[EN-02] (heading) supplementing Regulation (EU) 2022/2065 of the European Parliament and of the Council by laying down the technical conditions and procedures under which providers of very large online platforms and of very large online search engines are to share data with vetted researchers
+[EN-03] (heading) (Text with EEA relevance)
+[EN-04] THE EUROPEAN COMMISSION,
+[EN-05] Having regard to the Treaty on the Functioning of the European Union,
+[EN-06] Having regard to Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022 on a Single Market for Digital Services and amending Directive 2000/31/EC (1), and in particular Article 40(13) thereof,
+[EN-07] Whereas:
+[EN-08] (1)
+[EN-09] Article 40 of Regulation (EU) 2022/2065 lays down rules regarding access to data to be granted by providers of very large online platforms and of very large online search engines. In particular, it enables researchers who have completed a process to demonstrate that they fulfil the conditions laid down in paragraph 8 of that Article (‘vetted researchers’) to be provided with such access.
+[EN-10] (2)
+[EN-11] Under Article 40(4) of Regulation (EU) 2022/2065, vetted researchers are to be provided with access to data to help them study systemic risks in the Union and assess the effectiveness of measures to mitigate those risks. Their findings can constitute valuable input for the enforcement of Regulation (EU) 2022/2065 and foster accountability of providers of very large online platforms and of very large online search engines. The purpose of this Regulation is to lay down the technical conditions and the procedures necessary to enable such access, in a secure and efficient manner that is consistent across all Digital Services Coordinators, and in a way that ensures equality of treatment for researchers and data providers.
+[EN-12] (3)
+[EN-13] To ensure that the data access process is consistent across all Digital Services Coordinators and to make that process clear and transparent for everyone, it is necessary to create a dedicated digital infrastructure (‘the DSA data access portal’). The DSA data access portal should allow researchers, data providers, and Digital Services Coordinators to participate in the data access process, have access to and disseminate relevant information, such as the details of the dedicated points of contact, and communicate with one another. The DSA data access portal should not be considered as one of the access modalities to be used for the provision of access to the data pursuant to a reasoned request.
+[EN-14] (4)
+[EN-15] Data providers, and researchers wishing to participate in the data access process, should create an account on the DSA data access portal for that purpose. To ensure that Digital Services Coordinators can access information submitted via the DSA data access portal without needing to create a separate account on the portal, the DSA data access portal should be interoperable with the information sharing system AGORA established in Commission Implementing Regulation (EU) 2024/607 (2).
+[EN-16] (5)
+[EN-17] To ensure transparency of the data access process for all the parties involved and to monitor the effectiveness and efficiency of the data access process and compliance with Article 40(4) of Regulation (EU) 2022/2065 and this Regulation, the DSA data access portal should generate automatic notifications in relation to different steps and updates of the process.
+[EN-18] (6)
+[EN-19] In order to provide researchers with consistent information about the data access process, Digital Services Coordinators should make available and easily accessible on their online interfaces information concerning the data access process, including links to the DSA data access portal. To avoid creating unnecessary administrative burden, increase efficiency and facilitate communication among all parties involved in the data access process, Digital Services Coordinators are encouraged to facilitate the management of information related to the data access process, also from a linguistic perspective.
+[EN-20] (7)
+[EN-21] In order to allow researchers to identify the relevant data for the purposes set out in Article 40(4) of Regulation (EU) 2022/2065, data providers should make available DSA data catalogues for their services. Such catalogues should be easily findable and accessible on the online interfaces of data providers, and should describe the available data assets, their data structure and metadata, access to which may be requested pursuant to Article 40(4) of Regulation (EU) 2022/2065. When making available the DSA data catalogues, data providers should have regard to risks to confidentiality, data security or personal data protection potentially deriving from such information being made public.
+[EN-22] (8)
+[EN-23] To contribute to the development of relevant research projects for the purposes set out in Article 40(4) of Regulation (EU) 2022/2065, the DSA data catalogues should include in particular data related to the systemic risks in the Union that data providers have identified in their annual risk assessments pursuant to Article 34 of that Regulation, as well as data related to any risk mitigation measures referred to in Article 35 of that Regulation. To ensure the relevance and timeliness of the DSA data catalogues, those catalogues should be updated regularly with due consideration to newly identified systemic risks and the evolution of systemic risks. For example, they should reflect emerging risks identified following an ad hoc risk assessment pursuant to Article 34 of Regulation (EU) 2022/2065 or following an audit report pursuant to Article 37 of that Regulation. To minimise the procedural burden on the data providers, where appropriate, such catalogues may rely on existing data documentation resources used for other purposes and audiences, such as advertising, content creation, or third-party app development. The DSA data catalogues should not be required to be exhaustive and therefore should not bind or limit applicant researchers in their data access applications.
+[EN-24] (9)
+[EN-25] In order to facilitate the determination of the access modalities by the Digital Services Coordinator of establishment and reduce the overall burden of the data access process on all actors involved, data providers should publish their suggested access modalities for the data described in the DSA data catalogues. These suggested access modalities should be proportionate to the sensitivity of the data and include information on the possible technical, organisational and legal conditions considered by the data providers as appropriate to enable the provision of the data. The access modalities suggested by data providers should not bind Digital Services Coordinators of establishment, who should remain competent to determine the appropriate access modalities.
+[EN-26] (10)
+[EN-27] To ensure that data access applications are treated equally, independently of the Digital Services Coordinator to which the data access application is submitted or from which the reasoned request originates, the timeframe for the formulation of reasoned requests should be specified to ensure consistency across all Digital Services Coordinators. If the formulation of the reasoned request requires additional time, the Digital Services Coordinator of establishment should notify the principal researcher, giving reasons for the delay. Such reasons may include the need for additional verifications by the Digital Services Coordinator of the research organisation or of establishment, for example where data access applications imply international data transfers, or where the Digital Services Coordinator of establishment has identified potential risks to the security of the Union if the data were to be shared. With a view to aligning also the steps in the data access process preceding the formulation of reasoned requests, including the assessment of data access applications and granting of vetted researcher status, Digital Services Coordinators are encouraged to develop a consistent and coordinated way of working, including common operational criteria, within the framework of the European Board for Digital Services.
+[EN-28] (11)
+[EN-29] In order to streamline the procedures for the formulation of reasoned requests, all Digital Services Coordinators of establishment should be required to verify that certain common elements of the data access process were duly covered in the data access applications. To that end, the Digital Services Coordinators of establishment should verify that all applicant researchers who are mentioned in the data access application demonstrated their affiliation to a research organisation, for example by providing documentary evidence of employment contracts or any other form of legal association with the research organisation. The Digital Services Coordinators of establishment should also verify that the applicant researchers demonstrated their independence from commercial interests, for example, by means of a declaration to that effect.
+[EN-30] (12)
+[EN-31] The Digital Services Coordinator of establishment should verify that the funding of the research project for which the data are requested is disclosed in the data access application. The information provided by the applicant researchers should include details of the contributions, such as the funding entity, the amount, the nature and duration of the contribution, including whether the funding has already been awarded or whether an application for funding is still under evaluation, as well as, where applicable, relevant references to Union funded projects. Where available, the data access application should also include the outcomes of evaluations conducted by the entity or entities providing the funding.
+[EN-32] (13)
+[EN-33] The Digital Services Coordinator of establishment should verify that the data access application describes how the data and data format are selected, with reference to the requirements of necessity for, and proportionality to, the purpose of the envisaged research. Where the requested data are also available through other sources, the Digital Services Coordinator of establishment should assess whether the request for such data in the data access application is duly justified, having regard to the information in the data access application. Possible justifications may include evidence of poor quality or unreliability of such data deriving from other sources or the unsuitability of the format in which such data may be retrieved from other sources for the purposes of the research project, which would hinder the performance of the research project. Data that can be requested in order to study systemic risks or their mitigation in the Union may evolve in the future. Current examples of such data include data related to users of the services, such as profile information, relationship networks, individual-level content exposure and engagement histories; interaction data such as comments or other engagements; data related to content recommendations, including data used to personalise recommendations; data related to the targeting of advertisements and profiling, including cost per click data and other measures of advertising prices; data related to the testing of new features prior to their deployment, including the results of A/B tests; data related to content moderation and governance, such as data on algorithmic or other content moderation systems and processes, including changelogs, archives or repositories documenting moderated content, including accounts as well as data related to prices, quantities and characteristics of goods or services provided or intermediated by the data provider.
+[EN-34] (14)
+[EN-35] The Digital Services Coordinator of establishment should verify whether the data access application provides for sufficient information that demonstrate that the researcher is capable of fulfilling the specific requirements of confidentiality, security and protection of personal data with respect to the requested data, identifies possible risks deriving from accessing and processing of such data for the purposes of the research, and documents any access modalities proposed, including the legal, organisational and technical conditions that will be put in place to minimise identified risks, for instance by means of a commitment letter from the research organisation confirming access to means that can constitute relevant safeguards, or other supporting documents.
+[EN-36] (15)
+[EN-37] Where personal data are requested, the Digital Services Coordinator of establishment should verify that the data access application includes information on the legal basis for the processing of personal data, including special categories of personal data, where applicable, and whether such legal basis is in line with Article 6(1), point (e) or (f), and where applicable Article 9(2), point (g) or (j), of Regulation (EU) 2016/679 of the European Parliament and of the Council (3). In addition, the Digital Services Coordinator of establishment should verify that the data access application contains sufficient indication that the researchers have assessed risks to personal data protection. For example, this could be demonstrated by a data protection impact assessment within the meaning of Article 35 of that Regulation. To ensure that personal data can be accessed in compliance with Regulation (EU) 2016/679, Digital Services Coordinators should be allowed to consult the relevant supervisory authorities established pursuant to Article 51 of that Regulation, which remain competent to assess compliance with Regulation (EU) 2016/679.
+[EN-38] (16)
+[EN-39] To facilitate the formulation of the reasoned request and preserve the integrity of the information included in the data access application the Digital Services Coordinator of establishment should verify whether the data access application includes a summary. Such summary should contain an overview of the information that will be part of the reasoned request, published in the DSA data access portal, in cases where the assessment of the data access application leads to the formulation of a reasoned request.
+[EN-40] (17)
+[EN-41] In order to ensure that the access modalities the Digital Services Coordinator of establishment determines are adequate to address the sensitivity of the specific data requested in a data access application, the Digital Services Coordinator of establishment should perform a case-by-case assessment, based on the information provided in the data access application. The access modalities established in the reasoned request should be appropriate to fulfil the requirements of data security, data confidentiality and protection of personal data and, at the same time, enable the attainment of the research objectives of the research project. Access to data may take place for example through data transmission to the vetted researchers via an appropriate interface and appropriate data storage; transmission of the data to, and storage in, a secure processing environment operated by the data provider or by a third party provider to which vetted researchers have access but where no data transmission to the vetted researchers takes place, or other access modalities to be set up or facilitated by the data provider. When specifying the access modalities, the Digital Services Coordinator of establishment should also list any legal, technical or organisational conditions to which access is to be subject. In cases where providing access involves a transfer of personal data to third countries or international organisations within the meaning of Chapter V of Regulation (EU) 2016/679, the access modalities should also include information on the need to put in place an appropriate transfer mechanism, to ensure that the data provider takes the necessary action to comply with that Regulation.
+[EN-42] (18)
+[EN-43] To ensure that the data access modalities are appropriate to address specific sensitivities in terms of data protection, of data security or of confidentiality, the Digital Services Coordinator of establishment, on the basis of the information received in the data access application, should be able to require, that access to data be provided via secure processing environments. In such cases, the Digital Services Coordinator of establishment should ensure that the chosen environment operates in line with the most appropriate technology and it allows the vetted researchers to attain the objectives of their research.
+[EN-44] (19)
+[EN-45] In order to ensure consistency of the information transmitted by the Digital Services Coordinators of establishment to the data providers, it is necessary to specify the content of the reasoned requests.
+[EN-46] (20)
+[EN-47] In order to safeguard the interests of data providers and to reduce the frequency of amendment requests over time and facilitate the formulation of relevant data access applications by researchers, an overview of each reasoned request, including any amendments and updates to it, should be made publicly available in the DSA data access portal by the Digital Services Coordinator of establishment who issued the respective reasoned requests.
+[EN-48] (21)
+[EN-49] In order to ensure that the Digital Services Coordinator of establishment has the relevant information to evaluate an amendment request and to facilitate a uniform approach in the evaluation of amendment requests, the data provider should be required to specify the reasons for such request, as referred to in Article 40(5) of Regulation (EU) 2022/2065. More specifically, when assessing an amendment request submitted on the basis of a data provider’s lack of access to the data, the Digital Service Coordinator of establishment should be in a position to examine whether the alleged impossibility is duly justified, for example by the non-existence of the requested data, or by technical restrictions such as encryption and it should have the information necessary to consider whether the lack of access is permanent or temporary. It should be clear, in this respect, that commercial considerations should not be considered as a ground to automatically refuse access to requested data but rather as a ground to modify the means of providing access to the data, which may result in imposing additional data security and confidentiality requirements.
+[EN-50] (22)
+[EN-51] In order to ensure an efficient resolution of disputes and to encourage the identification of a mutually acceptable solution, following an amendment request, data providers should be able to ask the Digital Services Coordinators of establishment to participate in mediation. Such participation should be voluntary throughout the entire mediation process and should not result in any binding outcome for the Digital Services Coordinator of establishment, which remain competent to decide on the amendment requests. All parties involved in the mediation process should engage in good faith and strive to reach a fair and mutually acceptable agreement.
+[EN-52] (23)
+[EN-53] In order to prevent that mediation indefinitely prolong the data access process, the transmission of the written request for mediation, the selection of the mediator and the mediation process itself should take place within specified timeframes. The Digital Services Coordinators of establishment should set a time limit for the mediation process in relation to a given reasoned request and the mediator should have the authority to terminate the mediation process in specific circumstances.
+[EN-54] (24)
+[EN-55] In order to maintain mutual trust among the parties involved in the mediation, the Digital Services Coordinator of establishment should ensure that the proposed mediator meet the requirements of impartiality, independence and possess relevant expertise on the subject matter of the mediation.
+[EN-56] (25)
+[EN-57] For the purposes of facilitating informed and effective decision-making in relation to the data access process, Digital Services Coordinators should have the possibility to request expert opinions on specific elements of the data access process, such as the determination of the access modalities, including appropriate interfaces, the formulation of the reasoned request and any amendment requests by the data provider. The experts consulted should possess proven expertise in the matter on which their opinion is sought and should be independent. In particular, they should not have any conflict of interests, deriving for example from any ties with the applicant researchers or with the data provider.
+[EN-58] (26)
+[EN-59] In order to increase transparency and allow Digital Services Coordinators to build on their expertise acquired over time, each expert consultation request and the follow-up generated by it should be registered in AGORA.
+[EN-60] (27)
+[EN-61] In order to facilitate the effective supervision of compliance with the conditions set out in the reasoned request, the data provider should notify the Digital Services Coordinator of establishment within three working days of the date on which access has been provided to the vetted researchers and of the date of the access its termination.
+[EN-62] (28)
+[EN-63] In order to enable the vetted researchers to use the requested data for the purposes of the research and to provide relevant context information, data providers should provide vetted researchers with the relevant metadata and documentation describing the data made available, such as codebooks, changelogs and architectural documentation.
+[EN-64] (29)
+[EN-65] In order to facilitate meaningful research by the vetted researchers, also by enabling the combination of the data requested with data available through other sources, data providers should not impose any restrictions on the analytical tools employed by vetted researchers, including relevant software libraries, and should not impose archiving, storage, refresh and deletion requirements, unless they are explicitly mentioned in the access modalities identified in the reasoned request.
+[EN-66] (30)
+[EN-67] Where the data provided to the vetted researchers include personal data within the meaning of Article 4 of Regulation (EU) 2016/679, the data provider should observe the rules laid down in that Regulation. In particular, Article 40(4) of Regulation (EU) 2022/2065 creates a legal obligation within the meaning of Article 6(1), point (c) of Regulation (EU) 2016/679 for any processing of personal data necessary for the data provider to provide access to the data specified in the reasoned request. Where special categories of personal data within the meaning of Article 9 of Regulation (EU) 2016/679 are to be processed, this Regulation meets the requirement of Article 9(2), point (g) of Regulation (EU) 2016/679.
+[EN-68] (31)
+[EN-69] The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 of the European Parliament and of the Council (4) and delivered an opinion on 4 December 2024.
+[EN-70] (32)
+[EN-71] After consulting the European Board for Digital Services in accordance with Article 40(13) of Regulation (EU) 2022/2065 and following its endorsement,
+[EN-72] HAS ADOPTED THIS REGULATION:
+[EN-73] (heading) CHAPTER I
+[EN-74] (heading) GENERAL PROVISIONS
+[EN-75] (heading) Article 1
+[EN-76] This Regulation lays down procedures and technical conditions for providing vetted researchers with access to data held by providers of very large online platforms and of very large online search engines, pursuant to Article 40(4) of Regulation (EU) 2022/2065, in particular:
+[EN-77] (a)
+[EN-78] the technical conditions for the development and functioning of a data access portal;
+[EN-79] (b)
+[EN-80] the procedures and technical conditions for the management of the data access process by Digital Services Coordinators and data providers;
+[EN-81] (c)
+[EN-82] the requirements for the formulation of reasoned requests and the assessment of amendment requests;
+[EN-83] (d)
+[EN-84] the technical conditions for the provision of access to data by the data providers.
+[EN-85] (heading) Article 2
+[EN-86] For the purposes of this Regulation, the definitions in Article 4 of Regulation (EU) 2016/679 and Article 3 of Regulation (EU) 2018/1725 shall apply. The following definitions shall also apply:
+[EN-87] (1)
+[EN-88] ‘data access application’ means the information and relevant documentation submitted by applicant researchers to the Digital Services Coordinator of establishment or the Digital Services Coordinator of the Member State of the research organisation, to which the principal researcher is affiliated, to obtain the status of ‘vetted researcher’ as referred to in Article 40(8), first subparagraph, of Regulation (EU) 2022/2065, for a specific research project involving access to data from a data provider;
+[EN-89] (2)
+[EN-90] ‘data access process’ means the steps and procedures that may lead to the provision of access to the data as referred to in Article 40(4) of Regulation (EU) 2022/2065;
+[EN-91] (3)
+[EN-92] ‘applicant researcher’ means any natural person applying for access to data as referred to in Article 40(4) of Regulation (EU) 2022/2065, either individually, in a group or as part of an entity;
+[EN-93] (4)
+[EN-94] ‘principal researcher’ means the applicant researcher who submits the data access application in their individual capacity or on behalf of an entity or a group of applicant researchers;
+[EN-95] (5)
+[EN-96] ‘data provider’ means a provider of a very large online platform or of a very large online search engine designated as such in accordance with Article 33(4) of Regulation (EU) 2022/2065, to which a reasoned request might be addressed;
+[EN-97] (6)
+[EN-98] ‘reasoned request’ means a reasoned request for data access pursuant to Article 40(4) of Regulation (EU) 2022/2065;
+[EN-99] (7)
+[EN-100] ‘amendment request’ means a request for amendment pursuant to Article 40(5) of Regulation (EU) 2022/2065 submitted by the data provider to the Digital Services Coordinator of establishment following the receipt of a reasoned request;
+[EN-101] (8)
+[EN-102] ‘secure processing environment’ means secure processing environment as defined in Article 2, point (20), of Regulation (EU) 2022/868 of the European Parliament and of the Council (5).
+[EN-103] (heading) CHAPTER II
+[EN-104] (heading) INFORMATION AND CONTACT OBLIGATIONS
+[EN-105] (heading) Article 3
+[EN-106] 1. The Commission shall establish and host a DSA data access portal.
+[EN-107] 2. The DSA data access portal shall have the following functions:
+[EN-108] (a)
+[EN-109] support and streamline the management of the data access process for researchers, data providers and Digital Services Coordinators;
+[EN-110] (b)
+[EN-111] serve as the central digital point for information on the data access process and facilitate the information exchanges pursuant to this Regulation among applicant researchers, vetted researchers, data providers and Digital Services Coordinators.
+[EN-112] 3. The DSA data access portal shall be interoperable with the information sharing system AGORA established by Implementing Regulation (EU) 2024/607. The Digital Services Coordinators shall have access in AGORA to the information submitted through the DSA data access portal.
+[EN-113] 4. Data providers shall have an account on the DSA data access portal.
+[EN-114] 5. To participate in the data access process, applicant researchers shall have an account on the DSA data access portal.
+[EN-115] (heading) Article 4
+[EN-116] 1. Digital Services Coordinators shall be separate controllers with respect to the processing of personal data they carry out to manage the data access process and for publication of relevant information.
+[EN-117] 2. The Commission shall be a processor of personal data processed within the DSA data access portal.
+[EN-118] 3. The responsibilities of the Commission as processor for data processing activities conducted in the DSA data access portal shall be as set out in the Annex.
+[EN-119] (heading) Article 5
+[EN-120] 1. Where personal data are registered in and exchanged via the DSA data access portal, the processing shall take place only in so far as it is proportionate and necessary for the purpose of the data access process and publication of relevant information.
+[EN-121] 2. The processing of personal data shall take place in the DSA data access portal only in respect of the following categories of data subjects:
+[EN-122] (a)
+[EN-123] natural persons having an account on the DSA data access portal;
+[EN-124] (b)
+[EN-125] natural persons whose personal data is contained in the DSA data access portal or in any other exchange pursuant to this Regulation concerning the data access process.
+[EN-126] 3. The processing of personal data shall take place in the DSA data access portal only in respect of the following categories of personal data:
+[EN-127] (a)
+[EN-128] identity data, such as name, user ID;
+[EN-129] (b)
+[EN-130] contact information such as address, email address, contact details;
+[EN-131] (c)
+[EN-132] personal data contained in the documentation demonstrating the affiliation to a research organisation, and any other personal information deemed necessary for the purpose of participating in the data access process.
+[EN-133] 4. The processing of personal data referred to in paragraph 1 shall be performed using information technology infrastructure located in the European Economic Area.
+[EN-134] (heading) Article 6
+[EN-135] 1. Each Digital Services Coordinator and each data provider shall establish a dedicated point of contact, whose task shall be to provide information and support on the data access process.
+[EN-136] 2. The Digital Services Coordinators and data providers shall communicate their points of contact to the Commission, as soon as possible. The Commission shall publish the details of the points of contact referred to in paragraph 1 in the public interface of the DSA data access portal.
+[EN-137] 3. Each Digital Services Coordinator shall make available and easily findable on its online interface, the details of the point of contact established pursuant to paragraph 1 together with a link to the DSA data access portal.
+[EN-138] 4. Data providers shall make the following information available and easily findable on their online interfaces:
+[EN-139] (a)
+[EN-140] the details of the point of contact established by them pursuant to paragraph 1;
+[EN-141] (b)
+[EN-142] a link to the DSA data access portal;
+[EN-143] (c)
+[EN-144] a DSA data catalogue, which describes the data assets, that may be accessed for the purposes set out in Article 40(4) of Regulation EU 2022/2065, as well as their data structure and metadata;
+[EN-145] (d)
+[EN-146] suggested access modalities for the data in the catalogue pursuant to point (c), adequate to the level of sensitivity of the different data assets.
+[EN-147] 5. The information referred to in paragraph 4, points (c) and (d), shall be regularly updated, in particular to reflect data related to the risk assessments carried out pursuant to Article 34 of Regulation (EU) 2022/2065 and the audits carried out pursuant to Article 37 of that Regulation.
+[EN-148] (heading) CHAPTER III
+[EN-149] (heading) REQUIREMENTS FOR FORMULATING AND PROCESSING OF REASONED REQUESTS
+[EN-150] (heading) Article 7
+[EN-151] 1. Within 80 working days from the submission of a data access application, the Digital Services Coordinator of establishment, taking due account of the prerequisites set out in Article 8 and, where applicable, any other assessment relevant for these purposes, shall decide whether a reasoned request can be formulated and shall undertake one of the following actions:
+[EN-152] (a)
+[EN-153] formulate a reasoned request, submit it to the data provider and notify the principal researcher of the submission of the reasoned request;
+[EN-154] (b)
+[EN-155] inform the principal researcher of the reasons why the reasoned request could not be formulated.
+[EN-156] 2. Where, in duly justified cases, the Digital Services Coordinator of establishment needs additional time to formulate a reasoned request, it shall notify the principal researcher as soon as possible and shall indicate the reasons for the delay as well as a new date for undertaking the actions referred to in paragraph 1.
+[EN-157] (heading) Article 8
+[EN-158] The Digital Services Coordinator of establishment shall decide whether a reasoned request can be formulated taking into account the following elements:
+[EN-159] (a)
+[EN-160] for each applicant researcher:
+[EN-161] (i)
+[EN-162] a confirmation of affiliation to a research organisation as defined in Article 2, point (1), of Directive (EU) 2019/790 of the European Parliament and of the Council (6);
+[EN-163] (ii)
+[EN-164] a declaration of independence from commercial interests relevant to the specific project for which the data are requested;
+[EN-165] (iii)
+[EN-166] a commitment to making their research results publicly available free of charge;
+[EN-167] (b)
+[EN-168] information about funding supporting the research project for which the data are requested;
+[EN-169] (c)
+[EN-170] a description of the data requested, including format, scope and, where possible, the specific attributes, relevant metadata and data documentation, also considering the information made available pursuant to Article 6(4) of this Regulation;
+[EN-171] (d)
+[EN-172] information on the necessity and proportionality of the access to the data and the information on the time frames of the research for which the data are requested;
+[EN-173] (e)
+[EN-174] information on the identified risks in terms of confidentiality, data security and personal data protection related to the data that would be accessed, a description of the technical, legal and organisational measures that will be put in place, including, where possible, suggested access modalities, to mitigate such risks when processing the requested data;
+[EN-175] (f)
+[EN-176] a description of the research activities to be conducted with the requested data;
+[EN-177] (g)
+[EN-178] a summary of the data access application containing the following elements:
+[EN-179] (i)
+[EN-180] the research topic;
+[EN-181] (ii)
+[EN-182] the data provider from which data are requested;
+[EN-183] (iii)
+[EN-184] a description of the data requested, as referred to in point (c).
+[EN-185] (heading) Article 9
+[EN-186] 1. The Digital Services Coordinator of establishment shall determine the modalities, including the technical, legal and organisational measures, that the data provider is to use for providing access to the data to the vetted researchers.
+[EN-187] 2. The Digital Services Coordinators shall be allowed to consult the relevant supervisory authorities established pursuant to Article 51 of Regulation (EU) 2016/679.
+[EN-188] 3. When determining the access modalities, the Digital Services Coordinator of establishment shall take into account the information provided in the data access application, in particular the information referred to in Article 8, point (e), considering also the rights and interests of the data providers and the recipients of the service concerned, including the protection of confidential information, trade secrets, and maintaining the security of their service and the information made available by the data providers pursuant to Article 6(4), point (d).
+[EN-189] 4. In addition to the elements referred to in paragraph 3, the Digital Services Coordinator of establishment shall, when determining access modalities, take into account the following elements:
+[EN-190] (a)
+[EN-191] where the access involves the processing of personal data:
+[EN-192] (i)
+[EN-193] the assessment of the risks concerning processing of personal data as described in Article 8(e), including, where applicable, data protection impact assessments within the meaning of Article 35 of Regulation (EU) 2016/679;
+[EN-194] (ii)
+[EN-195] envisaged technical and organisational measures as submitted pursuant to Article 8(e);
+[EN-196] (b)
+[EN-197] relevant network security measures, encryption, access control mechanisms, backup policies, data integrity mechanisms, incident response plans;
+[EN-198] (c)
+[EN-199] where applicable, information on the intended storage period and the relevant data destruction plans;
+[EN-200] (d)
+[EN-201] any organisational measures such as internal review processes, restrictions of access rights and information sharing;
+[EN-202] (e)
+[EN-203] any proposed contractual clauses, such as non-disclosure agreements, data agreements and any other type of written statements, laying down possible conditions of access and processing between the principal researcher and the data provider;
+[EN-204] (f)
+[EN-205] existence of training on data security and protection of personal data received by the applicant researchers;
+[EN-206] (g)
+[EN-207] whether secure processing environments is necessary to process the data.
+[EN-208] 5. Where the Digital Services Coordinator of establishment considers that a secure processing environment is to be used to provide access to the data requested, the Digital Services Coordinator of establishment shall require documentation attesting that the operator of that environment:
+[EN-209] (a)
+[EN-210] specifies access conditions to the secure processing environment in order to minimise the risk of the unauthorised reading, copying, modification or removal of the data hosted in the secure processing environment;
+[EN-211] (b)
+[EN-212] ensures that vetted researchers have access only to data covered by the reasoned request, by means of individual and unique user identities and confidential access modes;
+[EN-213] (c)
+[EN-214] keeps identifiable logs of access to the secure processing environment for the period necessary to verify and audit all processing operations in that environment;
+[EN-215] (d)
+[EN-216] ensures that the computing power at the disposal of the vetted researchers is appropriate and sufficient for the purposes of the research project;
+[EN-217] (e)
+[EN-218] monitors the effectiveness of the measures listed in points (a) to (d).
+[EN-219] (heading) Article 10
+[EN-220] 1. A reasoned request shall contain at least the following elements:
+[EN-221] (a)
+[EN-222] the date by which the data provider shall give access to the data requested and the date on which such access shall be terminated;
+[EN-223] (b)
+[EN-224] the access modalities determined pursuant to Article 9;
+[EN-225] (c)
+[EN-226] the summary of the data access application referred to in Article 8 point (g).
+[EN-227] 2. The Digital Services Coordinator of establishment may include in the reasoned request the names and contact details of all vetted researchers mentioned in the data access application where this is necessary to enable access to the requested data, in accordance with the access modalities specified in the reasoned request.
+[EN-228] 3. If providing access involves a transfer of personal data to a third country or international organisation within the meaning of Chapter V of Regulation (EU) 2016/679, the reasoned request shall include information on the need to put in place or refer to an appropriate transfer mechanism to ensure compliance with Regulation (EU) 2016/679.
+[EN-229] (heading) Article 11
+[EN-230] 1. Upon formulation of a reasoned request, the Digital Services Coordinator of establishment shall publish an overview of the reasoned request in the public interface of the DSA data access portal. The overview shall contain all the following:
+[EN-231] (a)
+[EN-232] the summary of the data access application referred to in Article 8 point (g);
+[EN-233] (b)
+[EN-234] the access modalities determined pursuant to Article 9.
+[EN-235] 2. The overview referred to in paragraph 1 shall be updated to reflect any changes resulting from a modification of one or more elements following the examination of an amendment request or the outcome of a mediation in accordance with Article 13.
+[EN-236] (heading) Article 12
+[EN-237] 1. Upon the receipt of an amendment request pursuant to Article 40(5) of Regulation (EU) 2022/2065, the Digital Services Coordinator of establishment shall inform the principal researcher concerned.
+[EN-238] 2. When deciding on an amendment request made pursuant to Article 40(5), point (a), of Regulation (EU) 2022/2065, the Digital Services Coordinator of establishment shall take into account the following:
+[EN-239] (a)
+[EN-240] whether the reasons for the alleged lack of access to data are duly substantiated;
+[EN-241] (b)
+[EN-242] whether that lack of access to data is permanent or temporary.
+[EN-243] 3. When deciding on an amendment request made pursuant to Article 40(5), point (b), of Regulation (EU) 2022/2065, the Digital Services Coordinator of establishment shall take into account all the following:
+[EN-244] (a)
+[EN-245] whether the alleged vulnerabilities and their significance are duly substantiated;
+[EN-246] (b)
+[EN-247] the likelihood and severity of harm resulting from these alleged significant vulnerabilities;
+[EN-248] (c)
+[EN-249] the extent to which the access modalities set out in the reasoned request effectively mitigate the risk of such harm occurring.
+[EN-250] 4. At any time during the assessment of an amendment request, the Digital Services Coordinator of establishment may ask the data provider or the principal researcher for any additional information that it considers necessary to complete its assessment.
+[EN-251] 5. Such request for additional information shall be made as soon as possible to allow the data provider or the principal researcher sufficient time to respond and, in any event, shall not affect the deadline set in Article 40(6), second subparagraph of Regulation (EU) 2022/2065. Where the data provider or the principal researcher fails to provide the requested information at all or within a period specified by the Digital Services Coordinator of establishment or provides partial information, the Digital Services Coordinator of establishment shall make its decision within the timeframe laid down in Article 40(6) of Regulation (EU) 2022/2065, based on the information that was made available to it within a reasonable delay.
+[EN-252] (heading) Article 13
+[EN-253] 1. If the data provider disagrees with the decision of the Digital Services Coordinator of establishment on the amendment request, the data provider may, within a period of five working days from the communication by the Digital Services Coordinator of establishment pursuant to Article 40(6), second subparagraph of Regulation (EU) 2022/2065, request in writing the Digital Services Coordinator of establishment to participate in mediation.
+[EN-254] 2. The Digital Services Coordinator of establishment shall not be obliged to participate in the mediation process.
+[EN-255] 3. The written request referred to in paragraph 1, shall include a concise description of the specific elements of the decision, as communicated by the Digital Services Coordinator of establishment pursuant to Article 40(6), second subparagraph of Regulation (EU) 2022/2065, to which the data provider objects.
+[EN-256] 4. The Digital Services Coordinator of establishment and the data provider shall agree on the appointment of a mediator and initiate the mediation within 20 working days from the submission of the mediation request pursuant to paragraph 3.
+[EN-257] 5. Before agreeing to the appointment of a mediator, the Digital Services Coordinator of establishment shall verify that the mediator is impartial and independent and possesses the relevant expertise related to the subject matter as described in the written request referred to in paragraph 1.
+[EN-258] 6. The data provider shall bear all costs of the mediation.
+[EN-259] 7. The Digital Services Coordinator of establishment shall inform the principal researcher of the mediation request referred to in paragraph 1 without undue delay and may decide to invite the principal researcher to join the mediation as a party. Where the data access application has been submitted to the Digital Services Coordinator of the research organisation, the Digital Services Coordinator of establishment may invite the Digital Services Coordinator of the research organisation to participate in the mediation process. Any party invited to join the mediation by the Digital Services Coordinator of establishment shall not be obliged to participate in the mediation process.
+[EN-260] 8. Participation in mediation shall not affect the right of the parties to initiate judicial proceedings at any time before, during or after the mediation.
+[EN-261] 9. The Digital Services Coordinator of establishment shall set a time limit for the mediation, which shall not exceed 40 working days starting on the day of the initiation of the mediation pursuant to paragraph 4.
+[EN-262] 10. The mediator may terminate the mediation earlier in one of the following cases:
+[EN-263] (a)
+[EN-264] one of the parties requests explicitly to terminate the mediation;
+[EN-265] (b)
+[EN-266] it becomes clear that the conduct of the parties during the mediation, including a failure to engage in good faith, makes it unlikely that an agreement will be reached.
+[EN-267] 11. Where the mediation results in an agreement between the parties, the Digital Services Coordinator of establishment shall take such agreement into account and, where appropriate, modify the reasoned request and inform the principal researcher of the modification.
+[EN-268] 12. Where the parties fail to reach an agreement, the Digital Services Coordinator of establishment shall notify the data provider that the decision of the Digital Services Coordinator of establishment on the amendment request, as last communicated pursuant to Article 40(6), second subparagraph of Regulation (EU) 2022/2065, shall be considered valid and shall serve as the relevant basis for further steps in the process and inform the principal researcher.
+[EN-269] 13. The Digital Services Coordinator of establishment shall register in AGORA a summary record of the mediation, prepared by the mediator and signed by all parties. The record shall include the following information:
+[EN-270] (a)
+[EN-271] the date of the written request for mediation by the data provider;
+[EN-272] (b)
+[EN-273] the identities and contact details of the parties;
+[EN-274] (c)
+[EN-275] the start and end dates of the mediation;
+[EN-276] (d)
+[EN-277] the outcome of the mediation, including any agreement reached or the reason for termination of the mediation.
+[EN-278] (heading) Article 14
+[EN-279] 1. Before formulating a reasoned request, or taking a decision on an amendment request, the Digital Services Coordinator may decide to consult experts.
+[EN-280] 2. The experts shall be independent and impartial and possess relevant expertise and proven skills and have the capacity and resources to perform the identified task, without incurring undue delay.
+[EN-281] 3. To attest impartiality, the experts shall sign a declaration confirming that they:
+[EN-282] (a)
+[EN-283] have no financial or personal ties to the data provider or the applicant researchers;
+[EN-284] (b)
+[EN-285] have no interest in the outcome of the data access process;
+[EN-286] (c)
+[EN-287] are free from any conflicts of interest.
+[EN-288] 4. The Digital Services Coordinator shall encode any consultation carried out pursuant to paragraph 1, along with the expert opinion received in response to the consultation, without undue delay in AGORA.
+[EN-289] (heading) CHAPTER IV
+[EN-290] (heading) CONDITIONS FOR PROVIDING THE DATA REQUESTED TO VETTED RESEARCHERS
+[EN-291] (heading) Article 15
+[EN-292] 1. Data providers shall notify the Digital Services Coordinator of establishment within three working days of the fact:
+[EN-293] (a)
+[EN-294] that access to the requested data has been provided to vetted researchers, in accordance with the reasoned request;
+[EN-295] (b)
+[EN-296] that the access for the vetted researchers has been terminated.
+[EN-297] 2. Data providers shall provide vetted researchers with any additional information needed to access and understand the requested data, such as codebooks, changelogs and architectural documentation. In cases where the provision of such information may result in a significant vulnerability of the data provider’s services, the data provider shall notify the Digital Services Coordinator of establishment of that risk and, where possible, propose alternative information.
+[EN-298] 3. When providing access to data, data providers shall not impose on vetted researchers data management requirements such as archiving, storage, refresh and deletion requirements, or limitations to the use of standard analytical tools, that may hinder the performance of the relevant research, unless such requirements or limitations are explicitly mentioned in the reasoned request.
+[EN-299] 4. Where personal data are processed, data providers shall not impose on vetted researchers any conditions in relation to the processing of the shared personal data other than those specified in the reasoned request.
+[EN-300] (heading) CHAPTER V
+[EN-301] (heading) FINAL PROVISIONS
+[EN-302] (heading) Article 16
+[EN-303] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-304] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-305] Done at Brussels, 1 July 2025.
+[EN-306] (heading) ANNEX
+[EN-307] (heading) Responsibilities of the Commission as processor for data processing activities conducted in the context of the DSA data access portal
+[EN-308] (a)
+[EN-309] authentication and access control with regard to all DSA data access portal users;
+[EN-310] (b)
+[EN-311] authorisation implementation of requests by DSA data access portal users to create, update and delete any information contained in the application within the DSA data access portal;
+[EN-312] (c)
+[EN-313] reception of the personal data referred to in Article 5(3) of this Regulation uploaded by DSA data access portal users;
+[EN-314] (d)
+[EN-315] storage of the personal data in the DSA data access portal;
+[EN-316] (e)
+[EN-317] deletion of the personal data at their expiration date or upon instruction of the controller;
+[EN-318] (f)
+[EN-319] after the end of the provision of services provided by the DSA data access portal, deletion of any remaining personal data unless Union or Member State laws require storage of such personal data.
+[EN-320] (a)
+[EN-321] designate a responsible entity for the security management of the DSA data access portal, communicate to the controllers its contact information and ensure its availability to react to security threats;
+[EN-322] (b)
+[EN-323] assume the responsibility for the security of the DSA data access portal, including regularly carrying out tests, evaluations and assessments of the security measures.
+[EN-324] (a)
+[EN-325] risk assessment procedures to identify and estimate potential threats to the DSA data access portal;
+[EN-326] (b)
+[EN-327] audit and review procedure to:
+[EN-328] (i)
+[EN-329] check the correspondence between the implemented security measures and the applicable security policy;
+[EN-330] (ii)
+[EN-331] control on a regular basis the integrity of the DSA data access portal, security parameters and granted authorisations;
+[EN-332] (iii)
+[EN-333] detect security breaches and intrusions into the DSA data access portal;
+[EN-334] (iv)
+[EN-335] implement changes to mitigate existing security weaknesses in the DSA data access portal;
+[EN-336] (v)
+[EN-337] define the conditions under which to authorise, including at the request of controllers, and contribute to, the performance of independent audits, including inspections, and reviews on security measures subject to conditions that respect Protocol (No 7) to the Treaty on the Functioning of the European Union on the Privileges and Immunities of the European Union;
+[EN-338] (c)
+[EN-339] changing the control procedure to document, measure the impact of a change before its implementation, and keep the controllers informed of any changes that can affect the communication with and/or the security of the DSA data access portal;
+[EN-340] (d)
+[EN-341] laying down a maintenance and repair procedure to specify the rules and conditions to be respected when maintenance and/or repair of the DSA data access portal is to be performed;
+[EN-342] (e)
+[EN-343] laying down a security incident procedure to define the reporting and escalation scheme, inform without delay the controllers affected, inform without delay the controllers for them to notify the national data protection supervisory authorities of any personal data breach and define a disciplinary process to deal with security breaches in the DSA data access portal.
+[EN-344] (a)
+[EN-345] enforce physical security to establish distinct security perimeters and allowing detection of breaches in the DSA data access portal;
+[EN-346] (b)
+[EN-347] control access to the DSA data access portal facilities;
+[EN-348] (c)
+[EN-349] ensure that equipment cannot be added, replaced or removed without prior authorisation from the designated responsible bodies;
+[EN-350] (d)
+[EN-351] control access from and to the DSA data access portal;
+[EN-352] (e)
+[EN-353] ensure that the DSA data access portal users who access the DSA data access portal are authenticated;
+[EN-354] (f)
+[EN-355] review the authorisation rights related to the access to the DSA data access portal in case of a security breach affecting the DSA data access portal;
+[EN-356] (g)
+[EN-357] keep the integrity of the information transmitted through the DSA data access portal;
+[EN-358] (h)
+[EN-359] implement technical and organisational security measures to prevent unauthorised access to personal data in the DSA data access portal;
+[EN-360] (i)
+[EN-361] implement, whenever necessary, measures to block unauthorised access to the DSA data access portal (i.e. block a location/IP address).
+[EN-362] (a)
+[EN-363] take steps to protect its domain, including the severing of connections, in the event of substantial deviation from the principles and concepts for quality and security;
+[EN-364] (b)
+[EN-365] maintain a risk management plan related to its area of responsibility;
+[EN-366] (c)
+[EN-367] monitor, in real time, the performance of all the service components of the DSA data access portal, produce regular statistics and keep records;
+[EN-368] (d)
+[EN-369] provide support for the DSA data access portal in English to the DSA data access portal users;
+[EN-370] (e)
+[EN-371] assist the controllers by appropriate technical and organisational measures for the fulfilment of the controller’s obligation to respond to requests for exercising the data subject’s rights laid down in Chapter III of Regulation (EU) 2016/679;
+[EN-372] (f)
+[EN-373] support the controllers by providing information concerning the DSA data access portal to implement the obligations pursuant to Articles 32, 33, 34, 35 and 36 of Regulation (EU) 2016/679;
+[EN-374] (g)
+[EN-375] ensure that data processed within the DSA data access portal is unintelligible to any person who is not authorised to access it;
+[EN-376] (h)
+[EN-377] take all relevant measures to prevent unauthorised access to transmitted personal data via the DSA data access portal;
+[EN-378] (i)
+[EN-379] take measures in order to facilitate communication between the controllers;
+[EN-380] (j)
+[EN-381] maintain a record of processing activities carried out on behalf of the controllers in accordance with Article 31(2) of Regulation (EU) 2018/1725.
+[EN-382] ELI: http://data.europa.eu/eli/reg_del/2025/2050/oj
+[EN-383] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R2050
+TITLE: 
+[DE-00] (heading) DELEGIERTE VERORDNUNG (EU) 2025/2050 DER KOMMISSION
+[DE-01] (heading) vom 1. Juli 2025
+[DE-02] (heading) zur Ergänzung der Verordnung (EU) 2022/2065 des Europäischen Parlaments und des Rates durch Festlegung der technischen Bedingungen und Verfahren, unter denen die Anbieter sehr großer Online-Plattformen und sehr großer Online-Suchmaschinen zugelassenen Forschenden Daten zur Verfügung stellen müssen
+[DE-03] (heading) (Text von Bedeutung für den EWR)
+[DE-04] DIE EUROPÄISCHE KOMMISSION —
+[DE-05] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-06] gestützt auf die Verordnung (EU) 2022/2065 des Europäischen Parlaments und des Rates vom 19. Oktober 2022 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (1), insbesondere Artikel 40 Absatz 13,
+[DE-07] in Erwägung nachstehender Gründe:
+[DE-08] (1)
+[DE-09] Artikel 40 der Verordnung (EU) 2022/2065 enthält Vorschriften über den Datenzugang, den Anbieter sehr großer Online-Plattformen und sehr großer Online-Suchmaschinen gewähren müssen. Sie ermöglicht es insbesondere Forschenden, die ein Verfahren zum Nachweis, dass sie die in Absatz 8 des genannten Artikels festgelegten Bedingungen erfüllen, abgeschlossen haben (im Folgenden „zugelassene Forschende“), einen solchen Zugang zu erhalten.
+[DE-10] (2)
+[DE-11] Nach Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 muss zugelassenen Forschenden Zugang zu Daten gewährt werden, um sie bei der Untersuchung systemischer Risiken in der Union und bei der Bewertung der Wirksamkeit von Maßnahmen zur Minderung dieser Risiken zu unterstützen. Ihre Ergebnisse können einen wertvollen Beitrag zur Durchsetzung der Verordnung (EU) 2022/2065 darstellen und die Rechenschaftspflicht der Anbieter sehr großer Online-Plattformen und sehr großer Online-Suchmaschinen fördern. Zweck dieser Verordnung ist es, die technischen Bedingungen und Verfahren festzulegen, die erforderlich sind, um einen solchen Zugang auf sichere und effiziente, für alle Koordinatoren für digitale Dienste einheitliche Weise zu ermöglichen, mit der darüber hinaus die Gleichbehandlung von Forschenden und Datenlieferanten gewährleistet wird.
+[DE-12] (3)
+[DE-13] Damit der Datenzugangsprozess für alle Koordinatoren für digitale Dienste einheitlich und für alle Beteiligten klar und transparent ist, muss eine spezielle digitale Infrastruktur (im Folgenden „DSA-Datenzugangsportal“) geschaffen werden. Das DSA-Datenzugangsportal sollte es Forschenden, Datenlieferanten und Koordinatoren für digitale Dienste ermöglichen, sich am Datenzugangsprozess zu beteiligen, Zugang zu einschlägigen Informationen wie den Angaben der speziellen Kontaktstellen zu erhalten und diese weiterzugeben sowie miteinander zu kommunizieren. Das DSA-Datenzugangsportal sollte nicht als eine der Zugangsmodalitäten betrachtet werden, die für die Gewährung des Zugangs zu den Daten aufgrund eines begründeten Verlangens zu verwenden sind.
+[DE-14] (4)
+[DE-15] Datenlieferanten und Forschende, die sich am Datenzugangsprozess beteiligen möchten, sollten zu diesem Zweck ein Konto im DSA-Datenzugangsportal einrichten. Damit die Koordinatoren für digitale Dienste auf die über das DSA-Datenzugangsportal übermittelten Informationen zugreifen können, ohne dafür ein gesondertes Konto im Portal einrichten zu müssen, sollte das DSA-Datenzugangsportal mit dem aufgrund der Durchführungsverordnung (EU) 2024/607 der Kommission (2) eingerichteten Informationsaustauschsystem AGORA interoperabel sein.
+[DE-16] (5)
+[DE-17] Um die Transparenz des Datenzugangsprozesses für alle Beteiligten zu gewährleisten und die Wirksamkeit und Effizienz des Datenzugangsprozesses und die Einhaltung des Artikels 40 Absatz 4 der Verordnung (EU) 2022/2065 und der vorliegenden Verordnung zu überwachen, sollte das DSA-Datenzugangsportal automatische Benachrichtigungen in Bezug auf verschiedene Schritte und Aktualisierungen des Prozesses erzeugen.
+[DE-18] (6)
+[DE-19] Zur Bereitstellung kohärenter Informationen über den Datenzugangsprozess an Forschende sollten die Koordinatoren für digitale Dienste über ihre Online-Schnittstellen Informationen über den Datenzugangsprozess, einschließlich Links zum DSA-Datenzugangsportal, zur Verfügung stellen und leicht zugänglich machen. Um unnötigen Verwaltungsaufwand zu vermeiden, die Effizienz zu erhöhen und die Kommunikation zwischen allen am Datenzugangsprozess Beteiligten zu erleichtern, werden die Koordinatoren für digitale Dienste dazu angehalten, die Verwaltung von Informationen im Zusammenhang mit dem Datenzugangsprozess zu erleichtern, auch aus sprachlicher Sicht.
+[DE-20] (7)
+[DE-21] Damit Forschende die Daten bestimmen können, die für die in Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 genannten Zwecke von Belang sind, sollten Datenlieferanten Datenkataloge für ihre Dienste zur Verfügung stellen. Diese Kataloge sollten über die Online-Schnittstellen der Datenlieferanten leicht auffindbar und zugänglich sein und die verfügbaren Datenbestände, ihre Datenstruktur und Metadaten beschreiben, zu denen nach Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 Zugang verlangt werden kann. Bei der Bereitstellung der DSA-Datenkataloge sollten die Datenlieferanten Risiken für die Vertraulichkeit, die Datensicherheit oder den Schutz personenbezogener Daten berücksichtigen, die sich aus der Veröffentlichung solcher Informationen ergeben können.
+[DE-22] (8)
+[DE-23] Um zur Entwicklung einschlägiger Forschungsprojekte zu den in Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 genannten Zwecken beizutragen, sollten die DSA-Datenkataloge insbesondere Daten zu den systemischen Risiken in der Union enthalten, die Datenlieferanten in ihren jährlichen Risikobewertungen gemäß Artikel 34 der genannten Verordnung ermittelt haben, sowie Daten im Zusammenhang mit etwaigen Risikominderungsmaßnahmen gemäß Artikel 35 der genannten Verordnung. Zur Gewährleistung der Relevanz und Aktualität der DSA-Datenkataloge sollten diese Kataloge regelmäßig unter gebührender Berücksichtigung neu ermittelter Systemrisiken und der Entwicklung von Systemrisiken aktualisiert werden. Beispielsweise sollten sie neu auftretende Risiken widerspiegeln, die im Anschluss an eine Ad-hoc-Risikobewertung gemäß Artikel 34 der Verordnung (EU) 2022/2065 oder an einen Prüfbericht gemäß Artikel 37 der genannten Verordnung ermittelt werden. Damit der Verfahrensaufwand für die Datenlieferanten so gering wie möglich gehalten wird, können sich solche Kataloge gegebenenfalls auf vorhandene Datendokumentationsressourcen stützen, die für andere Zwecke und Zielgruppen wie Werbung, Erstellung von Inhalten oder Entwicklung von Anwendungen durch Dritte genutzt werden. Die DSA-Datenkataloge sollten nicht erschöpfend sein müssen und daher die antragstellenden Forschenden in ihren Datenzugangsanträgen weder binden noch einschränken.
+[DE-24] (9)
+[DE-25] Um die Festlegung der Zugangsmodalitäten durch den Koordinator für digitale Dienste am Niederlassungsort zu erleichtern und den Gesamtaufwand des Datenzugangsprozesses für alle Beteiligten zu verringern, sollten die Datenlieferanten ihre vorgeschlagenen Zugangsmodalitäten für die in den DSA-Datenkatalogen beschriebenen Daten veröffentlichen. Diese vorgeschlagenen Zugangsmodalitäten sollten in einem angemessenen Verhältnis zur Sensibilität der Daten stehen und Angaben zu möglichen technischen, organisatorischen und rechtlichen Bedingungen enthalten, die aus Sicht der Datenlieferanten für die Gewährung des Zugangs zu den Daten angemessen sind. Die Koordinatoren für digitale Dienste am Niederlassungsort sollten nicht an die von den Datenlieferanten vorgeschlagenen Zugangsmodalitäten gebunden sein; sie sollten weiterhin dafür zuständig sein, die geeigneten Zugangsmodalitäten festzulegen.
+[DE-26] (10)
+[DE-27] Damit Datenzugangsanträge unabhängig von dem Koordinator für digitale Dienste, bei dem der Datenzugangsantrag eingereicht wird oder von dem das begründete Verlangen stammt, gleichbehandelt werden, sollte der Zeitrahmen für die Formulierung begründeter Verlangen festgelegt werden, sodass die Kohärenz zwischen allen Koordinatoren für digitale Dienste gewährleistet wird. Erfordert die Formulierung des begründeten Verlangens zusätzliche Zeit, sollte der Koordinator für digitale Dienste am Niederlassungsort den Hauptforschenden davon in Kenntnis setzen und die Gründe für die Verzögerung angeben. Solche Gründe können die Notwendigkeit zusätzlicher Überprüfungen durch den Koordinator für digitale Dienste am Ort der Forschungsorganisation oder am Niederlassungsort sein, z. B. wenn Datenzugangsanträge internationale Datenübermittlungen umfassen oder wenn der Koordinator für digitale Dienste am Niederlassungsort mögliche Risiken für die Sicherheit der Union festgestellt hat, wenn die Daten weitergegeben würden. Um auch die Schritte im Datenzugangsprozess vor der Formulierung begründeter Verlangen, einschließlich der Bewertung von Datenzugangsanträgen und der Gewährung des Status eines zugelassenen Forschenden, anzugleichen, werden die Koordinatoren für digitale Dienste dazu angehalten, im Rahmen des Europäischen Gremiums für digitale Dienste eine kohärente und koordinierte Arbeitsweise, einschließlich gemeinsamer operativer Kriterien, zu entwickeln.
+[DE-28] (11)
+[DE-29] Zur Straffung der Verfahren für die Formulierung begründeter Verlangen sollten alle Koordinatoren für digitale Dienste am Niederlassungsort verpflichtet werden, zu überprüfen, ob bestimmte gemeinsame Elemente des Datenzugangsprozesses in den Datenzugangsanträgen gebührend berücksichtigt wurden. Zu diesem Zweck sollten die Koordinatoren für digitale Dienste am Niederlassungsort überprüfen, ob alle in dem Datenzugangsantrag genannten antragstellenden Forschenden ihren Anschluss an eine Forschungsorganisation nachgewiesen haben, z. B. durch Vorlage von Belegen für Arbeitsverträge oder eine andere Form der rechtlichen Verbindung mit der Forschungsorganisation. Die Koordinatoren für digitale Dienste am Niederlassungsort sollten ferner überprüfen, ob die antragstellenden Forschenden ihre Unabhängigkeit von kommerziellen Interessen unter Beweis gestellt haben, beispielsweise durch eine entsprechende Erklärung.
+[DE-30] (12)
+[DE-31] Der Koordinator für digitale Dienste am Niederlassungsort sollte überprüfen, ob die Finanzierung des Forschungsprojekts, für das die Daten angefordert werden, in dem Datenzugangsantrag offengelegt wird. Die von den antragstellenden Forschenden bereitgestellten Informationen sollten Einzelheiten zu den Beiträgen enthalten, z. B. zur finanzierenden Einrichtung, dem Betrag, der Art und Dauer des Beitrags, einschließlich der Angabe, ob die Förderung bereits gewährt wurde oder ob ein Finanzierungsantrag noch bewertet wird, sowie gegebenenfalls einschlägige Verweise auf von der Union finanzierte Projekte. Soweit verfügbar, sollte der Datenzugangsantrag auch die Ergebnisse der Bewertungen enthalten, die von der oder den Einrichtungen, die die Mittel bereitstellen, durchgeführt wurden.
+[DE-32] (13)
+[DE-33] Der Koordinator für digitale Dienste am Niederlassungsort sollte überprüfen, ob im Datenzugangsantrag beschrieben wird, wie die Daten und das Datenformat ausgewählt werden, wobei die Anforderungen an die Notwendigkeit und Verhältnismäßigkeit im Hinblick auf den Zweck der geplanten Forschung zu berücksichtigen sind. Sind die angeforderten Daten auch aus anderen Quellen verfügbar, sollte der Koordinator für digitale Dienste am Niederlassungsort prüfen, ob die Anforderung solcher Daten im Datenzugangsantrag unter Berücksichtigung der Informationen im Datenzugangsantrag hinreichend begründet ist. Mögliche Begründungen können auf den Nachweis einer schlechten Qualität oder Unzuverlässigkeit dieser Daten aus anderen Quellen oder die Ungeeignetheit des Formats, in dem diese Daten für die Zwecke des Forschungsprojekts aus anderen Quellen abgerufen werden können, abstellen, wodurch die Durchführung des Forschungsprojekts behindert würde. Daten, die angefordert werden können, um systemische Risiken oder deren Minderung in der Union zu untersuchen, können sich in Zukunft weiterentwickeln. Aktuelle Beispiele für solche Daten sind solche, die sich auf Nutzer der Dienste beziehen, wie Profilinformationen, Beziehungsnetze, die Exposition gegenüber Inhalten auf individueller Ebene und Datenverläufe zu vergangenen Interaktionen, Interaktionsdaten wie Kommentare oder andere Interaktionen, Daten im Zusammenhang mit Inhaltsempfehlungen, einschließlich Daten, die zur Personalisierung von Empfehlungen verwendet werden, Daten im Zusammenhang mit dem Targeting von Werbung und dem Profiling, einschließlich der Kosten pro Klick und anderer Maßstäbe zur Bemessung der Anzeigenpreise, Daten im Zusammenhang mit der Erprobung neuer Funktionen vor ihrer Einführung, einschließlich der Ergebnisse von Alpha- und Beta-Tests, Daten im Zusammenhang mit der Moderation und Governance von Inhalten, wie Daten über algorithmische oder andere Systeme und Prozesse zur Moderation von Inhalten, einschließlich Änderungsprotokollen, Archiven oder Verzeichnissen, in denen moderierte Inhalte dokumentiert werden, einschließlich Konten, sowie Daten im Zusammenhang mit Preisen, Mengen und Merkmalen von Waren oder Dienstleistungen, die vom Datenlieferanten bereitgestellt oder vermittelt werden.
+[DE-34] (14)
+[DE-35] Der Koordinator für digitale Dienste am Niederlassungsort sollte prüfen, ob der Datenzugangsantrag ausreichende Informationen enthält, die belegen, dass der Forschende in der Lage ist, die spezifischen Anforderungen an die Vertraulichkeit, die Sicherheit und den Schutz personenbezogener Daten in Bezug auf die angeforderten Daten zu erfüllen, und ob er mögliche Risiken ermittelt hat, die sich aus dem Zugang zu diesen Daten für die Zwecke der Forschung ergeben, sowie ob er etwaige vorgeschlagene Zugangsmodalitäten, einschließlich der rechtlichen, organisatorischen und technischen Bedingungen, die zur Minimierung der ermittelten Risiken festgelegt werden, dokumentiert, z. B. durch eine Verpflichtungserklärung der Forschungsorganisation, mit der der Zugang zu Mitteln bestätigt wird, die einschlägige Schutzvorkehrungen darstellen können, oder andere Unterlagen.
+[DE-36] (15)
+[DE-37] Wird der Zugang zu personenbezogenen Daten beantragt, sollte der Koordinator für digitale Dienste am Niederlassungsort prüfen, ob der Datenzugangsantrag Informationen über die Rechtsgrundlage für die Verarbeitung personenbezogener Daten, gegebenenfalls einschließlich besonderer Kategorien personenbezogener Daten, enthält und ob diese Rechtsgrundlage mit Artikel 6 Absatz 1 Buchstabe e oder f und gegebenenfalls mit Artikel 9 Absatz 2 Buchstabe g oder j der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates (3) im Einklang steht. Darüber hinaus sollte der Koordinator für digitale Dienste am Niederlassungsort prüfen, ob der Datenzugangsantrag ausreichende Hinweise darauf enthält, dass die Forschenden Risiken für den Schutz personenbezogener Daten bewertet haben. Dies könnte beispielsweise durch eine Datenschutz-Folgenabschätzung im Sinne des Artikels 35 der genannten Verordnung nachgewiesen werden. Damit auf personenbezogene Daten im Einklang mit der Verordnung (EU) 2016/679 zugegriffen werden kann, sollten die Koordinatoren für digitale Dienste die gemäß Artikel 51 der genannten Verordnung eingerichteten einschlägigen Aufsichtsbehörden konsultieren dürfen, die weiterhin für die Bewertung der Einhaltung der Verordnung (EU) 2016/679 zuständig sind.
+[DE-38] (16)
+[DE-39] Zur Erleichterung der Formulierung des begründeten Verlangens und Wahrung der Integrität der im Datenzugangsantrag enthaltenen Informationen sollte der Koordinator für digitale Dienste am Niederlassungsort prüfen, ob der Datenzugangsantrag eine Zusammenfassung enthält. Diese Zusammenfassung sollte einen Überblick über die Informationen geben, die in das begründete Verlangens aufgenommen und im DSA-Datenzugangsportal veröffentlicht werden sollen, falls die Prüfung des Datenzugangsantrags zur Formulierung eines begründeten Verlangens führt.
+[DE-40] (17)
+[DE-41] Um sicherzustellen, dass die vom Koordinator für digitale Dienste am Niederlassungsort festgelegten Zugangsmodalitäten der Sensibilität der in einem Datenzugangsantrag angeforderten spezifischen Daten angemessen Rechnung tragen, sollte der Koordinator für digitale Dienste am Niederlassungsort eine Einzelfallprüfung auf der Grundlage der im Datenzugangsantrag enthaltenen Informationen vornehmen. Die in dem begründeten Verlangen festgelegten Zugangsmodalitäten sollten geeignet sein, die Anforderungen an die Datensicherheit, die Vertraulichkeit der Daten und den Schutz personenbezogener Daten zu erfüllen und gleichzeitig die Verwirklichung der Forschungsziele des Forschungsprojekts ermöglichen. Der Zugang zu den Daten kann beispielsweise gewährt werden durch Datenübertragung an die zugelassenen Forschenden über eine geeignete Schnittstelle und eine geeignete Datenspeicherung, durch Übertragung der Daten in eine sichere Verarbeitungsumgebung, die vom Datenlieferanten oder von einem Drittanbieter betrieben wird und zu der die zugelassenen Forschenden Zugang erhalten, ohne dass aber eine Datenübertragung an die zugelassenen Forschenden selbst stattfindet, oder durch andere vom Datenanbieter festzulegende oder zu unterstützende Zugangsmodalitäten. Bei der Festlegung der Zugangsmodalitäten sollte der Koordinator für digitale Dienste am Niederlassungsort auch alle rechtlichen, technischen oder organisatorischen Bedingungen aufführen, die für den Zugang gelten. In Fällen, in denen die Gewährung des Zugangs eine Übermittlung personenbezogener Daten an Drittländer oder internationale Organisationen im Sinne des Kapitels V der Verordnung (EU) 2016/679 umfasst, sollten die Zugangsmodalitäten auch Informationen darüber enthalten, ob ein geeigneter Übermittlungsmechanismus eingerichtet werden muss, sodass gewährleistet wird, dass der Datenlieferant die erforderlichen Maßnahmen ergreift, um der genannten Verordnung nachzukommen.
+[DE-42] (18)
+[DE-43] Um sicherzustellen, dass die Datenzugangsmodalitäten spezifischen Sensibilitäten in Bezug auf Datenschutz, Datensicherheit oder Vertraulichkeit angemessen Rechnung tragen, sollte der Koordinator für digitale Dienste am Niederlassungsort auf der Grundlage der im Datenzugangsantrag erhaltenen Informationen verlangen können, dass der Datenzugang über sichere Verarbeitungsumgebungen gewährt wird. In solchen Fällen sollte der Koordinator für digitale Dienste am Niederlassungsort sicherstellen, dass die gewählte Umgebung im Einklang mit der am besten geeigneten Technik betrieben wird und es den zugelassenen Forschenden ermöglicht, die Ziele ihrer Forschung zu erreichen.
+[DE-44] (19)
+[DE-45] Um die Kohärenz der von den Koordinatoren für digitale Dienste am Niederlassungsort an die Datenlieferanten übermittelten Informationen zu gewährleisten, ist es nötig, den Inhalt des begründeten Verlangens festzulegen.
+[DE-46] (20)
+[DE-47] Um die Interessen der Datenlieferanten zu wahren und die Häufigkeit von Änderungsersuchen im Laufe der Zeit zu verringern sowie die Formulierung einschlägiger Datenzugangsanträge durch Forschende zu erleichtern, sollte der Koordinator für digitale Dienste am Niederlassungsort, der die entsprechenden begründeten Verlangen gestellt hat, einen Überblick über jedes begründete Verlangen, einschließlich etwaiger Änderungen und Aktualisierungen, im DSA-Datenzugangsportal öffentlich zugänglich machen.
+[DE-48] (21)
+[DE-49] Damit der Koordinator für digitale Dienste am Niederlassungsort über die einschlägigen Informationen verfügt, um ein Änderungsersuchen zu bewerten, und damit ein einheitlicher Ansatz bei der Bewertung von Änderungsersuchen erleichtert wird, sollte der Datenlieferant verpflichtet sein, die Gründe für ein solches Ersuchen gemäß Artikel 40 Absatz 5 der Verordnung (EU) 2022/2065 anzugeben. Insbesondere sollte der Koordinator für digitale Dienste am Niederlassungsort bei der Prüfung eines Änderungsersuchens, das auf der Grundlage des fehlenden Zugangs eines Datenlieferanten zu den betreffenden Daten gestellt wird, in der Lage sein zu prüfen, ob die angebliche Unmöglichkeit hinreichend begründet ist, beispielsweise durch das Nichtvorhandensein der verlangten Daten oder durch technische Beschränkungen wie Verschlüsselung, und er sollte über die Informationen verfügen, die erforderlich sind, um zu prüfen, ob das Fehlen des Zugangs dauerhaft oder vorübergehend ist. In diesem Zusammenhang sollte klar sein, dass kommerzielle Erwägungen nicht als Grund für die automatische Verweigerung des Zugangs zu den verlangten Daten, sondern als Grund zur Änderung der Mittel der Gewährung des Zugangs zu den Daten angesehen werden sollten, was dazu führen kann, dass zusätzliche Anforderungen an die Sicherheit und Vertraulichkeit der Daten auferlegt werden.
+[DE-50] (22)
+[DE-51] Um eine effiziente Streitbeilegung zu gewährleisten und nach einem Änderungsersuchen das Finden einer gegenseitig annehmbaren Lösung zu unterstützen, sollten Datenlieferanten die Koordinatoren für digitale Dienste am Niederlassungsort ersuchen können, an einer Mediation teilzunehmen. Eine solche Teilnahme sollte während des gesamten Mediationsverfahrens freiwillig sein und nicht zu einem Ergebnis führen, das den Koordinator für digitale Dienste am Niederlassungsort bindet, der weiterhin für die Entscheidung über die Änderungsersuchen zuständig bleibt. Alle am Mediationsverfahren teilnehmenden Parteien sollten nach Treu und Glauben handeln und sich um eine gerechte und gegenseitig annehmbare Einigung bemühen.
+[DE-52] (23)
+[DE-53] Damit die Mediation den Datenzugangsprozess nicht auf unbestimmte Zeit verlängert, sollten die Übermittlung des schriftlichen Mediationsantrags, die Auswahl des Mediators und das Mediationsverfahren selbst innerhalb bestimmter Fristen erfolgen. Die Koordinatoren für digitale Dienste am Niederlassungsort sollten eine Frist für das Mediationsverfahren zu einem bestimmten begründeten Verlangen festlegen, und der Mediator sollte befugt sein, das Mediationsverfahren unter bestimmten Umständen zu beenden.
+[DE-54] (24)
+[DE-55] Um das gegenseitige Vertrauen zwischen den an der Mediation teilnehmenden Parteien aufrechtzuerhalten, sollte der Koordinator für digitale Dienste am Niederlassungsort sicherstellen, dass der vorgeschlagene Mediator die Anforderungen an seine Unparteilichkeit und Unabhängigkeit erfüllt und über einschlägige Sachkenntnis in Bezug auf den Gegenstand der Mediation verfügt.
+[DE-56] (25)
+[DE-57] Um eine sachkundige und wirksame Entscheidungsfindung in Bezug auf den Datenzugangsprozess zu erleichtern, sollten die Koordinatoren für digitale Dienste die Möglichkeit haben, Sachverständigengutachten zu bestimmten Elementen des Datenzugangsprozesses einzuholen, wie etwa zur Festlegung der Zugangsmodalitäten, einschließlich geeigneter Schnittstellen, der Formulierung des begründeten Verlangens und etwaiger Änderungsersuchen des Datenlieferanten. Die konsultierten Sachverständigen sollten über bewährte Sachkenntnis in der Angelegenheit, zu der sie um Stellungnahme ersucht werden, verfügen und unabhängig sein. Insbesondere sollten sie in keinem Interessenkonflikt stehen, der sich beispielsweise aus Verbindungen zu den antragstellenden Forschenden oder zum Datenlieferanten ergeben kann.
+[DE-58] (26)
+[DE-59] Um die Transparenz zu erhöhen und es den Koordinatoren für digitale Dienste zu ermöglichen, auf ihrer im Laufe der Zeit erworbenen Sachkenntnis aufzubauen, sollten alle Aufträge für Sachverständigengutachten und die daraus abgeleiteten Folgemaßnahmen in AGORA registriert werden.
+[DE-60] (27)
+[DE-61] Um eine wirksame Überwachung der Einhaltung der in dem begründeten Verlangen festgelegten Bedingungen zu erleichtern, sollte der Datenlieferant den Koordinator für digitale Dienste am Niederlassungsort innerhalb von drei Arbeitstagen nach dem Beginn und nach der Beendigung der Zugangsgewährung für die zugelassenen Forschenden hierüber benachrichtigen.
+[DE-62] (28)
+[DE-63] Damit die zugelassenen Forschenden die angeforderten Daten zu den Zwecken der Forschung auswerten können und um einschlägige Kontextinformationen zu geben, sollten die Datenlieferanten den zugelassenen Forschenden die relevanten Metadaten und Dokumentationen zur Verfügung stellen, in denen die zugänglich gemachten Daten beschrieben werden, wie z. B. Codebücher, Änderungsprotokolle und Architekturdokumentation.
+[DE-64] (29)
+[DE-65] Um den zugelassenen Forschenden eine sinnvolle Forschungsarbeit zu erleichtern, auch durch Ermöglichung des Kombinierens der angeforderten Daten mit Daten aus anderen Quellen, sollten Datenlieferanten keine Beschränkungen für die von den zugelassenen Forschenden verwendeten Analysewerkzeuge, einschließlich einschlägiger Software-Bibliotheken, auferlegen und auch keine Anforderungen an die Archivierung, Speicherung, Auffrischung und Löschung stellen, es sei denn, diese sind in den Zugangsmodalitäten des begründeten Verlangens ausdrücklich aufgeführt.
+[DE-66] (30)
+[DE-67] Falls die Daten, die den zugelassenen Forschenden zur Verfügung gestellt werden, personenbezogene Daten im Sinne des Artikels 4 der Verordnung (EU) 2016/679 enthalten, sollte der Datenlieferant die in der genannten Verordnung festgelegten Vorschriften einhalten. Insbesondere begründet der Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 für jede Verarbeitung personenbezogener Daten, die nötig ist, damit der Datenlieferant Zugang zu den im begründeten Verlangen genannten Daten gewähren kann, eine rechtliche Verpflichtung im Sinne des Artikels 6 Absatz 1 Buchstabe c der Verordnung (EU) 2016/679. Falls besondere Kategorien personenbezogener Daten im Sinne des Artikels 9 der Verordnung (EU) 2016/679 verarbeitet werden sollen, erfüllt die vorliegende Verordnung die Anforderung des Artikels 9 Absatz 2 Buchstabe g der Verordnung (EU) 2016/679.
+[DE-68] (31)
+[DE-69] Der Europäische Datenschutzbeauftragte wurde gemäß Artikel 42 Absatz 1 der Verordnung (EU) 2018/1725 des Europäischen Parlaments und des Rates (4) angehört und hat am 4. Dezember 2024 eine Stellungnahme abgegeben.
+[DE-70] (32)
+[DE-71] nach Anhörung des Europäischen Gremiums für digitale Dienste gemäß Artikel 40 Absatz 13 der Verordnung (EU) 2022/2065 und mit dessen Zustimmung —
+[DE-72] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-73] (heading) KAPITEL I
+[DE-74] (heading) ALLGEMEINE BESTIMMUNGEN
+[DE-75] (heading) Artikel 1
+[DE-76] In dieser Verordnung werden Verfahren und technische Bedingungen für die Gewährung des Zugangs zugelassener Forschender gemäß Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 zu Daten im Besitz von Anbietern sehr großer Online-Plattformen und sehr großer Online-Suchmaschinen festgelegt, und zwar insbesondere
+[DE-77] a)
+[DE-78] die technischen Bedingungen für die Entwicklung und den Betrieb eines Datenzugangsportals;
+[DE-79] b)
+[DE-80] die Verfahren und technischen Bedingungen für die Verwaltung des Datenzugangsprozesses durch die Koordinatoren für digitale Dienste und die Datenlieferanten;
+[DE-81] c)
+[DE-82] die Anforderungen an die Formulierung begründeter Verlangen und die Prüfung von Änderungsersuchen;
+[DE-83] d)
+[DE-84] die technischen Bedingungen für die Gewährung des Datenzugangs durch die Datenlieferanten.
+[DE-85] (heading) Artikel 2
+[DE-86] Für die Zwecke dieser Verordnung gelten die Begriffsbestimmungen in Artikel 4 der Verordnung (EU) 2016/679 und in Artikel 3 der Verordnung (EU) 2018/1725. Darüber hinaus bezeichnet der Ausdruck
+[DE-87] 1.
+[DE-88] „Datenzugangsantrag“ die Angaben und einschlägigen Unterlagen, die antragstellende Forschende dem Koordinator für digitale Dienste am Niederlassungsort oder dem Koordinator für digitale Dienste des Mitgliedstaats der Forschungsorganisation, der der Hauptforschende angeschlossen ist, übermitteln, um den Status eines „zugelassenen Forschenden“ gemäß Artikel 40 Absatz 8 Unterabsatz 1 der Verordnung (EU) 2022/2065 für ein bestimmtes Forschungsprojekt zu erlangen, das den Zugang zu Daten eines Datenlieferanten umfasst;
+[DE-89] 2.
+[DE-90] „Datenzugangsprozess“ die Schritte und Verfahren, die zur Gewährung des Datenzugangs gemäß Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 führen können;
+[DE-91] 3.
+[DE-92] „antragstellender Forschender“ eine natürliche Person, die allein, in einer Gruppe oder als Teil einer Einrichtung den Datenzugang gemäß Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 beantragt;
+[DE-93] 4.
+[DE-94] „Hauptforschender“ den antragstellenden Forschenden, der den Antrag auf Datenzugang als Einzelperson oder im Namen einer Einrichtung oder einer Gruppe antragstellender Forschender einreicht;
+[DE-95] 5.
+[DE-96] „Datenlieferant“ einen Anbieter einer sehr großen Online-Plattform oder einer sehr großen Online-Suchmaschine, der gemäß Artikel 33 Absatz 4 der Verordnung (EU) 2022/2065 als solcher benannt wurde und an den ein begründetes Verlangen gerichtet werden kann;
+[DE-97] 6.
+[DE-98] „begründetes Verlangen“ ein begründetes Datenzugangsverlangen gemäß Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065;
+[DE-99] 7.
+[DE-100] „Änderungsersuchen“ einen Änderungsantrag gemäß Artikel 40 Absatz 5 der Verordnung (EU) 2022/2065, den der Datenlieferant nach Eingang eines begründeten Verlangens an den Koordinator für digitale Dienste am Niederlassungsort richtet;
+[DE-101] 8.
+[DE-102] „sichere Verarbeitungsumgebung“ eine sichere Verarbeitungsumgebung im Sinne von Artikel 2 Nummer 20 der Verordnung (EU) 2022/868 des Europäischen Parlaments und des Rates (5).
+[DE-103] (heading) KAPITEL II
+[DE-104] (heading) INFORMATIONS- UND KONTAKTPFLICHTEN
+[DE-105] (heading) Artikel 3
+[DE-106] (1) Die Kommission richtet ein Datenzugangsportal für das Gesetz über digitale Dienste (im Folgenden „DSA-Datenzugangsportal“) ein und betreibt es.
+[DE-107] (2) Das DSA-Datenzugangsportal hat folgende Funktionen:
+[DE-108] a)
+[DE-109] Es unterstützt und strafft die Verwaltung des Datenzugangsprozesses für Forschende, Datenlieferanten und Koordinatoren für digitale Dienste.
+[DE-110] b)
+[DE-111] Es dient als zentrale digitale Informationsstelle für den Datenzugangsprozess und erleichtert den Informationsaustausch gemäß dieser Verordnung zwischen antragstellenden Forschenden, zugelassenen Forschenden, Datenlieferanten und Koordinatoren für digitale Dienste.
+[DE-112] (3) Das DSA-Datenzugangsportal muss mit dem mit der Durchführungsverordnung (EU) 2024/607 eingerichteten Informationsaustauschsystem AGORA interoperabel sein. Die Koordinatoren für digitale Dienste haben in AGORA Zugang zu den über das DSA-Datenzugangsportal übermittelten Informationen.
+[DE-113] (4) Die Datenlieferanten müssen ein Konto im DSA-Datenzugangsportal haben.
+[DE-114] (5) Zur Teilnahme am Datenzugangsprozess müssen antragstellende Forschende ein Konto im DSA-Datenzugangsportal haben.
+[DE-115] (heading) Artikel 4
+[DE-116] (1) Die Koordinatoren für digitale Dienste sind separate Verantwortliche für die Verarbeitung der personenbezogenen Daten, die sie zur Verwaltung des Datenzugangsprozesses und zur Veröffentlichung einschlägiger Informationen durchführen.
+[DE-117] (2) Die Kommission ist eine Auftragsverarbeiterin der personenbezogenen Daten, die im DSA-Datenzugangsportal verarbeitet werden.
+[DE-118] (3) Die Zuständigkeiten der Kommission als Auftragsverarbeiterin für Datenverarbeitungstätigkeiten im DSA-Datenzugangsportal sind im Anhang festgelegt.
+[DE-119] (heading) Artikel 5
+[DE-120] (1) Werden personenbezogene Daten im DSA-Datenzugangsportal registriert und über dieses Portal ausgetauscht, so erfolgt die Verarbeitung nur insoweit, wie dies verhältnismäßig und für die Zwecke des Datenzugangsprozesses und der Veröffentlichung einschlägiger Informationen erforderlich ist.
+[DE-121] (2) Die Verarbeitung personenbezogener Daten darf im DSA-Datenzugangsportal nur in Bezug auf die folgenden Kategorien betroffener Personen erfolgen:
+[DE-122] a)
+[DE-123] natürliche Personen, die ein Konto im DSA-Datenzugangsportal haben,
+[DE-124] b)
+[DE-125] natürliche Personen, deren personenbezogene Daten im DSA-Datenzugangsportal oder in einem anderen Informationsaustausch gemäß dieser Verordnung in Bezug auf den Datenzugangsprozess enthalten sind.
+[DE-126] (3) Die Verarbeitung personenbezogener Daten darf im DSA-Datenzugangsportal nur in Bezug auf die folgenden Kategorien personenbezogener Daten erfolgen:
+[DE-127] a)
+[DE-128] Identitätsdaten wie Name, Benutzerkennung,
+[DE-129] b)
+[DE-130] Kontaktinformationen wie Anschrift, E-Mail-Adresse, Kontaktdaten,
+[DE-131] c)
+[DE-132] personenbezogene Daten, die in den Unterlagen enthalten sind, aus denen der Anschluss an eine Forschungsorganisation hervorgeht, sowie sonstige personenbezogene Informationen, die für die Zwecke der Teilnahme am Datenzugangsprozess als notwendig betrachtet werden.
+[DE-133] (4) Die in Absatz 1 genannte Verarbeitung personenbezogener Daten erfolgt mithilfe von IT-Infrastrukturen, die sich im Europäischen Wirtschaftsraum befinden.
+[DE-134] (heading) Artikel 6
+[DE-135] (1) Alle Koordinatoren für digitale Dienste und alle Datenlieferanten richten eine spezielle Kontaktstelle ein, deren Aufgabe es ist, Informationen und Unterstützung in Bezug auf den Datenzugangsprozess bereitzustellen.
+[DE-136] (2) Die Koordinatoren für digitale Dienste und die Datenlieferanten teilen der Kommission ihre Kontaktstellen so bald wie möglich mit. Die Kommission veröffentlicht die Angaben der in Absatz 1 genannten Kontaktstellen auf der öffentlichen Schnittstelle des DSA-Datenzugangsportals.
+[DE-137] (3) Jeder Koordinator für digitale Dienste macht die Angaben der gemäß Absatz 1 eingerichteten Kontaktstelle mit einem Link zum DSA-Datenzugangsportal auf seiner Online-Schnittstelle zugänglich und leicht auffindbar.
+[DE-138] (4) Die Datenlieferanten machen folgende Informationen auf ihren Online-Schnittstellen zugänglich und leicht auffindbar:
+[DE-139] a)
+[DE-140] die Angaben der von ihnen gemäß Absatz 1 eingerichteten Kontaktstelle,
+[DE-141] b)
+[DE-142] einen Link zum DSA-Datenzugangsportal,
+[DE-143] c)
+[DE-144] einen DSA-Datenkatalog, in dem die Datenbestände, die zu den in Artikel 40 Absatz 4 der Verordnung (EU) 2022/2065 genannten Zwecken zugänglich gemacht werden können, sowie deren Datenstruktur und Metadaten beschrieben werden,
+[DE-145] d)
+[DE-146] vorgeschlagene Zugangsmodalitäten für die Daten im Katalog gemäß Buchstabe c, die der Sensibilitätsstufe der verschiedenen Datenbestände angemessen sind.
+[DE-147] (5) Die in Absatz 4 Buchstaben c und d genannten Informationen werden regelmäßig aktualisiert, damit sie insbesondere stets aktuelle Daten im Zusammenhang mit den gemäß Artikel 34 der Verordnung (EU) 2022/2065 durchgeführten Risikobewertungen und den gemäß Artikel 37 der genannten Verordnung durchgeführten Prüfungen enthalten.
+[DE-148] (heading) KAPITEL III
+[DE-149] (heading) ANFORDERUNGEN AN DIE FORMULIERUNG UND BEARBEITUNG BEGRÜNDETER VERLANGEN
+[DE-150] (heading) Artikel 7
+[DE-151] (1) Innerhalb von 80 Arbeitstagen nach Eingang eines Datenzugangsantrags entscheidet der Koordinator für digitale Dienste am Niederlassungsort unter gebührender Berücksichtigung der in Artikel 8 genannten Voraussetzungen und gegebenenfalls aller sonstigen für diese Zwecke relevanten Bewertungen, ob ein begründetes Verlangen formuliert werden kann, und trifft eine der folgenden Maßnahmen:
+[DE-152] a)
+[DE-153] Formulierung eines begründeten Verlangens, dessen Übermittlung an den Datenlieferanten und Benachrichtigung des Hauptforschenden über die Übermittlung des begründeten Verlangens,
+[DE-154] b)
+[DE-155] Benachrichtigung des Hauptforschenden über die Gründe, aus denen das begründete Verlangen nicht formuliert werden konnte.
+[DE-156] (2) Benötigt der Koordinator für digitale Dienste am Niederlassungsort in hinreichend begründeten Fällen mehr Zeit, um ein begründetes Verlangen zu formulieren, so teilt er dies dem Hauptforschenden so bald wie möglich mit; er nennt dabei die Gründe für die Verzögerung und einen neuen Termin für die in Absatz 1 genannten Maßnahmen.
+[DE-157] (heading) Artikel 8
+[DE-158] (1) Der Koordinator für digitale Dienste am Niederlassungsort entscheidet, ob ein begründetes Verlangen formuliert werden kann, wobei er folgende Elemente berücksichtigt:
+[DE-159] a)
+[DE-160] für jeden antragstellenden Forschenden:
+[DE-161] i)
+[DE-162] eine Bestätigung des Anschlusses an eine Forschungsorganisation im Sinne von Artikel 2 Nummer 1 der Richtlinie (EU) 2019/790 des Europäischen Parlaments und des Rates (6),
+[DE-163] ii)
+[DE-164] eine Erklärung über die Unabhängigkeit von geschäftlichen Interessen in Bezug auf das konkrete Projekt, für das die Daten angefordert werden,
+[DE-165] iii)
+[DE-166] eine Verpflichtungszusage, ihre Forschungsergebnisse kostenlos öffentlich zugänglich zu machen;
+[DE-167] b)
+[DE-168] Informationen über die Finanzierung des Forschungsprojekts, für das die Daten angefordert werden;
+[DE-169] c)
+[DE-170] eine Beschreibung der angeforderten Daten, einschließlich Format, Umfang und — soweit möglich — spezifischer Attribute, einschlägiger Metadaten und Datendokumentationen, auch unter Berücksichtigung der nach Artikel 6 Absatz 4 dieser Verordnung bereitgestellten Informationen;
+[DE-171] d)
+[DE-172] Informationen über die Notwendigkeit und Verhältnismäßigkeit des Zugangs zu den Daten sowie Informationen über den Zeitrahmen der Forschungsarbeiten, für die die Daten angefordert werden;
+[DE-173] e)
+[DE-174] Informationen über die ermittelten Risiken im Hinblick auf die Vertraulichkeit, die Datensicherheit und den Schutz personenbezogener Daten im Zusammenhang mit den Daten, auf die zugegriffen werden soll, eine Beschreibung der zu treffenden technischen, rechtlichen und organisatorischen Maßnahmen, einschließlich — soweit möglich — vorgeschlagener Zugangsmodalitäten, um diese Risiken bei der Verarbeitung der angeforderten Daten zu mindern;
+[DE-175] f)
+[DE-176] eine Beschreibung der mit den angeforderten Daten durchzuführenden Forschungstätigkeiten;
+[DE-177] g)
+[DE-178] eine Zusammenfassung des Datenzugangsantrags, die folgende Angaben enthält:
+[DE-179] i)
+[DE-180] das Forschungsthema,
+[DE-181] ii)
+[DE-182] den Datenlieferanten, von dem die Daten angefordert werden,
+[DE-183] iii)
+[DE-184] eine Beschreibung der angeforderten Daten gemäß Buchstabe c.
+[DE-185] (heading) Artikel 9
+[DE-186] (1) Der Koordinator für digitale Dienste am Niederlassungsort legt die Modalitäten einschließlich der technischen, rechtlichen und organisatorischen Maßnahmen fest, nach denen der Datenlieferant den zugelassenen Forschenden Zugang zu den Daten gewährt.
+[DE-187] (2) Die Koordinatoren für digitale Dienste können die gemäß Artikel 51 der Verordnung (EU) 2016/679 eingerichteten einschlägigen Aufsichtsbehörden konsultieren.
+[DE-188] (3) Bei der Festlegung der Zugangsmodalitäten berücksichtigt der Koordinator für digitale Dienste am Niederlassungsort die im Datenzugangsantrag enthaltenen Informationen, insbesondere die in Artikel 8 Buchstabe e genannten Angaben, und beachtet auch die Rechte und Interessen der betroffenen Datenlieferanten und Nutzer, einschließlich des Schutzes von vertraulichen Informationen und Geschäftsgeheimnissen, und die Aufrechterhaltung der Sicherheit ihres Dienstes sowie der von den Datenlieferanten gemäß Artikel 6 Absatz 4 Buchstabe d bereitgestellten Informationen.
+[DE-189] (4) Zusätzlich zu den in Absatz 3 genannten Elementen berücksichtigt der Koordinator für digitale Dienste am Niederlassungsort bei der Festlegung der Zugangsmodalitäten folgende Elemente:
+[DE-190] a)
+[DE-191] falls der Zugang mit der Verarbeitung personenbezogener Daten einhergeht:
+[DE-192] i)
+[DE-193] die Bewertung der Risiken bezüglich der Verarbeitung personenbezogener Daten gemäß Artikel 8 Buchstabe e, gegebenenfalls einschließlich Datenschutz-Folgenabschätzungen im Sinne des Artikels 35 der Verordnung (EU) 2016/679,
+[DE-194] ii)
+[DE-195] vorgesehene technische und organisatorische Maßnahmen gemäß Artikel 8 Buchstabe e;
+[DE-196] b)
+[DE-197] einschlägige Netzsicherheitsmaßnahmen, Verschlüsselung, Zugangskontrollmechanismen, Datensicherungsstrategien, Datenintegritätsmechanismen, Pläne für die Reaktion auf Sicherheitsvorfälle;
+[DE-198] c)
+[DE-199] gegebenenfalls Informationen über die vorgesehene Speicherdauer und die Pläne für die Datenvernichtung;
+[DE-200] d)
+[DE-201] organisatorische Maßnahmen wie interne Überprüfungsverfahren, Beschränkungen von Zugangsrechten und Informationsaustausch;
+[DE-202] e)
+[DE-203] vorgeschlagene Vertragsklauseln wie Geheimhaltungsvereinbarungen, Datenvereinbarungen und sonstige schriftliche Erklärungen, in denen mögliche Bedingungen für den Zugang und die Verarbeitung zwischen dem Hauptforschenden und dem Datenlieferanten festgelegt werden;
+[DE-204] f)
+[DE-205] ob die antragstellenden Forschenden Schulungen zur Datensicherheit und zum Schutz personenbezogener Daten absolviert haben;
+[DE-206] g)
+[DE-207] ob für die Verarbeitung der Daten sichere Verarbeitungsumgebungen erforderlich sind.
+[DE-208] (5) Ist nach Ansicht des Koordinators für digitale Dienste am Niederlassungsort zur Gewährung des Zugangs zu den verlangten Daten eine sichere Verarbeitungsumgebung zu verwenden, so verlangt der Koordinator für digitale Dienste am Niederlassungsort Unterlagen, aus denen hervorgeht, dass der Betreiber dieser Umgebung
+[DE-209] a)
+[DE-210] Bedingungen für den Zugang zur sicheren Verarbeitungsumgebung festgelegt hat, um das Risiko des unbefugten Lesens, Kopierens, Änderns oder Entfernens der in der sicheren Verarbeitungsumgebung gespeicherten Daten zu minimieren;
+[DE-211] b)
+[DE-212] gewährleistet, dass zugelassene Forschende ausschließlich Zugang zu den Daten haben, die Gegenstand des begründeten Verlangens sind, und zwar mittels individueller und eindeutiger Nutzerkennungen und vertraulicher Zugriffsweisen;
+[DE-213] c)
+[DE-214] für den Zeitraum, der für eine Verifizierung und Prüfung aller Verarbeitungsvorgänge in dieser Umgebung erforderlich ist, identifizierbare Protokolle über den Zugang zur sicheren Verarbeitungsumgebung führt;
+[DE-215] d)
+[DE-216] gewährleistet, dass die Rechenleistung, die den zugelassenen Forschenden zur Verfügung steht, für die Zwecke des Forschungsprojekts angemessen und ausreichend ist;
+[DE-217] e)
+[DE-218] die Wirksamkeit der in den Buchstaben a bis d genannten Maßnahmen überwacht.
+[DE-219] (heading) Artikel 10
+[DE-220] (1) Ein begründetes Verlangen muss mindestens folgende Angaben enthalten:
+[DE-221] a)
+[DE-222] das Datum, ab dem der Datenlieferant Zugang zu den verlangten Daten gewähren soll, und das Datum, an dem diese Zugangsgewährung beendet wird;
+[DE-223] b)
+[DE-224] die gemäß Artikel 9 festgelegten Zugangsmodalitäten;
+[DE-225] c)
+[DE-226] die in Artikel 8 Buchstabe g genannte Zusammenfassung des Datenzugangsantrags.
+[DE-227] (2) Der Koordinator für digitale Dienste am Niederlassungsort kann in dem begründeten Verlangen die Namen und Kontaktdaten aller im Datenzugangsantrag genannten zugelassenen Forschenden angeben, soweit dies erforderlich ist, um den Zugang zu den verlangten Daten entsprechend den im begründeten Verlangen festgelegten Zugangsmodalitäten zu ermöglichen.
+[DE-228] (3) Falls die Zugangsgewährung eine Übermittlung personenbezogener Daten an Drittländer oder internationale Organisationen im Sinne des Kapitels V der Verordnung (EU) 2016/679 umfasst, sollte das begründete Verlangen auch Informationen darüber enthalten, ob es erforderlich ist, einen geeigneten Übermittlungsmechanismus einzurichten oder zu verwenden, um die Einhaltung der Verordnung (EU) 2016/679 zu gewährleisten.
+[DE-229] (heading) Artikel 11
+[DE-230] (1) Nach der Formulierung eines begründeten Verlangens veröffentlicht der Koordinator für digitale Dienste am Niederlassungsort eine Übersicht über das begründete Verlangen auf der öffentlichen Schnittstelle des DSA-Datenzugangsportals. Die Übersicht enthält alle folgenden Angaben:
+[DE-231] a)
+[DE-232] die in Artikel 8 Buchstabe g genannte Zusammenfassung des Datenzugangsantrags.
+[DE-233] b)
+[DE-234] die gemäß Artikel 9 festgelegten Zugangsmodalitäten.
+[DE-235] (2) Die in Absatz 1 genannte Übersicht wird aktualisiert, um etwaigen Änderungen Rechnung zu tragen, die sich aus einer Änderung eines oder mehrerer Elemente infolge der Prüfung eines Änderungsersuchens oder des Ergebnisses einer Mediation gemäß Artikel 13 ergeben.
+[DE-236] (heading) Artikel 12
+[DE-237] (1) Nach Eingang eines Änderungsersuchens gemäß Artikel 40 Absatz 5 der Verordnung (EU) 2022/2065 benachrichtigt der Koordinator für digitale Dienste am Niederlassungsort den betreffenden Hauptforschenden.
+[DE-238] (2) Bei seiner Entscheidung über ein Änderungsersuchen gemäß Artikel 40 Absatz 5 Buchstabe a der Verordnung (EU) 2022/2065 berücksichtigt der Koordinator für digitale Dienste am Niederlassungsort Folgendes:
+[DE-239] a)
+[DE-240] ob die Gründe für den angeblich fehlenden Zugriff auf die Daten hinreichend belegt worden sind,
+[DE-241] b)
+[DE-242] ob dieser fehlende Zugriff auf die Daten dauerhaft oder vorübergehend ist.
+[DE-243] (3) Bei seiner Entscheidung über ein Änderungsersuchen gemäß Artikel 40 Absatz 5 Buchstabe b der Verordnung (EU) 2022/2065 berücksichtigt der Koordinator für digitale Dienste am Niederlassungsort Folgendes:
+[DE-244] a)
+[DE-245] ob die angeblichen Schwachstellen und ihre Bedeutung hinreichend belegt worden sind,
+[DE-246] b)
+[DE-247] die Wahrscheinlichkeit und Schwere eines Schadens, der sich aus diesen angeblichen erheblichen Schwachstellen ergeben würde,
+[DE-248] c)
+[DE-249] inwieweit die im begründeten Verlangen festgelegten Zugangsmodalitäten das Risiko des Eintretens eines solchen Schadens wirksam mindern.
+[DE-250] (4) Während der Bewertung eines Änderungsersuchens kann der Koordinator für digitale Dienste am Niederlassungsort vom Datenlieferanten oder vom Hauptforschenden jederzeit alle zusätzlichen Informationen anfordern, die er für erforderlich hält, um seine Bewertung abzuschließen.
+[DE-251] (5) Ein solches Verlangen nach zusätzlichen Informationen wird so bald wie möglich gestellt, damit der Datenlieferant oder der Hauptforschende ausreichend Zeit zur Beantwortung hat, und lässt jedenfalls die in Artikel 40 Absatz 6 Unterabsatz 2 der Verordnung (EU) 2022/2065 festgelegte Frist unberührt. Falls der Datenlieferant oder der Hauptforschende die verlangten Informationen nicht oder nicht innerhalb der vom Koordinator für digitale Dienste am Niederlassungsort gesetzten Frist oder nur teilweise übermittelt, trifft der Koordinator für digitale Dienste am Niederlassungsort seine Entscheidung innerhalb der in Artikel 40 Absatz 6 der Verordnung (EU) 2022/2065 festgelegten Frist auf der Grundlage der Informationen, die ihm innerhalb einer angemessenen Frist übermittelt wurden.
+[DE-252] (heading) Artikel 13
+[DE-253] (1) Ist der Datenlieferant mit der Entscheidung des Koordinators für digitale Dienste am Niederlassungsort über das Änderungsersuchen nicht einverstanden, so kann der Datenlieferant innerhalb von fünf Arbeitstagen nach der Mitteilung des Koordinators für digitale Dienste am Niederlassungsort gemäß Artikel 40 Absatz 6 Unterabsatz 2 der Verordnung (EU) 2022/2065 den Koordinator für digitale Dienste am Niederlassungsort schriftlich ersuchen, an einer Mediation teilzunehmen.
+[DE-254] (2) Der Koordinator für digitale Dienste am Niederlassungsort ist nicht verpflichtet, am Mediationsverfahren teilzunehmen.
+[DE-255] (3) Das in Absatz 1 genannte schriftliche Ersuchen muss eine kurze Beschreibung der konkreten Elemente der vom Koordinator für digitale Dienste am Niederlassungsort gemäß Artikel 40 Absatz 6 Unterabsatz 2 der Verordnung (EU) 2022/2065 mitgeteilten Entscheidung enthalten, gegen die der Datenlieferant Einwände erhebt.
+[DE-256] (4) Der Koordinator für digitale Dienste am Niederlassungsort und der Datenlieferant vereinbaren die Bestellung eines Mediators und leiten die Mediation innerhalb von 20 Arbeitstagen nach Eingang des Mediationsersuchens gemäß Absatz 3 ein.
+[DE-257] (5) Bevor der Koordinator für digitale Dienste am Niederlassungsort der Bestellung eines Mediators zustimmt, prüft er, ob der Mediator unparteiisch und unabhängig ist und über die einschlägige Sachkenntnis in Bezug auf den in Absatz 1 genannten Gegenstand verfügt.
+[DE-258] (6) Der Datenlieferant trägt alle Kosten der Mediation.
+[DE-259] (7) Der Koordinator für digitale Dienste am Niederlassungsort benachrichtigt den Hauptforschenden unverzüglich über das in Absatz 1 genannte Mediationsersuchen und kann den Hauptforschenden einladen, an der Mediation als Partei teilzunehmen. Wurde der Datenzugangsantrag bei dem für die Forschungsorganisation zuständigen Koordinator für digitale Dienste gestellt, so kann der Koordinator für digitale Dienste am Niederlassungsort den Koordinator für digitale Dienste der Forschungsorganisation zur Teilnahme am Mediationsverfahren einladen. Eine Partei, die vom Koordinator für digitale Dienste am Niederlassungsort zur Teilnahme an der Mediation eingeladen wird, ist nicht verpflichtet, am Mediationsverfahren teilzunehmen.
+[DE-260] (8) Die Teilnahme an der Mediation lässt das Recht der Parteien unberührt, vor, während oder nach der Mediation ein Gerichtsverfahren anzustrengen.
+[DE-261] (9) Der Koordinator für digitale Dienste am Niederlassungsort legt eine Frist für die Mediation fest, die 40 Arbeitstage ab dem Tag des Beginns der Mediation gemäß Absatz 4 nicht überschreiten darf.
+[DE-262] (10) Der Mediator kann die Mediation in einem der folgenden Fälle früher beenden:
+[DE-263] a)
+[DE-264] eine der Parteien beantragt ausdrücklich die Beendigung der Mediation,
+[DE-265] b)
+[DE-266] es wird deutlich, dass das Verhalten der Parteien während der Mediation und ein Mangel an Treu und Glauben es unwahrscheinlich machen, dass eine Einigung erzielt wird.
+[DE-267] (11) Führt die Mediation zu einer Einigung zwischen den Parteien, so trägt der Koordinator für digitale Dienste am Niederlassungsort dieser Einigung Rechnung, ändert gegebenenfalls das begründete Verlangen und benachrichtigt den Hauptforschenden über die Änderung.
+[DE-268] (12) Erzielen die Parteien keine Einigung, so teilt der Koordinator für digitale Dienste am Niederlassungsort dem Datenlieferanten mit, dass die zuletzt gemäß Artikel 40 Absatz 6 Unterabsatz 2 der Verordnung (EU) 2022/2065 mitgeteilte Entscheidung des Koordinators für digitale Dienste am Niederlassungsort über das Änderungsersuchen gültig bleibt und als Grundlage für weitere Verfahrensschritte dient, und er benachrichtigt den Hauptforschenden.
+[DE-269] (13) Der Koordinator für digitale Dienste am Niederlassungsort registriert in AGORA ein vom Mediator erstelltes und von allen Parteien unterzeichnetes Kurzprotokoll der Mediation. Das Protokoll muss folgende Angaben enthalten:
+[DE-270] a)
+[DE-271] das Datum des schriftlichen Mediationsersuchens des Datenlieferanten,
+[DE-272] b)
+[DE-273] die Namen und Kontaktdaten der Parteien,
+[DE-274] c)
+[DE-275] das Datum des Beginns und der Beendigung der Mediation,
+[DE-276] d)
+[DE-277] das Ergebnis der Mediation, einschließlich der erzielten Einigung oder des Grundes für die Beendigung der Mediation.
+[DE-278] (heading) Artikel 14
+[DE-279] (1) Vor der Formulierung eines begründeten Verlangens oder einer Entscheidung über ein Änderungsersuchen kann der Koordinator für digitale Dienste Sachverständige konsultieren.
+[DE-280] (2) Die Sachverständigen müssen unabhängig und unparteiisch sein, einschlägige Sachkenntnis und bewährte Fähigkeiten haben und über die Kapazitäten und Ressourcen verfügen, um die gestellte Aufgabe unverzüglich zu erfüllen.
+[DE-281] (3) Um ihre Unparteilichkeit zu belegen, müssen die Sachverständigen eine Erklärung unterzeichnen, in der sie bestätigen, dass sie
+[DE-282] a)
+[DE-283] keine finanziellen oder persönlichen Verbindungen zum Datenlieferanten oder den antragstellenden Forschenden haben,
+[DE-284] b)
+[DE-285] kein eigenes Interesse am Ergebnis des Datenzugangsprozesses haben,
+[DE-286] c)
+[DE-287] in keinem Interessenkonflikten stehen.
+[DE-288] (4) Der Koordinator für digitale Dienste registriert alle gemäß Absatz 1 durchgeführten Konsultationen zusammen mit den daraufhin eingegangenen Stellungnahmen der Sachverständigen unverzüglich in AGORA.
+[DE-289] (heading) KAPITEL IV
+[DE-290] (heading) BEDINGUNGEN FÜR DIE BEREITSTELLUNG DER VERLANGTEN DATEN FÜR ZUGELASSENE FORSCHENDE
+[DE-291] (heading) Artikel 15
+[DE-292] (1) Die Datenlieferanten teilen dem Koordinator für digitale Dienste am Niederlassungsort jeweils innerhalb von drei Arbeitstagen Folgendes mit:
+[DE-293] a)
+[DE-294] dass den zugelassenen Forschenden gemäß dem begründeten Verlangen Zugang zu den verlangten Daten gewährt worden ist,
+[DE-295] b)
+[DE-296] dass der Zugang zu den Daten für die zugelassene Forschende beendet worden ist.
+[DE-297] (2) Die Datenlieferanten stellen den zugelassenen Forschenden alle zusätzlichen Informationen zur Verfügung, die für den Zugang zu den verlangten Daten und das Verstehen dieser Daten erforderlich sind, wie z. B. Codebücher, Änderungsprotokolle und Architekturdokumentation. Falls die Bereitstellung solcher Informationen zu einer erheblichen Schwachstelle in den Diensten des Datenlieferanten führen könnte, meldet der Datenlieferant dem Koordinator für digitale Dienste am Niederlassungsort dieses Risiko und schlägt, soweit möglich, alternative Informationen vor.
+[DE-298] (3) Bei der Gewährung des Datenzugangs dürfen Datenlieferanten den zugelassenen Forschenden keine Anforderungen an die Datenverwaltung wie an die Archivierung, Speicherung, Auffrischung und Löschung stellen oder Beschränkungen des Einsatzes von Standardanalysewerkzeugen auferlegen, die die Durchführung der betreffenden Forschungsarbeiten behindern können, es sei denn, solche Anforderungen oder Beschränkungen sind in dem begründeten Verlangen ausdrücklich aufgeführt.
+[DE-299] (4) Werden personenbezogene Daten verarbeitet, dürfen die Datenanbieter den zugelassenen Forschenden keine anderen als die in dem begründeten Verlangen genannten Bedingungen in Bezug auf die Verarbeitung der zugänglich gemachten personenbezogenen Daten auferlegen.
+[DE-300] (heading) KAPITEL V
+[DE-301] (heading) SCHLUSSBESTIMMUNGEN
+[DE-302] (heading) Artikel 16
+[DE-303] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-304] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-305] Brüssel, den 1. Juli 2025
+[DE-306] (heading) ANHANG
+[DE-307] (heading) Zuständigkeiten der Kommission als Auftragsverarbeiterin für Datenverarbeitungstätigkeiten im Zusammenhang mit dem DSA-Datenzugangsportal
+[DE-308] a)
+[DE-309] Authentifizierung und Zugangskontrolle in Bezug auf alle Nutzer des DSA-Datenzugangsportal;
+[DE-310] b)
+[DE-311] Genehmigung der Durchführung der Anträge von Nutzern des DSA-Datenzugangsportals auf Erstellung, Aktualisierung und Löschung von im Antrag enthaltenen Informationen im DSA-Datenzugangsportal;
+[DE-312] c)
+[DE-313] Empfang der in Artikel 5 Absatz 3 dieser Verordnung genannten personenbezogenen Daten, die von Nutzern des DSA-Datenzugangsportals hochgeladen werden;
+[DE-314] d)
+[DE-315] Speicherung der personenbezogenen Daten im DSA-Datenzugangsportal;
+[DE-316] e)
+[DE-317] Löschung der personenbezogenen Daten an ihrem Ablaufdatum oder auf Anweisung des Datenverantwortlichen;
+[DE-318] f)
+[DE-319] Löschung aller verbleibenden personenbezogenen Daten nach Beendigung der Bereitstellung von Diensten durch das DSA-Datenzugangsportal, es sei denn, das Unionsrecht oder das Recht der Mitgliedstaaten schreibt eine Speicherung der personenbezogenen Daten vor.
+[DE-320] a)
+[DE-321] eine für das Sicherheitsmanagement des DSA-Datenzugangsportals zuständige Stelle benennen, den Datenverantwortlichen deren Kontaktdaten mitteilen und deren Verfügbarkeit zur Reaktion auf Sicherheitsbedrohungen gewährleisten;
+[DE-322] b)
+[DE-323] die Verantwortung für die Sicherheit des DSA-Datenzugangsportals übernehmen, einschließlich regelmäßiger Prüfungen, Beurteilungen und Bewertungen der Sicherheitsmaßnahmen;
+[DE-324] a)
+[DE-325] Risikobewertungsverfahren, um potenzielle Bedrohungen des DSA-Datenzugangsportals zu ermitteln und abzuschätzen;
+[DE-326] b)
+[DE-327] ein Audit- und Überprüfungsverfahren
+[DE-328] i)
+[DE-329] zur Überprüfung der Übereinstimmung der umgesetzten Sicherheitsmaßnahmen mit den geltenden Sicherheitsvorgaben,
+[DE-330] ii)
+[DE-331] zur regelmäßigen Kontrolle der Integrität des DSA-Datenzugangsportals, der Sicherheitsparameter und der erteilten Genehmigungen,
+[DE-332] iii)
+[DE-333] zur Erkennung von Sicherheitsverletzungen und von unbefugtem Eindringen in das DSA-Datenzugangsportal,
+[DE-334] iv)
+[DE-335] zur Umsetzung von Änderungen zur Behebung bestehender Sicherheitslücken im DSA-Datenzugangsportal,
+[DE-336] v)
+[DE-337] zur Festlegung der Bedingungen, unter denen — auch auf Anfrage der Datenverantwortlichen — unabhängige Audits einschließlich Inspektionen sowie Überprüfungen von Sicherheitsmaßnahmen im Einklang mit den Bedingungen des Protokolls (Nr. 7) über die Vorrechte und Befreiungen der Europäischen Union, das dem Vertrag über die Arbeitsweise der Europäischen Union beigefügt ist, durchgeführt werden können und die Mitwirkung an diesen Audits und Überprüfungen zulässig ist;
+[DE-338] c)
+[DE-339] ein Änderungskontrollverfahren, um die Auswirkungen einer Änderung vor ihrer Umsetzung zu dokumentieren und abzuschätzen und die Datenverantwortlichen über alle Änderungen auf dem Laufenden zu halten, die sich auf die Kommunikation mit dem DSA-Datenzugangsportal und/oder dessen Sicherheit auswirken können;
+[DE-340] d)
+[DE-341] die Festlegung eines Wartungs- und Reparaturverfahrens mit Regeln und Bedingungen für die Wartung und/oder Reparatur des DSA-Datenzugangsportals;
+[DE-342] e)
+[DE-343] die Festlegung eines Verfahrens in Bezug auf Sicherheitsvorfälle zur Bestimmung des Melde- und Eskalationsprogramms, zur unverzüglichen Unterrichtung der Datenverantwortlichen über jegliche Verletzung des Schutzes personenbezogener Daten, unter anderem, damit diese die nationalen Datenschutzaufsichtsbehörden informieren können, sowie zur Festlegung eines Disziplinarverfahrens, um gegen Sicherheitsverletzungen im DSA-Datenzugangsportal vorzugehen.
+[DE-344] a)
+[DE-345] die physische Sicherheit durchsetzen, um abgegrenzte Sicherheitsbereiche einzurichten und das Erkennen von Verstößen im DSA-Datenzugangsportal zu ermöglichen;
+[DE-346] b)
+[DE-347] den Zugang zu den Einrichtungen des DSA-Datenzugangsportals kontrollieren;
+[DE-348] c)
+[DE-349] sicherstellen, dass Ausrüstungen nicht ohne Vorabgenehmigung durch die benannten zuständigen Stellen hinzugefügt, ersetzt oder entfernt werden können;
+[DE-350] d)
+[DE-351] den Zugriff vom und auf das DSA-Datenzugangsportal kontrollieren;
+[DE-352] e)
+[DE-353] sicherstellen, dass die Nutzer des DSA-Datenzugangsportals, die auf das DSA-Datenzugangsportal zugreifen, authentifiziert werden;
+[DE-354] f)
+[DE-355] die Genehmigungsrechte für den Zugang zum DSA-Datenzugangsportal überprüfen, falls eine Sicherheitsverletzung in Bezug auf das DSA-Datenzugangsportal eintritt;
+[DE-356] g)
+[DE-357] die Integrität der über das DSA-Datenzugangsportal übermittelten Informationen wahren;
+[DE-358] h)
+[DE-359] technische und organisatorische Sicherheitsmaßnahmen umsetzen, um unbefugten Zugriff auf personenbezogene Daten im DSA-Datenzugangsportal zu verhindern;
+[DE-360] i)
+[DE-361] erforderlichenfalls Maßnahmen zur Sperrung des unbefugten Zugangs zum DSA-Datenzugangsportal umsetzen (d. h. Sperrung eines Standorts/einer IP-Adresse).
+[DE-362] a)
+[DE-363] ergreift Maßnahmen zum Schutz ihrer Netzdomäne, einschließlich der Trennung von Anschlüssen, im Falle einer erheblichen Abweichung von den Qualitäts- und Sicherheitsgrundsätzen und -konzepten;
+[DE-364] b)
+[DE-365] unterhält einen Risikomanagementplan in Bezug auf ihren Zuständigkeitsbereich;
+[DE-366] c)
+[DE-367] überwacht in Echtzeit die Leistung aller Dienstkomponenten des DSA-Datenzugangsportals, erstellt regelmäßige Statistiken und führt Aufzeichnungen;
+[DE-368] d)
+[DE-369] leistet den Nutzern des DSA-Datenzugangsportals Unterstützung für das DSA-Datenzugangsportal in englischer Sprache;
+[DE-370] e)
+[DE-371] unterstützt die Datenverantwortlichen durch geeignete technische und organisatorische Maßnahmen bei der Erfüllung ihrer Verpflichtung zur Bearbeitung von Anfragen/Anträgen in Bezug auf die Ausübung der Rechte der betroffenen Person gemäß Kapitel III der Verordnung (EU) 2016/679;
+[DE-372] f)
+[DE-373] unterstützt die Datenverantwortlichen durch die Bereitstellung von Informationen über das DSA-Datenzugangsportal bei der Erfüllung der Verpflichtungen gemäß den Artikeln 32, 33, 34, 35 und 36 der Verordnung (EU) 2016/679;
+[DE-374] g)
+[DE-375] stellt sicher, dass die im DSA-Datenzugangsportal verarbeiteten Daten für Personen, die nicht zugriffsbefugt sind, unverständlich sind;
+[DE-376] h)
+[DE-377] trifft alle zweckdienlichen Maßnahmen, um den unbefugten Zugriff auf die über das DSA-Datenzugangsportal übermittelten personenbezogenen Daten zu verhindern;
+[DE-378] i)
+[DE-379] trifft Maßnahmen, um die Kommunikation zwischen den Datenverantwortlichen zu erleichtern;
+[DE-380] j)
+[DE-381] führt gemäß Artikel 31 Absatz 2 der Verordnung (EU) 2018/1725 ein Verzeichnis aller im Auftrag der Datenverantwortlichen durchgeführten Verarbeitungsvorgänge.
+[DE-382] ELI: http://data.europa.eu/eli/reg_del/2025/2050/oj
+[DE-383] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R2050
+TITLE: 
+[FR-00] (heading) RÈGLEMENT DÉLÉGUÉ (UE) 2025/2050 DE LA COMMISSION
+[FR-01] (heading) du 1er juillet 2025
+[FR-02] (heading) complétant le règlement (UE) 2022/2065 du Parlement européen et du Conseil en établissant les conditions et procédures techniques selon lesquelles les fournisseurs de très grandes plateformes en ligne et de très grands moteurs de recherche en ligne doivent partager des données avec des chercheurs agréés
+[FR-03] (heading) (Texte présentant de l’intérêt pour l’EEE)
+[FR-04] LA COMMISSION EUROPÉENNE,
+[FR-05] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-06] vu le règlement (UE) 2022/2065 du Parlement européen et du Conseil du 19 octobre 2022 relatif à un marché unique des services numériques et modifiant la directive 2000/31/CE (1), et notamment son article 40, paragraphe 13,
+[FR-07] considérant ce qui suit:
+[FR-08] (1)
+[FR-09] L’article 40 du règlement (UE) 2022/2065 établit des règles concernant l’accès aux données qui doit être accordé par les fournisseurs de très grandes plateformes en ligne et de très grands moteurs de recherche en ligne. En particulier, il permet aux chercheurs qui se sont soumis à un processus visant à démontrer qu’ils remplissent les conditions énoncées au paragraphe 8 dudit article (ci-après les «chercheurs agréés») de bénéficier d’un tel accès.
+[FR-10] (2)
+[FR-11] En vertu de l’article 40, paragraphe 4, du règlement (UE) 2022/2065, les chercheurs agréés doivent avoir accès aux données afin de pouvoir étudier les risques systémiques dans l’Union et évaluer l’efficacité des mesures prises pour atténuer ces risques. Leurs conclusions peuvent constituer une contribution précieuse pour l’application du règlement (UE) 2022/2065 et favoriser la responsabilisation des fournisseurs de très grandes plateformes en ligne et de très grands moteurs de recherche en ligne. Le présent règlement a pour objet d’établir les conditions techniques et les procédures nécessaires pour permettre cet accès, d’une manière sûre et efficace assurant la cohérence entre tous les coordinateurs pour les services numériques, et de façon à garantir l’égalité de traitement pour les chercheurs et les fournisseurs de données.
+[FR-12] (3)
+[FR-13] Afin de garantir la cohérence du processus d’accès aux données entre tous les coordinateurs pour les services numériques et de rendre ce processus clair et transparent pour tous, il est nécessaire de créer une infrastructure numérique spécifique (ci-après le «portail pour l’accès aux données en vertu du DSA»). Le portail pour l’accès aux données en vertu du DSA devrait permettre aux chercheurs, aux fournisseurs de données et aux coordinateurs pour les services numériques de participer au processus d’accès aux données, d’avoir accès aux informations pertinentes telles que les coordonnées des points de contact spécialisés et de les diffuser, et de communiquer entre eux. Le portail pour l’accès aux données en vertu du DSA ne devrait pas être considéré comme l’une des modalités d’accès à utiliser pour fournir l’accès aux données en réponse à une demande motivée.
+[FR-14] (4)
+[FR-15] Les fournisseurs de données et les chercheurs souhaitant participer au processus d’accès aux données devraient, à cette fin, créer un compte sur le portail pour l’accès aux données en vertu du DSA. Afin de faire en sorte que les coordinateurs pour les services numériques puissent accéder aux informations soumises par l’intermédiaire du portail pour l’accès aux données en vertu du DSA sans avoir à créer un compte distinct sur le portail, ce dernier devrait être interopérable avec le système de partage d’informations AGORA établi par le règlement d’exécution (UE) 2024/607 de la Commission (2).
+[FR-16] (5)
+[FR-17] Afin que le processus d’accès aux données soit transparent pour toutes les parties concernées et qu’il soit possible de contrôler l’efficacité et l’efficience du processus d’accès aux données ainsi que le respect de l’article 40, paragraphe 4, du règlement (UE) 2022/2065 et du présent règlement, le portail pour l’accès aux données en vertu du DSA devrait générer des notifications automatiques relatives aux différentes étapes et mises à jour du processus.
+[FR-18] (6)
+[FR-19] Pour fournir aux chercheurs des informations cohérentes sur le processus d’accès aux données, les coordinateurs pour les services numériques devraient veiller à ce que des informations concernant le processus d’accès aux données, y compris des liens vers le portail pour l’accès aux données en vertu du DSA, soient disponibles et facilement accessibles sur leurs interfaces en ligne. Afin de ne pas occasionner de charge administrative inutile et en vue d’accroître l’efficacité et de faciliter la communication entre toutes les parties intervenant dans le processus d’accès aux données, les coordinateurs pour les services numériques sont encouragés à faciliter la gestion des informations relatives au processus d’accès aux données, y compris d’un point de vue linguistique.
+[FR-20] (7)
+[FR-21] Pour permettre aux chercheurs de déterminer les données pertinentes aux fins énoncées à l’article 40, paragraphe 4, du règlement (UE) 2022/2065, les fournisseurs de données devraient mettre à disposition des catalogues de données DSA relatifs à leurs services. Ces catalogues, qui devraient être faciles à trouver et accessibles sur les interfaces en ligne des fournisseurs de données, devraient décrire les actifs de données disponibles, leur structure de données et leurs métadonnées, pouvant faire l’objet d’une demande d’accès en vertu de l’article 40, paragraphe 4, du règlement (UE) 2022/2065. Lorsqu’ils mettent à disposition les catalogues de données DSA, les fournisseurs de données devraient tenir compte des risques pour la confidentialité, la sécurité des données ou la protection des données à caractère personnel pouvant découler de la publication de ces informations.
+[FR-22] (8)
+[FR-23] Afin de contribuer à l’élaboration de projets de recherche pertinents aux fins énoncées à l’article 40, paragraphe 4, du règlement (UE) 2022/2065, les catalogues de données DSA devraient contenir en particulier les données relatives aux risques systémiques dans l’Union que les fournisseurs de données ont recensés dans les évaluations annuelles des risques qu’ils réalisent conformément à l’article 34 dudit règlement, ainsi que les données relatives à toute mesure d’atténuation des risques visée à l’article 35 du règlement. Pour que les catalogues de données DSA restent toujours pertinents et actuels, il convient de les mettre à jour régulièrement en tenant dûment compte des risques systémiques nouvellement recensés et de l’évolution des risques systémiques. Par exemple, les catalogues devraient tenir compte des risques émergents recensés à la suite d’une évaluation ad hoc des risques réalisée conformément à l’article 34 du règlement (UE) 2022/2065 ou à la suite d’un rapport d’audit établi conformément à l’article 37 dudit règlement. Afin de réduire au minimum la charge procédurale pesant sur les fournisseurs de données, ces catalogues peuvent, le cas échéant, s’appuyer sur les ressources existantes en matière de documentation des données utilisées à d’autres fins et pour d’autres publics, tels que la publicité, la création de contenu ou le développement d’applications par des tiers. Les catalogues de données DSA ne devraient pas être soumis à une obligation d’exhaustivité et ne devraient donc ni être contraignants pour les chercheurs demandeurs, ni limiter ces derniers dans leurs demandes d’accès aux données.
+[FR-24] (9)
+[FR-25] Pour permettre au coordinateur pour les services numériques de l’État membre d’établissement de déterminer plus facilement les modalités d’accès et pour alléger l’ensemble du processus d’accès aux données pour tous les acteurs concernés, les fournisseurs de données devraient publier les modalités d’accès proposées pour les données décrites dans les catalogues de données DSA. Les modalités d’accès proposées devraient être proportionnées au caractère sensible des données et inclure des informations sur les éventuelles conditions techniques, organisationnelles et juridiques que les fournisseurs de données jugent appropriées pour permettre la fourniture des données. Les modalités d’accès proposées par les fournisseurs de données ne devraient pas être contraignantes pour les coordinateurs pour les services numériques de l’État membre d’établissement, qui devraient rester compétents pour déterminer les modalités d’accès appropriées.
+[FR-26] (10)
+[FR-27] Afin de garantir l’égalité de traitement des demandes d’accès aux données, indépendamment du coordinateur pour les services numériques auquel la demande d’accès aux données est soumise ou dont émane la demande motivée, il convient de préciser le délai de formulation des demandes motivées pour assurer la cohérence entre tous les coordinateurs pour les services numériques. Si la formulation de la demande motivée nécessite un délai supplémentaire, le coordinateur pour les services numériques de l’État membre d’établissement doit en informer le chercheur principal, en indiquant les raisons du retard. Au nombre de ces raisons peut figurer la nécessité, pour le coordinateur pour les services numériques de l’État membre de l’organisme de recherche ou d’établissement, de procéder à des vérifications supplémentaires, par exemple lorsque les demandes d’accès aux données impliquent des transferts internationaux de données, ou lorsque le coordinateur pour les services numériques de l’État membre d’établissement a identifié des risques potentiels pour la sécurité de l’Union si les données devaient être partagées. En vue d’harmoniser également les étapes du processus d’accès aux données précédant la formulation des demandes motivées, notamment l’évaluation des demandes d’accès aux données et l’octroi du statut de chercheur agréé, les coordinateurs pour les services numériques sont encouragés à mettre au point une méthode de travail cohérente et coordonnée, y compris des critères opérationnels communs, dans le cadre du comité européen des services numériques.
+[FR-28] (11)
+[FR-29] Afin de rationaliser les procédures de formulation des demandes motivées, tous les coordinateurs pour les services numériques de l’État membre d’établissement devraient être tenus de vérifier que certains éléments communs du processus d’accès aux données ont été dûment pris en compte dans les demandes d’accès aux données. À cette fin, les coordinateurs devraient vérifier que tous les chercheurs demandeurs qui sont mentionnés dans la demande d’accès aux données ont donné la preuve de leur affiliation à un organisme de recherche, par exemple en fournissant des justificatifs de contrats de travail ou de toute autre forme de lien juridique avec l’organisme de recherche. Les coordinateurs pour les services numériques de l’État membre d’établissement devraient également vérifier que les chercheurs demandeurs ont démontré leur indépendance à l’égard d’intérêts commerciaux, par exemple en fournissant une déclaration à cet effet.
+[FR-30] (12)
+[FR-31] Les coordinateurs devraient vérifier que le financement du projet de recherche pour lequel les données sont demandées est divulgué dans la demande d’accès aux données. Les chercheurs demandeurs devraient donner, dans les informations qu’ils fournissent, des précisions sur les contributions, telles que l’entité qui finance, le montant, la nature et la durée de la contribution, et notamment indiquer si le financement a déjà été octroyé ou si une demande de financement est toujours en cours d’évaluation, ainsi que, le cas échéant, les références pertinentes aux projets financés par l’Union. La demande d’accès aux données devrait également inclure les résultats des évaluations réalisées par l’entité ou les entités fournissant le financement, lorsqu’ils sont disponibles.
+[FR-32] (13)
+[FR-33] Le coordinateur pour les services numériques de l’État membre d’établissement devrait vérifier que la demande d’accès aux données décrit la manière dont les données et le format des données sont sélectionnés, compte tenu des exigences de nécessité et de proportionnalité liées à la finalité de la recherche envisagée. Lorsque les données demandées sont également disponibles par l’intermédiaire d’autres sources, le coordinateur pour les services numériques de l’État membre d’établissement devrait évaluer, compte tenu des informations figurant dans la demande d’accès aux données, s’il est justifié d’introduire une demande d’accès pour ces données. Une telle demande pourrait, par exemple, être justifiée par la mauvaise qualité ou le manque de fiabilité attestés de ces données lorsqu’elles proviennent d’autres sources, ou par l’inadéquation du format dans lequel ces données peuvent être obtenues auprès d’autres sources pour les besoins du projet de recherche, caractéristiques qui entraveraient la réalisation dudit projet. Le type de données qui peuvent être demandées pour étudier les risques systémiques ou l’atténuation de ces derniers dans l’Union pourrait évoluer à l’avenir. Actuellement, on peut citer comme exemples de ces données les données relatives aux utilisateurs des services, telles que les informations sur les profils, les réseaux relationnels, l’exposition au contenu au niveau individuel et les historiques d’interaction; les données d’interaction telles que les commentaires ou autres types d’interaction; les données relatives aux recommandations de contenu, y compris les données utilisées pour personnaliser les recommandations; les données relatives au ciblage des publicités et au profilage, y compris les données relatives au coût par clic et d’autres mesures des prix publicitaires; les données relatives aux essais de nouvelles fonctionnalités avant leur déploiement, y compris les résultats de tests A/B; les données relatives à la modération et à la gouvernance des contenus, telles que les données sur les systèmes et processus algorithmiques ou d’autres systèmes et processus de modération des contenus, y compris les journaux des modifications, les archives ou les répertoires regroupant les contenus modérés, y compris les comptes, ainsi que les données relatives aux prix, aux quantités et aux caractéristiques des biens ou services fournis ou faisant l’objet d’une intermédiation par le fournisseur de données.
+[FR-34] (14)
+[FR-35] Le coordinateur pour les services numériques de l’État membre d’établissement devrait vérifier si la demande d’accès aux données fournit suffisamment d’informations prouvant que le chercheur est en mesure de satisfaire aux exigences spécifiques de confidentialité, de sécurité et de protection des données à caractère personnel en ce qui concerne les données demandées, recense les risques éventuels découlant de l’accès à ces données et de leur traitement aux fins de la recherche, et documente toute modalité d’accès proposée, y compris les conditions juridiques, organisationnelles et techniques qui seront mises en place pour réduire au minimum les risques recensés, par exemple au moyen d’une lettre d’engagement dans laquelle l’organisme de recherche confirme avoir accès à des moyens pouvant constituer des garanties pertinentes, ou d’autres documents justificatifs.
+[FR-36] (15)
+[FR-37] Lorsque des données à caractère personnel sont demandées, le coordinateur pour les services numériques de l’État membre d’établissement devrait vérifier que la demande d’accès aux données comprend des informations relatives à la base juridique du traitement des données à caractère personnel, y compris des catégories particulières de données à caractère personnel, si nécessaire, et si cette base juridique est conforme à l’article 6, paragraphe 1, point e) ou f), et, le cas échéant, à l’article 9, paragraphe 2, point g) ou j), du règlement (UE) 2016/679 du Parlement européen et du Conseil (3). En outre, le coordinateur pour les services numériques de l’État membre d’établissement devrait vérifier que la demande d’accès aux données contient suffisamment d’éléments indiquant que les chercheurs ont évalué les risques pour la protection des données à caractère personnel. Cela pourrait, par exemple, être démontré par une analyse d’impact relative à la protection des données au sens de l’article 35 dudit règlement. Afin de garantir l’accès aux données à caractère personnel conformément au règlement (UE) 2016/679, les coordinateurs pour les services numériques devraient être autorisés à consulter les autorités de contrôle concernées établies en vertu de l’article 51 dudit règlement, qui restent compétentes pour évaluer le respect du règlement (UE) 2016/679.
+[FR-38] (16)
+[FR-39] Pour faciliter la formulation de la demande motivée et préserver l’intégrité des informations figurant dans la demande d’accès aux données, le coordinateur pour les services numériques de l’État membre d’établissement devrait vérifier si la demande d’accès aux données comprend un résumé. Ce résumé devrait contenir un aperçu des informations qui feront partie de la demande motivée, publiées sur le portail pour l’accès aux données en vertu du DSA, dans les cas où l’évaluation de la demande d’accès aux données conduit à la formulation d’une demande motivée.
+[FR-40] (17)
+[FR-41] Afin de garantir que les modalités d’accès fixées par le coordinateur pour les services numériques de l’État membre d’établissement sont appropriées eu égard au caractère sensible des données spécifiques faisant l’objet d’une demande d’accès aux données, le coordinateur pour les services numériques de l’État membre d’établissement devrait procéder à une évaluation au cas par cas, sur la base des informations fournies dans la demande d’accès aux données. Les modalités d’accès établies dans la demande motivée devraient être appropriées pour satisfaire aux exigences en matière de sécurité et de confidentialité des données et de protection des données à caractère personnel et, dans le même temps, permettre la réalisation des objectifs de recherche du projet. L’accès aux données peut, par exemple, se faire par la transmission de données aux chercheurs agréés au moyen d’une interface appropriée et d’un stockage de données approprié; par la transmission des données vers un environnement de traitement sécurisé géré par le fournisseur de données ou par un prestataire tiers, auquel des chercheurs agréés ont accès, et où le stockage sera assuré, mais sans qu’aucune transmission de données aux chercheurs agréés n’ait lieu, ou par d’autres modalités d’accès que le fournisseur de données mettra en place ou dont il facilitera l’établissement. Lorsque le coordinateur pour les services numériques de l’État membre d’établissement précise les modalités d’accès, il convient également qu’il énumère toutes les conditions juridiques, techniques ou organisationnelles auxquelles l’accès doit être soumis. Si la fourniture de l’accès implique un transfert de données à caractère personnel vers des pays tiers ou à des organisations internationales au sens du chapitre V du règlement (UE) 2016/679, les modalités d’accès devraient également inclure des informations concernant la nécessité de mettre en place un mécanisme de transfert approprié, afin de veiller à ce que le fournisseur de données prenne les mesures nécessaires pour se conformer audit règlement.
+[FR-42] (18)
+[FR-43] En vue de garantir que les modalités d’accès aux données sont appropriées pour tenir compte d’aspects particulièrement sensibles en matière de protection, de sécurité ou de confidentialité des données, le coordinateur pour les services numériques de l’État membre d’établissement devrait pouvoir exiger, sur la base des informations reçues dans la demande d’accès aux données, que l’accès aux données soit fourni par l’intermédiaire d’environnements de traitement sécurisés. Dans de tels cas, le coordinateur pour les services numériques de l’État membre d’établissement devrait veiller à ce que l’environnement choisi fonctionne conformément à la technologie la plus appropriée et permette aux chercheurs agréés d’atteindre leurs objectifs de recherche.
+[FR-44] (19)
+[FR-45] Afin d’assurer la cohérence des informations transmises aux fournisseurs de données par les coordinateurs pour les services numériques de l’État membre d’établissement, il est nécessaire de préciser le contenu des demandes motivées.
+[FR-46] (20)
+[FR-47] Pour préserver les intérêts des fournisseurs de données, réduire la fréquence des demandes de modification sur la durée et faciliter la formulation des demandes d’accès aux données pertinentes par les chercheurs, le coordinateur pour les services numériques de l’État membre d’établissement qui a émis les demandes motivées devrait publier sur le portail pour l’accès aux données en vertu du DSA un aperçu de chaque demande motivée, y compris toute modification et mise à jour de celle-ci.
+[FR-48] (21)
+[FR-49] Afin de garantir que le coordinateur pour les services numériques de l’État membre d’établissement dispose des informations pertinentes pour évaluer une demande de modification et de faciliter une approche uniforme de l’évaluation des demandes de modification, le fournisseur de données devrait être tenu de préciser les motifs de cette demande, conformément à l’article 40, paragraphe 5, du règlement (UE) 2022/2065. Plus précisément, lorsque le coordinateur pour les services numériques de l’État membre d’établissement évalue une demande de modification justifiée par le fait que le fournisseur de données n’a pas accès aux données, il devrait être en mesure d’examiner si cette allégation est dûment étayée, par exemple par l’inexistence des données demandées, ou par des restrictions techniques telles que le chiffrement, et il devrait disposer des informations nécessaires pour examiner si l’absence d’accès est permanente ou temporaire. Il devrait être clair, à cet égard, que les considérations commerciales ne devraient pas être considérées comme un motif de refus automatique de l’accès aux données demandées, mais plutôt comme un motif de modification du moyen de fournir l’accès aux données, ce qui peut conduire à imposer des exigences supplémentaires en matière de sécurité et de confidentialité des données.
+[FR-50] (22)
+[FR-51] Lorsqu’une demande de modification a été présentée, les fournisseurs de données devraient, pour favoriser un règlement efficace des litiges et encourager la recherche d’une solution mutuellement acceptable, pouvoir demander aux coordinateurs pour les services numériques des États membres d’établissement de participer à la médiation. Cette participation devrait être volontaire tout au long du processus de médiation et ne devrait pas aboutir à un résultat contraignant pour le coordinateur pour les services numériques de l’État membre d’établissement, qui reste compétent pour statuer sur les demandes de modification. Toutes les parties participant au processus de médiation devraient s’engager de bonne foi et s’efforcer de parvenir à un accord équitable et mutuellement acceptable.
+[FR-52] (23)
+[FR-53] Afin d’éviter que la médiation ne prolonge indéfiniment le processus d’accès aux données, la transmission de la demande écrite de médiation, la sélection du médiateur et le processus de médiation proprement dit devraient respecter des calendriers précis. Les coordinateurs pour les services numériques de l’État membre d’établissement devraient fixer un délai pour le processus de médiation en ce qui concerne une demande motivée donnée et le médiateur devrait être habilité à mettre un terme au processus de médiation dans des circonstances particulières.
+[FR-54] (24)
+[FR-55] Afin de maintenir la confiance mutuelle entre les parties participant à la médiation, le coordinateur pour les services numériques de l’État membre d’établissement devrait veiller à ce que le médiateur proposé satisfasse aux exigences d’impartialité et d’indépendance et possède une expertise pertinente de l’objet de la médiation.
+[FR-56] (25)
+[FR-57] Pour faciliter la prise de décision éclairée et efficace en ce qui concerne le processus d’accès aux données, les coordinateurs pour les services numériques devraient avoir la possibilité de demander des avis d’experts sur des éléments spécifiques du processus d’accès aux données, tels que la détermination des modalités d’accès, y compris les interfaces appropriées, la formulation de la demande motivée et toute demande de modification présentée par le fournisseur de données. Les experts consultés devraient posséder une expertise avérée dans le domaine sur lequel leur avis est demandé et être indépendants. En particulier, ils ne devraient pas avoir de conflit d’intérêts découlant, par exemple, d’un quelconque lien avec les chercheurs demandeurs ou avec le fournisseur de données.
+[FR-58] (26)
+[FR-59] Afin d’accroître la transparence et de permettre aux coordinateurs pour les services numériques de s’appuyer sur l’expertise qu’ils ont acquise au fil du temps, il convient d’enregistrer dans AGORA chaque demande de consultation d’experts et le suivi généré par celle-ci.
+[FR-60] (27)
+[FR-61] Pour faciliter le contrôle effectif du respect des conditions énoncées dans la demande motivée, il convient que le fournisseur de données informe le coordinateur pour les services numériques de l’État membre d’établissement, dans un délai de trois jours ouvrables à compter de la date à laquelle l’accès est accordé aux chercheurs agréés et à compter de la date de la fin de l’accès.
+[FR-62] (28)
+[FR-63] Afin de permettre aux chercheurs agréés d’utiliser les données demandées à des fins de recherche et de fournir des informations contextuelles pertinentes, les fournisseurs de données devraient communiquer aux chercheurs agréés les métadonnées et la documentation pertinentes décrivant les données mises à disposition, telles que les livres de codes, les journaux des modifications et la documentation sur l’architecture.
+[FR-64] (29)
+[FR-65] Pour faciliter la réalisation de recherches utiles par les chercheurs agréés, notamment en leur permettant de combiner les données demandées avec les données disponibles par l’intermédiaire d’autres sources, les fournisseurs de données ne devraient imposer aucune restriction aux outils analytiques utilisés par les chercheurs agréés, y compris les bibliothèques logicielles pertinentes, ni formuler des exigences en matière d’archivage, de stockage, de mise à jour et de suppression, à moins qu’elles ne soient explicitement mentionnées dans les modalités d’accès définies dans la demande motivée.
+[FR-66] (30)
+[FR-67] Lorsque les données fournies aux chercheurs agréés comprennent des données à caractère personnel au sens de l’article 4 du règlement (UE) 2016/679, le fournisseur de données devrait respecter les règles énoncées dans ledit règlement. En particulier, l’article 40, paragraphe 4, du règlement (UE) 2022/2065 crée une obligation légale au sens de l’article 6, paragraphe 1, point c), du règlement (UE) 2016/679 pour tout traitement de données à caractère personnel nécessaire pour que le fournisseur de données donne accès aux données spécifiées dans la demande motivée. Lorsque des catégories particulières de données à caractère personnel au sens de l’article 9 du règlement (UE) 2016/679 doivent être traitées, le présent règlement satisfait à l’exigence énoncée à l’article 9, paragraphe 2, point g), du règlement (UE) 2016/679.
+[FR-68] (31)
+[FR-69] Le Contrôleur européen de la protection des données a été consulté conformément à l’article 42, paragraphe 1, du règlement (UE) 2018/1725 du Parlement européen et du Conseil (4) et a rendu un avis le 4 décembre 2024.
+[FR-70] (32)
+[FR-71] Après consultation du comité européen des services numériques conformément à l’article 40, paragraphe 13, du règlement (UE) 2022/2065 et après son approbation,
+[FR-72] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-73] (heading) CHAPITRE I
+[FR-74] (heading) DISPOSITIONS GÉNÉRALES
+[FR-75] (heading) Article premier
+[FR-76] Le présent règlement établit les procédures et les conditions techniques permettant aux chercheurs agréés d’accéder aux données détenues par les fournisseurs de très grandes plateformes en ligne et de très grands moteurs de recherche en ligne, conformément à l’article 40, paragraphe 4, du règlement (UE) 2022/2065, en particulier:
+[FR-77] a)
+[FR-78] les conditions techniques relatives à la mise au point et au fonctionnement d’un portail d’accès aux données;
+[FR-79] b)
+[FR-80] les procédures et les conditions techniques applicables à la gestion du processus d’accès aux données par les coordinateurs pour les services numériques et les fournisseurs de données;
+[FR-81] c)
+[FR-82] les exigences relatives à la formulation de demandes motivées et à l’évaluation des demandes de modification;
+[FR-83] d)
+[FR-84] les conditions techniques applicables à la fourniture de l’accès aux données par les fournisseurs de données.
+[FR-85] (heading) Article 2
+[FR-86] Aux fins du présent règlement, les définitions figurant à l’article 4 du règlement (UE) 2016/679 et à l’article 3 du règlement (UE) 2018/1725 s’appliquent. De plus, on entend par:
+[FR-87] 1)
+[FR-88] «demande d’accès aux données»: les informations et la documentation pertinente soumises par les chercheurs demandeurs au coordinateur pour les services numériques de l’État membre d’établissement ou au coordinateur pour les services numériques de l’État membre de l’organisme de recherche auquel le chercheur principal est affilié, afin d’obtenir le statut de «chercheur agréé» mentionné à l’article 40, paragraphe 8, premier alinéa, du règlement (UE) 2022/2065, pour un projet de recherche particulier nécessitant l’accès aux données d’un fournisseur de données;
+[FR-89] 2)
+[FR-90] «processus d’accès aux données»: les étapes et procédures qui peuvent conduire à la fourniture d’un accès aux données tel que mentionné à l’article 40, paragraphe 4, du règlement (UE) 2022/2065;
+[FR-91] 3)
+[FR-92] «chercheur demandeur»: toute personne physique qui demande l’accès aux données tel que mentionné à l’article 40, paragraphe 4, du règlement (UE) 2022/2065, soit individuellement, soit en tant que membre d’un groupe ou d’une entité;
+[FR-93] 4)
+[FR-94] «chercheur principal»: le chercheur demandeur qui soumet la demande d’accès aux données à titre individuel ou pour le compte d’une entité ou d’un groupe de chercheurs demandeurs;
+[FR-95] 5)
+[FR-96] «fournisseur de données»: un fournisseur d’une très grande plateforme en ligne ou d’un très grand moteur de recherche en ligne désigné comme tel conformément à l’article 33, paragraphe 4, du règlement (UE) 2022/2065, auquel une demande motivée pourrait être adressée;
+[FR-97] 6)
+[FR-98] «demande motivée»: une demande motivée d’accès aux données au titre de l’article 40, paragraphe 4, du règlement (UE) 2022/2065;
+[FR-99] 7)
+[FR-100] «demande de modification»: une demande de modification au titre de l’article 40, paragraphe 5, du règlement (UE) 2022/2065, présentée par le fournisseur de données au coordinateur pour les services numériques de l’État membre d’établissement à la suite de la réception d’une demande motivée;
+[FR-101] 8)
+[FR-102] «environnement de traitement sécurisé»: un environnement de traitement sécurisé au sens de l’article 2, point 20), du règlement (UE) 2022/868 du Parlement européen et du Conseil (5).
+[FR-103] (heading) CHAPITRE II
+[FR-104] (heading) OBLIGATIONS EN MATIÈRE D’INFORMATION ET DE POINTS DE CONTACT
+[FR-105] (heading) Article 3
+[FR-106] 1. La Commission met en place et héberge un portail pour l’accès aux données en vertu du DSA.
+[FR-107] 2. Les fonctions du portail pour l’accès aux données en vertu du DSA sont les suivantes:
+[FR-108] a)
+[FR-109] soutenir et rationaliser la gestion du processus d’accès aux données pour les chercheurs, les fournisseurs de données et les coordinateurs pour les services numériques;
+[FR-110] b)
+[FR-111] servir de guichet numérique central pour les informations concernant le processus d’accès aux données et faciliter les échanges d’informations au titre du présent règlement entre les chercheurs demandeurs, les chercheurs agréés, les fournisseurs de données et les coordinateurs pour les services numériques.
+[FR-112] 3. Le portail pour l’accès aux données en vertu du DSA est interopérable avec le système de partage d’informations AGORA établi par le règlement d’exécution (UE) 2024/607. Les coordinateurs pour les services numériques ont accès, dans AGORA, aux informations soumises par l’intermédiaire du portail pour l’accès aux données en vertu du DSA.
+[FR-113] 4. Les fournisseurs de données disposent d’un compte sur le portail pour l’accès aux données en vertu du DSA.
+[FR-114] 5. Pour participer au processus d’accès aux données, les candidats chercheurs disposent d’un compte sur le portail pour l’accès aux données en vertu du DSA.
+[FR-115] (heading) Article 4
+[FR-116] 1. Les coordinateurs pour les services numériques sont considérés comme des responsables du traitement distincts en ce qui concerne le traitement des données à caractère personnel qu’ils effectuent aux fins de la gestion du processus d’accès aux données et de la publication des informations pertinentes.
+[FR-117] 2. La Commission est considérée comme un sous-traitant des données à caractère personnel traitées dans le cadre du portail pour l’accès aux données en vertu du DSA.
+[FR-118] 3. Les responsabilités de la Commission en tant que sous-traitant pour les activités de traitement des données menées dans le cadre du portail pour l’accès aux données en vertu du DSA sont définies à l’annexe.
+[FR-119] (heading) Article 5
+[FR-120] 1. Lorsque des données à caractère personnel sont enregistrées et échangées par l’intermédiaire du portail pour l’accès aux données en vertu du DSA, le traitement n’a lieu que dans la mesure où il est proportionné et nécessaire aux fins du processus d’accès aux données et de la publication des informations pertinentes.
+[FR-121] 2. Le traitement de données à caractère personnel dans le cadre du portail pour l’accès aux données en vertu du DSA ne peut avoir lieu que pour les catégories suivantes de personnes concernées:
+[FR-122] a)
+[FR-123] les personnes physiques qui disposent d’un compte sur le portail pour l’accès aux données en vertu du DSA;
+[FR-124] b)
+[FR-125] les personnes physiques dont les données à caractère personnel figurent sur le portail pour l’accès aux données en vertu du DSA ou dans tout autre échange en vertu du présent règlement concernant le processus d’accès aux données.
+[FR-126] 3. Le traitement de données à caractère personnel dans le cadre du portail pour l’accès aux données en vertu du DSA ne peut avoir lieu que pour les catégories suivantes de données à caractère personnel:
+[FR-127] a)
+[FR-128] les données d’identité, telles que le nom, l’identifiant de l’utilisateur;
+[FR-129] b)
+[FR-130] les coordonnées, telles que l’adresse, l’adresse électronique et autres renseignements;
+[FR-131] c)
+[FR-132] les données à caractère personnel contenues dans les documents prouvant l’affiliation à un organisme de recherche, ainsi que toute autre information à caractère personnel jugée nécessaire aux fins de la participation au processus d’accès aux données.
+[FR-133] 4. Le traitement des données à caractère personnel mentionné au paragraphe 1 s’effectue au moyen d’infrastructures informatiques situées dans l’Espace économique européen.
+[FR-134] (heading) Article 6
+[FR-135] 1. Chaque coordinateur pour les services numériques et chaque fournisseur de données établissent un point de contact spécifique, chargé de fournir des informations et un soutien sur le processus d’accès aux données.
+[FR-136] 2. Les coordinateurs pour les services numériques et les fournisseurs de données communiquent dès que possible leurs points de contact à la Commission. La Commission publie les coordonnées des points de contact mentionnés au paragraphe 1 dans l’interface publique du portail pour l’accès aux données en vertu du DSA.
+[FR-137] 3. Chaque coordinateur pour les services numériques veille à ce que les coordonnées du point de contact établi en vertu du paragraphe 1 soient disponibles et facilement consultables sur son interface en ligne, et à ce qu’elles soient accompagnées d’un lien vers le portail pour l’accès aux données en vertu du DSA.
+[FR-138] 4. Les fournisseurs de données veillent à ce que les informations suivantes soient disponibles et facilement consultables sur leurs interfaces en ligne:
+[FR-139] a)
+[FR-140] les coordonnées du point de contact qu’ils ont établi conformément au paragraphe 1;
+[FR-141] b)
+[FR-142] un lien vers le portail pour l’accès aux données en vertu du DSA;
+[FR-143] c)
+[FR-144] un catalogue de données DSA, qui décrit les ressources en données auxquels il est possible d’accéder aux fins énoncées à l’article 40, paragraphe 4, du règlement (UE) 2022/2065, ainsi que leur structure de données et leurs métadonnées;
+[FR-145] d)
+[FR-146] des propositions de modalités d’accès aux données figurant dans le catalogue conformément au point c), adaptées au niveau de sensibilité des différentes ressources en données.
+[FR-147] 5. Les informations mentionnées au paragraphe 4, points c) et d), sont régulièrement mises à jour, notamment pour refléter les données relatives aux évaluations des risques effectuées conformément à l’article 34 du règlement (UE) 2022/2065 et aux audits réalisés au titre de l’article 37 dudit règlement.
+[FR-148] (heading) CHAPITRE III
+[FR-149] (heading) EXIGENCES RELATIVES À LA FORMULATION ET AU TRAITEMENT DES DEMANDES MOTIVÉES
+[FR-150] (heading) Article 7
+[FR-151] 1. Dans un délai de 80 jours ouvrables à compter de la présentation d’une demande d’accès aux données, le coordinateur pour les services numériques de l’État membre d’établissement, en tenant dûment compte des conditions préalables énoncées à l’article 8 et, le cas échéant, de toute autre évaluation pertinente à ces fins, décide si une demande motivée peut être formulée et prend l’une des mesures suivantes:
+[FR-152] a)
+[FR-153] il formule une demande motivée, la soumet au fournisseur de données et informe le chercheur principal qu’une demande motivée a été soumise;
+[FR-154] b)
+[FR-155] il informe le chercheur principal des raisons pour lesquelles la demande motivée n’a pas pu être formulée.
+[FR-156] 2. Lorsque, dans des cas dûment justifiés, le coordinateur pour les services numériques de l’État membre d’établissement a besoin d’un délai supplémentaire pour formuler une demande motivée, il en informe le chercheur principal dès que possible, indique les raisons du retard et communique une nouvelle date pour prendre les mesures mentionnées au paragraphe 1.
+[FR-157] (heading) Article 8
+[FR-158] Le coordinateur pour les services numériques de l’État membre d’établissement décide si une demande motivée peut être formulée en tenant compte des éléments suivants:
+[FR-159] a)
+[FR-160] pour chaque chercheur demandeur:
+[FR-161] i)
+[FR-162] une confirmation d’affiliation à un organisme de recherche au sens de l’article 2, point 1), de la directive (UE) 2019/790 du Parlement européen et du Conseil (6);
+[FR-163] ii)
+[FR-164] une déclaration d’indépendance à l’égard des intérêts commerciaux pertinents pour le projet spécifique pour lequel les données sont demandées;
+[FR-165] iii)
+[FR-166] l’engagement de mettre gratuitement à la disposition du public les résultats de ses travaux de recherche;
+[FR-167] b)
+[FR-168] des informations sur le financement du projet de recherche pour lequel les données sont demandées;
+[FR-169] c)
+[FR-170] une description des données demandées, y compris le format, la portée et, si possible, les attributs spécifiques, les métadonnées pertinentes et la documentation relative aux données, en tenant compte également des informations mises à disposition conformément à l’article 6, paragraphe 4, du présent règlement;
+[FR-171] d)
+[FR-172] des informations sur la nécessité et la proportionnalité de l’accès aux données et sur les calendriers des travaux de recherche pour lesquels les données sont demandées;
+[FR-173] e)
+[FR-174] des informations sur les risques recensés en termes de confidentialité, de sécurité des données et de protection des données à caractère personnel, qui sont associés aux données auxquelles il serait possible d’accéder, une description des mesures techniques, juridiques et organisationnelles qui seront mises en place, y compris, dans la mesure du possible, des propositions de modalités d’accès, pour atténuer ces risques lors du traitement des données demandées;
+[FR-175] f)
+[FR-176] une description des activités de recherche à mener avec les données demandées;
+[FR-177] g)
+[FR-178] un résumé de la demande d’accès aux données contenant les éléments suivants:
+[FR-179] i)
+[FR-180] le sujet des travaux de recherche;
+[FR-181] ii)
+[FR-182] le fournisseur de données auquel les données sont demandées;
+[FR-183] iii)
+[FR-184] une description des données demandées, telle que mentionnée au point c).
+[FR-185] (heading) Article 9
+[FR-186] 1. Le coordinateur pour les services numériques de l’État membre d’établissement détermine les modalités, y compris les mesures techniques, juridiques et organisationnelles, que le fournisseur de données doit utiliser pour octroyer aux chercheurs agréés l’accès aux données.
+[FR-187] 2. Les coordinateurs pour les services numériques sont autorisés à consulter les autorités de contrôle concernées instituées en vertu de l’article 51 du règlement (UE) 2016/679.
+[FR-188] 3. Lorsqu’il détermine les modalités d’accès, le coordinateur pour les services numériques de l’État membre d’établissement tient compte des informations fournies dans la demande d’accès aux données, en particulier les informations mentionnées à l’article 8, point e), en tenant également compte des droits et des intérêts des fournisseurs de données et des bénéficiaires du service concerné, y compris la protection des informations confidentielles et des secrets d’affaires, et en préservant la sécurité de leur service et des informations mises à disposition par les fournisseurs de données conformément à l’article 6, paragraphe 4, point d).
+[FR-189] 4. Outre les éléments mentionnés au paragraphe 3, le coordinateur pour les services numériques de l’État membre d’établissement tient compte, lorsqu’il détermine les modalités d’accès, des éléments suivants:
+[FR-190] a)
+[FR-191] lorsque l’accès implique le traitement de données à caractère personnel:
+[FR-192] i)
+[FR-193] l’évaluation des risques concernant le traitement des données à caractère personnel telle que décrite à l’article 8, point e), y compris, le cas échéant, les analyses d’impact relatives à la protection des données au sens de l’article 35 du règlement (UE) 2016/679;
+[FR-194] ii)
+[FR-195] les mesures techniques et organisationnelles envisagées, telles que présentées conformément à l’article 8, point e);
+[FR-196] b)
+[FR-197] les mesures de sécurité du réseau pertinentes, le chiffrement, les mécanismes de contrôle d’accès, les politiques de sauvegarde, les mécanismes d’intégrité des données, les plans de réaction en cas d’incident;
+[FR-198] c)
+[FR-199] le cas échéant, des informations sur la période de conservation prévue et les plans de destruction des données pertinents;
+[FR-200] d)
+[FR-201] toute mesure organisationnelle telle que les procédures d’examen en interne, les restrictions des droits d’accès et le partage d’informations;
+[FR-202] e)
+[FR-203] toute clause contractuelle proposée, telle que des accords de non-divulgation, des accords concernant les données et tout autre type de déclarations écrites, pour convenir d’éventuelles conditions d’accès et de traitement entre le chercheur principal et le fournisseur de données;
+[FR-204] f)
+[FR-205] l’existence d’une formation sur la sécurité des données et la protection des données à caractère personnel reçue par les chercheurs demandeurs;
+[FR-206] g)
+[FR-207] la nécessité éventuelle d’environnements de traitement sécurisés pour traiter les données.
+[FR-208] 5. Lorsque le coordinateur pour les services numériques de l’État membre d’établissement estime qu’un environnement de traitement sécurisé doit être utilisé pour donner accès aux données demandées, il exige des documents attestant que l’opérateur de cet environnement:
+[FR-209] a)
+[FR-210] précise les conditions d’accès à l’environnement de traitement sécurisé afin de réduire au minimum le risque de lecture, de copie, de modification ou de suppression non autorisées des données hébergées dans l’environnement de traitement sécurisé;
+[FR-211] b)
+[FR-212] veille à ce que les chercheurs agréés n’aient accès qu’aux données couvertes par la demande motivée, au moyen d’identités d’utilisateur individuelles et uniques et de modes d’accès confidentiels;
+[FR-213] c)
+[FR-214] tient des registres identifiables de l’accès à l’environnement de traitement sécurisé pendant la période nécessaire pour vérifier et contrôler toutes les opérations de traitement dans cet environnement;
+[FR-215] d)
+[FR-216] veille à ce que la puissance de calcul dont disposent les chercheurs agréés soit appropriée et suffisante aux fins du projet de recherche;
+[FR-217] e)
+[FR-218] contrôle l’efficacité des mesures énumérées aux points a) à d).
+[FR-219] (heading) Article 10
+[FR-220] 1. Une demande motivée contient aux moins les éléments suivants:
+[FR-221] a)
+[FR-222] la date à partir de laquelle le fournisseur de données donne accès aux données demandées et la date à laquelle cet accès prend fin;
+[FR-223] b)
+[FR-224] les modalités d’accès déterminées conformément à l’article 9;
+[FR-225] c)
+[FR-226] le résumé de la demande d’accès aux données mentionné à l’article 8, point g).
+[FR-227] 2. Le coordinateur pour les services numériques de l’État membre d’établissement peut faire figurer dans la demande motivée les noms et coordonnées de tous les chercheurs agréés mentionnés dans la demande d’accès aux données lorsque cela est nécessaire pour permettre l’accès aux données demandées, conformément aux modalités d’accès précisées dans la demande motivée.
+[FR-228] 3. Si la fourniture de l’accès implique un transfert de données à caractère personnel vers un pays tiers ou à des organisations internationales au sens du chapitre V du règlement (UE) 2016/679, la demande motivée devrait inclure des informations concernant la nécessité de mettre en place un mécanisme de transfert approprié ou d’y faire référence, afin de garantir le respect des dispositions dudit règlement.
+[FR-229] (heading) Article 11
+[FR-230] 1. Lorsqu’une demande motivée est formulée, le coordinateur pour les services numériques de l’État membre d’établissement publie un aperçu de cette demande motivée dans l’interface publique du portail pour l’accès aux données en vertu du DSA. L’aperçu contient tous les éléments suivants:
+[FR-231] a)
+[FR-232] le résumé de la demande d’accès aux données mentionné à l’article 8, point g);
+[FR-233] b)
+[FR-234] les modalités d’accès déterminées conformément à l’article 9.
+[FR-235] 2. L’aperçu prévu au paragraphe 1 est mis à jour pour tenir compte de tout changement résultant d’une modification d’un ou de plusieurs éléments à la suite de l’examen d’une demande de modification ou du résultat d’une médiation conformément à l’article 13.
+[FR-236] (heading) Article 12
+[FR-237] 1. Dès que le coordinateur pour les services numériques de l’État membre d’établissement reçoit une demande de modification au titre de l’article 40, paragraphe 5, du règlement (UE) 2022/2065, il en informe le chercheur principal concerné.
+[FR-238] 2. Lorsqu’il se prononce sur une demande de modification présentée en vertu de l’article 40, paragraphe 5, point a), du règlement (UE) 2022/2065, le coordinateur pour les services numériques de l’État membre d’établissement tient compte des éléments suivants:
+[FR-239] a)
+[FR-240] l’existence de motifs dûment établis pour expliquer l’absence d’accès aux données alléguée;
+[FR-241] b)
+[FR-242] le caractère permanent ou temporaire de l’absence d’accès aux données.
+[FR-243] 3. Lorsqu’il statue sur une demande de modification présentée en vertu de l’article 40, paragraphe 5, point b), du règlement (UE) 2022/2065, le coordinateur pour les services numériques de l’État membre d’établissement tient compte de tous les éléments suivants:
+[FR-244] a)
+[FR-245] l’existence d’une motivation dûment établie concernant les vulnérabilités alléguées et leur importance;
+[FR-246] b)
+[FR-247] la probabilité et la gravité du préjudice résultant des vulnérabilités importantes alléguées;
+[FR-248] c)
+[FR-249] la mesure dans laquelle les modalités d’accès énoncées dans la demande motivée atténuent effectivement le risque de survenance d’un tel préjudice.
+[FR-250] 4. À tout moment au cours de l’évaluation d’une demande de modification, le coordinateur pour les services numériques de l’État membre d’établissement peut demander au fournisseur de données ou au chercheur principal toute information complémentaire qu’il juge nécessaire pour mener à bien son évaluation.
+[FR-251] 5. Cette demande d’informations complémentaires est présentée dès que possible afin que le fournisseur de données ou le chercheur principal dispose d’un délai de réponse suffisant et, en tout état de cause, que cela n’ait pas d’incidence sur le délai fixé à l’article 40, paragraphe 6, deuxième alinéa, du règlement (UE) 2022/2065. Lorsque le fournisseur de données ou le chercheur principal ne fournit pas du tout les informations demandées, ne les fournit pas dans un délai fixé par le coordinateur pour les services numériques de l’État membre d’établissement, ou ne les fournit que partiellement, le coordinateur prend sa décision dans le délai fixé à l’article 40, paragraphe 6, du règlement (UE) 2022/2065, sur la base des informations qui ont été mises à sa disposition dans un délai raisonnable.
+[FR-252] (heading) Article 13
+[FR-253] 1. Si le fournisseur de données est en désaccord avec la décision du coordinateur pour les services numériques de l’État membre d’établissement en ce qui concerne la demande de modification, le fournisseur de données peut, dans un délai de cinq jours ouvrables à compter de la communication faite par le coordinateur pour les services numériques de l’État membre d’établissement conformément à l’article 40, paragraphe 6, deuxième alinéa, du règlement (UE) 2022/2065, demander par écrit au coordinateur de participer à un processus de médiation.
+[FR-254] 2. Le coordinateur pour les services numériques de l’État membre d’établissement n’est pas tenu de participer au processus de médiation.
+[FR-255] 3. La demande écrite mentionnée au paragraphe 1 comprend une description concise des éléments spécifiques de la décision, tels que communiqués par le coordinateur pour les services numériques de l’État membre d’établissement conformément à l’article 40, paragraphe 6, deuxième alinéa, du règlement (UE) 2022/2065, qui sont contestés par le fournisseur de données.
+[FR-256] 4. Le coordinateur et le fournisseur de données conviennent de la désignation d’un médiateur et entament la médiation dans un délai de 20 jours ouvrables à compter de la présentation de la demande de médiation conformément au paragraphe 3.
+[FR-257] 5. Avant de donner son accord sur la désignation d’un médiateur, le coordinateur vérifie que le médiateur est impartial et indépendant et possède l’expertise pertinente en rapport avec l’objet décrit dans la demande écrite visée au paragraphe 1.
+[FR-258] 6. Le fournisseur de données supporte tous les coûts de la médiation.
+[FR-259] 7. Le coordinateur pour les services numériques de l’État membre d’établissement informe le chercheur principal de la demande de médiation mentionnée au paragraphe 1 dans les meilleurs délais et peut décider d’inviter le chercheur principal à participer à la médiation en tant que partie. Lorsque la demande d’accès aux données a été soumise au coordinateur pour les services numériques de l’organisme de recherche, le coordinateur pour les services numériques de l’État membre d’établissement peut inviter le coordinateur pour les services numériques de l’organisme de recherche à participer au processus de médiation. Une invitation à participer au processus de médiation émanant du coordinateur pour les services numériques de l’État membre d’établissement n’oblige pas la partie invitée à prendre part à ce processus.
+[FR-260] 8. La participation à la médiation ne porte pas atteinte au droit des parties d’engager une procédure judiciaire à tout moment avant, pendant ou après la médiation.
+[FR-261] 9. Le coordinateur pour les services numériques de l’État membre d’établissement fixe, pour la médiation, un délai qui ne dépasse pas 40 jours ouvrables à compter du jour de l’ouverture du processus de médiation conformément au paragraphe 4.
+[FR-262] 10. Le médiateur peut mettre fin à la médiation avant l’expiration de ce délai dans l’un des cas suivants:
+[FR-263] a)
+[FR-264] l’une des parties demande explicitement qu’un terme soit mis à la médiation;
+[FR-265] b)
+[FR-266] il apparaît clairement que le comportement des parties au cours de la médiation, notamment l’absence de bonne foi, rend improbable la conclusion d’un accord.
+[FR-267] 11. Lorsque la médiation aboutit à un accord entre les parties, le coordinateur pour les services numériques de l’État membre d’établissement tient compte de cet accord et, le cas échéant, modifie la demande motivée et en informe le chercheur principal.
+[FR-268] 12. Lorsque les parties ne parviennent pas à un accord, le coordinateur pour les services numériques de l’État membre d’établissement informe le fournisseur de données que la décision du coordinateur pour les services numériques de l’État membre d’établissement concernant la demande de modification, telle que communiquée en dernier lieu conformément à l’article 40, paragraphe 6, deuxième alinéa, du règlement (UE) 2022/2065, est considérée comme valable et sert de base pertinente pour les étapes ultérieures du processus, et en informe le chercheur principal.
+[FR-269] 13. Le coordinateur pour les services numériques de l’État membre d’établissement enregistre dans AGORA un compte rendu sommaire de la médiation, établi par le médiateur et signé par toutes les parties. Ce compte rendu contient les informations suivantes:
+[FR-270] a)
+[FR-271] la date de la demande écrite de médiation émanant du fournisseur de données;
+[FR-272] b)
+[FR-273] l’identité et les coordonnées des parties;
+[FR-274] c)
+[FR-275] les dates de début et de fin de la médiation;
+[FR-276] d)
+[FR-277] le résultat de la médiation, y compris tout accord conclu ou le motif pour lequel la médiation a pris fin.
+[FR-278] (heading) Article 14
+[FR-279] 1. Avant de formuler une demande motivée ou de prendre une décision sur une demande de modification, le coordinateur pour les services numériques peut décider de consulter des experts.
+[FR-280] 2. Les experts sont indépendants et impartiaux, possèdent une expertise pertinente et des compétences avérées et disposent des capacités et des ressources nécessaires pour exécuter la tâche prévue, sans retard injustifié.
+[FR-281] 3. Pour attester de leur impartialité, les experts signent une déclaration confirmant qu’ils:
+[FR-282] a)
+[FR-283] n’ont aucun lien financier ou personnel avec le fournisseur de données ou les chercheurs demandeurs;
+[FR-284] b)
+[FR-285] ne sont pas intéressés par l’issue du processus d’accès aux données;
+[FR-286] c)
+[FR-287] sont libres de tout conflit d’intérêts.
+[FR-288] 4. Le coordinateur pour les services numériques encode dans AGORA toute consultation effectuée en vertu du paragraphe 1, ainsi que l’avis d’expert reçu en réponse à la consultation, dans les meilleurs délais.
+[FR-289] (heading) CHAPITRE IV
+[FR-290] (heading) CONDITIONS DANS LESQUELLES LES DONNÉES DEMANDÉES SONT FOURNIES AUX CHERCHEURS AGRÉÉS
+[FR-291] (heading) Article 15
+[FR-292] 1. Les fournisseurs de données informent le coordinateur pour les services numériques de l’État membre d’établissement, dans un délai de trois jours ouvrables:
+[FR-293] a)
+[FR-294] que l’accès aux données demandées a été accordé à des chercheurs agréés, conformément à la demande motivée;
+[FR-295] b)
+[FR-296] qu’il a été mis fin à l’accès des chercheurs agréés.
+[FR-297] 2. Les fournisseurs de données communiquent aux chercheurs agréés toute information supplémentaire nécessaire pour accéder aux données demandées et les comprendre, telles que les livres de codes, les journaux des modifications et la documentation relatives à l’architecture. Si la fourniture de ces informations peut être à l’origine d’une vulnérabilité importante des services du fournisseur de données, ce dernier informe le coordinateur pour les services numériques de l’État membre d’établissement de ce risque et propose, dans la mesure du possible, d’autres informations.
+[FR-298] 3. Lorsqu’ils donnent accès à des données, les fournisseurs de données n’imposent pas aux chercheurs agréés des obligations en matière de gestion des données, telles que des exigences en matière d’archivage, de stockage, de mise à jour et de suppression, ou des limitations à l’utilisation d’outils analytiques standard, susceptibles d’entraver la réalisation de la recherche concernée, à moins que ces exigences ou limitations ne soient explicitement mentionnées dans la demande motivée.
+[FR-299] 4. Lorsque des données à caractère personnel sont traitées, les fournisseurs de données n’imposent aux chercheurs agréés aucune condition relative au traitement des données à caractère personnel partagées autre que celles spécifiées dans la demande motivée.
+[FR-300] (heading) CHAPITRE V
+[FR-301] (heading) DISPOSITIONS FINALES
+[FR-302] (heading) Article 16
+[FR-303] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-304] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-305] Fait à Bruxelles, le 1er juillet 2025.
+[FR-306] (heading) ANNEXE
+[FR-307] (heading) Responsabilités de la Commission en tant que sous-traitant pour les activités de traitement des données menées dans le cadre du portail pour l’accès aux données en vertu du DSA
+[FR-308] a)
+[FR-309] l’authentification et le contrôle d’accès à l’égard de tous les utilisateurs du portail pour l’accès aux données en vertu du DSA;
+[FR-310] b)
+[FR-311] l’autorisation de la mise en œuvre des demandes des utilisateurs du portail pour l’accès aux données en vertu du DSA relatives à la création, la mise à jour et la suppression de toute information contenue dans la demande sur le portail pour l’accès aux données en vertu du DSA;
+[FR-312] c)
+[FR-313] la réception des données à caractère personnel visées à l’article 5, paragraphe 3, du présent règlement, téléchargées par les utilisateurs du portail pour l’accès aux données en vertu du DSA;
+[FR-314] d)
+[FR-315] le stockage des données à caractère personnel sur le portail pour l’accès aux données en vertu du DSA;
+[FR-316] e)
+[FR-317] la suppression des données à caractère personnel à leur date d’expiration ou sur instruction du responsable du traitement;
+[FR-318] f)
+[FR-319] après la fin de la prestation des services fournis par le portail pour l’accès aux données en vertu du DSA, la suppression de toutes les données à caractère personnel restantes, sauf si le droit de l’Union ou le droit d’un État membre en impose le stockage.
+[FR-320] a)
+[FR-321] désigne une entité responsable de la gestion de la sécurité du portail pour l’accès aux données en vertu du DSA, communique ses coordonnées aux responsables du traitement et veille à sa disponibilité pour répondre aux menaces pour la sécurité;
+[FR-322] b)
+[FR-323] est chargée d’assurer la sécurité du portail pour l’accès aux données en vertu du DSA, notamment en procédant régulièrement à des essais, des analyses et des évaluations des mesures de sécurité.
+[FR-324] a)
+[FR-325] de procédures d’évaluation des risques, afin d’identifier et d’estimer les menaces potentielles pour le portail pour l’accès aux données en vertu du DSA;
+[FR-326] b)
+[FR-327] d’une procédure d’audit et de contrôle destinée:
+[FR-328] i)
+[FR-329] à vérifier la correspondance entre les mesures de sécurité mises en œuvre et la politique de sécurité applicable;
+[FR-330] ii)
+[FR-331] à contrôler régulièrement l’intégrité du portail pour l’accès aux données en vertu du DSA, les paramètres de sécurité et les autorisations accordées;
+[FR-332] iii)
+[FR-333] à détecter les atteintes à la sécurité et les intrusions sur le portail pour l’accès aux données en vertu du DSA;
+[FR-334] iv)
+[FR-335] à appliquer des modifications afin de pallier les failles existantes en matière de sécurité sur le portail pour l’accès aux données en vertu du DSA;
+[FR-336] v)
+[FR-337] à définir les conditions dans lesquelles il convient d’autoriser, notamment à la demande des responsables du traitement, la réalisation d’audits indépendants, y compris des inspections, et d’examens des mesures de sécurité, ainsi que de contribuer à ces opérations, sous réserve de conditions qui respectent le protocole no 7 du traité sur le fonctionnement de l’Union européenne relatif aux privilèges et immunités de l’Union européenne;
+[FR-338] c)
+[FR-339] d’une modification de la procédure de contrôle afin de documenter et de mesurer l’incidence des modifications avant leur mise en œuvre et de tenir les responsables du traitement informés de toute modification susceptible d’affecter la communication avec leurs infrastructures et/ou la sécurité du portail pour l’accès aux données en vertu du DSA;
+[FR-340] d)
+[FR-341] d’établir une procédure de maintenance et de réparation, afin de préciser les règles et les conditions à respecter lors de la maintenance et/ou de la réparation du portail pour l’accès aux données en vertu du DSA;
+[FR-342] e)
+[FR-343] d’établir une procédure relative aux incidents de sécurité, afin de définir le système de signalement et d’escalade, d’informer sans délai les responsables du traitement concernés, d’informer sans délai les responsables du traitement pour qu’ils avertissent les autorités nationales de contrôle de la protection des données de toute violation de données à caractère personnel, et de définir une procédure disciplinaire pour les atteintes à la sécurité du portail pour l’accès aux données en vertu du DSA.
+[FR-344] a)
+[FR-345] assure la sécurité physique, afin de mettre en place des périmètres de sécurité distincts et de permettre la détection des atteintes dans le portail pour l’accès aux données en vertu du DSA;
+[FR-346] b)
+[FR-347] contrôle l’accès aux installations du portail pour l’accès aux données en vertu du DSA;
+[FR-348] c)
+[FR-349] veille à ce qu’aucun équipement ne puisse être ajouté, remplacé ou retiré sans l’autorisation préalable des organismes compétents désignés;
+[FR-350] d)
+[FR-351] contrôle l’accès depuis et vers le portail pour l’accès aux données en vertu du DSA;
+[FR-352] e)
+[FR-353] veille à ce que les utilisateurs du portail pour l’accès aux données en vertu du DSA qui accèdent à ce portail soient authentifiés;
+[FR-354] f)
+[FR-355] réexamine les droits d’autorisation relatifs à l’accès au portail pour l’accès aux données en vertu du DSA en cas d’atteinte à la sécurité touchant ce portail;
+[FR-356] g)
+[FR-357] préserve l’intégrité des informations transmises par l’intermédiaire du portail pour l’accès aux données en vertu du DSA;
+[FR-358] h)
+[FR-359] met en œuvre des mesures de sécurité d’ordre technique et organisationnel afin d’empêcher l’accès non autorisé aux données à caractère personnel dans le portail pour l’accès aux données en vertu du DSA;
+[FR-360] i)
+[FR-361] met en œuvre, en tant que de besoin, des mesures visant à empêcher tout accès non autorisé au portail pour l’accès aux données en vertu du DSA (blocage d’une localisation/d’une adresse IP).
+[FR-362] a)
+[FR-363] prend des mesures pour protéger son domaine, y compris la rupture des connexions, en cas d’écart important par rapport aux principes et concepts de qualité ou de sécurité;
+[FR-364] b)
+[FR-365] maintient un plan de gestion des risques lié à son domaine de compétence;
+[FR-366] c)
+[FR-367] surveille — en temps réel — la performance de tous les éléments de service du portail pour l’accès aux données en vertu du DSA, produit des statistiques régulières et tient des registres;
+[FR-368] d)
+[FR-369] fournit aux utilisateurs du portail pour l’accès aux données en vertu du DSA une assistance en anglais;
+[FR-370] e)
+[FR-371] aide les responsables du traitement, au moyen de mesures techniques et organisationnelles appropriées, à s’acquitter de leur obligation de répondre aux demandes d’exercice des droits de la personne concernée prévus au chapitre III du règlement (UE) 2016/679;
+[FR-372] f)
+[FR-373] soutient les responsables du traitement en fournissant des informations sur le portail pour l’accès aux données en vertu du DSA, dans le but de mettre en application les obligations énoncées aux articles 32, 33, 34, 35 et 36 du règlement (UE) 2016/679;
+[FR-374] g)
+[FR-375] veille à ce que les données traitées dans le cadre du portail pour l’accès aux données en vertu du DSA soient inintelligibles pour toute personne non autorisée à y accéder;
+[FR-376] h)
+[FR-377] prend toutes les mesures utiles pour empêcher l’accès non autorisé aux données à caractère personnel transmises via le portail pour l’accès aux données en vertu du DSA;
+[FR-378] i)
+[FR-379] prend des mesures pour faciliter la communication entre les responsables du traitement;
+[FR-380] j)
+[FR-381] tient un registre des activités de traitement effectuées pour le compte des responsables du traitement conformément à l’article 31, paragraphe 2, du règlement (UE) 2018/1725.
+[FR-382] ELI: http://data.europa.eu/eli/reg_del/2025/2050/oj
+[FR-383] ISSN 1977-0693 (electronic edition)

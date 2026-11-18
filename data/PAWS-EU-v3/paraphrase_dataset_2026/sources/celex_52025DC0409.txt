@@ -1,0 +1,1243 @@
+# RELEASE celex_52025DC0409
+
+## EN  http://publications.europa.eu/resource/cellar/0954b4b7-63d7-11f0-bf4e-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION Annual Report from the European Commission on the Safety of Offshore Oil and Gas Operations for the Year 2023
+[EN-00] (heading) Annual Report from the European Commission on the Safety of Offshore Oil and Gas Operations for the Year 2023
+[EN-01] (heading) REPORT FROM THE COMMISSION
+[EN-02] Annual Report from the European Commission on the Safety of Offshore Oil and Gas Operations for the Year 2023
+[EN-03] (heading) Table of contents
+[EN-04] (heading) 1. INTRODUCTION
+[EN-05] Since 2016, the European Commission has published an annual report on the safety of EU offshore oil and gas operations.
+[EN-06] The legal basis for this report is Directive 2013/30/EU of the European Parliament and of the Council of 12 June 2013 on safety of offshore oil and gas operations and amending Directive 2004/35/EC (hereinafter: the “Offshore Safety Directive”). It aims to achieve a high level of safety in offshore oil and gas operations, for the benefit of:
+[EN-07] The Directive, as implemented by Member States, helps to:
+[EN-08] As past reports do, this annual report:
+[EN-09] The report now covers a period of eight years, and it serves as a record of the safety performance in Member States’ offshore oil and gas activities.
+[EN-10] This report is based on annual reports and data submitted by Member States as required by the Offshore Safety Directive.
+[EN-11] There are 164 offshore oil and gas installations located in the Mediterranean Sea, 136 in the North Sea and Atlantic Ocean, 9 in the Black Sea and 4 in the Baltic Sea. In 2023, the competent Member State authorities inspected the safety of 388 offshore installations in their jurisdiction. The countries reported no major accidents.
+[EN-12] The number of incidents increased from 37 in 2022 to 44 in 2023.
+[EN-13] (heading) 2. LEGAL BASIS
+[EN-14] In line with Article 25 of the Offshore Safety Directive, the Commission must publish an annual report on the safety and environmental impact of offshore oil and gas operations. This report is based on individual annual reports that Member States must submit to the Commission. Annex IX (3) to the Directive sets out the minimum information the annual reports must contain:
+[EN-15] The deadline for Member States to publish and submit the required information is 1 June following the reporting period (e.g., 1 June 2024 for 2023).
+[EN-16] Member States must submit the information using the templates provided in Commission Implementing Regulation (EU) No 1112/2014 of 13 October 2014. The templates allow:
+[EN-17] A guidance document provides specific information on the Implementing Regulation and explains how to use the reporting templates.
+[EN-18] (heading) 3. METHODOLOGY AND INFORMATION RECEIVED
+[EN-19] Member States must submit clearly defined information on safety incidents in the offshore oil and gas sector using the templates. The data must include information on the offshore oil and gas installations in the EU, such as number, type, location, and age. Reports from Member States must also provide information on the number of (i) offshore inspections, investigations and enforcement actions taken; (ii) incidents by category; and (iii) injuries.
+[EN-20] For this annual report, the Commission has used information provided by Bulgaria, Croatia, Cyprus, Denmark, France, Germany, Greece, Ireland, Italy, Latvia, Malta, the Netherlands, Poland, Portugal, Romania, Spain, and Sweden. Other Member States were not active in the offshore oil and gas sector or did not submit information. All Member States with offshore oil and gas operations declared they had submitted all the required information on all installations.
+[EN-21] (heading) 4. THE EU OFFSHORE OIL AND GAS SECTOR
+[EN-22] (heading) 4.1 Installations and production
+[EN-23] Member States reported 313 installations in EU waters in 2023 (see Table 1):
+[EN-24] Region
+[EN-25] Country
+[EN-26] Type of installation (*)
+[EN-27] FMI
+[EN-28] NUI
+[EN-29] FNP
+[EN-30] FPI
+[EN-31] Total (region/country)
+[EN-32] Change compared to 2022
+[EN-33] Baltic Sea
+[EN-34] 3
+[EN-35] 1
+[EN-36] 0
+[EN-37] 0
+[EN-38] 4
+[EN-39] --
+[EN-40] Poland
+[EN-41] 3
+[EN-42] 1
+[EN-43] 0
+[EN-44] 0
+[EN-45] 4
+[EN-46] --
+[EN-47] Black Sea
+[EN-48] 5
+[EN-49] 4
+[EN-50] 0
+[EN-51] 0
+[EN-52] 9
+[EN-53] +1
+[EN-54] Bulgaria
+[EN-55] 0
+[EN-56] 1
+[EN-57] 0
+[EN-58] 0
+[EN-59] 1
+[EN-60] --
+[EN-61] Romania
+[EN-62] 5
+[EN-63] 3
+[EN-64] 0
+[EN-65] 0
+[EN-66] 8
+[EN-67] +1
+[EN-68] Mediterranean Sea
+[EN-69] 15
+[EN-70] 147
+[EN-71] 0
+[EN-72] 2
+[EN-73] 164
+[EN-74] 0
+[EN-75] Croatia
+[EN-76] 2
+[EN-77] 17
+[EN-78] 0
+[EN-79] 0
+[EN-80] 19
+[EN-81] --
+[EN-82] Greece
+[EN-83] 1
+[EN-84] 1
+[EN-85] 0
+[EN-86] 0
+[EN-87] 2
+[EN-88] --
+[EN-89] Italy
+[EN-90] 11
+[EN-91] 127
+[EN-92] 0
+[EN-93] 2
+[EN-94] 140
+[EN-95] --
+[EN-96] Spain
+[EN-97] 1
+[EN-98] 2
+[EN-99] 0
+[EN-100] 0
+[EN-101] 3
+[EN-102] 0
+[EN-103] North Sea and Atlantic
+[EN-104] 39
+[EN-105] 92
+[EN-106] 5
+[EN-107] 0
+[EN-108] 136
+[EN-109] +1
+[EN-110] Denmark
+[EN-111] 7
+[EN-112] 11
+[EN-113] 1
+[EN-114] 0
+[EN-115] 19
+[EN-116] --
+[EN-117] Germany
+[EN-118] 1
+[EN-119] 1
+[EN-120] 0
+[EN-121] 0
+[EN-122] 2
+[EN-123] --
+[EN-124] Ireland
+[EN-125] 0
+[EN-126] 0
+[EN-127] 0
+[EN-128] 0
+[EN-129] 0
+[EN-130] -2
+[EN-131] The Netherlands
+[EN-132] 31
+[EN-133] 80
+[EN-134] 4
+[EN-135] 0
+[EN-136] 115
+[EN-137] +3
+[EN-138] Total (type of installation)
+[EN-139] 62
+[EN-140] 244
+[EN-141] 5
+[EN-142] 2
+[EN-143] 313
+[EN-144] +2
+[EN-145] (*) FMI: Fixed, manned installation; FNP: Fixed, non-production installation; FPI: Floating production installation; NUI: Normally un-attended installation.
+[EN-146] More than half of offshore installations came into operation between 1980 and 2000. In 2023, two new fixed installations came into operation. Since 2010, the development of new production installations has dropped noticeably in the North Sea and Atlantic.
+[EN-147] Approximately 74% of the EU’s domestic oil and gas (15 518 kilotons of oil equivalent (hereinafter: “ktoe”) is produced in the North Sea and Atlantic (see Table 2). The biggest contributors in the North Sea and Atlantic are the Netherlands and Denmark. Italy and Croatia are the biggest producers in the Mediterranean Sea. Spain and Greece had no production. In the Black Sea, only Romania’s output is significant.
+[EN-148] Region
+[EN-149] Country
+[EN-150] ktoe
+[EN-151] % of EU total
+[EN-152] % change compared to 2022
+[EN-153] Baltic Sea
+[EN-154] 284
+[EN-155] 1.8%
+[EN-156] + 4.7%
+[EN-157] Poland
+[EN-158] 284
+[EN-159] 1.8%
+[EN-160] + 4.7%
+[EN-161] Black Sea
+[EN-162] 1786
+[EN-163] 11.5%
+[EN-164] +93.7%
+[EN-165] Bulgaria
+[EN-166] 7
+[EN-167] 0.0%
+[EN-168] -50.3%
+[EN-169] Romania
+[EN-170] 1778
+[EN-171] 11.5%
+[EN-172] +96.1%
+[EN-173] Mediterranean Sea
+[EN-174] 1897
+[EN-175] 12.2%
+[EN-176] -8.3%
+[EN-177] Croatia
+[EN-178] 193
+[EN-179] 1.2%
+[EN-180] -2.3%
+[EN-181] Greece
+[EN-182] 60
+[EN-183] 0.4%
+[EN-184] --
+[EN-185] Italy
+[EN-186] 1645
+[EN-187] 10.6%
+[EN-188] -12.1%
+[EN-189] Spain
+[EN-190] 0
+[EN-191] 0.0%
+[EN-192] --
+[EN-193] North Sea and Atlantic
+[EN-194] 11552
+[EN-195] 74.4%
+[EN-196] -11.2%
+[EN-197] Denmark
+[EN-198] 4700
+[EN-199] 30.3%
+[EN-200] +6.0%
+[EN-201] Germany
+[EN-202] 706
+[EN-203] 4.5%
+[EN-204] -6.5%
+[EN-205] The Netherlands
+[EN-206] 6146
+[EN-207] 39.6%
+[EN-208] -21.3%
+[EN-209] Total
+[EN-210] 15 518
+[EN-211] 100 %
+[EN-212] -4.6%
+[EN-213] Production increased in Romania (+ 96%) with positive values also in Denmark (+ 6%) and Poland (+ 4.7%) but declined in all other Member States, particularly in the Netherlands (continuing the trend from 2022) and Bulgaria. Greece resumed the production stopped in 2022. Spain had no production. Compared to production in Member States in 2021, there was an overall 4.6 % loss of production (cca. 746 ktoe) in 2023 in the EU.
+[EN-214] From overall production in the EU measured in ktoe, 67 % was gas and 33 % oil. Denmark (3410 ktoe) was the most important producer of oil, followed by Germany (698 ktoe), Italy (380 ktoe), Poland (260 ktoe) the Netherlands (265 ktoe), and Greece (50ktoe).
+[EN-215] (heading) 4.2 Offshore inspections, investigations, enforcement actions and regulatory framework
+[EN-216] The competent authorities in the Member States regularly inspected the offshore installations in their jurisdiction in 2023 (see Table 3). The more installations a country had, the more inspections it usually carried out.
+[EN-217] Compared to 2022 the overall number of inspections in the EU decreased (from 524 to 435). While the number of inspections increased in some jurisdictions (e.g. Romania), in most jurisdictions the number declined.
+[EN-218] In the Netherlands, the number of inspections dropped by 30 compared to 2022. At the same time, the Netherlands decommissioned thirty-two installations during the reporting period.
+[EN-219] Region
+[EN-220] Country
+[EN-221] Inspections
+[EN-222] Working days spent on installation (travel time not included)
+[EN-223] Number of installations inspected
+[EN-224] Baltic Sea
+[EN-225] 1
+[EN-226] 1
+[EN-227] 1
+[EN-228] Poland
+[EN-229] 1
+[EN-230] 1
+[EN-231] 1
+[EN-232] Black Sea
+[EN-233] 30
+[EN-234] 203
+[EN-235] 9
+[EN-236] Bulgaria
+[EN-237] 0
+[EN-238] 0
+[EN-239] 0
+[EN-240] Romania
+[EN-241] 30
+[EN-242] 203
+[EN-243] 9
+[EN-244] Mediterranean Sea
+[EN-245] 269
+[EN-246] 295
+[EN-247] 249
+[EN-248] Croatia
+[EN-249] 28
+[EN-250] 36
+[EN-251] 8
+[EN-252] Cyprus
+[EN-253] 2
+[EN-254] 6
+[EN-255] 2
+[EN-256] Greece
+[EN-257] 1
+[EN-258] 12
+[EN-259] 1
+[EN-260] Italy
+[EN-261] 238
+[EN-262] 241
+[EN-263] 238
+[EN-264] Spain
+[EN-265] 0
+[EN-266] 0
+[EN-267] 0
+[EN-268] North Sea and Atlantic
+[EN-269] 135
+[EN-270] 219
+[EN-271] 129
+[EN-272] Denmark
+[EN-273] 20
+[EN-274] 123
+[EN-275] 16
+[EN-276] Germany
+[EN-277] 3
+[EN-278] 6
+[EN-279] 1
+[EN-280] Ireland
+[EN-281] 0
+[EN-282] 0
+[EN-283] 0
+[EN-284] The Netherlands
+[EN-285] 112
+[EN-286] 90
+[EN-287] 112
+[EN-288] Total
+[EN-289] 435
+[EN-290] 718
+[EN-291] 388
+[EN-292] Article 18 of the Offshore Safety Directive gives rights and powers to the competent national authorities for operations and installations in their jurisdiction. These powers include the right to prohibit operations and to request measures ensuring both risk management compliance and safe operations.
+[EN-293] In 2023, there were no investigations regarding major accidents (since there were no major accidents reported).
+[EN-294] No enforcement actions have been taken during 2023.
+[EN-295] (heading) 5. INCIDENTS AND SAFETY PERFORMANCE
+[EN-296] Operators and owners of installations and national authorities must report an accident or situation of serious danger (referred to as an ‘event’). However, a single event can be categorised by one or more incidents. For example, two incident categories must be notified for the same event if there was an (a) unintended release of gas that (b) required the evacuation of staff.
+[EN-297] Member States reported 44 events in 2023 compared to 37 in 2022:
+[EN-298] Of the incidents that occurred in 2023, 86,36 % belong to the unintended releases of gas and/or oil, 6,82 % belong to the category of safety and environmental critical element failure, and 6,82 % to loss of wells. None of those incidents led to the loss of life. Also, no vessel collisions or helicopter accidents were reported.
+[EN-299] Category
+[EN-300] Total
+[EN-301] Share of category total
+[EN-302] Share of total incidents
+[EN-303] (a)
+[EN-304] Unintended releases – total
+[EN-305] 38
+[EN-306] 100%
+[EN-307] 86.36%
+[EN-308] Fires caused by ignited oil/gas
+[EN-309] 0
+[EN-310] 0%
+[EN-311] 0.00%
+[EN-312] Explosions caused by ignited oil/gas
+[EN-313] 0
+[EN-314] 0%
+[EN-315] 0.00%
+[EN-316] Unignited gas
+[EN-317] 14
+[EN-318] 37%
+[EN-319] 31.82%
+[EN-320] Unignited oil
+[EN-321] 7
+[EN-322] 18%
+[EN-323] 15.91%
+[EN-324] Hazardous substance
+[EN-325] 17
+[EN-326] 45%
+[EN-327] 38.64%
+[EN-328] (b)
+[EN-329] Loss of wells – total
+[EN-330] 3
+[EN-331] 100%
+[EN-332] 6.82%
+[EN-333] Blowouts
+[EN-334] 0
+[EN-335] 0%
+[EN-336] 0.00%
+[EN-337] Blowout/diverter activation
+[EN-338] 3
+[EN-339] 100%
+[EN-340] 6.82%
+[EN-341] Well barrier failure
+[EN-342] 0
+[EN-343] 0%
+[EN-344] 0.00%
+[EN-345] (c)
+[EN-346] Safety and environmental critical element failure
+[EN-347] 3
+[EN-348] 100%
+[EN-349] 6.82%
+[EN-350] (d)
+[EN-351] Loss of structural integrity – total
+[EN-352] 0
+[EN-353] 0%
+[EN-354] 0.00%
+[EN-355] Loss of structural integrity
+[EN-356] 0
+[EN-357] --
+[EN-358] 0.00%
+[EN-359] Loss of stability/buoyancy
+[EN-360] 0
+[EN-361] --
+[EN-362] 0.00%
+[EN-363] Loss of station keeping
+[EN-364] 0
+[EN-365] --
+[EN-366] 0.00%
+[EN-367] (e)
+[EN-368] Vessel collisions
+[EN-369] 0
+[EN-370] --
+[EN-371] 0.00%
+[EN-372] (f)
+[EN-373] Helicopter accidents
+[EN-374] 0
+[EN-375] --
+[EN-376] 0.00%
+[EN-377] (g)
+[EN-378] Fatal accidents (*)
+[EN-379] 0
+[EN-380] --
+[EN-381] 0.00%
+[EN-382] (h)
+[EN-383] Serious injuries of five or more people in the same accident
+[EN-384] 0
+[EN-385] --
+[EN-386] 0.00%
+[EN-387] (i)
+[EN-388] Evacuation of personnel
+[EN-389] 0
+[EN-390] --
+[EN-391] 0.00%
+[EN-392] (j)
+[EN-393] Environmental accidents
+[EN-394] 0
+[EN-395] --
+[EN-396] 0.00%
+[EN-397] Total
+[EN-398] 44
+[EN-399] 100.00%
+[EN-400] (*) Only if related to a major accident.
+[EN-401] In the EU, the total number of incidents increased from 37 in 2022 to 44 in 2023. This difference mainly comes from the rise in unintended releases of both oil and gas from 28 to 38. The events related to safety and environmental critical element failures dropped from 7 to 3. Incidents involving loss of wells remained approximately the same (from two in 2022 to three in 2023) reaching the same value as for the reporting over 2021. No incidents were classified as major accidents in 2023. The Member States authorities are assessing, together with the operators, the causes of the incidents to determine if investigations or enforcement actions are needed.
+[EN-402] (heading) 6. CONCLUSIONS
+[EN-403] In 2023, there were 313 offshore oil and gas installations in the EU. The Netherlands decommissioned thirty-two installations during the reporting period.
+[EN-404] Overall oil and gas production decreased from 16 264 ktoe in 2022 to 15 518 ktoe in 2023 (4.6% loss of production, compared to 11% decrease between 2021 and 2022). Denmark and the Netherlands produced 70% of the EU’s total offshore oil and gas.
+[EN-405] The Commission has assessed the safety of the EU’s offshore oil and gas operations based on the information provided by Member States, according to the rules of the Implementing Regulation on reporting. The accuracy of the Commission’s analysis therefore depends on the accuracy of this information.
+[EN-406] In 2023, national authorities kept up their efforts to ensure a high level of safety in offshore oil and gas operations by inspecting 388 installations (compared to 485 in 2022). No enforcement actions have been reported over the reporting period.
+[EN-407] There were no major accidents in 2023. The total number of incidents increased from 37 in 2022 to 44 in 2023. No fatality was reported. 49 injuries and 8 serious injuries occurred.
+[EN-408] In conclusion, due to the obligatory inspections and actions taken, as stipulated by the Offshore Safety Directive, the work of Member State authorities has once more resulted in safe offshore oil and gas operations.
+[EN-409] To maintain the level of safety, the Commission continues to work closely with the European Union Offshore Authorities Group (EUOAG). The EUOAG promotes best practices for carrying out safely all operations, and assists national authorities represented in the group.
+[EN-410] Major accidents include incidents that could cause fatalities or serious injuries (even if none occurred).
+
+## DE  http://publications.europa.eu/resource/cellar/0954b4b7-63d7-11f0-bf4e-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Jahresbericht 2023 der Europäischen Kommission über die Sicherheit von Offshore-Erdöl- und -Erdgasaktivitäten
+[DE-01] (heading) BERICHT DER KOMMISSION
+[DE-02] Jahresbericht 2023 der Europäischen Kommission über die Sicherheit von Offshore-Erdöl- und -Erdgasaktivitäten
+[DE-03] (heading) Inhalt
+[DE-04] (heading) 1. EINLEITUNG
+[DE-05] Seit 2016 veröffentlicht die Europäische Kommission Jahresberichte über die Sicherheit der Offshore-Erdöl- und ‑Erdgasaktivitäten in der EU.
+[DE-06] Rechtsgrundlage für diesen Bericht ist die Richtlinie 2013/30/EU des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die Sicherheit von Offshore-Erdöl- und ‑Erdgasaktivitäten und zur Änderung der Richtlinie 2004/35/EG (im Folgenden „Offshore-Sicherheitsrichtlinie“). Mit dieser Rechtsgrundlage soll ein hohes Sicherheitsniveau bei Offshore-Erdöl- und ‑Erdgasaktivitäten erreicht werden, das
+[DE-07] Die Richtlinie in der von den Mitgliedstaaten umgesetzten Fassung trägt dazu bei,
+[DE-08] Wie bereits die bisherigen Berichte dient der vorliegende Jahresbericht
+[DE-09] Der Bericht deckt nun einen Zeitraum von acht Jahren ab und dient als Nachweis für die Sicherheitsbilanz der Offshore-Erdöl- und -Erdgasaktivitäten der Mitgliedstaaten.
+[DE-10] Diesem Bericht liegen die Jahresberichte und Angaben zugrunde, die von den Mitgliedstaaten gemäß der Offshore-Sicherheitsrichtlinie vorzulegen sind.
+[DE-11] Es werden 164 Offshore-Erdöl- und ‑Erdgasanlagen im Mittelmeer, 136 Anlagen in der Nordsee und im Atlantik, 9 Anlagen im Schwarzen Meer und 4 Anlagen in der Ostsee betrieben. Die zuständigen Behörden der Mitgliedstaaten führten im Jahr 2023 in ihren jeweiligen Zuständigkeitsbereichen Sicherheitsinspektionen für 388 Offshore-Anlagen durch. Die Länder meldeten keine schweren Unfälle.
+[DE-12] Die Zahl der Vorfälle stieg von 37 im Jahr 2022 auf 44 im Jahr 2023.
+[DE-13] (heading) 2. RECHTSGRUNDLAGE
+[DE-14] Nach Artikel 25 der Offshore-Sicherheitsrichtlinie muss die Kommission einen Jahresbericht über die Sicherheit und die Umweltauswirkungen der Offshore-Erdöl- und ‑Erdgasaktivitäten veröffentlichen. Dieser Bericht stützt sich auf die einzelnen Jahresberichte, die die Mitgliedstaaten der Kommission vorlegen müssen. Nach Anhang IX Nummer 3 der Richtlinie müssen die Jahresberichte zumindest folgende Informationen enthalten:
+[DE-15] Die für die Mitgliedstaaten geltende Frist für die Veröffentlichung und Übermittlung der geforderten Informationen endet jeweils am 1. Juni des auf den Berichtszeitraum folgenden Jahres (d. h., der Stichtag für das Jahr 2023 ist der 1. Juni 2024).
+[DE-16] Die Mitgliedstaaten müssen für die Übermittlung der Informationen die in der Durchführungsverordnung (EU) Nr. 1112/2014 der Kommission vom 13. Oktober 2014 festgelegten Vorlagen verwenden. Diese Vorlagen ermöglichen es
+[DE-17] Ein Leitliniendokument enthält sachdienliche Angaben zu der Durchführungsverordnung sowie Erläuterungen zur praktischen Verwendung der Meldevorlagen.
+[DE-18] (heading) 3. METHODIK UND ANGABEN DER MITGLIEDSTAATEN
+[DE-19] Die Mitgliedstaaten sind verpflichtet, unter Verwendung der bereitgestellten Vorlagen genau festgelegte Angaben zu den Sicherheitsvorfällen in ihrem Offshore-Erdöl- und -Erdgas-Sektor zu melden. Die Daten müssen Informationen über die in der EU betriebenen Offshore-Erdöl- und ‑Erdgasanlagen wie deren Zahl, Art, Standort und Alter enthalten. Ferner müssen die Berichte der Mitgliedstaaten Informationen zur Zahl i) der Offshore-Inspektionen, Untersuchungen und ergriffenen Durchsetzungsmaßnahmen, ii) der nach Kategorien aufgeschlüsselten Vorfälle und iii) der Verletzungen enthalten.
+[DE-20] Für diesen Jahresbericht hat die Kommission auf Informationen zurückgegriffen, die von Bulgarien, Dänemark, Deutschland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Malta, den Niederlanden, Polen, Portugal, Rumänien, Schweden, Spanien und Zypern übermittelt wurden. Weitere Mitgliedstaaten waren entweder nicht im Offshore-Erdöl- und -Erdgas-Sektor aktiv oder übermittelten keine Informationen. Alle Mitgliedstaaten mit Offshore-Erdöl- und -Erdgasaktivitäten gaben an, die erforderlichen Daten zu allen Anlagen vorgelegt zu haben.
+[DE-21] (heading) 4. DER OFFSHORE-SEKTOR FÜR ERDÖL UND ERDGAS IN DER EUROPÄISCHEN UNION
+[DE-22] (heading) 4.1 Anlagen und Förderung
+[DE-23] Für das Jahr 2023 meldeten die Mitgliedstaaten 313 Anlagen in EU-Gewässern (siehe Tabelle 1):
+[DE-24] Region
+[DE-25] Land
+[DE-26] Art der Anlage (*)
+[DE-27] FMI
+[DE-28] NUI
+[DE-29] FNP
+[DE-30] FPI
+[DE-31] Gesamt (Region/Land)
+[DE-32] Veränderung gegenüber 2022
+[DE-33] Ostsee
+[DE-34] 3
+[DE-35] 1
+[DE-36] 0
+[DE-37] 0
+[DE-38] 4
+[DE-39] --
+[DE-40] Polen
+[DE-41] 3
+[DE-42] 1
+[DE-43] 0
+[DE-44] 0
+[DE-45] 4
+[DE-46] --
+[DE-47] Schwarzes Meer
+[DE-48] 5
+[DE-49] 4
+[DE-50] 0
+[DE-51] 0
+[DE-52] 9
+[DE-53] +1
+[DE-54] Bulgarien
+[DE-55] 0
+[DE-56] 1
+[DE-57] 0
+[DE-58] 0
+[DE-59] 1
+[DE-60] --
+[DE-61] Rumänien
+[DE-62] 5
+[DE-63] 3
+[DE-64] 0
+[DE-65] 0
+[DE-66] 8
+[DE-67] +1
+[DE-68] Mittelmeer
+[DE-69] 15
+[DE-70] 147
+[DE-71] 0
+[DE-72] 2
+[DE-73] 164
+[DE-74] 0
+[DE-75] Kroatien
+[DE-76] 2
+[DE-77] 17
+[DE-78] 0
+[DE-79] 0
+[DE-80] 19
+[DE-81] --
+[DE-82] Griechenland
+[DE-83] 1
+[DE-84] 1
+[DE-85] 0
+[DE-86] 0
+[DE-87] 2
+[DE-88] --
+[DE-89] Italien
+[DE-90] 11
+[DE-91] 127
+[DE-92] 0
+[DE-93] 2
+[DE-94] 140
+[DE-95] --
+[DE-96] Spanien
+[DE-97] 1
+[DE-98] 2
+[DE-99] 0
+[DE-100] 0
+[DE-101] 3
+[DE-102] 0
+[DE-103] Nordsee und Atlantik
+[DE-104] 39
+[DE-105] 92
+[DE-106] 5
+[DE-107] 0
+[DE-108] 136
+[DE-109] +1
+[DE-110] Dänemark
+[DE-111] 7
+[DE-112] 11
+[DE-113] 1
+[DE-114] 0
+[DE-115] 19
+[DE-116] --
+[DE-117] Deutschland
+[DE-118] 1
+[DE-119] 1
+[DE-120] 0
+[DE-121] 0
+[DE-122] 2
+[DE-123] --
+[DE-124] Irland
+[DE-125] 0
+[DE-126] 0
+[DE-127] 0
+[DE-128] 0
+[DE-129] 0
+[DE-130] -2
+[DE-131] Niederlande
+[DE-132] 31
+[DE-133] 80
+[DE-134] 4
+[DE-135] 0
+[DE-136] 115
+[DE-137] +3
+[DE-138] Insgesamt (Art der Anlage)
+[DE-139] 62
+[DE-140] 244
+[DE-141] 5
+[DE-142] 2
+[DE-143] 313
+[DE-144] +2
+[DE-145] (*) FMI: fixed, manned installation = ortsfeste und bemannte Anlage; FNP: fixed, nonproduction installation = ortsfeste, nicht der Förderung dienende Anlage; FPI: floating production installation = schwimmende Förderanlage; NUI: (normally) unattended installation = (normalerweise) unbemannte Anlage.
+[DE-146] Über die Hälfte der Offshore-Anlagen wurde zwischen 1980 und 2000 in Betrieb genommen; im Jahr 2023 wurden zwei neue ortsfeste Anlagen in Betrieb genommen. Seit 2010 ist die Entwicklung neuer Förderanlagen in der Region „Nordsee und Atlantik“ deutlich zurückgegangen.
+[DE-147] Rund 74 % des Erdöls und Erdgases der EU (15 518 Kilotonnen Rohöläquivalent) (im Folgenden „kt RÖE“) werden in der Region „Nordsee und Atlantik“ gefördert (siehe Tabelle 2). Den größten Beitrag in der Region „Nordsee und Atlantik“ leisten die Niederlande und Dänemark. Italien und Kroatien sind die größten Förderer in der Region „Mittelmeer“. Spanien und Griechenland haben kein Erdöl oder Erdgas gefördert. Eine signifikante Erdöl- und Erdgasförderung in der Region „Schwarzes Meer“ wird nur von Rumänien betrieben.
+[DE-148] Region
+[DE-149] Land
+[DE-150] kt RÖE
+[DE-151] Anteil an EU-Gesamtförderung in %
+[DE-152] Veränderung gegenüber 2022 in %
+[DE-153] Ostsee
+[DE-154] 284
+[DE-155] 1,8 %
+[DE-156] + 4,7 %
+[DE-157] Polen
+[DE-158] 284
+[DE-159] 1,8 %
+[DE-160] + 4,7 %
+[DE-161] Schwarzes Meer
+[DE-162] 1786
+[DE-163] 11,5 %
+[DE-164] +93,7 %
+[DE-165] Bulgarien
+[DE-166] 7
+[DE-167] 0,0 %
+[DE-168] -50,3 %
+[DE-169] Rumänien
+[DE-170] 1778
+[DE-171] 11,5 %
+[DE-172] +96,1 %
+[DE-173] Mittelmeer
+[DE-174] 1897
+[DE-175] 12,2 %
+[DE-176] -8,3 %
+[DE-177] Kroatien
+[DE-178] 193
+[DE-179] 1,2 %
+[DE-180] -2,3 %
+[DE-181] Griechenland
+[DE-182] 60
+[DE-183] 0,4 %
+[DE-184] --
+[DE-185] Italien
+[DE-186] 1645
+[DE-187] 10,6 %
+[DE-188] -12,1 %
+[DE-189] Spanien
+[DE-190] 0
+[DE-191] 0,0 %
+[DE-192] --
+[DE-193] Nordsee und Atlantik
+[DE-194] 11552
+[DE-195] 74,4 %
+[DE-196] -11,2 %
+[DE-197] Dänemark
+[DE-198] 4700
+[DE-199] 30,3 %
+[DE-200] +6,0 %
+[DE-201] Deutschland
+[DE-202] 706
+[DE-203] 4,5 %
+[DE-204] -6,5 %
+[DE-205] Niederlande
+[DE-206] 6146
+[DE-207] 39,6 %
+[DE-208] -21,3 %
+[DE-209] Insgesamt
+[DE-210] 15518
+[DE-211] 100 %
+[DE-212] -4,6 %
+[DE-213] Die Produktion nahm in Rumänien (+ 96 %) sowie in Dänemark (+ 6 %) und Polen (+ 4,7 %) zu, ging aber in allen anderen Mitgliedstaaten zurück, insbesondere in den Niederlanden (Fortsetzung des Trends von 2022) und Bulgarien. Griechenland nahm die im Jahr 2022 eingestellte Förderung wieder auf. In Spanien gab es keine Förderung. Im Vergleich zur Förderung in den Mitgliedstaaten im Jahr 2021 war 2023 in der EU ein Rückgang der Förderung um 4,6 % (ca. 746 kt RÖE) zu verzeichnen.
+[DE-214] Von der Gesamtförderung in der EU, gemessen in kt RÖE, entfielen 67 % auf Gas und 33 % auf Öl. Dänemark (3410 kt RÖE) war der wichtigste Ölerzeuger, gefolgt von Deutschland (698 kt RÖE), Italien (380 kt RÖE), Polen (260 kt RÖE), den Niederlanden (265 kt RÖE) und Griechenland (50 kt RÖE).
+[DE-215] (heading) 4.2 Offshore-Inspektionen, Untersuchungen, Durchsetzungsmaßnahmen und Regulierungsrahmen
+[DE-216] Die zuständigen Behörden der Mitgliedstaaten führten 2023 in ihren jeweiligen Zuständigkeitsbereichen regelmäßige Inspektionen der Offshore-Anlagen durch (siehe Tabelle 3). Im Regelfall stieg mit der Zahl der Anlagen in den Mitgliedstaaten auch die Zahl der Inspektionen.
+[DE-217] Im Vergleich zu 2022 ging die Gesamtzahl der Inspektionen in der EU zurück (von 524 auf 435). Während die Zahl der Inspektionen in einigen Ländern (z. B. Rumänien) zwar stieg, nahm sie in den meisten Ländern ab.
+[DE-218] In den Niederlanden ging die Zahl der Inspektionen im Vergleich zu 2022 um 30 zurück. Gleichzeitig haben die Niederlande im Berichtszeitraum 32 Anlagen stillgelegt.
+[DE-219] Region
+[DE-220] Land
+[DE-221] Inspektionen
+[DE-222] Personentage auf der Anlage (ohne Reisezeit)
+[DE-223] Anzahl der inspizierten Anlagen
+[DE-224] Ostsee
+[DE-225] 1
+[DE-226] 1
+[DE-227] 1
+[DE-228] Polen
+[DE-229] 1
+[DE-230] 1
+[DE-231] 1
+[DE-232] Schwarzes Meer
+[DE-233] 30
+[DE-234] 203
+[DE-235] 9
+[DE-236] Bulgarien
+[DE-237] 0
+[DE-238] 0
+[DE-239] 0
+[DE-240] Rumänien
+[DE-241] 30
+[DE-242] 203
+[DE-243] 9
+[DE-244] Mittelmeer
+[DE-245] 269
+[DE-246] 295
+[DE-247] 249
+[DE-248] Kroatien
+[DE-249] 28
+[DE-250] 36
+[DE-251] 8
+[DE-252] Zypern
+[DE-253] 2
+[DE-254] 6
+[DE-255] 2
+[DE-256] Griechenland
+[DE-257] 1
+[DE-258] 12
+[DE-259] 1
+[DE-260] Italien
+[DE-261] 238
+[DE-262] 241
+[DE-263] 238
+[DE-264] Spanien
+[DE-265] 0
+[DE-266] 0
+[DE-267] 0
+[DE-268] Nordsee und Atlantik
+[DE-269] 135
+[DE-270] 219
+[DE-271] 129
+[DE-272] Dänemark
+[DE-273] 20
+[DE-274] 123
+[DE-275] 16
+[DE-276] Deutschland
+[DE-277] 3
+[DE-278] 6
+[DE-279] 1
+[DE-280] Irland
+[DE-281] 0
+[DE-282] 0
+[DE-283] 0
+[DE-284] Niederlande
+[DE-285] 112
+[DE-286] 90
+[DE-287] 112
+[DE-288] Insgesamt
+[DE-289] 435
+[DE-290] 718
+[DE-291] 388
+[DE-292] Gemäß Artikel 18 der Offshore-Sicherheitsrichtlinie werden den zuständigen nationalen Behörden bestimmte Rechte und Befugnisse im Zusammenhang mit den Betriebsvorgängen und Anlagen in ihrem Zuständigkeitsbereich gewährt. Dazu zählen das Recht, den Betrieb zu untersagen, und das Recht, Maßnahmen zu verlangen, um die Einhaltung der allgemeinen Grundsätze des Risikomanagements und einen sicheren Betrieb zu gewährleisten.
+[DE-293] Im Jahr 2023 wurden keine Untersuchungen zu schweren Unfällen durchgeführt (da keine schweren Unfälle gemeldet wurden).
+[DE-294] Im Jahr 2023 wurden keine Durchsetzungsmaßnahmen ergriffen.
+[DE-295] (heading) 5. VORFÄLLE UND SICHERHEITSBILANZ
+[DE-296] Betreiber und Eigentümer von Anlagen sowie nationale Behörden müssen einen Unfall oder eine ernste Gefahr (im Folgenden „Ereignis“) melden. Ein einzelnes Ereignis kann jedoch in eine oder mehrere Kategorien von Vorfällen fallen. Beispielsweise müssen zwei Kategorien von Vorfällen für dasselbe Ereignis gemeldet werden, wenn es a) zu einer unbeabsichtigten Freisetzung von Erdgas kam, aufgrund deren b) die Evakuierung der Belegschaft erforderlich war.
+[DE-297] Im Jahr 2023 meldeten die Mitgliedstaaten 44 Ereignisse gegenüber 37 im Jahr 2022:
+[DE-298] Bei 86,36 % der Vorfälle im Jahr 2023 handelte es sich um unbeabsichtigte Freisetzungen von Gas und/oder Öl, 6,82 % fielen in die Kategorie „Ausfall von sicherheits- und umweltkritischen Elementen“ und 6,82 % waren auf den Verlust der Bohrlochkontrolle zurückzuführen. Keiner dieser Vorfälle führte zum Verlust von Menschenleben. Außerdem wurden keine Kollisionen mit Schiffen oder Hubschrauberunfälle gemeldet.
+[DE-299] Kategorie
+[DE-300] Insgesamt
+[DE-301] Anteil an der Kategorie insgesamt
+[DE-302] Anteil an den Vorfällen insgesamt
+[DE-303] a)
+[DE-304] Unbeabsichtigte Freisetzungen – insgesamt
+[DE-305] 38
+[DE-306] 100 %
+[DE-307] 86,36 %
+[DE-308] Brände durch entzündetes Öl/Gas
+[DE-309] 0
+[DE-310] 0 %
+[DE-311] 0,00 %
+[DE-312] Explosionen durch entzündetes Öl/Gas
+[DE-313] 0
+[DE-314] 0 %
+[DE-315] 0,00 %
+[DE-316] Nicht entzündetes Gas
+[DE-317] 14
+[DE-318] 37 %
+[DE-319] 31,82 %
+[DE-320] Nicht entzündetes Öl
+[DE-321] 7
+[DE-322] 18 %
+[DE-323] 15,91 %
+[DE-324] Gefahrstoff
+[DE-325] 17
+[DE-326] 45 %
+[DE-327] 38,64 %
+[DE-328] b)
+[DE-329] Verlust der Bohrlochkontrolle – insgesamt
+[DE-330] 3
+[DE-331] 100 %
+[DE-332] 6,82 %
+[DE-333] Blowouts
+[DE-334] 0
+[DE-335] 0 %
+[DE-336] 0,00 %
+[DE-337] Bohrlochabsperrventil-Aktivierung
+[DE-338] 3
+[DE-339] 100 %
+[DE-340] 6,82 %
+[DE-341] Ausfall einer Bohrlochbarriere
+[DE-342] 0
+[DE-343] 0 %
+[DE-344] 0,00 %
+[DE-345] c)
+[DE-346] Ausfall von sicherheits- und umweltkritischen Elementen
+[DE-347] 3
+[DE-348] 100 %
+[DE-349] 6,82 %
+[DE-350] d)
+[DE-351] Verlust an struktureller Integrität – insgesamt
+[DE-352] 0
+[DE-353] 0 %
+[DE-354] 0,00 %
+[DE-355] Verlust an struktureller Integrität
+[DE-356] 0
+[DE-357] --
+[DE-358] 0,00 %
+[DE-359] Verlust der Stabilität/Schwimmfähigkeit
+[DE-360] 0
+[DE-361] --
+[DE-362] 0,00 %
+[DE-363] Verlust der Lagestabilität
+[DE-364] 0
+[DE-365] --
+[DE-366] 0,00 %
+[DE-367] e)
+[DE-368] Kollisionen mit Schiffen
+[DE-369] 0
+[DE-370] --
+[DE-371] 0,00 %
+[DE-372] f)
+[DE-373] Hubschrauberunfälle
+[DE-374] 0
+[DE-375] --
+[DE-376] 0,00 %
+[DE-377] g)
+[DE-378] Unfälle mit Todesfolge (*)
+[DE-379] 0
+[DE-380] --
+[DE-381] 0,00 %
+[DE-382] h)
+[DE-383] Unfälle mit jeweils fünf oder mehr Schwerverletzten
+[DE-384] 0
+[DE-385] --
+[DE-386] 0,00 %
+[DE-387] i)
+[DE-388] Evakuierung der Mitarbeiter
+[DE-389] 0
+[DE-390] --
+[DE-391] 0,00 %
+[DE-392] j)
+[DE-393] Unfälle mit Umweltfolgen
+[DE-394] 0
+[DE-395] --
+[DE-396] 0,00 %
+[DE-397] Insgesamt
+[DE-398] 44
+[DE-399] 100,00 %
+[DE-400] (*) Nur, wenn ein Zusammenhang mit einem schweren Unfall besteht.
+[DE-401] Die Gesamtzahl der Vorfälle in der EU stieg von 37 im Jahr 2022 auf 44 im Jahr 2023. Dieser Unterschied ist vor allem auf den Anstieg der Zahl unbeabsichtigter Freisetzungen von Öl und Gas von 28 auf 38 zurückzuführen. Die Zahl der Ereignisse im Zusammenhang mit Ausfällen von sicherheits- und umweltkritischen Elementen ging von 7 auf 3 zurück. Die Zahl der Vorfälle mit einem Verlust der Bohrlochkontrolle blieb in etwa gleich (zwei im Jahr 2022 und drei im Jahr 2023) und entsprach der Zahl aus der Berichterstattung für 2021. 2023 wurden keine Vorfälle als schwere Unfälle eingestuft. Die Behörden der Mitgliedstaaten bewerten gemeinsam mit den Betreibern die Ursachen der Vorfälle, um festzustellen, ob Untersuchungen oder Durchsetzungsmaßnahmen erforderlich sind.
+[DE-402] (heading) 6. SCHLUSSFOLGERUNGEN
+[DE-403] Im Jahr 2023 wurden 313 Offshore-Erdöl- und ‑Erdgasanlagen in der EU betrieben. Die Niederlande haben im Berichtszeitraum 32 Anlagen stillgelegt.
+[DE-404] Insgesamt ging die Öl- und Gasförderung von 16 264 kt RÖE im Jahr 2022 auf 15 518 kt RÖE im Jahr 2023 zurück (4,6 % Förderungsrückgang gegenüber einem Rückgang um 11 % zwischen 2021 und 2022). 70 % der gesamten Offshore-Erdöl- und ‑Erdgasförderung der EU entfielen auf Dänemark und die Niederlande.
+[DE-405] Die Kommission hat die Sicherheit von Offshore-Erdöl- und ‑Erdgasaktivitäten in der EU auf der Grundlage der von den Mitgliedstaaten gemäß den Bestimmungen der Durchführungsverordnung zu den Meldepflichten vorgelegten Informationen bewertet. Die Richtigkeit der von der Kommission vorgenommenen Analyse hängt daher von der Richtigkeit dieser Informationen ab.
+[DE-406] Im Jahr 2023 setzten die nationalen Behörden ihre Bemühungen zur Gewährleistung eines hohen Sicherheitsniveaus bei Offshore-Erdöl- und ‑Erdgasaktivitäten fort, indem sie 388 Anlagen inspizierten (gegenüber 485 im Jahr 2022). Für den Berichtszeitraum wurden keine Durchsetzungsmaßnahmen gemeldet.
+[DE-407] Im Jahr 2023 kam es nicht zu schweren Unfällen. Die Zahl der Vorfälle stieg von 37 im Jahr 2022 auf 44 im Jahr 2023. Es wurden keine Todesfälle gemeldet. Es kam zu 49 Personenschäden, darunter 8 schwere Verletzungen.
+[DE-408] Zusammenfassend lässt sich feststellen, dass dank der obligatorischen Inspektionen und der ergriffenen Abhilfemaßnahmen gemäß der Offshore-Sicherheitsrichtlinie die Sicherheit der Offshore-Erdöl- und ‑Erdgasaktivitäten durch die Arbeit der Behörden der Mitgliedstaaten erneut gewährleistet wurde.
+[DE-409] Um das Sicherheitsniveau aufrechtzuerhalten, arbeitet die Kommission weiterhin eng mit der EU-Gruppe der für Offshore-Erdöl- und ‑Erdgasaktivitäten zuständigen Behörden (EUOAG) zusammen. Die EUOAG fördert bewährte Verfahren für eine sichere Durchführung aller Tätigkeiten und unterstützt die in der Gruppe vertretenen nationalen Behörden.
+[DE-410] Schwere Unfälle beinhalten Vorfälle, die zu Todesfolge oder schweren Personenschäden führen könnten (selbst wenn diese letztendlich nicht eintraten).
+
+## FR  http://publications.europa.eu/resource/cellar/0954b4b7-63d7-11f0-bf4e-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Rapport annuel de la Commission européenne sur la sécurité des opérations pétrolières et gazières en mer pour l'année 2023
+[FR-01] (heading) RAPPORT DE LA COMMISSION
+[FR-02] Rapport annuel de la Commission européenne sur la sécurité des opérations pétrolières et gazières en mer pour l’année 2023
+[FR-03] (heading) Table des matières
+[FR-04] (heading) 1. INTRODUCTION
+[FR-05] Depuis 2016, la Commission européenne publie un rapport annuel sur la sécurité des opérations pétrolières et gazières en mer de l’UE.
+[FR-06] La base juridique de ce rapport est la directive 2013/30/UE du Parlement européen et du Conseil du 12 juin 2013 relative à la sécurité des opérations pétrolières et gazières en mer et modifiant la directive 2004/35/CE (ci-après la «directive sur la sécurité en mer»), qui vise à atteindre un niveau élevé de sécurité pour les opérations pétrolières et gazières en mer, dans l’intérêt:
+[FR-07] La directive, telle que mise en œuvre par les États membres, contribue à:
+[FR-08] Comme le font les rapports précédents, le présent rapport annuel:
+[FR-09] Le rapport couvre à présent une période de huit ans et il documente l’évolution des performances en matière de sécurité des activités pétrolières et gazières en mer des États membres.
+[FR-10] Le présent rapport se fonde sur les rapports annuels et les données communiqués par les États membres conformément à la directive sur la sécurité en mer.
+[FR-11] On compte 164 installations situées en mer Méditerranée, tandis que 136 installations se trouvent en mer du Nord et dans l’océan Atlantique, 9 en mer Noire et 4 en mer Baltique. En 2023, les autorités compétentes des États membres ont inspecté 388 installations en mer relevant de leur juridiction. Les pays n’ont pas signalé d’accidents majeurs.
+[FR-12] Le nombre d’incidents a augmenté, passant de 37 en 2022 à 44 en 2023.
+[FR-13] (heading) 2. BASE JURIDIQUE
+[FR-14] En vertu de l’article 25 de la directive sur la sécurité en mer, la Commission doit publier un rapport annuel sur les incidences en matière de sécurité et d’environnement des opérations pétrolières et gazières en mer. Ce rapport se fonde sur les rapports annuels individuels que les États membres doivent soumettre à la Commission. L’annexe IX, point 3, de la directive définit les informations minimales que les rapports annuels doivent contenir:
+[FR-15] Les États membres doivent publier et soumettre les informations requises au plus tard le 1er juin qui suit la période de référence (par exemple, le 1er juin 2024 pour l’année 2023).
+[FR-16] Les États membres doivent soumettre les informations en utilisant les modèles fournis dans le règlement d’exécution (UE) nº 1112/2014 de la Commission du 13 octobre 2014. Les modèles permettent:
+[FR-17] Un document d’orientation fournit des informations supplémentaires spécifiques sur le règlement d’exécution et explique comment utiliser les modèles de communication des données.
+[FR-18] (heading) 3. MÉTHODOLOGIE ET INFORMATIONS REÇUES
+[FR-19] Les États membres doivent fournir des informations clairement définies sur les incidents de sécurité dans le secteur pétrolier et gazier en mer en utilisant les modèles. Les données doivent inclure des informations sur les installations pétrolières et gazières en mer dans l’UE, telles que le nombre, le type, l’implantation et l’ancienneté. Les rapports des États membres doivent également fournir des informations sur le nombre i) d’inspections en mer, d’enquêtes et de mesures d’exécution prises; ii) d’incidents par catégorie; et iii) de blessures.
+[FR-20] Pour le présent rapport annuel, la Commission a utilisé les informations fournies par la Bulgarie, la Croatie, Chypre, le Danemark, la France, l’Allemagne, la Grèce, l’Irlande, l’Italie, Malte, les Pays-Bas, la Pologne, la Roumanie, l’Espagne et la Suède. Les autres États membres n’ont pas exercé d’activités dans le secteur des opérations pétrolières et gazières en mer ou n’ont pas soumis d’informations. Tous les États membres ayant effectué des opérations pétrolières et gazières en mer ont déclaré avoir fourni toutes les informations requises sur l’ensemble des installations.
+[FR-21] (heading) 4. LE SECTEUR PÉTROLIER ET GAZIER EN MER DE L’UE
+[FR-22] (heading) 4.1 Installations et production
+[FR-23] Les États membres ont déclaré 313 installations dans les eaux de l’UE en 2023 (voir tableau 1):
+[FR-24] Région
+[FR-25] Pays
+[FR-26] Type d’installation
+[FR-27] FMI
+[FR-28] NUI
+[FR-29] FNP
+[FR-30] IPE
+[FR-31] Total (région/pays)
+[FR-32] Variation par rapport à 2022
+[FR-33] Mer Baltique
+[FR-34] 3
+[FR-35] 1
+[FR-36] 0
+[FR-37] 0
+[FR-38] 4
+[FR-39] --
+[FR-40] Pologne
+[FR-41] 3
+[FR-42] 1
+[FR-43] 0
+[FR-44] 0
+[FR-45] 4
+[FR-46] --
+[FR-47] Mer Noire
+[FR-48] 5
+[FR-49] 4
+[FR-50] 0
+[FR-51] 0
+[FR-52] 9
+[FR-53] +1
+[FR-54] Bulgarie
+[FR-55] 0
+[FR-56] 1
+[FR-57] 0
+[FR-58] 0
+[FR-59] 1
+[FR-60] --
+[FR-61] Roumanie
+[FR-62] 5
+[FR-63] 3
+[FR-64] 0
+[FR-65] 0
+[FR-66] 8
+[FR-67] +1
+[FR-68] Mer Méditerranée
+[FR-69] 15
+[FR-70] 147
+[FR-71] 0
+[FR-72] 2
+[FR-73] 164
+[FR-74] 0
+[FR-75] Croatie
+[FR-76] 2
+[FR-77] 17
+[FR-78] 0
+[FR-79] 0
+[FR-80] 19
+[FR-81] --
+[FR-82] Grèce
+[FR-83] 1
+[FR-84] 1
+[FR-85] 0
+[FR-86] 0
+[FR-87] 2
+[FR-88] --
+[FR-89] Italie
+[FR-90] 11
+[FR-91] 127
+[FR-92] 0
+[FR-93] 2
+[FR-94] 140
+[FR-95] --
+[FR-96] Espagne
+[FR-97] 1
+[FR-98] 2
+[FR-99] 0
+[FR-100] 0
+[FR-101] 3
+[FR-102] 0
+[FR-103] Mer du Nord et Atlantique
+[FR-104] 39
+[FR-105] 92
+[FR-106] 5
+[FR-107] 0
+[FR-108] 136
+[FR-109] +1
+[FR-110] Danemark
+[FR-111] 7
+[FR-112] 11
+[FR-113] 1
+[FR-114] 0
+[FR-115] 19
+[FR-116] --
+[FR-117] Allemagne
+[FR-118] 1
+[FR-119] 1
+[FR-120] 0
+[FR-121] 0
+[FR-122] 2
+[FR-123] --
+[FR-124] Irlande
+[FR-125] 0
+[FR-126] 0
+[FR-127] 0
+[FR-128] 0
+[FR-129] 0
+[FR-130] -2
+[FR-131] Pays-Bas
+[FR-132] 31
+[FR-133] 80
+[FR-134] 4
+[FR-135] 0
+[FR-136] 115
+[FR-137] +3
+[FR-138] Total (type d’installation)
+[FR-139] 62
+[FR-140] 244
+[FR-141] 5
+[FR-142] 2
+[FR-143] 313
+[FR-144] +2
+[FR-145] (*) FMI: unité fixe avec équipage; FNP: unité fixe non destinée à la production; FPI: unité de production flottante; NUI: unité normalement sans équipage.
+[FR-146] Plus de la moitié des installations en mer sont entrées en service entre 1980 et 2000. Deux nouvelles installations fixes ont été mises en service en 2023. Depuis 2010, la construction de nouvelles installations de production a sensiblement chuté dans la région «mer du Nord et Atlantique».
+[FR-147] Environ 74 % du pétrole et du gaz domestiques de l’UE (15 518 kilotonnes d’équivalent pétrole (ci-après «ktep») est produit en mer du Nord et dans l’Atlantique (voir tableau 2). Les principaux contributeurs en mer du Nord et dans l’Atlantique sont les Pays-Bas et le Danemark. L’Italie et la Croatie sont des producteurs actifs en Méditerranée. L’Espagne et la Grèce n’ont pas de production. En mer Noire, seule la production de la Roumanie est significative.
+[FR-148] Région
+[FR-149] Pays
+[FR-150] ktep
+[FR-151] % du total UE
+[FR-152] Variation (en %) par rapport à 2022
+[FR-153] Mer Baltique
+[FR-154] 284
+[FR-155] 1,8 %
+[FR-156] + 4,7 %
+[FR-157] Pologne
+[FR-158] 284
+[FR-159] 1,8 %
+[FR-160] + 4,7 %
+[FR-161] Mer Noire
+[FR-162] 1786
+[FR-163] 11,5 %
+[FR-164] +93,7 %
+[FR-165] Bulgarie
+[FR-166] 7
+[FR-167] 0,0 %
+[FR-168] -50,3 %
+[FR-169] Roumanie
+[FR-170] 1778
+[FR-171] 11,5 %
+[FR-172] +96,1 %
+[FR-173] Mer Méditerranée
+[FR-174] 1897
+[FR-175] 12,2 %
+[FR-176] -8,3 %
+[FR-177] Croatie
+[FR-178] 193
+[FR-179] 1,2 %
+[FR-180] -2,3 %
+[FR-181] Grèce
+[FR-182] 60
+[FR-183] 0,4 %
+[FR-184] --
+[FR-185] Italie
+[FR-186] 1645
+[FR-187] 10,6 %
+[FR-188] -12,1 %
+[FR-189] Espagne
+[FR-190] 0
+[FR-191] 0,0 %
+[FR-192] --
+[FR-193] Mer du Nord et Atlantique
+[FR-194] 11552
+[FR-195] 74,4 %
+[FR-196] -11,2 %
+[FR-197] Danemark
+[FR-198] 4700
+[FR-199] 30,3 %
+[FR-200] +6,0 %
+[FR-201] Allemagne
+[FR-202] 706
+[FR-203] 4,5 %
+[FR-204] -6,5 %
+[FR-205] Pays-Bas
+[FR-206] 6146
+[FR-207] 39,6 %
+[FR-208] -21,3 %
+[FR-209] Total
+[FR-210] 15 518
+[FR-211] 100 %
+[FR-212] -4,6 %
+[FR-213] La production a augmenté en Roumanie (+ 96 %), avec des valeurs positives également au Danemark (+ 6 %) et en Pologne (+ 4,7 %), mais a diminué dans tous les autres États membres, en particulier aux Pays-Bas (poursuivant la tendance depuis 2022) et en Bulgarie. La Grèce a repris sa production en 2022. L’Espagne n’avait pas de production. Par rapport à la production des États membres en 2021, on a enregistré une perte de production de 4,6 % (environ 746 ktep) en 2023 dans l’UE.
+[FR-214] Sur la base de la production totale de l’UE mesurée en ktep, 67 % étaient du gaz et seulement 33 % du pétrole. Avec 3410 ktep, le Danemark est le principal producteur de pétrole, suivi de l’Allemagne (698 ktep), de l’Italie (380 ktep), de la Pologne (260 ktep), des Pays-Bas (265 ktep) et de la Grèce (50 ktep).
+[FR-215] (heading) 4.2 Inspections en mer, enquêtes, mesures d’exécution et cadre réglementaire
+[FR-216] Les autorités compétentes des États membres ont régulièrement inspecté les installations en mer relevant de leur juridiction en 2023 (voir tableau 3). Plus un pays dispose d’installations, plus le nombre d’inspections qu’il effectue habituellement est élevé.
+[FR-217] Par rapport à 2022, le nombre total d’inspections dans l’UE a diminué (passant de 524 à 435). Si le nombre d’inspections a augmenté dans certaines juridictions (par exemple en Roumanie), il a diminué dans la plupart des pays.
+[FR-218] Aux Pays-Bas, le nombre d’inspections a diminué de 30 par rapport à 2022. Dans le même temps, les Pays-Bas ont déclassé trois installations au cours de la période de référence.
+[FR-219] Région
+[FR-220] Pays
+[FR-221] Inspections
+[FR-222] Jours de travail passés sur les installations (temps de déplacement non compris)
+[FR-223] Nombre d’installations inspectées
+[FR-224] Mer Baltique
+[FR-225] 1
+[FR-226] 1
+[FR-227] 1
+[FR-228] Pologne
+[FR-229] 1
+[FR-230] 1
+[FR-231] 1
+[FR-232] Mer Noire
+[FR-233] 30
+[FR-234] 203
+[FR-235] 9
+[FR-236] Bulgarie
+[FR-237] 0
+[FR-238] 0
+[FR-239] 0
+[FR-240] Roumanie
+[FR-241] 30
+[FR-242] 203
+[FR-243] 9
+[FR-244] Mer Méditerranée
+[FR-245] 269
+[FR-246] 295
+[FR-247] 249
+[FR-248] Croatie
+[FR-249] 28
+[FR-250] 36
+[FR-251] 8
+[FR-252] Chypre
+[FR-253] 2
+[FR-254] 6
+[FR-255] 2
+[FR-256] Grèce
+[FR-257] 1
+[FR-258] 12
+[FR-259] 1
+[FR-260] Italie
+[FR-261] 238
+[FR-262] 241
+[FR-263] 238
+[FR-264] Espagne
+[FR-265] 0
+[FR-266] 0
+[FR-267] 0
+[FR-268] Mer du Nord et Atlantique
+[FR-269] 135
+[FR-270] 219
+[FR-271] 129
+[FR-272] Danemark
+[FR-273] 20
+[FR-274] 123
+[FR-275] 16
+[FR-276] Allemagne
+[FR-277] 3
+[FR-278] 6
+[FR-279] 1
+[FR-280] Irlande
+[FR-281] 0
+[FR-282] 0
+[FR-283] 0
+[FR-284] Pays-Bas
+[FR-285] 112
+[FR-286] 90
+[FR-287] 112
+[FR-288] Total
+[FR-289] 435
+[FR-290] 718
+[FR-291] 388
+[FR-292] L’article 18 de la directive sur la sécurité des opérations pétrolières et gazières en mer confère certains droits et certains pouvoirs aux autorités nationales compétentes sur les opérations et les installations relevant de leur juridiction. Ces pouvoirs comprennent le droit d’interdire les opérations et d’exiger des mesures garantissant à la fois la conformité de la gestion des risques et la sécurité des opérations.
+[FR-293] En 2023, aucune enquête n’a été menée concernant des accidents majeurs (étant donné qu’aucun accident majeur n’a été signalé).
+[FR-294] Aucune mesure d’exécution n’a été prise en 2023.
+[FR-295] (heading) 5. INCIDENTS ET PERFORMANCES EN MATIÈRE DE SÉCURITÉ
+[FR-296] Les exploitants et propriétaires d’installations ainsi que les autorités nationales doivent signaler un accident ou une situation de danger grave (ci-après dénommé «événement»). Toutefois, un seul événement peut être classé en fonction d’un ou de plusieurs incidents. Par exemple, deux catégories d’incidents doivent être indiquées pour un même événement s’il y a eu a) un rejet involontaire de gaz qui b) a nécessité l’évacuation du personnel.
+[FR-297] Les États membres ont signalé 44 événements en 2023, contre 37 en 2022:
+[FR-298] Parmi les incidents survenus en 2023, 86,36 % étaient des rejets involontaires de gaz et/ou de pétrole, 6,82 % relevaient de la catégorie des défaillances d’éléments critiques pour la sécurité et l’environnement et 6,82 % concernaient la perte de contrôle de puits. Aucun de ces incidents n’a entraîné la perte de vies humaines. En outre, aucun accident de bateau ou accident d’hélicoptère n’a été signalé.
+[FR-299] Catégorie
+[FR-300] Total
+[FR-301] Pourcentage du total de la catégorie
+[FR-302] Pourcentage du total des incidents
+[FR-303] a)
+[FR-304] Rejets involontaires — Total
+[FR-305] 38
+[FR-306] 100 %
+[FR-307] 86,36 %
+[FR-308] Incendies provoqués par du pétrole ou du gaz enflammé
+[FR-309] 0
+[FR-310] 0 %
+[FR-311] 0,00 %
+[FR-312] Explosions provoquées par du pétrole ou du gaz enflammé
+[FR-313] 0
+[FR-314] 0 %
+[FR-315] 0,00 %
+[FR-316] Gaz non enflammé
+[FR-317] 14
+[FR-318] 37 %
+[FR-319] 31,82 %
+[FR-320] Pétrole non enflammé
+[FR-321] 7
+[FR-322] 18 %
+[FR-323] 15,91 %
+[FR-324] Substances dangereuses
+[FR-325] 17
+[FR-326] 45 %
+[FR-327] 38,64 %
+[FR-328] b)
+[FR-329] Perte de contrôle de puits — Total
+[FR-330] 3
+[FR-331] 100 %
+[FR-332] 6,82 %
+[FR-333] Éruptions
+[FR-334] 0
+[FR-335] 0 %
+[FR-336] 0,00 %
+[FR-337] Éruption/activation du déflecteur
+[FR-338] 3
+[FR-339] 100 %
+[FR-340] 6,82 %
+[FR-341] Défaillance d’une barrière de puits
+[FR-342] 0
+[FR-343] 0 %
+[FR-344] 0,00 %
+[FR-345] c)
+[FR-346] Défaillance d’éléments critiques pour la sécurité et l’environnement
+[FR-347] 3
+[FR-348] 100 %
+[FR-349] 6,82 %
+[FR-350] d)
+[FR-351] Perte d’intégrité structurelle — Total
+[FR-352] 0
+[FR-353] 0 %
+[FR-354] 0,00 %
+[FR-355] Perte d’intégrité structurelle
+[FR-356] 0
+[FR-357] --
+[FR-358] 0,00 %
+[FR-359] Perte de stabilité/flottabilité
+[FR-360] 0
+[FR-361] --
+[FR-362] 0,00 %
+[FR-363] Déplacement involontaire
+[FR-364] 0
+[FR-365] --
+[FR-366] 0,00 %
+[FR-367] e)
+[FR-368] Collisions impliquant des navires
+[FR-369] 0
+[FR-370] --
+[FR-371] 0,00 %
+[FR-372] f)
+[FR-373] Accidents d’hélicoptère
+[FR-374] 0
+[FR-375] --
+[FR-376] 0,00 %
+[FR-377] g)
+[FR-378] Accidents mortels (*)
+[FR-379] 0
+[FR-380] --
+[FR-381] 0,00 %
+[FR-382] h)
+[FR-383] Cinq blessés graves ou plus dans le même accident
+[FR-384] 0
+[FR-385] --
+[FR-386] 0,00 %
+[FR-387] i)
+[FR-388] Évacuations du personnel
+[FR-389] 0
+[FR-390] --
+[FR-391] 0,00 %
+[FR-392] j)
+[FR-393] Accidents environnementaux
+[FR-394] 0
+[FR-395] --
+[FR-396] 0,00 %
+[FR-397] Total
+[FR-398] 44
+[FR-399] 100,00 %
+[FR-400] Uniquement en lien avec un accident majeur.
+[FR-401] Dans l’UE , le nombre d’incidents a augmenté, passant de 37 en 2022 à 44 en 2023. Cette différence résulte principalement de l’augmentation des rejets involontaires de pétrole et de gaz entre 28 et 38. Les événements liés à des défaillances d’éléments critiques pour la sécurité et l’environnement ont chuté de 7 à 3. Les incidents impliquant des pertes de puits sont restés approximativement les mêmes (de deux en 2022 à trois en 2023), atteignant la même valeur que pour le signalement de plus de 2021. Aucun incident n’a été qualifié d’accident majeur en 2023. Les autorités des États membres évaluent, en collaboration avec les opérateurs, les causes des incidents afin de déterminer si des enquêtes ou des mesures coercitives sont nécessaires.
+[FR-402] (heading) 6. CONCLUSION
+[FR-403] En 2023, l’UE comptait 313 installations pétrolières et gazières en mer. Les Pays-Bas ont déclassé trois installations au cours de la période de référence.
+[FR-404] La production totale de pétrole et de gaz a diminué, passant de 16 264 ktep en 2022 à 15 518 ktep en 2023 (perte de production de 4,6 %, contre une diminution de 11% entre 2021 et 2022). Le Danemark et les Pays-Bas ont assuré 70 % de la production de pétrole et de gaz en mer de l’UE.
+[FR-405] La Commission a évalué la sécurité des opérations pétrolières et gazières en mer dans l’UE sur la base des informations communiquées par les États membres conformément aux dispositions du règlement d’exécution sur la communication des informations. L’exactitude de l’analyse de la Commission dépend donc de l’exactitude de ces informations.
+[FR-406] En 2023, les autorités nationales ont poursuivi leurs efforts pour garantir un niveau élevé de sécurité dans les opérations pétrolières et gazières en mer en inspectant 388 installations (contre 485 en 2022). Aucune mesure d’exécution n’a été signalée au cours de la période de référence.
+[FR-407] Il n’y a pas eu d’accident majeur en 2023. Le nombre d’incidents a augmenté, passant de 37 en 2022 à 44 en 2023. Aucun décès n’a été signalé. On décompte 49 blessures et 8 blessures graves.
+[FR-408] En conclusion, du fait des inspections obligatoires et des mesures correctives prises prévues par la directive sur la sécurité en mer, les travaux des autorités des États membres ont permis une fois de plus d’assurer la sécurité des opérations pétrolières et gazières en mer.
+[FR-409] Pour maintenir le niveau de sécurité, la Commission continue de travailler en étroite collaboration avec le groupe des autorités pour les opérations en mer de l’Union européenne (EUOAG). L’EUOAG promeut les bonnes pratiques pour l’exécution des opérations en toute sécurité et assiste les autorités nationales représentées au sein du groupe.
+[FR-410] Les accidents majeurs comprennent les incidents susceptibles de causer des décès ou des blessures graves (même si aucun des deux n’a eu lieu).

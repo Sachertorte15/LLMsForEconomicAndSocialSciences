@@ -1,0 +1,532 @@
+# RELEASE celex_32025R2611
+
+## EN  http://publications.europa.eu/resource/celex/32025R2611
+TITLE: Regulation (EU) 2025/2611 of the European Parliament and of the Council of 16 December 2025 amending Regulation (EU) 2016/794 as regards the strengthening of Europol’s support and enhancing police cooperation, for preventing and combating migrant smuggling and trafficking in human beings
+[EN-00] (heading) REGULATION (EU) 2025/2611 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+[EN-01] (heading) of 16 December 2025
+[EN-02] (heading) amending Regulation (EU) 2016/794 as regards the strengthening of Europol’s support and enhancing police cooperation, for preventing and combating migrant smuggling and trafficking in human beings
+[EN-03] THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 88(2) thereof,
+[EN-05] Having regard to the proposal from the European Commission,
+[EN-06] After transmission of the draft legislative act to the national parliaments,
+[EN-07] Having regard to the opinion of the European Economic and Social Committee (1),
+[EN-08] Acting in accordance with the ordinary legislative procedure (2),
+[EN-09] Whereas:
+[EN-10] (1)
+[EN-11] The European Union Agency for Law Enforcement Cooperation (Europol) was established by Regulation (EU) 2016/794 of the European Parliament and of the Council (3).
+[EN-12] (2)
+[EN-13] Europol’s mission is to support and strengthen actions by the competent authorities of the Member States as defined in Regulation (EU) 2016/794 (the ‘competent authorities of the Member States’) and their mutual cooperation in preventing and combating serious crime affecting two or more Member States, terrorism and forms of crime which affect a common interest covered by a Union policy, to act as the Union’s criminal information hub, and to deliver agile operational support by being at the forefront of law enforcement innovation and research and by providing European policing solutions. In performing its core tasks of analysing and exchanging information and providing operational and technical support, Europol provides genuine added value for the security of the Union.
+[EN-14] (3)
+[EN-15] Migrant smuggling is a criminal activity that disrespects human life and dignity in the pursuit of profit, undermining the fundamental rights of the people concerned as well as the migration management objectives of the Union. In its conclusions of 9 February 2023, the European Council affirmed the importance of the fight against smugglers and its willingness to step up its action to prevent irregular departures and loss of life by intensifying cooperation with countries of origin and transit. Trafficking in human beings is a serious crime, often committed within the framework of organised crime, constitutes a gross violation of fundamental rights and is explicitly prohibited by the Charter of Fundamental Rights of the European Union (the ‘Charter’). Preventing and combating trafficking in human beings and supporting the victims of trafficking, regardless of their country of origin, remains a priority for the Union and the Member States. To that effect, it is important to strengthen the response of law enforcement to migrant smuggling and trafficking in human beings by reinforcing the overall capabilities of Europol, and in particular its Union centre of specialised expertise for combating migrant smuggling and trafficking in human beings.
+[EN-16] (4)
+[EN-17] To prevent, detect and investigate cross-border serious organised crime and terrorism, coordination and concerted action is necessary. The role of Europol in supporting Member States’ criminal intelligence exchange activities and investigations has evolved significantly through the development of innovative concepts targeting criminal actors that constitute a high risk for security. Such support and cooperation has become increasingly complex and requires specific expertise and resources in which both Member States and Europol need to invest. In view of that, the use of operational task forces enables Member States, with the support of Europol, to conduct joint, coordinated and prioritised criminal intelligence exchange activities, which include exchanging criminal intelligence, the discovery of links and conducting analyses and investigations, notably of criminal networks and groups, as well as of individual criminal actors who constitute a high risk for security. When supporting this flexible, operational and temporary form of cooperation, Europol should be able to make available its analytical, operational, technical, forensic and financial support to the participating Member States. The operational task forces should, as far as possible, be integrated within the European Multidisciplinary Platform Against Criminal Threats (EMPACT).
+[EN-18] (5)
+[EN-19] Criminal intelligence exchange activities carried out in the context of operational task forces can be accompanied by the opening of criminal investigations in one or more Member States which, as a complementary approach, can benefit from setting up a joint investigation team in order to gather evidence. In accordance with Regulation (EU) 2016/794, Europol is able to propose to the Member States concerned to set up such a joint investigation team.
+[EN-20] (6)
+[EN-21] A ‘European Migrant Smuggling Centre’ was created in 2016 by the Management Board of Europol (the ‘Management Board’) in accordance with Regulation (EU) 2016/794 as a Union centre of specialised expertise. The increase in the criminal activities of migrant smugglers and human traffickers involved in the facilitation of irregular arrivals into, and unauthorised movements within, the Union, the rapid adaptability of criminal organised groups, as well as the development of new modi operandi and sophisticated methods, urgently require a significant reinforcement of the role of that centre by establishing it as a permanent structure within Europol. Its name should be the ‘European Centre Against Migrant Smuggling’.
+[EN-22] (7)
+[EN-23] The European Centre Against Migrant Smuggling should provide strategic, operational and technical support to Member States to prevent and combat migrant smuggling and trafficking in human beings. In that context, the European Centre Against Migrant Smuggling should also support the identification of victims of trafficking or other vulnerable individuals, ensuring necessary cooperation with the EU anti-trafficking coordinator referred to in Directive 2011/36/EU of the European Parliament and of the Council (4).
+[EN-24] (8)
+[EN-25] In order to maximise the effectiveness of the European Centre Against Migrant Smuggling and ensure the timely and systematic coordination and exchange of information to counter migrant smuggling and trafficking in human beings at Union level, the European Centre Against Migrant Smuggling should include representatives of the European Union Agency for Criminal Justice Cooperation (Eurojust) and the European Border and Coast Guard Agency, in accordance with their respective mandates. The European Centre Against Migrant Smuggling should also be able to invite the Commission and the main actors of EMPACT, as well as other relevant Union bodies or agencies, such as the European Union Agency for Asylum, to assist in its activities, where the actions required fall within their respective mandates. Furthermore, the European Centre Against Migrant Smuggling should be able to cooperate with immigration liaison officers deployed in third countries and, where strictly necessary and proportionate, with the European External Action Service and the relevant Common Security and Defence Policy missions, in accordance with their respective mandates and the mandate of Europol.
+[EN-26] (9)
+[EN-27] In order to ensure the effective and efficient functioning of the European Centre Against Migrant Smuggling, the Management Board should decide on how the European Centre Against Migrant Smuggling operates, including its tasks and composition, in accordance with this Regulation.
+[EN-28] (10)
+[EN-29] The creation of the European Centre Against Migrant Smuggling is without prejudice to the role and functions of the Management Board, in particular when deciding, taking into consideration both business and financial requirements, upon the establishment of Europol’s internal structures, including other Union centres of specialised expertise upon a proposal of the Executive Director.
+[EN-30] (11)
+[EN-31] EMPACT brings together a wide range of competent authorities in a partnership approach and constitutes both the framework for a coordinated response against organised and serious international crime and a catalyst to operationalise Union security policies and strategies. To strengthen the Union’s response with regard to preventing and combating serious and organised crime, including migrant smuggling and trafficking in human beings, Europol and all competent authorities concerned under this Regulation should increase their connection within EMPACT and their operational support to the activities developed by that platform. To that end, Europol should be able to reinforce its strategic, operational and financial support to operational activities implemented within EMPACT, including by involving the core actors of EMPACT whenever relevant. The competent authorities of the Member States involved in the implementation of operational activities within EMPACT should provide Europol with all relevant information.
+[EN-32] (12)
+[EN-33] Europol should provide the competent authorities of the Member States with non-personal data regarding operational task forces. Such data include, for instance, the relevant crime areas, the modi operandi of the criminal actors involved and the competent authorities participating in the operational task forces. Europol should also facilitate the communication flow between Member States leading operational task forces and those leading EMPACT operational actions.
+[EN-34] (13)
+[EN-35] The collection and further processing of personal data, in the context of preventing, detecting and investigating migrant smuggling and trafficking in human beings, should be carried out by Europol in accordance with Regulation (EU) 2016/794 and Regulation (EU) 2018/1725 of the European Parliament and of the Council (5) and in compliance with applicable Union data protection standards, including the principles of purpose limitation and necessity and proportionality.
+[EN-36] (14)
+[EN-37] In duly justified cases, the transfer of personal data by Europol to third countries can, in the absence of an adequacy decision or of adequate or appropriate data protection safeguards, be carried out in accordance with Article 25(5) of Regulation (EU) 2016/794.
+[EN-38] (15)
+[EN-39] Europol should be the Union’s criminal information hub and act as a service provider, in particular by providing a secure network for the exchange of data, such as the Secure Information Exchange Network Application (SIENA), aimed at facilitating the exchange of information between Member States, Europol, other Union bodies, third countries and international organisations, in accordance with this Regulation and Directive (EU) 2023/977 of the European Parliament and of the Council (6).
+[EN-40] (16)
+[EN-41] Effective law enforcement information exchange includes exchanging biometric data, for example fingerprints or facial images, as defined in Directive (EU) 2016/680 of the European Parliament and of the Council (7). The effective use of biometric data is key to closing the gaps and blind spots that terrorists and other criminals seek to exploit by hiding behind false or multiple identities. Europol’s legal framework already enables Europol to process biometric data for operational purposes and for preventing or combating crime that falls within its objectives, as provided for in Article 30(2) of Regulation (EU) 2016/794. However, as highlighted by the European Court of Auditors’ special report of 2021 on Europol’s support to fighting migrant smuggling, there is a need to enable Europol to use biometric data effectively. Europol should therefore be enabled to effectively and efficiently process biometric data in order to better support Member States, including in combatting migrant smuggling and trafficking in human beings.
+[EN-42] (17)
+[EN-43] Any processing of biometric data should be in line with the existing safeguards set out in Regulations (EU) 2016/794 and (EU) 2018/1725, and should be strictly necessary and proportionate to the objective pursued. Particular attention should be given to the establishment of appropriate quality standards applicable to the processing and storage of biometric data. These quality standards should be consistent with the relevant minimum quality standards laid down in Union law in respect of comparable biometric data processing to ensure an equivalent quality level, including the minimum quality standards established by the Commission pursuant to Regulation (EU) 2024/982 of the European Parliament and of the Council (8).
+[EN-44] (18)
+[EN-45] Member States’ active involvement and sharing of all relevant information with Europol are essential to provide a comprehensive and coordinated Union approach to the fight against migrant smuggling and trafficking in human beings. To that end, Member States are encouraged to set up central services specialised in the fight against migrant smuggling and trafficking in human beings, ensuring synergies with national anti-trafficking coordinators or equivalent mechanisms established in accordance with Directive 2011/36/EU, and provide that those central services have sufficient resources to prevent and combat migrant smuggling and trafficking in human beings, and can share information on criminal investigations with Europol efficiently using SIENA.
+[EN-46] (19)
+[EN-47] Member States should ensure that all relevant information for preventing and combating migrant smuggling and trafficking in human beings, including information from immigration liaison officers deployed in third countries which has been assessed as falling within the scope of Europol’s legal framework, is shared with Europol in a timely and effective manner, using SIENA.
+[EN-48] (20)
+[EN-49] Immigration liaison officers designated and deployed to third countries by the competent authorities of the Member States should be connected to and use SIENA in order to share relevant information on migrant smuggling and trafficking in human beings with Europol directly or indirectly via their national competent authorities. If a connection to SIENA is not possible due to legal, organisational or technical reasons, immigration liaison officers designated and deployed by the competent authorities of the Member States should share relevant information with Europol via a national competent authority through other secure channels. Immigration liaison officers designated and deployed by national authorities other than the competent authorities of the Member States should share relevant information with a national competent authority, with a view to providing that information to Europol.
+[EN-50] (21)
+[EN-51] Europol and the competent authorities of the Member States should be encouraged to cooperate in investigations on migrant smuggling and trafficking in human beings, including when those criminal offences are committed using the internet, for example through social media platforms.
+[EN-52] (22)
+[EN-53] To prevent, detect and investigate migrant smuggling and trafficking in human beings, coordination and concerted action is necessary. For this purpose, Member States can set up a joint investigation team in accordance with the Council Framework Decision of 13 June 2002 (9), including with the support of Europol. Where Europol has reason to believe that setting up a joint investigation team would add value to an investigation into migrant smuggling and trafficking in human beings, it is able to propose this to the Member States concerned and take measures to assist them in setting up the joint investigation team, in accordance with Regulation (EU) 2016/794. In such cases, Europol should closely liaise with Eurojust.
+[EN-54] (23)
+[EN-55] To support and strengthen actions by the competent authorities of the Member States, Europol should be able to temporarily deploy staff, including seconded national experts, to provide analytical, operational, technical and forensic support. Such deployments should notably take place in the context of complex, large-scale and high-profile investigations and criminal intelligence exchange activities requiring Europol’s support. Those deployments should also support further security checks against Europol or national databases in order to facilitate rapid information exchange to strengthen controls at the Union’s external borders (secondary security checks), or migration management support teams in accordance with Regulation (EU) 2019/1896 of the European Parliament and of the Council (10). Europol should also make use of such deployments to support Member States in relation to major international events.
+[EN-56] (24)
+[EN-57] Europol deployments in the territory of a Member State should take place upon the request of and in liaison and agreement with the competent authorities of the Member State concerned. For the purposes of Europol deployments in the territory of a Member State, the Member States concerned should provide, without delay, all relevant information to Europol, as the Union’s criminal information hub, in order to support and strengthen action by Member States.
+[EN-58] (25)
+[EN-59] The reinforcement of Europol’s legal framework provides an opportunity to clarify that Europol’s objectives should also expressly cover violations of Union restrictive measures in accordance with Directive (EU) 2024/1226 of the European Parliament and of the Council (11). Union restrictive measures are an essential tool for safeguarding the Union’s values, security, independence and integrity, consolidating and supporting democracy, the rule of law, human rights and the principles of international law and maintaining international peace, preventing conflicts and strengthening international security in line with the aims and principles of the United Nations Charter. Where such a violation of Union restrictive measures also constitutes another form of crime listed in Annex I to Regulation (EU) 2016/794, Europol has supported Member States’ investigations in targeting criminal assets owned by individuals and legal entities subject to Union sanctions or criminal investigations linked to the circumvention of trade and economic sanctions imposed by the Union. Since violations of Union restrictive measures constitute a form of crime which affects a common interest covered by Union policy and constitute a form of crime with which Member States are increasingly confronted, Europol should be competent to act in order to support and strengthen the Member States’ action in this regard. That competence supports Member States in their mutual cooperation and in their cooperation with Europol, Eurojust and the European Public Prosecutor’s Office, within their respective competences and in accordance with the applicable legal framework, to ensure the effective investigation and prosecution of violations of Union restrictive measures.
+[EN-60] (26)
+[EN-61] In accordance with Article 3 of Protocol No 21 on the position of the United Kingdom and Ireland in respect of the area of freedom, security and justice, annexed to the Treaty on European Union (TEU) and the Treaty on the Functioning of the European Union (TFEU), Ireland has notified its wish to take part in the adoption and application of this Regulation.
+[EN-62] (27)
+[EN-63] In accordance with Articles 1 and 2 of Protocol No 22 on the position of Denmark, annexed to TEU and to TFEU, Denmark is not taking part in the adoption of this Regulation and is not bound by it or subject to its application.
+[EN-64] (28)
+[EN-65] The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725, and delivered an opinion on 23 January 2024.
+[EN-66] (29)
+[EN-67] Since the objective of this Regulation, namely to reinforce the prevention, detection and investigation of migrant smuggling and trafficking in human beings, cannot be sufficiently achieved by the Member States acting alone given the cross-border nature of these crimes, but can rather, by reason of the effects of cooperation and information sharing, be better achieved at Union level, the Union may adopt measures, in accordance with the principle of subsidiarity as set out in Article 5 TEU. In accordance with the principle of proportionality, as set out in that Article, this Regulation does not go beyond what is necessary in order to achieve that objective.
+[EN-68] (30)
+[EN-69] This Regulation fully respects the fundamental rights and safeguards, and observes the principles recognised in particular by the Charter, in particular the right to respect for private and family life and the right to the protection of personal data as provided for by Articles 7 and 8 of the Charter, as well as by Article 16 TFEU.
+[EN-70] (31)
+[EN-71] Regulation (EU) 2016/794 should therefore be amended accordingly,
+[EN-72] HAVE ADOPTED THIS REGULATION:
+[EN-73] (heading) Article 1
+[EN-74] Regulation (EU) 2016/794 is amended as follows:
+[EN-75] (1)
+[EN-76] in Article 2, the following points are added:
+[EN-77] ‘(w)
+[EN-78] “SIENA” means the Secure Information Exchange Network Application, managed by Europol, which facilitates the exchange of information;
+[EN-79] (x)
+[EN-80] “immigration liaison officer” means an immigration liaison officer as defined in Article 2, point (1) of Regulation (EU) 2019/1240 of the European Parliament and of the Council (*1).
+[EN-81] (2)
+[EN-82] Article 4 is amended as follows:
+[EN-83] (a)
+[EN-84] paragraph 1 is amended as follows:
+[EN-85] (i)
+[EN-86] point (c) is replaced by the following:
+[EN-87] ‘(c)
+[EN-88] coordinate, organise and implement investigative and operational actions to support and strengthen actions by the competent authorities of the Member States, that are carried out:
+[EN-89] (i)
+[EN-90] jointly with the competent authorities of the Member States;
+[EN-91] (ii)
+[EN-92] in the context of joint investigation teams in accordance with Article 5 and, where appropriate, in liaison with Eurojust;
+[EN-93] (iii)
+[EN-94] in the context of operational task forces; or
+[EN-95] (iv)
+[EN-96] in the context of Europol deployments for operational support;’
+[EN-97] ;
+[EN-98] (ii)
+[EN-99] point (h) is replaced by the following:
+[EN-100] ‘(h)
+[EN-101] support Member States’ cross-border information exchange activities, operations and investigations, as well as joint investigation teams, including by providing analytical, operational, technical, forensic and financial support;’
+[EN-102] ;
+[EN-103] (iii)
+[EN-104] point (l) is replaced by the following:
+[EN-105] ‘(l)
+[EN-106] develop Union centres of specialised expertise for combating certain types of crime falling within the scope of Europol’s objectives, including the European Centre Against Migrant Smuggling established pursuant to Article 9a and the European Cybercrime Centre;’
+[EN-107] ;
+[EN-108] (iv)
+[EN-109] point (s) is replaced by the following:
+[EN-110] ‘(s)
+[EN-111] facilitate joint, coordinated and prioritised criminal intelligence exchange activities and investigations, including with regard to persons referred to in point (r);’
+[EN-112] ;
+[EN-113] (v)
+[EN-114] the following point is inserted:
+[EN-115] ‘(ya)
+[EN-116] pay particular attention, when supporting the competent authorities of the Member States in the context of investigations, to migrant smuggling and trafficking in human beings, including when those criminal offences involve activities carried out over the internet;’
+[EN-117] ;
+[EN-118] (vi)
+[EN-119] the following point is added:
+[EN-120] ‘(za)
+[EN-121] support Member States, including through the development of specific tools, with the effective and efficient processing of biometric data for preventing or combating crime that falls within Europol’s objectives as set out in Article 3; processing of biometric data shall satisfy applicable minimum quality standards and be carried out in compliance with Articles 18 and 18a and the safeguards set out in this Regulation, in particular the principles of strict necessity and proportionality as set out in Article 30.’
+[EN-122] ;
+[EN-123] (b)
+[EN-124] paragraph 2 is replaced by the following:
+[EN-125] ‘2. Europol shall provide strategic analyses and threat assessments to assist the Council and the Commission in laying down strategic and operational priorities of the Union for fighting crime. Europol shall also assist in the operational implementation of those priorities, in particular by supporting the competent authorities of the Member States in further strengthening the European Multidisciplinary Platform Against Criminal Threats (EMPACT) as a coherent framework to prevent and tackle the threats posed by criminal networks, including by facilitating and providing administrative, logistical, financial and operational support to operational and strategic activities led by Member States, including related exchange of information.’
+[EN-126] (c)
+[EN-127] paragraph 5 is replaced by the following:
+[EN-128] ‘5. Europol shall not apply coercive measures in carrying out its tasks.
+[EN-129] Europol staff may provide operational support to the competent authorities of the Member States during the execution of investigative measures by those authorities, at their request and in accordance with their national law, in particular by facilitating cross-border information exchange and other forms of data processing, by providing analytical, operational, technical and forensic support, and by being present during the execution of those measures. Europol staff shall not, themselves, have the power to execute investigative measures.’
+[EN-130] (3)
+[EN-131] Article 7 is amended as follows:
+[EN-132] (a)
+[EN-133] in paragraph 6, point (a) is replaced by the following:
+[EN-134] ‘(a)
+[EN-135] supply Europol with the information necessary for it to fulfil its objectives, including information relating to forms of crime the prevention or combating of which is considered a priority by the Union, such as migrant smuggling and trafficking in human beings;’
+[EN-136] ;
+[EN-137] (b)
+[EN-138] the following paragraphs are inserted:
+[EN-139] ‘6a. Each Member State setting up, participating in, or supporting an operational task force shall, without delay, provide all relevant information to Europol and the other Member States setting up, participating in, or supporting that operational task force, using SIENA and, where appropriate, make information directly accessible in accordance with Article 20(2a), including information related to parallel financial investigations to identify and seize criminal assets.
+[EN-140] 6b. Each Member State setting up or participating in an EMPACT operational action supported by Europol shall, whenever feasible, use SIENA to provide all relevant information without delay to Europol and to other Member States.
+[EN-141] 6c. Each Member State in whose territory a Europol deployment for operational support takes place shall, without delay, provide all relevant information to Europol, using SIENA and, where possible and in accordance with its national law, by making information in national databases accessible to Europol staff and seconded national experts deployed in its territory.’
+[EN-142] (c)
+[EN-143] in paragraph 7, first subparagraph, the introductory part is replaced by the following:
+[EN-144] ‘Without prejudice to the discharge by Member States of their responsibilities with regard to the maintenance of law and order and the safeguarding of internal security, Member States shall not in any particular case be obliged to supply information in accordance with paragraph 6, point (a), paragraph 6a, paragraph 6b, or paragraph 6c that would:’
+[EN-145] (d)
+[EN-146] the following paragraphs are inserted:
+[EN-147] ‘7a. Each Member State shall connect its immigration liaison officers, designated by the competent authorities of the Member States, to SIENA in order to submit relevant information to Europol directly or through national competent authorities in accordance with paragraph 5 and paragraph 6, point (a). Where it is not possible to connect an immigration liaison officer to SIENA due to legal, organisational or technical reasons, that immigration liaison officer shall submit the relevant information to a national competent authority through other secure channels. That competent authority shall provide the information to Europol, in accordance with paragraph 5 and paragraph 6, point (a).
+[EN-148] 7b. Immigration liaison officers not designated by competent authorities of the Member States shall submit the relevant information to such a national competent authority, using secure channels. After assessing the information in accordance with paragraph 5 and paragraph 6, point (a), that competent authority shall provide it to Europol.’
+[EN-149] (4)
+[EN-150] the following Article is inserted:
+[EN-151] (heading) ‘Article 9a
+[EN-152] 1. The European Centre Against Migrant Smuggling is established within Europol as a Union centre of specialised expertise as referred to in Article 4(1), point (l).
+[EN-153] 2. The European Centre Against Migrant Smuggling shall support Member States in the prevention and combating of migrant smuggling and trafficking in human beings.
+[EN-154] 3. The European Centre Against Migrant Smuggling shall include Europol staff and representatives of Eurojust and the European Border and Coast Guard Agency, in accordance with their respective mandates. Europol may invite other participants to be involved in carrying out the tasks of the European Centre Against Migrant Smuggling.
+[EN-155] 4. Upon a proposal from the Executive Director, the Management Board shall adopt implementing rules on how the European Centre Against Migrant Smuggling operates, including on its tasks and composition. Union bodies or agencies involved shall participate in accordance with their respective mandates.’
+[EN-156] (5)
+[EN-157] in Article 18(2), point (d) is replaced by the following:
+[EN-158] ‘(d)
+[EN-159] facilitating, including through SIENA, the exchange of information between Member States, Europol, other Union bodies, third countries, international organisations and private parties;’
+[EN-160] ;
+[EN-161] (6)
+[EN-162] Annex I is amended as follows:
+[EN-163] (a)
+[EN-164] the sixth indent (‘immigrant smuggling’) is replaced by the following:
+[EN-165] ‘—
+[EN-166] migrant smuggling;’
+[EN-167] ;
+[EN-168] (b)
+[EN-169] the following indent is added:
+[EN-170] ‘—
+[EN-171] violation of Union restrictive measures.’.
+[EN-172] (heading) Article 2
+[EN-173] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-174] This Regulation shall be binding in its entirety and directly applicable in the Member States in accordance with the Treaties.
+[EN-175] Done at Strasbourg, 16 December 2025.
+[EN-176] ELI: http://data.europa.eu/eli/reg/2025/2611/oj
+[EN-177] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R2611
+TITLE: 
+[DE-00] (heading) VERORDNUNG (EU) 2025/2611 DES EUROPÄISCHEN PARLAMENTS UND DES RATES
+[DE-01] (heading) vom 16. Dezember 2025
+[DE-02] (heading) zur Änderung der Verordnung (EU) 2016/794 hinsichtlich der Verstärkung der Unterstützung durch Europol und zur Ausweitung der polizeilichen Zusammenarbeit bei der Verhütung und Bekämpfung der Schleuserkriminalität und des Menschenhandels
+[DE-03] DAS EUROPÄISCHE PARLAMENT UND DER RAT DER EUROPÄISCHEN UNION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 88 Absatz 2,
+[DE-05] auf Vorschlag der Europäischen Kommission,
+[DE-06] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-07] nach Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses (1),
+[DE-08] gemäß dem ordentlichen Gesetzgebungsverfahren (2),
+[DE-09] in Erwägung nachstehender Gründe:
+[DE-10] (1)
+[DE-11] Die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) wurde mit der Verordnung (EU) 2016/794 des Europäischen Parlaments und des Rates (3) errichtet.
+[DE-12] (2)
+[DE-13] Die Mission von Europol besteht darin, die Tätigkeiten der zuständigen Behörden der Mitgliedstaaten gemäß der Verordnung (EU) 2016/794 sowie deren gegenseitige Zusammenarbeit bei der Verhütung und Bekämpfung der zwei oder mehr Mitgliedstaaten betreffenden schweren Kriminalität, des Terrorismus und der Kriminalitätsformen, die ein gemeinsames Interesse verletzen, das Gegenstand einer Politik der Union ist, zu unterstützen und zu verstärken, als Plattform der Union für strafrechtliche Informationen zu fungieren und eine flexible operative Unterstützung zu leisten, indem sie im Hinblick auf Innovation und Forschung im Bereich der Strafverfolgung eine Führungsrolle einnimmt und indem sie Lösungen für die Polizeiarbeit auf europäischer Ebene bietet. Durch das Wahrnehmen ihrer zentralen Zuständigkeiten — der Analyse und dem Austausch von Informationen sowie der Bereitstellung von operativer und technischer Unterstützung — schafft Europol einen echten Mehrwert für die Sicherheit der Union.
+[DE-14] (3)
+[DE-15] Schleuserkriminalität bezeichnet eine kriminelle Handlung, die im Streben nach Profit das menschliche Leben und die Würde des Menschen missachtet und dabei die Grundrechte der betroffenen Menschen verletzt und die Ziele der Union im Bereich der Migrationssteuerung untergräbt. In seinen Schlussfolgerungen vom 9. Februar 2023 hat der Europäische Rat die Bedeutung der Bekämpfung von Schleusern und die Bereitschaft bekräftigt, mehr zu unternehmen, um irreguläre Ausreisen und den Verlust von Menschenleben zu verhindern, etwa durch die Verstärkung der Zusammenarbeit mit Herkunfts- und Transitländern. Menschenhandel ist eine schwere Straftat, die häufig im Rahmen der organisierten Kriminalität begangen wird, einen schwerwiegenden Verstoß gegen die Grundrechte darstellt und nach der Charta der Grundrechte der Europäischen Union (im Folgenden „Charta“) ausdrücklich verboten ist. Die Verhütung und Bekämpfung des Menschenhandels und die Unterstützung seiner Opfer, unabhängig von ihrem Herkunftsland, ist für die Union und die Mitgliedstaaten weiterhin ein vorrangiges Ziel. Es gilt, in diesem Sinne, die Schlagkräftigkeit der Strafverfolgungsbehörden beim Vorgehen gegen Schleuserkriminalität und Menschenhandel zu verbessern und dafür die Gesamtkapazitäten von Europol und insbesondere des spezialisierten Zentrums der Union für die Bekämpfung der Schleuserkriminalität und des Menschenhandels aufzustocken.
+[DE-16] (4)
+[DE-17] Zur Verhütung, Aufdeckung und Untersuchung von grenzüberschreitender schwerer organisierter Kriminalität und Terrorismus ist ein koordiniertes und konzertiertes Vorgehen erforderlich. Die Rolle von Europol bei der Unterstützung der Mitgliedstaaten bei Maßnahmen zum Austausch kriminalpolizeilicher Informationen und derartigen Ermittlungen hat sich mit der Entwicklung innovativer Konzepte für das Vorgehen gegen kriminelle Akteure, die ein hohes Sicherheitsrisiko darstellen, erheblich gewandelt. Eine solche Unterstützung und Zusammenarbeit gestalten sich zunehmend komplex und erfordern spezifische Fachkompetenzen und Ressourcen, in welche sowohl die Mitgliedstaaten als auch Europol investieren müssen. Angesichts der Nutzung operativer Einsatzgruppen können die Mitgliedstaaten mit Unterstützung von Europol gemeinsame, koordinierte und vorrangige Maßnahmen zum Austausch kriminalpolizeilicher Informationen — hierzu gehört der Austausch kriminalpolizeilicher Informationen, die Aufdeckung von Zusammenhängen und die Durchführung von Analysen und Ermittlungen, insbesondere in Bezug auf kriminelle Netze und Gruppen sowie auf einzelne kriminelle Akteure, die ein hohes Sicherheitsrisiko darstellen. Bei der Unterstützung dieser flexiblen, operativen und vorübergehenden Form der Zusammenarbeit sollte Europol die teilnehmenden Mitgliedstaaten in analytischer, operativer, technischer, forensischer und finanzieller Hinsicht unterstützen können. Die operativen Einsatzgruppen sollten, so weit wie möglich, in die Europäische multidisziplinäre Plattform gegen kriminelle Bedrohungen (European Multidisciplinary Platform Against Criminal Threats, EMPACT) eingebunden werden.
+[DE-18] (5)
+[DE-19] Maßnahmen zum Austausch kriminalpolizeilicher Informationen, die im Rahmen operativer Einsatzgruppen durchgeführt werden, können mit der Einleitung strafrechtlicher Ermittlungen in einem oder mehreren Mitgliedstaaten einhergehen, welche als ergänzende Einrichtung einer gemeinsamen Ermittlungsgruppe zwecks Erhebung von Beweismitteln begünstigt werden können. Gemäß der Verordnung (EU) 2016/794 kann Europol den betroffenen Mitgliedstaaten die Bildung einer solchen gemeinsamen Ermittlungsgruppe vorschlagen.
+[DE-20] (6)
+[DE-21] Ein Europäisches Zentrum zur Bekämpfung der Migrantenschleusung wurde 2016 vom Verwaltungsrat von Europol (im Folgenden „Verwaltungsrat“) gemäß der Verordnung (EU) 2016/794 als ein spezialisiertes Zentrum der Union eingerichtet. Angesichts der Zunahme der kriminellen Handlungen von Schleusern und Menschenhändlern, die Unterstützung bei irregulären Einreisen in die Union und bei der irregulären Sekundärmigration innerhalb der Union leisten, der raschen Anpassungsfähigkeit der organisierten kriminellen Gruppen sowie des Aufkommens neuer Vorgehensweisen und ausgefeilter Methoden ist es dringend erforderlich, dass dieses Zentrum erheblich aufgewertet wird, indem es als ständige Struktur innerhalb von Europol eingerichtet wird. Es sollte „Europäisches Zentrum für die Bekämpfung der Schleuserkriminalität“ heißen.
+[DE-22] (7)
+[DE-23] Das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität sollte die Mitgliedstaaten bei der Verhütung und Bekämpfung der Schleuserkriminalität und des Menschenhandels strategisch, operativ und technisch unterstützen. In diesem Zusammenhang sollte das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität außerdem Unterstützung bei der Identifizierung von Opfern von Menschenhandel und anderer schutzbedürftiger Personen leisten, wobei es die erforderliche Zusammenarbeit mit dem in der Richtlinie 2011/36/EU des Europäischen Parlaments und des Rates (4) genannten EU-Koordinator für die Bekämpfung des Menschenhandels sicherstellen sollte.
+[DE-24] (8)
+[DE-25] Damit die Arbeit des Europäischen Zentrums für die Bekämpfung der Schleuserkriminalität die größtmögliche Wirkung entfalten kann und um sicherzustellen, dass die Koordinierung und der Austausch von Information zur Bekämpfung der Schleuserkriminalität und des Menschenhandels auf Unionsebene rechtzeitig und systematisch erfolgen, sollten dem Europäischen Zentrum für die Bekämpfung der Schleuserkriminalität Vertreter der Agentur der Europäischen Union für justizielle Zusammenarbeit in Strafsachen (Eurojust) und der Europäischen Agentur für die Grenz- und Küstenwache entsprechend ihrer jeweiligen Mandaten angehören. Das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität sollte ferner die Kommission und die Hauptakteure der EMPACT-Plattform sowie andere einschlägige Einrichtungen oder Agenturen der Union wie etwa die Asylagentur der Europäischen Union ersuchen können, es bei seinen Tätigkeiten zu unterstützen, sofern die erforderlichen Maßnahmen in den Zuständigkeitsbereich der jeweiligen Behörde, Einrichtung oder Agentur fallen. Außerdem sollte das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität die Möglichkeit haben, mit in Drittstaaten eingesetzten Verbindungsbeamten für Zuwanderungsfragen und — soweit unbedingt erforderlich und verhältnismäßig — mit dem Europäischen Auswärtigen Dienst und den einschlägigen Missionen der Gemeinsamen Sicherheits- und Verteidigungspolitik zusammenzuarbeiten, sofern dies mit dem Mandat der jeweiligen Einrichtung und von Europol im Einklang steht.
+[DE-26] (9)
+[DE-27] Damit das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität wirksam und effizient arbeiten kann, sollte der Verwaltungsrat im Einklang mit dieser Verordnung die Arbeitsweise des Europäischen Zentrums für die Bekämpfung der Schleuserkriminalität, auch in Bezug auf seine Aufgaben und seine Zusammensetzung, festlegen.
+[DE-28] (10)
+[DE-29] Die Rolle und die Aufgaben des Verwaltungsrats, insbesondere bezüglich Entscheidungen — unter Berücksichtigung sowohl wirtschaftlicher als auch finanzieller Erfordernisse — über die Einrichtung der internen Strukturen von Europol wie etwa anderer Fachzentren der Union auf Vorschlag des Exekutivdirektors, bleiben von der Einrichtung des Europäischen Zentrums für die Bekämpfung der Schleuserkriminalität unberührt.
+[DE-30] (11)
+[DE-31] Die EMPACT-Plattform bringt viele verschiedene zuständige Behörden im Rahmen eines partnerschaftlichen Ansatzes zusammen und dient sowohl als Rahmen für ein koordiniertes Vorgehen gegen die organisierte und schwere internationale Kriminalität als auch als Basis für die gezielte und rasche Umsetzung der Sicherheitsmaßnahmen und -strategien der Union. Zur Stärkung der Reaktionsmaßnahmen der Union im Hinblick auf die Verhütung und Bekämpfung von schwerer und organisierter Kriminalität, einschließlich Schleuserkriminalität und Menschenhandel, sollten Europol und alle einschlägigen zuständigen Behörden gemäß dieser Verordnung ihre Verbindungen innerhalb der EMPACT-Plattform ausbauen und ihre operative Unterstützung der im Rahmen dieser Plattform entwickelten Tätigkeiten verstärken. Zu diesem Zweck sollte Europol ihre strategische, operative und finanzielle Unterstützung für operative Tätigkeiten im Rahmen der EMPACT-Plattform verstärken können, unter anderem durch die Einbeziehung der Hauptakteure der EMPACT-Plattform in Fällen, in denen dies von Belang ist. Die zuständigen Behörden der Mitgliedstaaten, die an der Durchführung operativer Tätigkeiten im Rahmen der EMPACT-Plattform beteiligt sind, sollten Europol alle relevanten Informationen zur Verfügung stellen.
+[DE-32] (12)
+[DE-33] Europol sollte den zuständigen Behörden der Mitgliedstaaten nicht personenbezogene Daten über operative Einsatzgruppen zur Verfügung stellen. Solche Daten umfassen, zum Beispiel die relevanten Kriminalitätsbereiche, Arbeitsweisen der beteiligten kriminellen Akteure und die zuständigen Behörden, die an den operativen Einsatzgruppen teilnehmen. Europol sollte auch den Kommunikationsfluss zwischen den Mitgliedstaaten, die operative Einsatzgruppen leiten, und jenen, die operative Tätigkeiten der EMPACT-Plattform leiten, erleichtern.
+[DE-34] (13)
+[DE-35] Die Erhebung und Weiterverarbeitung personenbezogener Daten im Zusammenhang mit der Verhütung, Aufdeckung und Untersuchung der Schleuserkriminalität und des Menschenhandels sollte von Europol nach Maßgabe der Verordnung (EU) 2016/794 und der Verordnung (EU) 2018/1725 des Europäischen Parlaments und des Rates (5) und im Einklang mit den geltenden Datenschutzbestimmungen der Union, einschließlich der Grundsätze der Zweckbindung und der Notwendigkeit und der Verhältnismäßigkeit, durchgeführt werden.
+[DE-36] (14)
+[DE-37] Falls weder ein Angemessenheitsbeschluss vorliegt noch angemessene oder geeignete Datenschutzgarantien bestehen, kann in hinreichend begründeten Fällen die Übermittlung personenbezogener Daten durch Europol an Drittstaaten nach Artikel 25 Absatz 5 der Verordnung (EU) 2016/794 erfolgen.
+[DE-38] (15)
+[DE-39] Europol sollte als Plattform der Union für strafrechtliche Informationen und als Diensteanbieter fungieren, insbesondere indem es im Einklang mit dieser Verordnung und der Richtlinie (EU) 2023/977 des Europäischen Parlaments und des Rates (6) ein sicheres Netz für den Datenaustausch, z. B. die Netzanwendung für sicheren Datenaustausch (Secure Information Exchange Network Application; SIENA), zur Verfügung stellt und damit den Informationsaustausch zwischen den Mitgliedstaaten, Europol, anderen Unionseinrichtungen, Drittstaaten und internationalen Organisationen erleichtert.
+[DE-40] (16)
+[DE-41] Im Rahmen eines wirksamen Austauschs strafrechtlicher Informationen werden auch biometrische Daten, zum Beispiel Fingerabdrücke und Gesichtsbilder, im Sinne der Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates (7) ausgetauscht. Die wirksame Nutzung biometrischer Daten ist von entscheidender Bedeutung dafür, Lücken und Schwachstellen zu beseitigen, die Terroristen und andere Straftäter auszunutzen versuchen, indem sie sich hinter falschen oder mehrfachen Identitäten verbergen. Der Rechtsrahmen von Europol ermöglicht es Europol bereits, biometrische Daten zu operativen Zwecken sowie zur Verhütung oder Bekämpfung von Straftaten im Rahmen der Ziele von Europol zu verarbeiten, wie es in Artikel 30 Absatz 2 der Verordnung (EU) 2016/794 vorgesehen ist. Wie jedoch im Sonderbericht des Europäischen Rechnungshofs von 2021 über die Unterstützung durch Europol bei der Bekämpfung der Migrantenschleusung hervorgehoben wird, muss Europol in die Lage versetzt werden, biometrische Daten wirksam zu nutzen. Europol sollte daher in die Lage versetzt werden, biometrische Daten wirksam und effizient zu verarbeiten, um die Mitgliedstaaten — auch bei der Bekämpfung der Schleuserkriminalität und des Menschenhandels — besser unterstützen zu können.
+[DE-42] (17)
+[DE-43] Jegliche Verarbeitung biometrischer Daten sollte den in den Verordnungen (EU) 2016/794 und (EU) 2018/1725 festgelegten Garantien entsprechen und mit Blick auf das verfolgte Ziel zwingend erforderlich und verhältnismäßig sein. Besondere Aufmerksamkeit sollte der Festlegung geeigneter Qualitätsstandards für die Verarbeitung und Speicherung biometrischer Daten gewidmet werden. Damit für ein gleichwertiges Qualitätsniveau gesorgt ist, sollten diese Qualitätsstandards den einschlägigen Mindestqualitätsstandards, die im Unionsrecht für die vergleichbare Verarbeitung biometrischer Daten festgelegt sind, einschließlich den von der Kommission gemäß der Verordnung (EU) 2024/982 des Europäischen Parlaments und des Rates (8) festgelegten Mindestqualitätsstandards im Einklang stehen.
+[DE-44] (18)
+[DE-45] Die aktive Beteiligung der Mitgliedstaaten und der Austausch aller relevanten Informationen mit Europol sind von entscheidender Bedeutung, um für einen umfassenden und koordinierten Ansatz der Union für die Bekämpfung der Schleuserkriminalität und des Menschenhandels zu sorgen. Zu diesem Zweck sollten die Mitgliedstaaten dazu angehalten werden, zentrale Dienste, die auf die Bekämpfung der Schleuserkriminalität und des Menschenhandels spezialisiert sind, einzurichten wobei Synergieeffekte mit den gemäß der Richtlinie 2011/36/EU benannten nationalen Koordinatoren für die Bekämpfung des Menschenhandels oder den gleichwertigen Mechanismen sicherzustellen zu sind, und vorzusehen, dass diese Dienste über ausreichende Ressourcen für die Verhütung und Bekämpfung der Schleuserkriminalität und des Menschenhandels verfügen und mittels SIENA effizient Informationen über strafrechtliche Ermittlungen mit Europol austauschen können.
+[DE-46] (19)
+[DE-47] Die Mitgliedstaaten sollten dafür sorgen, dass alle relevanten Informationen für die Verhütung und Bekämpfung der Schleuserkriminalität und des Menschenhandels, einschließlich der von den in Drittstaaten eingesetzten Verbindungsbeamten für Zuwanderungsfragen erhaltenen Informationen, die als in den Geltungsbereich des Rechtsrahmens von Europol fallend eingestuft wurden, Europol zeitnah und wirksam mittels SIENA übermittelt werden.
+[DE-48] (20)
+[DE-49] Verbindungsbeamte für Zuwanderungsfragen, die von den zuständigen Behörden der Mitgliedstaaten benannt und in Drittstaaten entsandt werden, sollten an SIENA angeschlossen sein und diese nutzen, um relevante Informationen über Schleuserkriminalität und Menschenhandel direkt oder indirekt über ihre zuständigen nationalen Behörden an Europol auszutauschen. Ist ein Anschluss an SIENA aus rechtlichen, organisatorischen oder technischen Gründen nicht möglich, sollten die von den zuständigen Behörden der Mitgliedstaaten benannten und entsandten Verbindungsbeamten für Zuwanderungsfragen relevante Informationen über eine zuständige nationale Behörde mittels anderer sicherer Kanäle mit Europol austauschen. Verbindungsbeamte für Zuwanderungsfragen, die von anderen nationalen Behörden als den zuständigen Behörden der Mitgliedstaaten benannt und entsandt werden, sollten relevante Informationen mit einer zuständigen nationalen Behörde austauschen, damit diese Informationen sodann an Europol übermittelt werden können.
+[DE-50] (21)
+[DE-51] Europol und die zuständigen Behörden der Mitgliedstaaten sollten dazu angehalten werden, bei den Ermittlungen zu Schleuserkriminalität und Menschenhandel zusammenzuarbeiten, und zwar auch in den Fällen, in denen diese Straftaten unter Zuhilfenahme des Internets wie zum Beispiel auf Plattformen der sozialen Medien begangen werden.
+[DE-52] (22)
+[DE-53] Zur Verhütung, Aufdeckung und Untersuchung der Schleuserkriminalität und des Menschenhandels ist ein koordiniertes und konzertiertes Vorgehen erforderlich. Zu diesem Zweck können die Mitgliedstaaten gemäß dem Rahmenbeschluss des Rates vom 13. Juni 2002 (9) eine gemeinsame Ermittlungsgruppe einsetzen, wobei auch Europol unterstützend mitwirken kann. Wenn Europol Grund zu der Annahme hat, dass die Einsetzung einer gemeinsamen Ermittlungsgruppe einen zusätzlichen Nutzen für eine Untersuchung im Zusammenhang mit Schleuserkriminalität und Menschenhandel bieten würde, kann sie dies den betreffenden Mitgliedstaaten vorschlagen und Maßnahmen ergreifen, um die betreffenden Mitgliedstaaten bei der Einsetzung der gemeinsamen Ermittlungsgruppe nach Maßgabe der Verordnung (EU) 2016/794 zu unterstützen. In solchen Fällen sollte Europol eng mit Eurojust zusammenarbeiten.
+[DE-54] (23)
+[DE-55] Europol sollte in der Lage sein, zur Unterstützung und Stärkung der Maßnahmen der zuständigen Behörden der Mitgliedstaaten vorübergehend Bedienstete, darunter abgeordnete nationale Sachverständige, zu entsenden, um analytische, operative, technische und forensische Unterstützung zu leisten. Solche Einsätze sollten insbesondere bei komplexen, umfangreichen und öffentlichkeitswirksamen Ermittlungen und derartigen Maßnahmen zum Austausch kriminalpolizeilicher Informationen erfolgen, die eine Unterstützung durch Europol erfordern. Diese Einsätze sollten auch weitergehende Sicherheitsabgleiche mit den Datenbanken von Europol oder einzelner Staaten begünstigen, um den raschen Informationsaustausch zur Stärkung der Kontrollen an den Außengrenzen der Union (Zweitkontrollen) oder der Teams zur Unterstützung der Migrationsverwaltung gemäß der Verordnung (EU) 2019/1896 des Europäischen Parlaments und des Rates (10) zu erleichtern. Europol sollte die Mitgliedstaaten auch bei internationalen Großveranstaltungen durch solche Einsätze unterstützen.
+[DE-56] (24)
+[DE-57] Bei Einsätzen von Europol im Hoheitsgebiet eines Mitgliedstaats sollten auf Ersuchen der zuständigen Behörden des betreffenden Mitgliedstaats und in Verbindung und im Einvernehmen mit diesen Behörden erfolgen. Zum Zwecke von Europol-Einsätzen im Hoheitsgebiet eines Mitgliedstaates, sollen die betreffenden Mitgliedstaaten alle relevanten Informationen unverzüglich Europol — als Plattform der Union für strafrechtliche Informationen — zur Verfügung stellen, damit die Maßnahmen der Mitgliedstaaten unterstützt und verstärkt werden können.
+[DE-58] (25)
+[DE-59] Mit der Stärkung des Rechtsrahmens von Europol bietet sich die Gelegenheit, klarzustellen, dass die Ziele der Agentur ausdrücklich auch Verstöße gegen restriktive Maßnahmen der Union gemäß der Richtlinie (EU) 2024/1226 des Europäischen Parlaments und des Rates (11) umfassen sollten. Die restriktiven Maßnahmen der Union sind ein wesentliches Instrument zum Schutz der Werte, der Sicherheit, der Unabhängigkeit und der Integrität der Union, zur Festigung und Wahrung der Demokratie, der Rechtsstaatlichkeit, der Menschenrechte und der Grundsätze des Völkerrechts sowie des Erhalts des Weltfriedens, der Verhinderung von Konflikten und der Stärkung der internationalen Sicherheit entsprechend den Zielen und Grundsätzen der Charta der Vereinten Nationen. In Fällen, in denen ein solcher Verstoß gegen restriktive Maßnahmen der Union auch eine andere in Anhang I der Verordnung (EU) 2016/794 aufgeführte Kriminalitätsform darstellt, unterstützt Europol die Mitgliedstaaten bei ihren Ermittlungen bezüglich illegal erlangter Vermögenswerte von natürlichen und juristischen Personen, gegen die Sanktionen der Union verhängt wurden oder die Gegenstand strafrechtlicher Ermittlungen wegen der Umgehung von der Union verhängten Handels- und Wirtschaftssanktionen waren. Da Verstöße gegen restriktive Maßnahmen der Union eine Kriminalitätsform darstellen, die ein gemeinsames Interesse verletzt, das Gegenstand einer Politik der Union ist, und mit der die Mitgliedstaaten zunehmend konfrontiert sind, sollte Europol daher befugt sein, die von den Mitgliedstaaten in dieser Hinsicht unternommenen Tätigkeiten zu unterstützen und zu stärken. Durch diese Befugnis werden die Mitgliedstaaten in ihrer der Zusammenarbeit untereinander sowie in ihrer Zusammenarbeit mit Europol, Eurojust und der Europäischen Staatsanwaltschaft — im Rahmen ihrer jeweiligen Zuständigkeiten und im Einklang mit dem geltenden Rechtsrahmen — unterstützt, um die wirksame Ermittlung und Verfolgung von Verstößen gegen restriktive Maßnahmen der Union sicherzustellen.
+[DE-60] (26)
+[DE-61] Nach Artikel 3 des dem Vertrag über die Europäische Union (EUV) und dem Vertrag über die Arbeitsweise der Europäischen Union (AEUV) beigefügten Protokolls Nr. 21 über die Position des Vereinigten Königreichs und Irlands hinsichtlich des Raums der Freiheit, der Sicherheit und des Rechts hat Irland mitgeteilt, dass es sich an der Annahme und Anwendung dieser Verordnung beteiligen möchte.
+[DE-62] (27)
+[DE-63] Nach den Artikeln 1 und 2 des dem EUV und dem AEUV beigefügten Protokolls Nr. 22 über die Position Dänemarks beteiligt sich Dänemark nicht an der Annahme dieser Verordnung und ist weder durch sie gebunden noch zu ihrer Anwendung verpflichtet.
+[DE-64] (28)
+[DE-65] Der Europäische Datenschutzbeauftragte wurde, gemäß Artikel 42 Absatz 1 der Verordnung (EU) 2018/1725, angehört und hat am 23. Januar 2024 eine Stellungnahme abgegeben.
+[DE-66] (29)
+[DE-67] Da das Ziel dieser Verordnung, nämlich die Verstärkung der Verhütung, Aufdeckung und Untersuchung der Schleuserkriminalität und des Menschenhandels, angesichts des grenzüberschreitenden Charakters dieser Straftaten von den Mitgliedstaaten nicht ausreichend verwirklicht werden können, sondern vielmehr wegen der Auswirkungen der Zusammenarbeit und des Informationsaustauschs auf Unionsebene besser zu verwirklichen sind, kann die Union im Einklang mit dem in Artikel 5 EUV verankerten Subsidiaritätsprinzip tätig werden. Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Verordnung nicht über das für die Verwirklichung dieses Ziels erforderliche Maß hinaus.
+[DE-68] (30)
+[DE-69] Diese Verordnung steht vollständig im Einklang mit den Grundrechten und Garantien sowie den Grundsätzen, die insbesondere mit der Charta anerkannt wurden, insbesondere mit dem Recht auf Achtung des Privat- und Familienlebens und dem Recht auf Schutz personenbezogener Daten gemäß den Artikeln 7 und 8 der Charta sowie Artikel 16 AEUV.
+[DE-70] (31)
+[DE-71] Die Verordnung (EU) 2016/794 sollte daher entsprechend geändert werden —
+[DE-72] HABEN FOLGENDE VERORDNUNG ERLASSEN:
+[DE-73] (heading) Artikel 1
+[DE-74] Die Verordnung (EU) 2016/794 wird wie folgt geändert:
+[DE-75] 1.
+[DE-76] In Artikel 2 werden folgende Buchstaben angefügt:
+[DE-77] „w)
+[DE-78] ‚SIENA‘ die von Europol verwaltete Netzanwendung für sicheren Datenaustausch, die den Informationsaustausch erleichtert (Secure Information Exchange Network Application);
+[DE-79] x)
+[DE-80] ‚Verbindungsbeamter für Zuwanderungsfragen‘ einen Verbindungsbeamten für Zuwanderungsfragen im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2019/1240 des Europäischen Parlaments und des Rates (*1).
+[DE-81] 2.
+[DE-82] Artikel 4 wird wie folgt geändert:
+[DE-83] a)
+[DE-84] Absatz 1 wird wie folgt geändert:
+[DE-85] i)
+[DE-86] Buchstabe c erhält folgende Fassung:
+[DE-87] „c)
+[DE-88] Koordinierung, Organisation und Durchführung von Ermittlungs- und operativen Maßnahmen, um die Tätigkeit der zuständigen Behörden der Mitgliedstaaten zu unterstützen und zu stärken, wobei die Maßnahmen
+[DE-89] i)
+[DE-90] gemeinsam mit den zuständigen Behörden der Mitgliedstaaten durchgeführt werden,
+[DE-91] ii)
+[DE-92] im Zusammenhang mit gemeinsamen Ermittlungsgruppen nach Maßgabe des Artikels 5 sowie gegebenenfalls in Verbindung mit Eurojust durchgeführt werden,
+[DE-93] iii)
+[DE-94] im Zusammenhang mit operativen Einsatzgruppen durchgeführt werden, oder
+[DE-95] iv)
+[DE-96] im Zusammenhang mit Europol-Einsätzen zur operativen Unterstützung durchgeführt werden;“.
+[DE-97] ii)
+[DE-98] Buchstabe h erhält folgende Fassung:
+[DE-99] „h)
+[DE-100] Unterstützung von grenzüberschreitenden Informationsaustauschtätigkeiten, Operationen und Ermittlungen der Mitgliedstaaten sowie von gemeinsamen Ermittlungsgruppen, auch in analytischer, operativer, technischer, forensischer und finanzieller Hinsicht;“.
+[DE-101] iii)
+[DE-102] Buchstabe l erhält folgende Fassung:
+[DE-103] „l)
+[DE-104] Weiterentwicklung von Zentren der Union, die auf die Bekämpfung bestimmter unter die Ziele von Europol fallender Kriminalitätsformen spezialisiert sind, einschließlich des Europäischen Zentrums zur Bekämpfung der Migrantenschleusung gemäß Artikel 9a und des Europäischen Zentrums zur Bekämpfung der Cyberkriminalität;“.
+[DE-105] iv)
+[DE-106] Buchstabe s erhält folgende Fassung:
+[DE-107] „s)
+[DE-108] Erleichterung gemeinsamer, koordinierter und vorrangiger Maßnahmen zum Austausch kriminalpolizeilicher Informationen und derartiger Ermittlungen, etwa gegenüber unter Buchstabe r genannten Personen;“.
+[DE-109] v)
+[DE-110] Folgender Buchstabe wird eingefügt:
+[DE-111] „ya)
+[DE-112] besondere Beachtung — im Rahmen der Unterstützung der zuständigen Behörden der Mitgliedstaaten bei Ermittlungen — der Schleuserkriminalität und des Menschenhandels, und zwar auch, wenn diese Straftaten Handlungen im Internet umfassen;“.
+[DE-113] vi)
+[DE-114] Folgender Buchstabe wird angefügt:
+[DE-115] „za)
+[DE-116] Unterstützung der Mitgliedstaaten, unter anderem durch die Entwicklung spezifischer Instrumente, bei der wirksamen und effizienten Verarbeitung biometrischer Daten zur Verhütung oder Bekämpfung von Straftaten, die unter die in Artikel 3 genannten Ziele von Europol fallen; die Verarbeitung biometrischer Daten entspricht den geltenden Mindestqualitätsstandards und erfolgt gemäß den Artikeln 18 und 18a und den in dieser Verordnung festgelegten Schutzgarantien, insbesondere den in Artikel 30 festgelegten Grundsätzen der strikten Notwendigkeit und Verhältnismäßigkeit.“
+[DE-117] b)
+[DE-118] Absatz 2 erhält folgende Fassung:
+[DE-119] „(2) Europol erstellt strategische Analysen und Bedrohungsanalysen, um den Rat und die Kommission bei der Festlegung der vorrangigen strategischen und operativen Ziele der Union im Bereich der Kriminalitätsbekämpfung zu unterstützen. Europol leistet zudem Unterstützung bei der operativen Umsetzung dieser Ziele, indem sie insbesondere die zuständigen Behörden der Mitgliedstaaten beim weiteren Ausbau der Europäischen multidisziplinären Plattform gegen kriminelle Bedrohungen (European Multidisciplinary Platform Against Criminal Threats; EMPACT) als kohärenten Rahmen für die Verhütung und Eindämmung der Bedrohungen durch kriminelle Netze unterstützt, unter anderem durch die Erleichterung und Bereitstellung administrativer, logistischer, finanzieller und operativer Unterstützung für operative und strategische Tätigkeiten unter Führung der Mitgliedstaaten, einschließlich des damit verbundenen Austauschs von Informationen.“
+[DE-120] c)
+[DE-121] Absatz 5 erhält folgende Fassung:
+[DE-122] „(5) Bei der Durchführung ihrer Aufgaben wendet Europol keine Zwangsmaßnahmen an.
+[DE-123] Das Europol-Personal kann den zuständigen Behörden der Mitgliedstaaten während der Durchführung von Ermittlungsmaßnahmen dieser Behörden auf deren Ersuchen und nach Maßgabe ihres nationalen Rechts operative Unterstützung leisten, insbesondere durch die Erleichterung des grenzüberschreitenden Informationsaustauschs und anderer Formen der Datenverarbeitung, durch analytische, operative, technische und forensische und Unterstützung und durch Anwesenheit bei der Durchführung dieser Maßnahmen. Das Europol-Personal selbst hat keine Befugnis Ermittlungsmaßnahmen durchzuführen.“
+[DE-124] 3.
+[DE-125] Artikel 7 wird wie folgt geändert:
+[DE-126] a)
+[DE-127] Absatz 6 Buchstabe a erhält folgende Fassung:
+[DE-128] „a)
+[DE-129] Übermittlung der für die Verwirklichung der Ziele von Europol notwendigen Informationen — einschließlich der Informationen über Kriminalitätsformen, deren Verhütung oder Bekämpfung von der Union als vorrangig angesehen wird, wie etwa Schleuserkriminalität und Menschenhandel, — an Europol;“.
+[DE-130] b)
+[DE-131] Folgende Absätze werden eingefügt:
+[DE-132] „(6a) Jeder Mitgliedstaat, der eine operative Einsatzgruppe einsetzt, sich daran beteiligt oder sie unterstützt, stellt Europol und den anderen Mitgliedstaaten, die diese operative Einsatzgruppe einsetzen, sich daran beteiligen oder sie unterstützen, über SIENA unverzüglich alle relevanten Informationen zur Verfügung und macht gegebenenfalls Informationen gemäß Artikel 20 Absatz 2a, einschließlich Informationen in Bezug auf parallele Finanzermittlungen, in deren Rahmen illegal erlangte Vermögenswerte ermittelt und beschlagnahmt werden sollen, direkt zugänglich.
+[DE-133] (6b) Jeder Mitgliedstaat, der eine von Europol unterstützte operative Maßnahmen im Rahmen der EMPACT-Plattform durchführt oder sich daran beteiligt, nutzt, soweit möglich, SIENA, um Europol und anderen Mitgliedstaaten unverzüglich alle relevanten Informationen zur Verfügung zu stellen.
+[DE-134] (6c) Jeder Mitgliedstaat, in dessen Hoheitsgebiet ein Einsatz von Europol zur operativen Unterstützung stattfindet, stellt Europol über SIENA unverzüglich alle relevanten Informationen zur Verfügung und, soweit möglich und nach Maßgabe seines nationalen Rechts, indem er sie dem Europol-Personal und abgeordneten nationalen Sachverständigen, die in seinem Hoheitsgebiet eingesetzt werden, in nationalen Datenbanken zugänglich macht.“
+[DE-135] c)
+[DE-136] In Absatz 7 Unterabsatz 1 erhält der einleitende Teil folgende Fassung:
+[DE-137] „Die Mitgliedstaaten sind unbeschadet der Ausübung der ihnen im Hinblick auf die Aufrechterhaltung der öffentlichen Ordnung und den Schutz der inneren Sicherheit obliegenden Verantwortung im Einzelfall nicht verpflichtet, Informationen oder Erkenntnisse gemäß Absatz 6 Buchstabe a, Absatz 6a, Absatz 6b oder Absatz 6c zu übermitteln, wenn“.
+[DE-138] d)
+[DE-139] Folgende Absätze werden eingefügt:
+[DE-140] „(7a) Jeder Mitgliedstaat stellt den Anschluss seiner — von den zuständigen Behörden der Mitgliedstaaten benannten — Verbindungsbeamten für Zuwanderungsfragen an SIENA sicher, damit relevante Informationen direkt oder über die zuständigen nationalen Behörden gemäß Absatz 5 und Absatz 6 Buchstabe a an Europol weitergegeben werden können. Ist es aus rechtlichen, organisatorischen oder technischen Gründen nicht möglich, den Anschluss eines Verbindungsbeamten für Zuwanderungsfragen an SIENA herzustellen, so übermittelt der betreffende Verbindungsbeamte für Zuwanderungsfragen der zuständigen nationalen Behörde die relevanten Informationen über andere sichere Kanäle. Diese betreffende zuständige Behörde stellt Europol die Informationen gemäß Absatz 5 und Absatz 6 Buchstabe a bereit.
+[DE-141] (7b) Verbindungsbeamte für Zuwanderungsfragen, die nicht von den zuständigen Behörden der Mitgliedstaaten benannt wurden, übermitteln die relevanten Informationen einer solchen zuständigen nationalen Behörde unter Verwendung sichere Kanäle. Nach der Bewertung der Informationen gemäß Absatz 5 und Absatz 6 Buchstabe a übermittelt die betreffende zuständige Behörde diese Informationen an Europol.“
+[DE-142] 4.
+[DE-143] Folgender Artikel wird eingefügt:
+[DE-144] (heading) „Artikel 9a
+[DE-145] (1) Das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität wird bei Europol als spezialisiertes Zentrum der Union gemäß Artikel 4 Absatz 1 Buchstabe l eingerichtet.
+[DE-146] (2) Das Europäische Zentrum für die Bekämpfung der Schleuserkriminalität unterstützt die Mitgliedstaaten bei der Verhütung und Bekämpfung der Schleuserkriminalität und des Menschenhandels.
+[DE-147] (3) Dem Europäischen Zentrum für die Bekämpfung der Schleuserkriminalität gehören Europol-Personal und Vertreter von Eurojust und der Europäischen Agentur für die Grenz- und Küstenwache gemäß ihren jeweiligen Mandaten an. Europol kann weitere Teilnehmer einladen, sich an der Wahrnehmung der Aufgaben des Europäischen Zentrums für die Bekämpfung der Schleuserkriminalität zu beteiligen.
+[DE-148] (4) Auf Vorschlag des Exekutivdirektors erlässt der Verwaltungsrat Durchführungsbestimmungen zur Arbeitsweise des Europäischen Zentrums für die Bekämpfung der Schleuserkriminalität, einschließlich zu dessen Aufgaben und Zusammensetzung. Die beteiligten Einrichtungen oder Agenturen der Union beteiligen sich gemäß ihren jeweiligen Mandaten.“
+[DE-149] 5.
+[DE-150] Artikel 18 Absatz 2 Buchstabe d erhält folgende Fassung:
+[DE-151] „d)
+[DE-152] Erleichterung — unter anderem durch SIENA — des Informationsaustauschs zwischen Mitgliedstaaten, Europol, anderen Unionseinrichtungen, Drittstaaten, internationalen Organisationen und privaten Parteien;“.
+[DE-153] 6.
+[DE-154] Anhang I wird wie folgt geändert:
+[DE-155] a)
+[DE-156] (Betrifft nicht die deutsche Fassung.)
+[DE-157] b)
+[DE-158] Folgender Gedankenstrich wird angefügt:
+[DE-159] „—
+[DE-160] Verstoß gegen restriktive Maßnahmen der Union“.
+[DE-161] (heading) Artikel 2
+[DE-162] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-163] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt gemäß den Verträgen unmittelbar in den Mitgliedstaaten.
+[DE-164] Geschehen zu Straßburg am 16. Dezember 2025.
+[DE-165] ELI: http://data.europa.eu/eli/reg/2025/2611/oj
+[DE-166] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R2611
+TITLE: 
+[FR-00] (heading) RÈGLEMENT (UE) 2025/2611 DU PARLEMENT EUROPÉEN ET DU CONSEIL
+[FR-01] (heading) du 16 décembre 2025
+[FR-02] (heading) modifiant le règlement (UE) 2016/794 en ce qui concerne le renforcement du soutien apporté par Europol et l’amélioration de la coopération policière pour prévenir le trafic de migrants et la traite des êtres humains et lutter contre ces phénomènes
+[FR-03] LE PARLEMENT EUROPÉEN ET LE CONSEIL DE L’UNION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 88, paragraphe 2,
+[FR-05] vu la proposition de la Commission européenne,
+[FR-06] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-07] vu l’avis du Comité économique et social européen (1),
+[FR-08] statuant conformément à la procédure législative ordinaire (2),
+[FR-09] considérant ce qui suit:
+[FR-10] (1)
+[FR-11] L’Agence de l’Union européenne pour la coopération des services répressifs (Europol) a été instituée par le règlement (UE) 2016/794 du Parlement européen et du Conseil (3).
+[FR-12] (2)
+[FR-13] La mission d’Europol est de soutenir et de renforcer les actions des autorités compétentes des États membres telles qu’elles sont définies dans le règlement (UE) 2016/794 (ci-après dénommées «autorités compétentes des États membres») et leur collaboration mutuelle dans la prévention de la criminalité grave affectant deux ou plusieurs États membres, du terrorisme et des formes de criminalité qui portent atteinte à un intérêt commun qui fait l’objet d’une politique de l’Union, ainsi que dans la lutte contre ces phénomènes, d’agir en tant que centre névralgique d’information criminelle de l’Union, et de fournir un appui opérationnel flexible en étant à la pointe de l’innovation et de la recherche en matière répressive et en fournissant des solutions policières européennes. En accomplissant ses missions essentielles d’analyse et d’échange d’informations et en fournissant un appui opérationnel et technique, Europol apporte une réelle valeur ajoutée en ce qui concerne la sécurité de l’Union.
+[FR-14] (3)
+[FR-15] Le trafic de migrants est une activité criminelle menée au mépris de la vie humaine et de la dignité humaine dans une quête de profit, qui porte atteinte aux droits fondamentaux des personnes concernées et compromet les objectifs de l’Union en matière de gestion des flux migratoires. Dans ses conclusions du 9 février 2023, le Conseil européen a affirmé l’importance de la lutte contre les passeurs et sa volonté de renforcer son action pour prévenir les départs irréguliers et les pertes de vies humaines en intensifiant la coopération avec les pays d’origine et de transit. La traite des êtres humains est une forme grave de criminalité, souvent commise dans le cadre de la criminalité organisée, constitue une violation flagrante des droits fondamentaux et est expressément interdite par la Charte des droits fondamentaux de l’Union européenne (ci-après dénommée «Charte»). Prévenir et combattre la traite des êtres humains et soutenir les victimes de la traite, quel que soit leur pays d’origine, demeurent une priorité pour l’Union et les États membres. À cet effet, il importe de raffermir la réponse des services répressifs au trafic de migrants et à la traite des êtres humains en renforçant les capacités globales d’Europol, et en particulier de son centre d’expertise spécialisée de l’Union en matière de lutte contre le trafic de migrants et la traite des êtres humains.
+[FR-16] (4)
+[FR-17] Une coordination et une action concertée sont nécessaires pour prévenir et détecter les formes graves de criminalité organisée transfrontalière et le terrorisme et enquêter en la matière. Le rôle d’Europol visant à soutenir les activités d’échange de renseignement criminel et les enquêtes des États membres a considérablement évolué grâce à l’élaboration de concepts innovants ciblant les acteurs criminels qui représentent un risque élevé pour la sécurité. Ce soutien et cette coopération sont devenus de plus en plus complexes et nécessitent une expertise et des ressources spécifiques dans lesquelles à la fois les États membres et Europol doivent investir. Compte tenu de ce qui précède, le recours à des groupes de travail opérationnels permet aux États membres, avec le soutien d’Europol, de mener des activités conjointes, coordonnées et prioritaires d’échange de renseignements criminels, ce qui comprend l’échange de renseignements criminels, la découverte de liens et la réalisation d’analyses et d’enquêtes, notamment sur les réseaux et groupes criminels ainsi que sur les acteurs criminels individuels qui représentent un risque élevé pour la sécurité. Lorsqu’elle soutient cette forme de coopération flexible, opérationnelle et temporaire, Europol devrait être en mesure de mettre à la disposition des États membres participants un appui analytique, opérationnel, technique, criminalistique et financier. Les groupes de travail opérationnels devraient, dans la mesure du possible, être intégrés à la plateforme pluridisciplinaire européenne contre les menaces criminelles (EMPACT).
+[FR-18] (5)
+[FR-19] Les activités d’échange de renseignements criminels menées dans le cadre de groupes de travail opérationnels peuvent s’accompagner de l’ouverture d’enquêtes pénales dans un ou plusieurs États membres qui, dans le cadre d’une approche complémentaire, peuvent bénéficier de la création d’une équipe commune d’enquête afin de recueillir des preuves. Conformément au règlement (UE) 2016/794, Europol est en mesure de proposer aux États membres concernés de créer une telle équipe commune d’enquête.
+[FR-20] (6)
+[FR-21] Un «centre européen chargé de lutter contre le trafic de migrants» a été créé en 2016 par le conseil d’administration d’Europol (ci-après dénommé «conseil d’administration»), conformément au règlement (UE) 2016/794, en tant que centre d’expertise spécialisée de l’Union. L’augmentation des activités criminelles des passeurs de migrants et des trafiquants d’êtres humains, impliqués dans la facilitation des arrivées irrégulières dans l’Union et des mouvements non autorisés au sein de l’Union, la capacité d’adaptation rapide des groupes criminels organisés, ainsi que le développement de nouveaux modes opératoires et de nouvelles méthodes très élaborées nécessitent de toute urgence un renforcement important du rôle de ce centre en l’instituant comme structure permanente au sein d’Europol. Il devrait avoir pour dénomination «Centre européen de lutte contre le trafic de migrants».
+[FR-22] (7)
+[FR-23] Il convient que le Centre européen de lutte contre le trafic de migrants fournisse un appui stratégique, opérationnel et technique aux États membres afin de prévenir et de combattre le trafic de migrants et la traite des êtres humains. Dans ce contexte, le Centre européen de lutte contre le trafic de migrants devrait également soutenir l’identification des victimes de la traite ou d’autres personnes vulnérables, en assurant la coopération nécessaire avec le coordinateur de l’UE pour la lutte contre la traite des êtres humains visé dans la directive 2011/36/UE du Parlement européen et du Conseil (4).
+[FR-24] (8)
+[FR-25] Afin d’optimiser l’efficacité du Centre européen de lutte contre le trafic de migrants et d’assurer en temps utile la coordination et l’échange systématiques d’informations en vue de lutter contre le trafic de migrants et la traite des êtres humains au niveau de l’Union, le Centre européen de lutte contre le trafic de migrants devrait comprendre des représentants de l’Agence de l’Union européenne pour la coopération judiciaire en matière pénale (Eurojust) et de l’Agence européenne de garde-frontières et de garde-côtes, conformément à leurs mandats respectifs. Le Centre européen de lutte contre le trafic de migrants devrait aussi être en mesure d’inviter la Commission et les principaux acteurs de l’EMPACT, ainsi que d’autres organes ou agences compétents de l’Union, tels que l’Agence de l’Union européenne pour l’asile, à contribuer à ses activités lorsque les actions requises relèvent de leurs mandats respectifs. En outre, le Centre européen de lutte contre le trafic de migrants devrait pouvoir coopérer avec les officiers de liaison «Immigration» déployés dans les pays tiers et, lorsque cela est strictement nécessaire et proportionné, avec le Service européen pour l’action extérieure et les missions pertinentes relevant de la politique de sécurité et de défense commune, conformément à leurs mandats respectifs et au mandat d’Europol.
+[FR-26] (9)
+[FR-27] Afin de garantir le fonctionnement efficace et efficient du Centre européen de lutte contre le trafic de migrants, le conseil d’administration devrait décider du mode de fonctionnement du Centre européen de lutte contre le trafic de migrants, y compris de ses missions et de sa composition, conformément au présent règlement.
+[FR-28] (10)
+[FR-29] La création du Centre européen de lutte contre le trafic de migrants s’entend sans préjudice du rôle et des fonctions du conseil d’administration, en particulier lorsqu’il décide, en tenant compte à la fois des besoins économiques et financiers, de la mise en place des structures internes d’Europol, y compris d’autres centres d’expertise spécialisée de l’Union sur proposition du directeur exécutif.
+[FR-30] (11)
+[FR-31] L’EMPACT réunit un large éventail d’autorités compétentes dans le cadre d’une approche de partenariat et constitue à la fois le cadre d’une réponse coordonnée à la grande criminalité internationale organisée et un catalyseur pour la mise en œuvre des politiques et stratégies de l’Union en matière de sécurité. Afin de renforcer la réponse de l’Union lorsqu’il s’agit de prévenir et de combattre la grande criminalité organisée, y compris le trafic de migrants et la traite des êtres humains, Europol et toutes les autorités compétentes concernées au titre du présent règlement devraient renforcer leurs liens au sein de l’EMPACT et leur appui opérationnel apporté aux activités mises au point par cette plateforme. À cette fin, Europol devrait être en mesure de renforcer son appui stratégique, opérationnel et financier aux activités opérationnelles mises en œuvre au sein de l’EMPACT, y compris en associant les principaux acteurs de l’EMPACT, chaque fois que cela s’avère pertinent. Les autorités compétentes des États membres participant à la mise en œuvre des activités opérationnelles au sein de l’EMPACT devraient fournir à Europol toutes les informations pertinentes.
+[FR-32] (12)
+[FR-33] Europol devrait fournir aux autorités compétentes des États membres des données à caractère non personnel concernant les groupes de travail opérationnels. Ces données comprennent, par exemple, les domaines de criminalité concernés, les modes opératoires des acteurs criminels impliqués et les autorités compétentes participant aux groupes de travail opérationnels. Europol devrait également faciliter le flux de communication entre les États membres dirigeant les groupes de travail opérationnels et ceux qui dirigent les actions opérationnelles de l’EMPACT.
+[FR-34] (13)
+[FR-35] La collecte et le traitement ultérieur des données à caractère personnel, dans le contexte de la prévention et de la détection du trafic de migrants et de la traite des êtres humains ainsi que des enquêtes en la matière, devraient être réalisés par Europol conformément au règlement (UE) 2016/794 et au règlement (UE) 2018/1725 du Parlement européen et du Conseil (5), mais aussi dans le respect des normes de l’Union applicables en matière de protection des données, y compris les principes de limitation de la finalité, de nécessité et de proportionnalité.
+[FR-36] (14)
+[FR-37] Dans des cas dûment justifiés, le transfert par Europol de données à caractère personnel vers des pays tiers peut, en l’absence d’une décision d’adéquation ou de garanties adéquates ou appropriées en matière de protection des données, être effectué conformément à l’article 25, paragraphe 5, du règlement (UE) 2016/794.
+[FR-38] (15)
+[FR-39] Europol devrait être le centre névralgique d’information criminelle de l’Union et jouer le rôle de prestataire de services, en particulier en fournissant un réseau sécurisé pour l’échange de données, tel que l’application de réseau d’échange sécurisé d’informations (SIENA), qui vise à faciliter l’échange d’informations entre les États membres, Europol, les autres organes de l’Union, les pays tiers et les organisations internationales, conformément au présent règlement et à la directive (UE) 2023/977 du Parlement européen et du Conseil (6).
+[FR-40] (16)
+[FR-41] L’échange efficace d’informations à des fins répressives comprend l’échange de données biométriques, par exemple les empreintes digitales ou les images faciales, telles qu’elles sont définies dans la directive (UE) 2016/680 du Parlement européen et du Conseil (7). L’utilisation efficace des données biométriques est essentielle pour combler les lacunes et supprimer les angles morts que les terroristes et autres criminels cherchent à exploiter en se dissimulant derrière de fausses identités ou de multiples identités. Le cadre juridique d’Europol permet déjà à Europol de traiter des données biométriques à des fins opérationnelles et dans le but de prévenir ou de combattre les formes de criminalité relevant de ses objectifs, comme le prévoit l’article 30, paragraphe 2, du règlement (UE) 2016/794. Toutefois, comme l’a souligné le rapport spécial de la Cour des comptes européenne de 2021 sur le soutien d’Europol à la lutte contre le trafic de migrants, il est nécessaire de permettre à Europol d’utiliser efficacement les données biométriques. Europol devrait donc être en mesure de traiter les données biométriques de manière efficace et efficiente afin de mieux soutenir les États membres, y compris dans la lutte contre le trafic de migrants et la traite des êtres humains.
+[FR-42] (17)
+[FR-43] Tout traitement des données biométriques devrait être conforme aux garanties existantes, établies dans les règlements (UE) 2016/794 et (UE) 2018/1725, et devrait être strictement nécessaire et proportionné à l’objectif poursuivi. Une attention particulière devrait être accordée à l’établissement de normes de qualité appropriées applicables au traitement et au stockage des données biométriques. Ces normes de qualité devraient être conformes aux normes de qualité minimales pertinentes établies par le droit de l’Union en ce qui concerne des traitements de données biométriques comparables, afin de garantir un niveau de qualité équivalent, y compris les normes de qualité minimales établies par la Commission en vertu du règlement (UE) 2024/982 du Parlement européen et du Conseil (8).
+[FR-44] (18)
+[FR-45] La participation active des États membres et le partage de toutes les informations pertinentes avec Europol sont essentiels pour permettre une approche globale et coordonnée de l’Union dans la lutte contre le trafic de migrants et la traite des êtres humains. À cette fin, les États membres sont encouragés à mettre en place des services centraux spécialisés dans la lutte contre le trafic de migrants et la traite des êtres humains, en assurant des synergies avec les coordinateurs nationaux de la lutte contre la traite des êtres humains, ou des mécanismes équivalents mis en place conformément à la directive 2011/36/UE, et à prévoir que ces services centraux disposent de ressources suffisantes pour prévenir et combattre le trafic de migrants et la traite des êtres humains, et puissent partager des informations sur des enquêtes pénales avec Europol en utilisant SIENA de manière efficace.
+[FR-46] (19)
+[FR-47] Les États membres devraient veiller à ce que toutes les informations pertinentes pour prévenir le trafic des migrants et la traite des êtres humains et lutter contre ces phénomènes, y compris les informations transmises par les officiers de liaison «Immigration» déployés dans les pays tiers qui ont été évaluées comme relevant du cadre juridique d’Europol, soient partagées avec Europol en temps utile et de manière efficace, en utilisant SIENA.
+[FR-48] (20)
+[FR-49] Les officiers de liaison «Immigration» désignés et déployés dans des pays tiers par les autorités compétentes des États membres devraient être connectés à SIENA et l’utiliser afin de partager avec Europol, directement ou indirectement par l’intermédiaire de leurs autorités compétentes nationales, des informations pertinentes sur le trafic de migrants et la traite des êtres humains. Si une connexion à SIENA est impossible pour des raisons juridiques, organisationnelles ou techniques, les officiers de liaison «Immigration» désignés et déployés par les autorités compétentes des États membres devraient partager les informations pertinentes avec Europol par l’intermédiaire d’une autorité compétente nationale au moyen d’autres canaux sécurisés. Les officiers de liaison «Immigration» désignés et déployés par des autorités nationales autres que les autorités compétentes des États membres devraient partager les informations pertinentes avec une autorité compétente nationale, en vue de fournir ces informations à Europol.
+[FR-50] (21)
+[FR-51] Europol et les autorités compétentes des États membres devraient être encouragés à coopérer en matière d’enquêtes sur le trafic de migrants et la traite des êtres humains, y compris lorsque ces infractions pénales sont commises au moyen de l’internet, par exemple au moyen des plateformes de médias sociaux.
+[FR-52] (22)
+[FR-53] Une coordination et une action concertée sont nécessaires pour prévenir et détecter le trafic de migrants et la traite des êtres humains et enquêter en la matière. À cette fin, les États membres peuvent créer une équipe commune d’enquête conformément à la décision-cadre du Conseil du 13 juin 2002 (9), y compris avec le soutien d’Europol. Lorsqu’Europol a des raisons de croire que la création d’une équipe commune d’enquête apporterait une valeur ajoutée à une enquête sur le trafic de migrants et la traite des êtres humains, elle peut en faire la proposition aux États membres concernés et prendre des mesures en vue de les aider à créer cette équipe, conformément au règlement (UE) 2016/794. Dans ces situations, il importe qu’Europol entretienne des contacts étroits avec Eurojust.
+[FR-54] (23)
+[FR-55] Afin de soutenir et de renforcer les actions des autorités compétentes des États membres, Europol devrait être en mesure de déployer temporairement du personnel, y compris des experts nationaux détachés, afin de fournir un appui analytique, opérationnel, technique et criminalistique. Ces déploiements devraient notamment avoir lieu dans le cadre d’enquêtes complexes, de grande ampleur et à forte visibilité et d’activités d’échange de renseignements criminels nécessitant le soutien d’Europol. Ces déploiements devraient également contribuer aux contrôles de sécurité supplémentaires dans les bases de données d’Europol ou les bases de données nationales afin de faciliter l’échange rapide d’informations en vue de renforcer les contrôles aux frontières extérieures de l’Union (contrôles de sécurité secondaires), ou soutenir les équipes d’appui à la gestion des flux migratoires conformément au règlement (UE) 2019/1896 du Parlement européen et du Conseil (10). Il convient qu’Europol utilise également ces déploiements pour soutenir les États membres dans le cadre d’événements internationaux majeurs.
+[FR-56] (24)
+[FR-57] Les déploiements d’Europol sur le territoire d’un État membre devraient avoir lieu à la demande des autorités compétentes de l’État membre concerné, ainsi qu’en liaison et en accord avec celles-ci. Aux fins des déploiements d’Europol sur le territoire d’un État membre, les États membres concernés devraient fournir sans retard toutes les informations pertinentes à Europol, en tant que centre névralgique d’information criminelle de l’Union, afin de soutenir et de renforcer l’action des États membres.
+[FR-58] (25)
+[FR-59] Le renforcement du cadre juridique d’Europol offre l’occasion de préciser que les objectifs d’Europol devraient également couvrir expressément les violations des mesures restrictives de l’Union conformément à la directive (UE) 2024/1226 du Parlement européen et du Conseil (11). Les mesures restrictives de l’Union sont un outil essentiel à la sauvegarde des valeurs, de la sécurité, de l’indépendance et de l’intégrité de l’Union, à la consolidation et au soutien de la démocratie, de l’état de droit, des droits de l’homme et des principes du droit international, ainsi qu’à la préservation de la paix internationale, à la prévention des conflits et au renforcement de la sécurité internationale, conformément aux buts et aux principes de la Charte des Nations unies. Lorsqu’une telle violation des mesures restrictives de l’Union constitue également une autre forme de criminalité mentionnée sur la liste figurant à l’annexe I du règlement (UE) 2016/794, Europol soutient les enquêtes des États membres ciblant les avoirs criminels détenus par des personnes physiques et des entités juridiques faisant l’objet de sanctions de l’Union ou d’enquêtes pénales liées au contournement des sanctions commerciales et économiques imposées par l’Union. Étant donné que les violations des mesures restrictives de l’Union constituent une forme de criminalité qui porte atteinte à un intérêt commun faisant l’objet d’une politique de l’Union et constituent une forme de criminalité à laquelle les États membres sont de plus en plus souvent confrontés, Europol devrait être compétente pour agir afin de soutenir et de renforcer l’action des États membres à cet égard. Cette compétence soutient les États membres en ce qui concerne leur coopération mutuelle et leur coopération avec Europol, Eurojust et le Parquet européen, dans les limites de leurs compétences respectives et conformément au cadre juridique applicable, afin de garantir l’efficacité des enquêtes et des poursuites concernant des violations des mesures restrictives de l’Union.
+[FR-60] (26)
+[FR-61] Conformément à l’article 3 du protocole no 21 sur la position du Royaume-Uni et de l’Irlande à l’égard de l’espace de liberté, de sécurité et de justice, annexé au traité sur l’Union européenne et au traité sur le fonctionnement de l’Union européenne, l’Irlande a notifié son souhait de participer à l’adoption et à l’application du présent règlement.
+[FR-62] (27)
+[FR-63] Conformément aux articles 1er et 2 du protocole no 22 sur la position du Danemark annexé au traité sur l’Union européenne et au traité sur le fonctionnement de l’Union européenne, le Danemark ne participe pas à l’adoption du présent règlement et n’est pas lié par celui-ci ni soumis à son application.
+[FR-64] (28)
+[FR-65] Le Contrôleur européen de la protection des données a été consulté conformément à l’article 42, paragraphe 1, du règlement (UE) 2018/1725 et a rendu un avis le 23 janvier 2024.
+[FR-66] (29)
+[FR-67] Étant donné que l’objectif du présent règlement, à savoir renforcer la prévention et la détection du trafic de migrants et de la traite des êtres humains ainsi que les enquêtes en la matière, ne peut pas être atteint de manière suffisante par les États membres agissant seuls, compte tenu de la nature transfrontalière de ces formes de criminalité, mais peut, en raison des effets de la coopération et du partage d’informations, l’être mieux au niveau de l’Union, celle-ci peut prendre des mesures conformément au principe de subsidiarité consacré à l’article 5 du traité sur l’Union européenne. Conformément au principe de proportionnalité énoncé audit article, le présent règlement n’excède pas ce qui est nécessaire pour atteindre cet objectif.
+[FR-68] (30)
+[FR-69] Le présent règlement respecte pleinement les garanties et droits fondamentaux et observe les principes reconnus en particulier par la Charte, notamment le droit au respect de la vie privée et familiale et le droit à la protection des données à caractère personnel prévus par les articles 7 et 8 de la Charte, ainsi que par l’article 16 du traité sur le fonctionnement de l’Union européenne.
+[FR-70] (31)
+[FR-71] Il convient donc de modifier le règlement (UE) 2016/794 en conséquence,
+[FR-72] ONT ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-73] (heading) Article premier
+[FR-74] Le règlement (UE) 2016/794 est modifié comme suit:
+[FR-75] 1)
+[FR-76] À l’article 2, les points suivants sont ajoutés:
+[FR-77] «w)
+[FR-78] “SIENA”, l’application de réseau d’échange sécurisé d’informations, gérée par Europol, qui facilite l’échange d’informations;
+[FR-79] x)
+[FR-80] “officier de liaison ‘Immigration’”, un officier de liaison “Immigration” au sens de l’article 2, point 1), du règlement (UE) 2019/1240 du Parlement européen et du Conseil (*1).
+[FR-81] 2)
+[FR-82] L’article 4 est modifié comme suit:
+[FR-83] a)
+[FR-84] le paragraphe 1 est modifié comme suit:
+[FR-85] i)
+[FR-86] le point c) est remplacé par le texte suivant:
+[FR-87] «c)
+[FR-88] coordonner, organiser et réaliser des enquêtes et des actions opérationnelles pour soutenir et renforcer les actions des autorités compétentes des États membres, qui sont menées:
+[FR-89] i)
+[FR-90] conjointement avec les autorités compétentes des États membres;
+[FR-91] ii)
+[FR-92] dans le cadre d’équipes communes d’enquête, conformément à l’article 5 et, s’il y a lieu, en liaison avec Eurojust;
+[FR-93] iii)
+[FR-94] dans le cadre de groupes de travail opérationnels; ou
+[FR-95] iv)
+[FR-96] dans le cadre des déploiements d’Europol à des fins d’appui opérationnel;»
+[FR-97] ;
+[FR-98] ii)
+[FR-99] le point h) est remplacé par le texte suivant:
+[FR-100] «h)
+[FR-101] soutenir les activités d’échange d’informations, les opérations et les enquêtes transfrontalières menées par les États membres, ainsi que les équipes communes d’enquête, notamment en fournissant un appui analytique, opérationnel, technique, criminalistique et financier;»
+[FR-102] ;
+[FR-103] iii)
+[FR-104] le point l) est remplacé par le texte suivant:
+[FR-105] «l)
+[FR-106] développer des centres d’expertise spécialisée de l’Union pour lutter contre certaines formes de criminalité relevant des objectifs d’Europol, y compris le Centre européen de lutte contre le trafic de migrants établi en vertu de l’article 9 bis et le Centre européen de lutte contre la cybercriminalité;»
+[FR-107] ;
+[FR-108] iv)
+[FR-109] le point s) est remplacé par le texte suivant:
+[FR-110] «s)
+[FR-111] faciliter des activités d’échange de renseignements criminels et des enquêtes conjointes, coordonnées et considérées comme prioritaires, portant notamment sur les personnes visées au point r);»
+[FR-112] ;
+[FR-113] v)
+[FR-114] le point suivant est inséré:
+[FR-115] «y bis)
+[FR-116] accorder une attention particulière, lors du soutien apporté aux autorités compétentes des États membres dans le cadre d’enquêtes, au trafic de migrants et à la traite des êtres humains, y compris lorsque ces infractions pénales impliquent des activités exercées sur l’internet;»
+[FR-117] ;
+[FR-118] vi)
+[FR-119] le point suivant est ajouté:
+[FR-120] «z bis)
+[FR-121] soutenir les États membres, y compris en mettant au point des outils spécifiques, dans le traitement efficace et efficient des données biométriques pour prévenir ou combattre les formes de criminalité qui relèvent des objectifs d’Europol énoncés à l’article 3; le traitement des données biométriques satisfait aux normes minimales de qualité applicables et est effectué dans le respect des articles 18 et 18 bis et des garanties établies dans le présent règlement, en particulier des principes de stricte nécessité et de proportionnalité énoncés à l’article 30.»
+[FR-122] ;
+[FR-123] b)
+[FR-124] le paragraphe 2 est remplacé par le texte suivant:
+[FR-125] «2. Europol fournit des analyses stratégiques et des évaluations de la menace afin d’aider le Conseil et la Commission à établir les priorités stratégiques et opérationnelles de l’Union aux fins de la lutte contre la criminalité. Europol fournit également un appui pour la mise en œuvre opérationnelle de ces priorités, notamment en aidant les autorités compétentes des États membres à renforcer encore la plateforme pluridisciplinaire européenne contre les menaces criminelles (EMPACT) en tant que cadre cohérent pour prévenir et combattre les menaces posées par des réseaux criminels, y compris en facilitant et en fournissant un appui administratif, logistique, financier et opérationnel aux activités opérationnelles et stratégiques menées par les États membres, y compris l’échange d’informations connexes.»
+[FR-126] c)
+[FR-127] le paragraphe 5 est remplacé par le texte suivant:
+[FR-128] «5. Europol n’applique pas de mesures coercitives dans l’exercice de ses missions.
+[FR-129] Le personnel d’Europol peut apporter un appui opérationnel aux autorités compétentes des États membres au cours de la mise en œuvre des mesures d’enquête par ces autorités, à leur demande et conformément à leur droit national, notamment en facilitant l’échange d’informations transfrontalières et d’autres formes de traitement de données, en fournissant un appui analytique, opérationnel, technique et criminalistique et en étant présent au cours de la mise en œuvre de ces mesures. Le personnel d’Europol n’est pas habilité à mettre en œuvre lui-même des mesures d’enquête.».
+[FR-130] 3)
+[FR-131] L’article 7 est modifié comme suit:
+[FR-132] a)
+[FR-133] au paragraphe 6, le point a) est remplacé par le texte suivant:
+[FR-134] «a)
+[FR-135] la communication à Europol des informations nécessaires à la réalisation de ses objectifs, y compris des informations relatives aux formes de criminalité à l’égard desquelles la prévention et la lutte sont considérées comme des priorités de l’Union, telles que le trafic de migrants et la traite des êtres humains;»
+[FR-136] ;
+[FR-137] b)
+[FR-138] les paragraphes suivants sont insérés:
+[FR-139] «6 bis. Chaque État membre qui met en place un groupe de travail opérationnel, y participe ou lui apporte son soutien, communique sans retard toutes les informations pertinentes à Europol et aux autres États membres qui mettent en place ledit groupe de travail opérationnel, y participent ou lui apportent leur soutien, en utilisant SIENA, et, le cas échéant, rend des informations directement accessibles conformément à l’article 20, paragraphe 2 bis, y compris des informations relatives aux enquêtes financières parallèles pour recenser et saisir les avoirs d’origine criminelle.
+[FR-140] 6 ter. Chaque État membre qui met en place une action opérationnelle au sein de l’EMPACT ou y participe avec l’appui d’Europol utilise, chaque fois que cela est faisable, SIENA pour fournir sans retard à Europol et aux autres États membres toutes les informations pertinentes.
+[FR-141] 6 quater. Chaque État membre sur le territoire duquel a lieu un déploiement d’Europol à des fins d’appui opérationnel communique sans retard toutes les informations pertinentes à Europol en utilisant SIENA et, lorsque cela est possible et conformément à son droit national, en rendant les informations contenues dans les bases de données nationales accessibles aux membres du personnel d’Europol et aux experts nationaux détachés qui sont déployés sur son territoire.»
+[FR-142] c)
+[FR-143] au paragraphe 7, premier alinéa, la partie introductive est remplacée par le texte suivant:
+[FR-144] «Sans préjudice de l’exercice, par les États membres, de leurs responsabilités en matière de maintien de l’ordre public et de protection de la sécurité intérieure, les États membres ne sont pas tenus, dans une affaire donnée, de fournir des informations conformément au paragraphe 6, point a), au paragraphe 6 bis, au paragraphe 6 ter ou au paragraphe 6 quater, qui auraient pour effet:»
+[FR-145] d)
+[FR-146] les paragraphes suivants sont insérés:
+[FR-147] «7 bis. Chaque État membre connecte ses officiers de liaison “Immigration”, désignés par les autorités compétentes des États membres, à SIENA afin de transmettre les informations pertinentes à Europol, directement ou par l’intermédiaire des autorités compétentes nationales, conformément au paragraphe 5 et au paragraphe 6, point a). Lorsqu’il n’est pas possible de connecter un officier de liaison “Immigration” à SIENA pour des raisons juridiques, organisationnelles ou techniques, cet officier de liaison “Immigration” transmet les informations pertinentes à une autorité compétente nationale au moyen d’autres canaux sécurisés. Ladite autorité compétente communique les informations à Europol, conformément au paragraphe 5 et au paragraphe 6, point a).
+[FR-148] 7 ter. Les officiers de liaison “Immigration” qui ne sont pas désignés par les autorités compétentes des États membres transmettent les informations pertinentes à une telle autorité compétente nationale au moyen de canaux sécurisés. Après avoir évalué les informations conformément au paragraphe 5 et au paragraphe 6, point a), ladite autorité compétente les communique à Europol.».
+[FR-149] 4)
+[FR-150] L’article suivant est inséré:
+[FR-151] (heading) «Article 9 bis
+[FR-152] 1. Le Centre européen de lutte contre le trafic de migrants est établi au sein d’Europol en tant que centre d’expertise spécialisée de l’Union visé à l’article 4, paragraphe 1, point l).
+[FR-153] 2. Le Centre européen de lutte contre le trafic de migrants soutient les États membres dans la prévention du trafic de migrants et de la traite des êtres humains et la lutte contre ces phénomènes.
+[FR-154] 3. Le Centre européen de lutte contre le trafic de migrants comprend le personnel d’Europol et des représentants d’Eurojust et de l’Agence européenne de garde-frontières et de garde-côtes, conformément à leurs mandats respectifs. Europol peut inviter d’autres participants à contribuer aux missions du Centre européen de lutte contre le trafic de migrants.
+[FR-155] 4. Sur proposition du directeur exécutif, le conseil d’administration adopte des mesures d’application relatives au mode de fonctionnement du Centre européen de lutte contre le trafic de migrants, y compris à ses missions et à sa composition. Les organes ou agences de l’Union impliqués participent conformément à leurs mandats respectifs.».
+[FR-156] 5)
+[FR-157] À l’article 18, paragraphe 2, le point d) est remplacé par le texte suivant:
+[FR-158] «d)
+[FR-159] facilitation, y compris en utilisant SIENA, de l’échange d’informations entre les États membres, Europol, d’autres organes de l’Union, les pays tiers, les organisations internationales et des parties privées;».
+[FR-160] 6)
+[FR-161] L’annexe I est modifiée comme suit:
+[FR-162] a)
+[FR-163] le sixième tiret («filière d’immigration») est remplacé par le texte suivant:
+[FR-164] «—
+[FR-165] trafic de migrants;»
+[FR-166] ;
+[FR-167] b)
+[FR-168] le tiret suivant est ajouté:
+[FR-169] «—
+[FR-170] violation des mesures restrictives de l’Union.».
+[FR-171] (heading) Article 2
+[FR-172] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-173] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans les États membres conformément aux traités.
+[FR-174] Fait à Strasbourg, le 16 décembre 2025.
+[FR-175] ELI: http://data.europa.eu/eli/reg/2025/2611/oj
+[FR-176] ISSN 1977-0693 (electronic edition)

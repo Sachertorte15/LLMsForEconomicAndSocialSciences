@@ -1,0 +1,598 @@
+# RELEASE celex_32026R0052
+
+## EN  http://publications.europa.eu/resource/celex/32026R0052
+TITLE: Commission Delegated Regulation (EU) 2026/52 of 16 December 2025 amending Annex III to Directive (EU) 2024/1275 of the European Parliament and of the Council as regards the Union framework for the national calculation of life-cycle global warming potential
+[EN-00] (heading) COMMISSION DELEGATED REGULATION (EU) 2026/52
+[EN-01] (heading) of 16 December 2025
+[EN-02] (heading) amending Annex III to Directive (EU) 2024/1275 of the European Parliament and of the Council as regards the Union framework for the national calculation of life-cycle global warming potential
+[EN-03] THE EUROPEAN COMMISSION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union,
+[EN-05] Having regard to Directive (EU) 2024/1275 of the European Parliament and of the Council of 24 April 2024 on the energy performance of buildings (1), and in particular Article 7(3) thereof,
+[EN-06] Whereas:
+[EN-07] (1)
+[EN-08] Pursuant to Article 7(2) of Directive (EU) 2024/1275, Member States are to ensure that the life-cycle global warming potential (GWP) is calculated and disclosed in the energy performance certificate of new buildings in accordance with Annex III to that Directive. Member States may decide to exclude from the obligation to calculate the life-cycle GWP the categories of buildings which they exclude from the obligation to have an energy performance certificate pursuant to Article 20(6) of that Directive.
+[EN-09] (2)
+[EN-10] A harmonised Union framework for the national calculation of life-cycle GWP is necessary for the building sector to promote comparability of life-cycle greenhouse gas emissions across the Union, thereby facilitating the assessment of the climate impact of different building-related products and activities.
+[EN-11] (3)
+[EN-12] A Union framework for the national calculation of life-cycle GWP should provide a common methodology and set of rules, enabling Member States to calculate life-cycle greenhouse gas emissions in a consistent and transparent manner, with a view to the disclosure of the results in the energy performance certificate of the building. In combination with the declaration of the life-cycle climate change effects of construction products under Regulations (EU) No 305/2011 (2) and (EU) 2024/3110 (3) of the European Parliament and of the Council (the applicable regulation depends on the construction product in question), the Union framework supports the creation of lead markets for low-carbon products which reduce the whole life-cycle emissions of buildings. The lack of such a Union framework may lead to inconsistencies and unequal treatment of economic operators, undermining the effectiveness and coherence of Union climate policies.
+[EN-13] (4)
+[EN-14] To ensure a level playing field and facilitate the transition to a unified approach, it is necessary to lay down a uniform framework that establishes common principles for existing national tools or methods established prior to the adoption of Directive (EU) 2024/1275 and tools or methods that would be developed in the future.
+[EN-15] (5)
+[EN-16] The Union framework should offer some level of adaptability, allowing Member States to integrate their existing official national tools or methods into the new unified approach, while ensuring that the overall framework remains consistent and promotes the comparability of results across the Union.
+[EN-17] (6)
+[EN-18] The Union framework for life-cycle GWP assessment should be built upon internationally recognised standards and methodologies, in particular EN 15978 (EN 15978:2011 Sustainability of construction works. Assessment of environmental performance of buildings. Calculation method) and take into account any subsequent standard relating to the sustainability of construction works and the calculation method for the assessment of environmental performance of buildings, while promoting carbon storage in or on buildings, long-lasting construction and circular economy in construction including the reuse and recycling of materials and design-for-disassembly. The Union framework should also consider existing initiatives, including Level(s) common EU framework for indicator 1.2 and official national frameworks, to ensure a high level of environmental protection and consistency with existing national tools and methods and global efforts to address climate change.
+[EN-19] (7)
+[EN-20] The Union framework should establish a uniform scope of building elements and technical equipment, which minimises market barriers between Member States and facilitates the understanding and comparison of results, while also enabling the identification of sources of emission. A balanced level of detail in the uniform scope of building elements and technical equipment is necessary to achieve accurate and comparable outcomes, as excessive generality or varying levels of detail could lead to inconsistent approaches and unfair perceptions of the environmental impact of different projects and solutions.
+[EN-21] (8)
+[EN-22] To effectively reduce whole-life-cycle greenhouse gas emissions, life-cycle GWP should be calculated or estimated already at the design stage, before the building’s construction is started, when changes to the building design can still be made.
+[EN-23] (9)
+[EN-24] The results disclosed in the energy performance certificate should reflect the as-built stage, to ensure that the actual greenhouse gas emissions of the completed building are accurately accounted for.
+[EN-25] (10)
+[EN-26] To ensure accuracy and consistency in life-cycle GWP calculations, the useful floor area used in the calculations should be clearly defined, thereby avoiding the potential for low-impact areas to artificially reduce the building’s overall life-cycle GWP result. The Union framework should therefore require transparency on the floor areas used in the calculation by requiring national rules taking into account internationally recognised standards, while allowing Member States some flexibility to define the useful floor area at national level.
+[EN-27] (11)
+[EN-28] To ensure the accuracy and reliability of the life-cycle GWP calculation, a clear hierarchy of the input data based on their quality and precision should be established. The life-cycle GWP calculation should prioritise the use of data issued under relevant Union legal acts, including Regulation (EU) 2024/3110, which lays down harmonised rules for the marketing of construction products.
+[EN-29] (12)
+[EN-30] In the outermost regions, within the meaning of Article 349 TFEU, Member States may consider simplifying the building’s life-cycle GWP calculation by allowing an extended use of default data in those regions, to take into account the possibility for exemption recognised by Regulation (EU) 2024/3110 applicable to construction products placed on the market in the outermost regions.
+[EN-31] (13)
+[EN-32] The life-cycle GWP of the building disclosed in the energy performance certificate should be reported in a transparent format, showing results at least for each life-cycle stage. For other purposes including control and verification and data collection for setting and updating limit values at national level, Member States are encouraged to collect more detailed information on a building’s life-cycle GWP.
+[EN-33] (14)
+[EN-34] Directive (EU) 2024/1275 should therefore be amended accordingly,
+[EN-35] HAS ADOPTED THIS REGULATION:
+[EN-36] (heading) Article 1
+[EN-37] Annex III to Directive (EU) 2024/1275 is replaced by the text in the Annex to this Regulation.
+[EN-38] (heading) Article 2
+[EN-39] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-40] This Regulation shall be binding in its entirety and directly applicable in the Member States.
+[EN-41] Done at Brussels, 16 December 2025.
+[EN-42] (heading) ANNEX
+[EN-43] (heading) ANNEX III
+[EN-44] (heading) Calculation of life-cycle GWP of new buildings pursuant to Article 7(2)
+[EN-45] (heading) 1. GENERAL FRAMEWORK
+[EN-46] This annex sets out a Union framework for the national calculation of life-cycle GWP, with a view to the disclosure of the results in the energy performance certificate of the building pursuant to Article 7(2). For the verification of compliance with a limit value pursuant to Article 7(5), Member States may decide to leave out some parts of life-cycle stages and some parts of the scope of building components, for example by applying weighted coefficients associated with the date of emission during the building’s life cycle.
+[EN-47] The life-cycle GWP of new buildings shall be calculated in accordance with the minimum requirements set out in this Annex and following the relevant parts of the standard EN 15978 (EN 15978:2011 Sustainability of construction works. Assessment of environmental performance of buildings. Calculation method) and taking into account any subsequent standard relating to the sustainability of construction works and the calculation method for the assessment of environmental performance of buildings. This does not constitute a legal codification of this standard.
+[EN-48] The life-cycle GWP disclosed in the energy performance certificate (EPC) of the building shall reflect the as-built stage.
+[EN-49] (heading) 2. REFERENCE STUDY PERIOD
+[EN-50] The life-cycle GWP shall be calculated over a reference study period of 50 years (1).
+[EN-51] (heading) 3. DATA FOR CALCULATION
+[EN-52] Data issued in accordance with Regulations (EU) No 305/2011 (2) or (EU) 2024/3110 (3) of the European Parliament and of the Council, referred to as “data available under the Construction Products Regulation” in Table 1, shall be used when available. If compatible with “data available under the Construction Products Regulation”, data issued in accordance with product regulations adopted on the basis of Directive 2009/125/EC, Regulation (EU) 2017/1369, or Regulation (EU) 2024/1781 of the European Parliament and of the Council (4), referred to as “data available under ecodesign and energy labelling legislation” in Table 1, shall also be used. If such data are unavailable, other types of data referred to in Table 1 may be used. Member States shall ensure the highest possible accuracy and reliability of the results of the life-cycle GWP calculation and are encouraged to allow the use of project-specific or product-specific data which have higher quality and higher precision than generic data or default values.
+[EN-53] (heading) Table 1
+[EN-54] (heading) Overview of definitions of different type of construction product data
+[EN-55] Member States shall set out clear rules, with a consistent and conservative approach, to generate and update generic data and default values. Member States shall ensure that the necessary data, including generic data and default values, are made publicly available, allowing life-cycle GWP calculations for new buildings by the dates set out in Article 7(2), including in cases where project-specific or product-specific data are not available.
+[EN-56] For data types other than data available under the Construction Products Regulation or under ecodesign and energy labelling legislation, Member States are encouraged to limit market fragmentation through the recognition of reliable and compatible available data issued in any Member State, including product-specific data and project-specific data calculated in accordance with EN 15804 or EN 50693 or a compatible standard. In any event, Member States shall take the necessary measures to ensure consistency and compatibility between data when combining those data from different sources and ensure that the final results for the life-cycle GWP are reliable.
+[EN-57] (heading) 4. USEFUL FLOOR AREA
+[EN-58] The life-cycle GWP shall be expressed in units of kg CO2eq/m2 of useful floor area.
+[EN-59] Member States shall set out how the definition of useful floor area is to be used in practice to calculate the life-cycle GWP of new buildings. The useful floor area shall correspond to the area of the parts of the building that are covered by the life-cycle GWP calculation and shall not extend beyond the building envelope. Member States shall describe at national level the adopted useful floor area in terms of component areas, as defined in accordance with International Property Measurement Standards (IPMS) (5) or an equivalent standard, which ensure the transparency, consistency and comparability of floor area measurements.
+[EN-60] The life-cycle GWP shall be calculated and disclosed in the EPC of the building, in accordance with Article 19 and Annex V, or of the building unit where applicable. If relevant, Member States may set rules for allocating the emissions of building components shared by multiple buildings. Those rules shall ensure that the life-cycle GWP calculation is fair, transparent and consistent across different buildings and projects.
+[EN-61] (heading) 5. SCOPE OF LIFE-CYCLE STAGES
+[EN-62] The life-cycle GWP shall be calculated for each required life-cycle stage, as set out in Table 2. Member States may decide to exclude any optional life-cycle stages from the calculation, as set out in Table 2.
+[EN-63] For each life-cycle stage, when the information available at product level offers multiple scenarios, the calculation at building level shall be as representative as possible of the building project or building. When reliable information is not available, or a simplified calculation is relevant, Member States may decide to allow a default scenario to be used for the calculation, based on the worst-case scenario principle.
+[EN-64] Member States may adopt default values for any life-cycle stages or sub-life-cycle stages in accordance with the requirements relating to data for calculation set out in Section 3 to fill data gaps or when it is necessary to simplify the calculation.
+[EN-65] (heading) Table 2
+[EN-66] (heading) Life-cycle stages to be calculated, according to EN15978:2011 and prEN15978:2025 and taking into account any subsequent standard relating to the sustainability of construction works and the calculation method for the assessment of environmental performance of buildings
+[EN-67] A1:
+[EN-68] Raw material supply
+[EN-69] A1:
+[EN-70] Extraction and upstream production
+[EN-71] A2:
+[EN-72] Transport
+[EN-73] A2:
+[EN-74] Transport to factory
+[EN-75] A3:
+[EN-76] Manufacturing
+[EN-77] A3:
+[EN-78] Manufacturing
+[EN-79] A4:
+[EN-80] Transport
+[EN-81] A4:
+[EN-82] Transport
+[EN-83] A5:
+[EN-84] Construction installation process
+[EN-85] A5:
+[EN-86] Construction installation process
+[EN-87] B1:
+[EN-88] Use
+[EN-89] B1:
+[EN-90] Use
+[EN-91] B1.1:
+[EN-92] Emissions from materials and carbonation
+[EN-93] B1.2:
+[EN-94] Fugitive emissions of refrigerants
+[EN-95] B2:
+[EN-96] Maintenance
+[EN-97] B2:
+[EN-98] Maintenance
+[EN-99] B3:
+[EN-100] Repair
+[EN-101] B3:
+[EN-102] Repair
+[EN-103] B4:
+[EN-104] Replacement
+[EN-105] B4:
+[EN-106] Replacement of building components
+[EN-107] B5:
+[EN-108] Refurbishment
+[EN-109] B5:
+[EN-110] Refurbishment
+[EN-111] B6:
+[EN-112] Operational energy use
+[EN-113] B6:
+[EN-114] Operational energy use
+[EN-115] B6.1:
+[EN-116] Regulated building-integrated systems (services)
+[EN-117] B6.2:
+[EN-118] Non-regulated building-integrated systems (services)
+[EN-119] B6.3:
+[EN-120] Other energy use related to building user activities
+[EN-121] B7:
+[EN-122] Operational water use
+[EN-123] B7:
+[EN-124] Operational water use
+[EN-125] B7.1:
+[EN-126] Essential building-integrated systems (toilets, showers, bathrooms, heating, cooling, ventilation, humidification, and irrigation)
+[EN-127] B7.2:
+[EN-128] Other building-integrated systems (swimming pools, saunas etc.)
+[EN-129] B7.3:
+[EN-130] Non-building-integrated systems (for example, dishwashers, washing machines, etc.)
+[EN-131] B8:
+[EN-132] Building-integrated users’ activities, not covered by B1-B7
+[EN-133] B8.1:
+[EN-134] Transport of persons to and from the building
+[EN-135] B8.2:
+[EN-136] Charging of electric vehicles within the building site
+[EN-137] B8.3:
+[EN-138] Others, such as use of “consumables” like paper for offices, or furniture and equipment not fixed to the building
+[EN-139] C1:
+[EN-140] Deconstruction
+[EN-141] C1:
+[EN-142] Deconstruction/ Demolition
+[EN-143] C2:
+[EN-144] Transport
+[EN-145] C2:
+[EN-146] Transport to waste processing or disposal
+[EN-147] C3:
+[EN-148] Waste processing for reuse, recycling and/or recovery
+[EN-149] C3:
+[EN-150] Waste processing for reuse, recycling and/or recovery
+[EN-151] C4:
+[EN-152] Disposal
+[EN-153] C4:
+[EN-154] Disposal of waste
+[EN-155] D:
+[EN-156] Benefits and loads beyond the system boundary
+[EN-157] D1:
+[EN-158] Reuse, recycling and energy recovery resulting from the net flows of materials exiting the system boundary
+[EN-159] D2:
+[EN-160] Potential benefits and loads from exported utilities (for example, electrical energy, thermal energy, potable water)
+[EN-161] (heading) 6. ALLOCATION OF EMISSIONS RELATED TO A BUILDING’S ENERGY CONSUMPTION AND ON-SITE GENERATION
+[EN-162] Table 3 outlines the three possible approaches to allocating embodied emissions related to a building’s energy consumption and on-site generation. To ensure transparency, consistency and accuracy in the calculation, Member States shall choose one of the approaches listed in Table 3, namely approach A, approach B1 or approach B2. If approach B1 or B2 is adopted at national level, Member States shall make publicly available the chosen allocation rules needed for the calculation in accordance with the energy calculation and relevant standards.
+[EN-163] For the purpose of life-cycle GWP calculation, the allocation of operational emissions related to a building’s energy consumption and on-site generation through all life-cycle stages shall be performed in line with the choice of the allocation of the embodied emissions and in accordance with standard EN 15978.
+[EN-164] (heading) Table 3
+[EN-165] (heading) Calculation of embodied emissions of on-site renewable energy production
+[EN-166] B1:
+[EN-167] Proportional allocation to the building based on the share of captured/generated energy used for self-consumption
+[EN-168] B2:
+[EN-169] Allocation to the building for components integrated into the building envelope and forming its surface, as well as proportional allocation of the remaining embodied emissions to the building based on the share of captured/generated energy used for self-consumption
+[EN-170] (heading) 7. SCOPE OF BUILDING ELEMENTS AND TECHNICAL EQUIPMENT
+[EN-171] The life-cycle GWP calculation shall include as a minimum the building elements and technical equipment listed in Tier 2 under the shell and core categories of Table 4. Member States shall ensure a comprehensive and accurate life-cycle GWP calculation, clearly describing at national level the building elements and technical equipment of a building required for the life-cycle GWP calculation. To this end, Member States may follow the examples shown in Tier 3 and Tier 4 of Table 4 and provide any substantial deviations in the national legislation.
+[EN-172] Building elements and technical equipment or systems covered by the EPC of the assessed building shall be taken into account in the calculation if Member States consider that their ownership and maintenance is partially or exclusively the responsibility of the building owner (6), even if they are external to and structurally independent from the assessed building. When building elements and technical equipment are external to and structurally independent from the assessed building, the emissions associated to those building elements and technical equipment shall be taken into account in the embodied carbon and operational carbon analysis, but their floor area shall not be taken into account for the floor areas.
+[EN-173] Member States may consider adopting generic data or default values for any of the elements mentioned in the tiers in Table 4, in accordance with the requirements relating to data for calculation set out in Section 3 to fill data gaps or when it is necessary to simplify the calculation.
+[EN-174] (heading) Table 4
+[EN-175] (heading) Hierarchical scope of building elements and technical equipment
+[EN-176] —
+[EN-177] Coated macadam or asphalt finishing
+[EN-178] —
+[EN-179] Masonry, paving, tiles, cobbles, setts
+[EN-180] —
+[EN-181] Gravel, stone chippings, wood-chipping
+[EN-182] —
+[EN-183] Grass perforated matting
+[EN-184] —
+[EN-185] Surfaces designed for playgrounds, sports or other specialist uses
+[EN-186] —
+[EN-187] All systems required to manage surface water drainage and/or attenuation
+[EN-188] —
+[EN-189] Steps, staircases and ramps (including sub-structure, formation and final finish) outside of the designated building line
+[EN-190] (heading) 8. RESULTS OF LIFE-CYCLE GWP
+[EN-191] For the purpose of reporting the results in the EPC of the building, the building’s life-cycle GWP shall be reported in a transparent format, showing results at least for each life-cycle stage in accordance with Table 5.
+[EN-192] (heading) Table 5
+[EN-193] (heading) Disclosure of the life-cycle GWP in the building’s energy performance certificate (EPC)
+[EN-194] ELI: http://data.europa.eu/eli/reg_del/2026/52/oj
+[EN-195] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32026R0052
+TITLE: 
+[DE-00] (heading) DELEGIERTE VERORDNUNG (EU) 2026/52 DER KOMMISSION
+[DE-01] (heading) vom 16. Dezember 2025
+[DE-02] (heading) zur Änderung des Anhangs III der Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates hinsichtlich des Unionsrahmens für die nationale Berechnung des Lebenszyklus-Treibhauspotenzials
+[DE-03] DIE EUROPÄISCHE KOMMISSION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-05] gestützt auf die Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (1), insbesondere auf Artikel 7 Absatz 3,
+[DE-06] in Erwägung nachstehender Gründe:
+[DE-07] (1)
+[DE-08] Gemäß Artikel 7 Absatz 2 der Richtlinie (EU) 2024/1275 müssen die Mitgliedstaaten sicherstellen, dass das Lebenszyklus-Treibhauspotenzial berechnet und im Ausweis über die Gesamtenergieeffizienz neuer Gebäude gemäß Anhang III der genannten Richtlinie offengelegt wird. Die Mitgliedstaaten können beschließen, die Gebäudekategorien, die sie von der Verpflichtung zur Vorlage eines Ausweises über die Gesamtenergieeffizienz gemäß Artikel 20 Absatz 6 der genannten Richtlinie ausnehmen, auch von der Verpflichtung zur Berechnung des Lebenszyklus-Treibhauspotenzials auszunehmen.
+[DE-09] (2)
+[DE-10] Ein harmonisierter Unionsrahmen für die nationale Berechnung des Lebenszyklus-Treibhauspotenzials im Gebäudesektor ist erforderlich, um die Vergleichbarkeit der Lebenszyklus-Treibhausgasemissionen in der gesamten Union zu fördern und so die Bewertung der Klimaauswirkungen verschiedener gebäudebezogener Produkte und Tätigkeiten zu erleichtern.
+[DE-11] (3)
+[DE-12] Ein Unionsrahmen für die nationale Berechnung des Lebenszyklus-Treibhauspotenzials sollte eine gemeinsame Methode und ein gemeinsames Regelwerk enthalten, die es den Mitgliedstaaten ermöglichen, die Lebenszyklus-Treibhausgasemissionen in kohärenter und transparenter Weise zu berechnen, damit die Ergebnisse im Ausweis über die Gesamtenergieeffizienz des Gebäudes offengelegt werden können. In Kombination mit der Erklärung über die Lebenszyklus-Klimaauswirkungen von Bauprodukten gemäß den Verordnungen (EU) Nr. 305/2011 (2) und (EU) 2024/3110 (3) des Europäischen Parlaments und des Rates (die anwendbare Verordnung hängt von dem jeweiligen Bauprodukt ab) unterstützt der Unionsrahmen die Schaffung von Leitmärkten für CO2-arme Produkte, die die Lebenszyklusemissionen von Gebäuden verringern. Ohne einen solchen Unionsrahmen kann es zu Unstimmigkeiten und zur Ungleichbehandlung von Wirtschaftsteilnehmern kommen, wodurch die Wirksamkeit und Kohärenz der Klimapolitik der Union untergraben werden.
+[DE-13] (4)
+[DE-14] Um gleiche Wettbewerbsbedingungen zu gewährleisten und den Übergang zu einem einheitlichen Ansatz zu erleichtern, muss ein einheitlicher Rahmen geschaffen werden, in dem gemeinsame Grundsätze für bestehende nationale Instrumente oder Methoden festgelegt werden, die vor der Annahme der Richtlinie (EU) 2024/1275 etabliert wurden, sowie für Instrumente oder Methoden, die in Zukunft entwickelt werden.
+[DE-15] (5)
+[DE-16] Der Unionsrahmen sollte ein gewisses Maß an Anpassungsfähigkeit bieten und es den Mitgliedstaaten ermöglichen, ihre bestehenden offiziellen nationalen Instrumente oder Methoden in den neuen einheitlichen Ansatz zu integrieren, wobei gleichzeitig sichergestellt werden sollte, dass der Gesamtrahmen kohärent bleibt und die Vergleichbarkeit der Ergebnisse in der gesamten Union fördert.
+[DE-17] (6)
+[DE-18] Der Unionsrahmen für die Bewertung des Lebenszyklus-Treibhauspotenzials sollte auf international anerkannten Normen und Methoden aufbauen, insbesondere auf der Norm EN 15978 (EN 15978:2011: Nachhaltigkeit von Bauwerken — Bewertung der umweltbezogenen Qualität von Gebäuden — Berechnungsmethode), und alle nachfolgenden Normen zur Nachhaltigkeit von Bauwerken und zur Berechnungsmethode für die Bewertung der Umweltleistung von Gebäuden berücksichtigen und dabei gleichzeitig die CO2-Speicherung in oder auf Gebäuden, das langlebige Bauen und die Kreislaufwirtschaft im Baugewerbe, einschließlich der Wiederverwendung und des Recyclings von Materialien sowie der Auslegung auf Demontierbarkeit, fördern. Der Unionsrahmen sollte auch bestehenden Initiativen Rechnung tragen, einschließlich des Indikators 1.2 des gemeinsamen Level(s)-Rahmens der EU und offizieller nationaler Rahmen, um ein hohes Umweltschutzniveau und die Kohärenz mit bestehenden nationalen Instrumenten und Methoden und weltweiten Bemühungen zur Bekämpfung des Klimawandels zu gewährleisten.
+[DE-19] (7)
+[DE-20] Mit dem Unionsrahmen sollte ein einheitlicher Anwendungsbereich für Gebäudekomponenten und technische Ausrüstung festgelegt werden, der Marktbarrieren zwischen den Mitgliedstaaten minimiert und das Verständnis und den Vergleich der Ergebnisse erleichtert sowie gleichzeitig die Ermittlung von Emissionsquellen ermöglicht. Der einheitliche Anwendungsbereich von Gebäudekomponenten und technischer Ausrüstung muss angemessen detailliert sein, um genaue und vergleichbare Ergebnisse zu erzielen, da eine übermäßige Verallgemeinerung oder ein unterschiedlicher Detaillierungsgrad zu uneinheitlichen Ansätzen und einer unfairen Wahrnehmung der Umweltauswirkungen verschiedener Projekte und Lösungen führen könnte.
+[DE-21] (8)
+[DE-22] Um die Lebenszyklus-Treibhausgasemissionen wirksam zu verringern, sollte das Lebenszyklus-Treibhauspotenzial bereits in der Planungsphase des Gebäudes, d. h. vor Baubeginn, berechnet oder geschätzt werden, wenn noch Änderungen an der Gestaltung des Gebäudes möglich sind.
+[DE-23] (9)
+[DE-24] Die im Ausweis über die Gesamtenergieeffizienz offengelegten Ergebnisse sollten dem „As-Built“-Zustand entsprechen, um sicherzustellen, dass die tatsächlichen Treibhausgasemissionen des fertiggestellten Gebäudes korrekt berücksichtigt werden.
+[DE-25] (10)
+[DE-26] Zur Gewährleistung von Genauigkeit und Konsistenz bei den Berechnungen des Lebenszyklus-Treibhauspotenzials sollte die bei den Berechnungen verwendete Nutzfläche klar definiert werden, um zu vermeiden, dass mögliche Flächen mit geringen Auswirkungen das Gesamtergebnis für das Lebenszyklus-Treibhauspotenzial des Gebäudes künstlich verringern. Der Unionsrahmen sollte daher Transparenz in Bezug auf die bei der Berechnung einbezogenen Flächen verlangen, indem vorgeschrieben wird, dass die nationalen Vorschriften international anerkannten Normen Rechnung tragen, den Mitgliedstaaten aber gleichzeitig eine gewisse Flexibilität bei der Festlegung der Nutzfläche auf nationaler Ebene eingeräumt wird.
+[DE-27] (11)
+[DE-28] Um die Genauigkeit und Zuverlässigkeit der Berechnung des Lebenszyklus-Treibhauspotenzials zu gewährleisten, sollte eine klare Hierarchie der Eingabedaten auf der Grundlage ihrer Qualität und Genauigkeit festgelegt werden. Bei der Berechnung des Lebenszyklus-Treibhauspotenzials sollte der Verwendung von Daten Vorrang eingeräumt werden, die im Rahmen einschlägiger Rechtsakte der Union, einschließlich der Verordnung (EU) 2024/3110, in der harmonisierte Vorschriften für die Vermarktung von Bauprodukten festgelegt sind, bereitgestellt wurden.
+[DE-29] (12)
+[DE-30] In Gebieten in äußerster Randlage im Sinne des Artikels 349 AEUV können die Mitgliedstaaten in Erwägung ziehen, die Berechnung des Lebenszyklus-Treibhauspotenzials von Gebäuden zu vereinfachen, indem sie in diesen Regionen eine erweiterte Verwendung von Standarddaten zulassen, um die in der Verordnung (EU) 2024/3110 anerkannte Möglichkeit einer Ausnahme für Bauprodukte zu berücksichtigen, die in den Gebieten in äußerster Randlage in Verkehr gebracht werden.
+[DE-31] (13)
+[DE-32] Das im Ausweis über die Gesamtenergieeffizienz angegebene Lebenszyklus-Treibhauspotenzial eines Gebäudes sollte in einem transparenten Format angegeben werden, das Ergebnisse für mindestens jede Lebenszyklusphase enthält. Im Zusammenhang mit anderen Zwecken, einschließlich der Kontrolle und Überprüfung sowie der Datenerhebung zur Festlegung und Aktualisierung von Grenzwerten auf nationaler Ebene, werden die Mitgliedstaaten aufgefordert, detailliertere Informationen über das Lebenszyklus-Treibhauspotenzial von Gebäuden zu erheben.
+[DE-33] (14)
+[DE-34] Die Richtlinie (EU) 2024/1275 sollte daher entsprechend geändert werden —
+[DE-35] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-36] (heading) Artikel 1
+[DE-37] Anhang III der Richtlinie (EU) 2024/1275 erhält die Fassung des Anhangs der vorliegenden Verordnung.
+[DE-38] (heading) Artikel 2
+[DE-39] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-40] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-41] Brüssel, den 16. Dezember 2025
+[DE-42] (heading) ANHANG
+[DE-43] (heading) ANHANG III
+[DE-44] (heading) Berechnung des Lebenszyklus-Treibhauspotenzials neuer Gebäude gemäß Artikel 7 Absatz 2
+[DE-45] (heading) 1. ALLGEMEINER RAHMEN
+[DE-46] In diesem Anhang wird einen Unionsrahmen für die nationale Berechnung des Lebenszyklus-Treibhauspotenzials im Hinblick auf die Offenlegung der Ergebnisse im Ausweis über die Gesamtenergieeffizienz des jeweiligen Gebäudes gemäß Artikel 7 Absatz 2 festgelegt. Für die Überprüfung der Einhaltung eines Grenzwerts gemäß Artikel 7 Absatz 5 können die Mitgliedstaaten beschließen, einige Teile der Lebenszyklusphasen und einige Teile des Anwendungsbereichs der Gebäudekomponenten auszunehmen, z. B. durch Anwendung gewichteter Koeffizienten im Zusammenhang mit dem Emissionszeitpunkt während des Lebenszyklus des Gebäudes.
+[DE-47] Das Lebenszyklus-Treibhauspotenzial neuer Gebäude wird gemäß den in diesem Anhang festgelegten Mindestanforderungen sowie nach den relevanten Teilen der Norm EN 15978 (EN 15978:2011 Nachhaltigkeit von Bauwerken — Bewertung der umweltbezogenen Qualität von Gebäuden — Berechnungsmethode) und unter Berücksichtigung späterer Normen in Bezug auf die Nachhaltigkeit von Bauwerken und die Berechnungsmethode für die Bewertung der Umweltverträglichkeit von Gebäuden berechnet. Dies stellt keine rechtliche Kodifizierung der genannten Norm dar.
+[DE-48] Das im Ausweis über die Gesamtenergieeffizienz eines Gebäudes angegebene Lebenszyklus-Treibhauspotenzial muss dem ‚As-Built‘-Zustand entsprechen.
+[DE-49] (heading) 2. BEZUGSZEITRAUM
+[DE-50] Das Lebenszyklus-Treibhauspotenzial wird über einen Bezugszeitraum von 50 Jahren berechnet (1).
+[DE-51] (heading) 3. DATEN FÜR DIE BERECHNUNG
+[DE-52] Sofern verfügbar, sind gemäß den Verordnungen (EU) Nr. 305/2011 (2) oder (EU) 2024/3110 (3) des Europäischen Parlaments und des Rates bereitgestellte Daten zu verwenden, die in Tabelle 1 als ‚gemäß der Bauprodukteverordnung verfügbare Daten‘ bezeichnet werden. Ebenfalls zu verwenden sind Daten, die gemäß den auf der Grundlage der Richtlinie 2009/125/EG, der Verordnung (EU) 2017/1369 oder der Verordnung (EU) 2024/1781 des Europäischen Parlaments und des Rates (4) erlassenen Produktvorschriften bereitgestellt wurden, sofern sie mit den ‚im Rahmen der Bauprodukteverordnung verfügbaren Daten‘ kompatibel sind; sie werden in Tabelle 1 als ‚gemäß den Rechtsvorschriften über Ökodesign und Energieverbrauchskennzeichnung verfügbare Daten‘ bezeichnet. Sind solche Daten nicht verfügbar, können andere in Tabelle 1 aufgeführte Datenarten verwendet werden. Die Mitgliedstaaten müssen die größtmögliche Genauigkeit und Zuverlässigkeit der Ergebnisse der Berechnung des Lebenszyklus-Treibhauspotenzials gewährleisten und sind aufgefordert, die Verwendung projekt- oder produktspezifischer Daten zu gestatten, die eine höhere Qualität und Genauigkeit aufweisen als generische Daten oder Standardwerte.
+[DE-53] (heading) Tabelle 1
+[DE-54] (heading) Überblick über die Definitionen verschiedener Arten von Bauproduktdaten
+[DE-55] Die Mitgliedstaaten legen mit einem kohärenten und konservativen Ansatz klare Vorschriften für die Generierung und Aktualisierung generischer Daten und Standardwerte fest. Die Mitgliedstaaten stellen sicher, dass die erforderlichen Daten, einschließlich generischer Daten und Standardwerte, öffentlich zugänglich gemacht werden, um Berechnungen des Lebenszyklus-Treibhauspotenzials für neue Gebäude zu den in Artikel 7 Absatz 2 genannten Zeitpunkten zu ermöglichen, auch in Fällen, in denen keine projektspezifischen oder produktspezifischen Daten verfügbar sind.
+[DE-56] In Bezug auf Datenarten, die nicht gemäß der Bauprodukteverordnung oder den Rechtsvorschriften über Ökodesign und Energieverbrauchskennzeichnung verfügbar sind, sind die Mitgliedstaaten aufgefordert, die Marktfragmentierung zu begrenzen, indem sie zuverlässige und kompatible verfügbare Daten anerkennen, die in einem Mitgliedstaat bereitgestellt werden, einschließlich produkt- und projektspezifischer Daten, die gemäß EN 15804, EN 50693 oder einer vergleichbaren Norm berechnet wurden. Die Mitgliedstaaten müssen in jedem Fall die erforderlichen Maßnahmen ergreifen, um bei der Kombination dieser Daten aus verschiedenen Quellen die Kohärenz und Kompatibilität der Daten zu gewährleisten und sicherzustellen, dass die Endergebnisse für das Lebenszyklus-Treibhauspotenzial zuverlässig sind.
+[DE-57] (heading) 4. NUTZFLÄCHE
+[DE-58] Das Lebenszyklus-Treibhauspotenzial ist in kg CO2-Äq/m2 Nutzfläche anzugeben.
+[DE-59] Die Mitgliedstaaten müssen festlegen, wie die Definition der Nutzfläche in der Praxis zur Berechnung des Lebenszyklus-Treibhauspotenzials neuer Gebäude zu verwenden ist. Die Nutzfläche muss der Fläche der Gebäudeteile entsprechen, die bei der Berechnung des Lebenszyklus-Treibhauspotenzials zu berücksichtigen sind, und darf nicht über die Gebäudehülle hinausgehen. Die Mitgliedstaaten müssen die auf nationaler Ebene festgelegte Nutzfläche anhand der Komponentenflächen beschreiben, die gemäß den Internationalen Flächenermittlungsstandards für Immobilien (International Property Measurement Standards, IPMS) (5) oder einer gleichwertigen Norm, die die Transparenz, Kohärenz und Vergleichbarkeit von Flächenmessungen gewährleistet, definiert sind.
+[DE-60] Das Lebenszyklus-Treibhauspotenzial wird im Ausweis über die Gesamtenergieeffizienz des Gebäudes gemäß Artikel 19 und Anhang V oder gegebenenfalls des Gebäudeteils berechnet und offengelegt. Sofern relevant, können die Mitgliedstaaten Vorschriften für die Zuordnung der Emissionen von Gebäudekomponenten festlegen, die zu mehreren Gebäuden gehören. Mit diesen Vorschriften muss sichergestellt werden, dass die Berechnung des Lebenszyklus-Treibhauspotenzials der verschiedenen Gebäude und Projekte fair, transparent und kohärent ist.
+[DE-61] (heading) 5. ANWENDUNGSBEREICH DER LEBENSZYKLUSPHASEN
+[DE-62] Das Lebenszyklus-Treibhauspotenzial wird für jede erforderliche Lebenszyklusphase gemäß Tabelle 2 berechnet. Die Mitgliedstaaten können beschließen, optionale Lebenszyklusphasen von der Berechnung gemäß Tabelle 2 auszuschließen.
+[DE-63] Wenn aufgrund der auf Produktebene verfügbaren Informationen mehrere Szenarien möglich sind, muss die für jede Lebenszyklusphase erfolgende Berechnung auf Gebäudeebene für das Gebäudeprojekt oder das Gebäude so repräsentativ wie möglich sein. Sind keine zuverlässigen Informationen verfügbar oder ist eine vereinfachte Berechnung angebracht, können die Mitgliedstaaten beschließen, für die Berechnung die Verwendung eines Standardszenarios nach dem Grundsatz des Worst-Case-Szenarios zuzulassen.
+[DE-64] Die Mitgliedstaaten können Standardwerte für alle Lebenszyklusphasen oder Teillebenszyklusphasen im Einklang mit den in Abschnitt 3 genannten Anforderungen an die Daten für die Berechnung festlegen, um Datenlücken zu schließen oder die Berechnung erforderlichenfalls zu vereinfachen.
+[DE-65] (heading) Tabelle 2
+[DE-66] (heading) Zu berechnende Lebenszyklusphasen gemäß EN 15978:2011 und prEN 15978:2025 und unter Berücksichtigung späterer Normen in Bezug auf die Nachhaltigkeit von Bauwerken und die Berechnungsmethode für die Bewertung der Umweltverträglichkeit von Gebäuden
+[DE-67] A1:
+[DE-68] Rohstoffbereitstellung
+[DE-69] A1:
+[DE-70] Gewinnung und vorgelagerte Produktion
+[DE-71] A2:
+[DE-72] Transport
+[DE-73] A2:
+[DE-74] Transport zum Werk
+[DE-75] A3:
+[DE-76] Herstellung
+[DE-77] A3:
+[DE-78] Herstellung
+[DE-79] A4:
+[DE-80] Transport
+[DE-81] A4:
+[DE-82] Transport
+[DE-83] A5:
+[DE-84] Bau/Installationsprozess
+[DE-85] A5:
+[DE-86] Bau/Installationsprozess
+[DE-87] B1:
+[DE-88] Nutzung
+[DE-89] B1:
+[DE-90] Nutzung
+[DE-91] B1.1:
+[DE-92] Emissionen aus Materialien und Karbonisierung
+[DE-93] B1.2:
+[DE-94] Diffuse Emissionen von Kältemitteln
+[DE-95] B2:
+[DE-96] Instandhaltung
+[DE-97] B2:
+[DE-98] Instandhaltung
+[DE-99] B3:
+[DE-100] Instandsetzung
+[DE-101] B3:
+[DE-102] Instandsetzung
+[DE-103] B4:
+[DE-104] Austausch
+[DE-105] B4:
+[DE-106] Austausch von Gebäudekomponenten
+[DE-107] B5:
+[DE-108] Modernisierung
+[DE-109] B5:
+[DE-110] Modernisierung
+[DE-111] B6:
+[DE-112] Energieverbrauch im Betrieb
+[DE-113] B6:
+[DE-114] Energieverbrauch im Betrieb
+[DE-115] B6.1:
+[DE-116] Regulierte gebäudeintegrierte Systeme (Dienste)
+[DE-117] B6.2:
+[DE-118] Nicht regulierte gebäudeintegrierte Systeme (Dienste)
+[DE-119] B6.3:
+[DE-120] Sonstiger Energieverbrauch im Zusammenhang mit Tätigkeiten der Gebäudenutzer
+[DE-121] B7:
+[DE-122] Wasserverbrauch im Betrieb
+[DE-123] B7:
+[DE-124] Wasserverbrauch im Betrieb
+[DE-125] B7.1:
+[DE-126] Wesentliche gebäudeintegrierte Systeme (Toiletten, Duschen, Badezimmer, Heizung, Kühlung, Belüftung, Befeuchtung und Bewässerung)
+[DE-127] B7.2:
+[DE-128] Sonstige gebäudeintegrierte Systeme (Schwimmbecken, Saunas usw.)
+[DE-129] B7.3:
+[DE-130] Nicht gebäudeintegrierte Systeme (z. B. Geschirrspüler, Waschmaschinen usw.)
+[DE-131] B8:
+[DE-132] Gebäudeintegrierte Nutzeraktivitäten, die nicht unter B1-B7 fallen
+[DE-133] B8.1:
+[DE-134] Transport von Personen zum und vom Gebäude
+[DE-135] B8.2:
+[DE-136] Aufladen von Elektrofahrzeugen am Gebäudestandort
+[DE-137] B8.3:
+[DE-138] Sonstiges, z. B. Nutzung von Verbrauchsmaterial wie Papier für Büros, Möbeln oder nicht am Gebäude befestigter Geräte
+[DE-139] C1:
+[DE-140] Rückbau
+[DE-141] C1:
+[DE-142] Rückbau/Abbruch
+[DE-143] C2:
+[DE-144] Transport
+[DE-145] C2:
+[DE-146] Transport zur Abfallbehandlung oder -entsorgung
+[DE-147] C3:
+[DE-148] Abfallbehandlung für die Wiederverwendung, das Recycling und/oder die Verwertung
+[DE-149] C3:
+[DE-150] Abfallbehandlung für die Wiederverwendung, das Recycling und/oder die Verwertung
+[DE-151] C4:
+[DE-152] Entsorgung
+[DE-153] C4:
+[DE-154] Abfallentsorgung
+[DE-155] D:
+[DE-156] Vorteile und Belastungen jenseits der Systemgrenze
+[DE-157] D1:
+[DE-158] Wiederverwendung, Recycling und energetische Verwertung infolge der Nettoströme von Materialien, die die Systemgrenze verlassen
+[DE-159] D2:
+[DE-160] Potenzielle Vorteile und Belastungen durch Einspeisungen in die Versorgungsnetze (z. B. von elektrischer Energie, thermischer Energie, Trinkwasser)
+[DE-161] (heading) 6. ZUORDNUNG VON EMISSIONEN IM ZUSAMMENHANG MIT DEM ENERGIEVERBRAUCH DES GEBÄUDES UND DER ENERGIEERZEUGUNG AM STANDORT
+[DE-162] In Tabelle 3 sind die drei möglichen Ansätze für die Zuordnung grauer Emissionen im Zusammenhang mit dem Energieverbrauch eines Gebäudes und der Energieerzeugung am Standort dargestellt. Um Transparenz, Kohärenz und Genauigkeit bei der Berechnung zu gewährleisten, müssen die Mitgliedstaaten einen der in Tabelle 3 aufgeführten Ansätze auswählen, d. h. Ansatz A, Ansatz B1 oder Ansatz B2. Wird auf nationaler Ebene Ansatz B1 oder Ansatz B2 ausgewählt, müssen die Mitgliedstaaten die gewählten Zuordnungsregeln, die für die Berechnung im Einklang mit der Energieberechnung und den einschlägigen Normen erforderlich sind, öffentlich zugänglich machen.
+[DE-163] Für die Zwecke der Berechnung des Lebenszyklus-Treibhauspotenzials erfolgt die Zuordnung der betriebsbedingten Emissionen im Zusammenhang mit dem Energieverbrauch des Gebäudes und der Energieerzeugung am Standort in allen Lebenszyklusphasen im Einklang mit der gewählten Zuordnung der grauen Emissionen und gemäß EN 15978.
+[DE-164] (heading) Tabelle 3
+[DE-165] (heading) Berechnung der grauen Emissionen aus der Energieerzeugung aus erneuerbaren Quellen am Standort
+[DE-166] B1:
+[DE-167] Proportionale Zuordnung zum Gebäude auf der Grundlage des Anteils der für den Eigenverbrauch genutzten gewonnenen/erzeugten Energie
+[DE-168] B2:
+[DE-169] Zuordnung zum Gebäude für Komponenten, die in die Gebäudehülle integriert sind und ihre Oberfläche bilden, sowie proportionale Zuordnung der verbleibenden grauen Emissionen zum Gebäude auf der Grundlage des Anteils der für den Eigenverbrauch genutzten gewonnenen/erzeugten Energie
+[DE-170] (heading) 7. ANWENDUNGSBEREICH DER GEBÄUDEKOMPONENTEN UND DER TECHNISCHEN AUSRÜSTUNG
+[DE-171] Bei der Berechnung des Lebenszyklus-Treibhauspotenzials müssen mindestens die Gebäudekomponenten und technischen Ausrüstungen berücksichtigt werden, die in Tabelle 4 unter Ebene 2 für die Kategorien Gebäudehülle und Gebäudekern aufgeführt sind. Die Mitgliedstaaten müssen für eine umfassende und genaue Berechnung des Lebenszyklus-Treibhauspotenzials sorgen, wobei sie auf nationaler Ebene die Gebäudekomponenten und die technische Ausrüstung eines Gebäudes, die für die Berechnung des Lebenszyklus-Treibhauspotenzials erforderlich sind, klar beschreiben. Dazu können die Mitgliedstaaten die für die Ebenen 3 und 4 der Tabelle 4 aufgeführten Beispiele nutzen und wesentliche Abweichungen in den nationalen Rechtsvorschriften angeben.
+[DE-172] Gebäudekomponenten und technische Ausrüstung oder Systeme, die unter den Ausweis über die Gesamtenergieeffizienz des bewerteten Gebäudes fallen, müssen bei der Berechnung berücksichtigt werden, wenn die Mitgliedstaaten der Auffassung sind, dass das Eigentumsrecht an ihnen und ihre Instandhaltung teilweise oder ausschließlich in der Verantwortung des Gebäudeeigentümers liegen (6), auch wenn sie sich außerhalb des bewerteten Gebäudes befinden und von diesem strukturell unabhängig sind. Wenn sich Gebäudekomponenten und technische Ausrüstung außerhalb des bewerteten Gebäudes befinden und von diesem strukturell unabhängig sind, werden die mit diesen Gebäudekomponenten und technischen Ausrüstungen verbundenen Emissionen bei der Analyse der grauen und der betriebsbedingten CO2-Emissionen berücksichtigt, jedoch nicht ihre Flächen.
+[DE-173] Die Mitgliedstaaten können es in Betracht ziehen, generische Daten oder Standardwerte für alle in Tabelle 4 aufgeführten Ebenen im Einklang mit den in Abschnitt 3 genannten Anforderungen an die Daten für die Berechnung festzulegen, um Datenlücken zu schließen oder die Berechnung erforderlichenfalls zu vereinfachen.
+[DE-174] (heading) Tabelle 4
+[DE-175] (heading) Hierarchische Anwendungsbereiche von Gebäudekomponenten und technischer Ausrüstung
+[DE-176] —
+[DE-177] Makadam- oder Asphaltoberflächen
+[DE-178] —
+[DE-179] Mauerwerk, Pflastersteine, Platten, Kopfstein, Naturstein
+[DE-180] —
+[DE-181] Kies, Splitt, Holzspäne
+[DE-182] —
+[DE-183] Rasengittermatten
+[DE-184] —
+[DE-185] Oberflächen für Spielplätze, Sportplätze oder andere Sondernutzungen
+[DE-186] —
+[DE-187] Alle Systeme zur Oberflächenentwässerung und/oder zur Dämpfung
+[DE-188] —
+[DE-189] Stufen, Treppen und Rampen (einschließlich Unterbau, Körper und Oberfläche) außerhalb der ausgewiesenen Gebäudelinie
+[DE-190] (heading) 8. ERGEBNISSE DER BERECHNUNG DES LEBENSZYKLUS-TREIBHAUSPOTENZIALS
+[DE-191] Bei der Angabe der Ergebnisse im Ausweis über die Gesamtenergieeffizienz des Gebäudes muss das Lebenszyklus-Treibhauspotenzial des Gebäudes in einem transparenten Format angegeben werden, wobei mindestens für jede Lebenszyklusphase gemäß Tabelle 5 Ergebnisse anzugeben sind.
+[DE-192] (heading) Tabelle 5
+[DE-193] (heading) Offenlegung des Lebenszyklus-Treibhauspotenzials im Ausweis über die Gesamtenergieeffizienz des Gebäudes
+[DE-194] ELI: http://data.europa.eu/eli/reg_del/2026/52/oj
+[DE-195] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32026R0052
+TITLE: 
+[FR-00] (heading) RÈGLEMENT DÉLÉGUÉ (UE) 2026/52 DE LA COMMISSION
+[FR-01] (heading) du 16 décembre 2025
+[FR-02] (heading) modifiant l’annexe III de la directive (UE) 2024/1275 du Parlement européen et du Conseil en ce qui concerne le cadre de l’Union pour le calcul national du potentiel de réchauffement planétaire tout au long du cycle de vie
+[FR-03] LA COMMISSION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-05] vu la directive (UE) 2024/1275 du Parlement européen et du Conseil du 24 avril 2024 sur la performance énergétique des bâtiments (1), et notamment son article 7, paragraphe 3,
+[FR-06] considérant ce qui suit:
+[FR-07] (1)
+[FR-08] Conformément à l’article 7, paragraphe 2, de la directive (UE) 2024/1275, les États membres doivent veiller à ce que le potentiel de réchauffement planétaire (PRP) tout au long du cycle de vie soit calculé et indiqué dans le certificat de performance énergétique des bâtiments neufs conformément à l’annexe III de ladite directive. Les États membres peuvent décider d’exclure de l’obligation de calculer le PRP tout au long du cycle de vie les catégories de bâtiments qu’ils excluent de l’obligation de disposer d’un certificat de performance énergétique en vertu de l’article 20, paragraphe 6, de ladite directive.
+[FR-09] (2)
+[FR-10] Un cadre harmonisé de l’Union pour le calcul national du PRP tout au long du cycle de vie est nécessaire pour le secteur de la construction afin de promouvoir la comparabilité des émissions de gaz à effet de serre tout au long du cycle de vie dans l’ensemble de l’Union, facilitant ainsi l’évaluation de l’incidence sur le climat des différents produits et activités liés au bâtiment.
+[FR-11] (3)
+[FR-12] Un cadre de l’Union pour le calcul national du PRP tout au long du cycle de vie devrait prévoir une méthode commune et un ensemble de règles permettant aux États membres de calculer les émissions de gaz à effet de serre tout au long du cycle de vie de manière cohérente et transparente, en vue de la publication des résultats dans le certificat de performance énergétique du bâtiment. En combinaison avec la déclaration des effets sur le changement climatique tout au long du cycle de vie des produits de construction au titre des règlements (UE) no 305/2011 (2) et (UE) 2024/3110 (3) du Parlement européen et du Conseil (le règlement applicable dépend du produit de construction en question), le cadre de l’Union soutient la création de marchés pilotes pour les produits à faible intensité de carbone qui réduisent les émissions tout au long du cycle de vie des bâtiments. L’absence d’un tel cadre de l’Union peut entraîner des incohérences et des inégalités de traitement entre les opérateurs économiques, compromettant ainsi l’efficacité et la cohérence des politiques de l’Union en matière de climat.
+[FR-13] (4)
+[FR-14] Afin de garantir des conditions de concurrence équitables et de faciliter la transition vers une approche unifiée, il est nécessaire d’établir un cadre uniforme établissant des principes communs pour les outils ou méthodes nationaux existants établis avant l’adoption de la directive (UE) 2024/1275 et les outils ou méthodes qui seraient mis au point à l’avenir.
+[FR-15] (5)
+[FR-16] Le cadre de l’Union devrait offrir un certain niveau d’adaptabilité, permettant aux États membres d’intégrer leurs outils ou méthodes nationaux officiels existants dans la nouvelle approche unifiée, tout en veillant à ce que le cadre global reste cohérent et favorise la comparabilité des résultats dans l’ensemble de l’Union.
+[FR-17] (6)
+[FR-18] Le cadre de l’Union pour l’évaluation du PRP tout au long du cycle de vie devrait s’appuyer sur des normes et des méthodes reconnues au niveau international, en particulier la norme EN 15978 (EN 15978:2011 Contribution des ouvrages de construction au développement durable. Évaluation de la performance environnementale des bâtiments — Méthode de calcul) et tenir compte de toute norme ultérieure relative à la durabilité des travaux de construction et à la méthode de calcul pour l’évaluation de la performance environnementale des bâtiments, tout en promouvant le stockage du carbone dans ou sur les bâtiments, la construction à longue durée et l’économie circulaire dans la construction, y compris la réutilisation et le recyclage des matériaux et la conception en vue du démontage. Le cadre de l’Union devrait également prendre en considération les initiatives existantes, y compris le cadre commun «Level(s)» de l’Union pour l’indicateur 1.2 et les cadres nationaux officiels, afin de garantir un niveau élevé de protection de l’environnement et la cohérence avec les outils et méthodes nationaux existants et les efforts déployés au niveau mondial pour lutter contre le changement climatique.
+[FR-19] (7)
+[FR-20] Le cadre de l’Union devrait établir un champ d’application uniforme des éléments de bâtiment et des équipements techniques, qui réduise au minimum les obstacles commerciaux entre les États membres et facilite la compréhension et la comparaison des résultats, tout en permettant également de recenser les sources d’émission. Un niveau de détail équilibré dans l’éventail uniforme des éléments de bâtiment et des équipements techniques est nécessaire pour obtenir des résultats précis et comparables, étant donné qu’une généralité excessive ou des niveaux de détail variables pourraient conduire à des approches incohérentes et à une perception inéquitable de l’incidence environnementale des différents projets et solutions.
+[FR-21] (8)
+[FR-22] Afin de réduire efficacement les émissions de gaz à effet de serre sur l’ensemble du cycle de vie, le PRP tout au long du cycle de vie devrait être calculé ou estimé dès la phase de conception, avant le début de la construction du bâtiment, lorsque des modifications peuvent encore être apportées à la conception du bâtiment.
+[FR-23] (9)
+[FR-24] Les résultats publiés dans le certificat de performance énergétique devraient refléter l’état tel que construit, afin de garantir que les émissions réelles de gaz à effet de serre du bâtiment achevé sont correctement comptabilisées.
+[FR-25] (10)
+[FR-26] Afin de garantir la précision et la cohérence des calculs du PRP tout au long du cycle de vie, la surface de plancher utile utilisée dans les calculs devrait être clairement définie, de manière à éviter que le potentiel des zones à faible incidence ne réduise artificiellement le PRP global du bâtiment sur l’ensemble du cycle de vie. Le cadre de l’Union devrait donc exiger la transparence en ce qui concerne les surfaces au solde plancher utilisées dans le calcul, en imposant que les règles nationales tiennent compte des normes internationalement reconnues, tout en laissant aux États membres une certaine marge de manœuvre pour définir la surface de plancher utile au niveau national.
+[FR-27] (11)
+[FR-28] Afin de garantir l’exactitude et la fiabilité du calcul du PRP tout au long du cycle de vie, il convient d’établir une hiérarchie claire des données d’entrée en fonction de leur qualité et de leur précision. Le calcul du PRP tout au long du cycle de vie devrait donner la priorité à l’utilisation des données publiées en vertu des actes juridiques pertinents de l’Union, y compris le règlement (UE) 2024/3110, qui établit des règles harmonisées pour la commercialisation des produits de construction.
+[FR-29] (12)
+[FR-30] Dans les régions ultrapériphériques, au sens de l’article 349 du TFUE, les États membres peuvent envisager de simplifier le calcul du PRP tout au long du cycle de vie du bâtiment en autorisant une utilisation étendue des données par défaut dans ces régions, afin de tenir compte de la possibilité d’exemption reconnue par le règlement (UE) 2024/3110 applicable aux produits de construction mis sur le marché dans les régions ultrapériphériques.
+[FR-31] (13)
+[FR-32] Le PRP tout au long du cycle de vie du bâtiment indiqué dans le certificat de performance énergétique devrait être déclaré dans un format transparent, avec des résultats au moins pour chaque étape du cycle de vie. À d’autres fins, notamment le contrôle et la vérification ainsi que la collecte de données en vue de la fixation et de la mise à jour de valeurs limites au niveau national, les États membres sont encouragés à recueillir des informations plus détaillées sur le PRP du cycle de vie des bâtiments.
+[FR-33] (14)
+[FR-34] Il y a donc lieu de modifier la directive (UE) 2024/1275 en conséquence,
+[FR-35] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-36] (heading) Article premier
+[FR-37] L’annexe III de la directive (UE) 2024/1275 est remplacée par le texte figurant à l’annexe du présent règlement.
+[FR-38] (heading) Article 2
+[FR-39] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-40] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-41] Fait à Bruxelles, le 16 décembre 2025.
+[FR-42] (heading) ANNEXE
+[FR-43] (heading) ANNEXE III
+[FR-44] (heading) Calcul du PRP tout au long du cycle de vie des bâtiments neufs en application de l’article 7, paragraphe 2
+[FR-45] (heading) 1. CADRE GÉNÉRAL
+[FR-46] La présente annexe établit un cadre de l’Union pour le calcul national du PRP tout au long du cycle de vie, en vue de la publication des résultats dans le certificat de performance énergétique du bâtiment conformément à l’article 7, paragraphe 2. Aux fins de la vérification du respect d’une valeur limite conformément à l’article 7, paragraphe 5, les États membres peuvent décider d’exclure certaines parties des étapes du cycle de vie et certaines parties du champ d’application des éléments de bâtiment, par exemple en appliquant des coefficients pondérés associés à la date d’émission au cours du cycle de vie du bâtiment.
+[FR-47] Le PRP tout au long du cycle de vie des bâtiments neufs est calculé conformément aux exigences minimales énoncées dans la présente annexe et conformément aux parties pertinentes de la norme EN 15978 (EN 15978:2011 Contribution des ouvrages de construction au développement durable. Évaluation de la performance environnementale des bâtiments — Méthode de calcul) et en tenant compte de toute norme ultérieure relative à la durabilité des travaux de construction et de la méthode de calcul pour l’évaluation de la performance environnementale des bâtiments. Cela ne constitue pas une codification juridique de cette norme.
+[FR-48] Le PRP tout au long du cycle de vie indiqué dans le certificat de performance énergétique (CPE) du bâtiment doit refléter l’état tel que construit.
+[FR-49] (heading) 2. PÉRIODE DE RÉFÉRENCE POUR LE CALCUL
+[FR-50] Le PRP tout au long du cycle de vie est calculé sur une période d’étude de référence de 50 ans (1).
+[FR-51] (heading) 3. DONNÉES POUR LE CALCUL
+[FR-52] Les données publiées conformément aux règlements (UE) no 305/2011 (2) ou (UE) 2024/3110 (3) du Parlement européen et du Conseil, dénommées “données disponibles au titre du règlement sur les produits de construction” dans le tableau 1, sont utilisées lorsqu’elles sont disponibles. Si cela est compatible avec les “données disponibles au titre du règlement sur les produits de construction”, les données publiées conformément aux règlements sur les produits adoptés sur la base de la directive 2009/125/CE, du règlement (UE) 2017/1369 ou du règlement (UE) 2024/1781 du Parlement européen et du Conseil (4), dénommées “données disponibles au titre de la législation sur l’écoconception et l’étiquetage énergétique” dans le tableau 1, sont également utilisées. Si ces données ne sont pas disponibles, d’autres types de données visées dans le tableau 1 peuvent être utilisés. Les États membres garantissent la plus grande précision et la plus grande fiabilité possible des résultats du calcul du PRP tout au long du cycle de vie et sont encouragés à autoriser l’utilisation de données spécifiques à un projet ou à un produit qui présentent une qualité et une précision supérieures à celles des données génériques ou des valeurs par défaut.
+[FR-53] (heading) Tableau 1
+[FR-54] (heading) Aperçu des définitions des différents types de données sur les produits de construction
+[FR-55] Les États membres établissent des règles claires, avec une approche cohérente et prudente, pour générer et mettre à jour des données génériques et des valeurs par défaut. Les États membres veillent à ce que les données nécessaires, y compris les données génériques et les valeurs par défaut, soient mises à la disposition du public, afin de permettre le calcul du PRP tout au long du cycle de vie pour les bâtiments neufs au plus tard aux dates fixées à l’article 7, paragraphe 2, y compris dans les cas où les données spécifiques au projet ou aux produits ne sont pas disponibles.
+[FR-56] Pour les types de données autres que les données disponibles au titre du règlement sur les produits de construction ou de la législation sur l’écoconception et l’étiquetage énergétique, les États membres sont encouragés à limiter la fragmentation du marché en reconnaissant les données disponibles fiables et compatibles publiées dans tout État membre, y compris les données spécifiques aux produits et les données spécifiques au projet calculées conformément aux normes EN 15804 ou EN 50693 ou à une norme compatible. En tout état de cause, les États membres prennent les mesures nécessaires pour assurer la cohérence et la compatibilité entre les données lorsqu’ils combinent ces données provenant de différentes sources et veiller à ce que les résultats finaux pour le PRP tout au long du cycle de vie soient fiables.
+[FR-57] (heading) 4. SURFACE DE PLANCHER UTILE
+[FR-58] Le PRP tout au long du cycle de vie est exprimé en kg de CO2eq/m2 de surface de plancher utile.
+[FR-59] Les États membres définissent la manière dont la définition de la surface de plancher utile doit être utilisée dans la pratique pour calculer le PRP tout au long du cycle de vie des bâtiments neufs. La surface de plancher utile correspond à la surface des parties du bâtiment qui sont couvertes par le calcul du PRP tout au long du cycle de vie et ne dépasse pas l’enveloppe du bâtiment. Les États membres décrivent au niveau national la surface de plancher utile adoptée en termes de surfaces constitutives, telles que définies conformément aux normes internationales de mesure de la propriété (IPMS) (5) ou à une norme équivalente, qui garantissent la transparence, la cohérence et la comparabilité des mesures de la surface de plancher.
+[FR-60] Le PRP tout au long du cycle de vie est calculé et communiqué dans le CPE du bâtiment, conformément à l’article 19 et à l’annexe V, ou de l’unité de bâtiment, le cas échéant. Le cas échéant, les États membres peuvent fixer des règles pour répartir les émissions des composants de bâtiment partagés par plusieurs bâtiments. Ces règles garantissent que le calcul du PRP tout au long du cycle de vie est équitable, transparent et cohérent pour les différents bâtiments et projets.
+[FR-61] (heading) 5. CHAMP D’APPLICATION DES ÉTAPES DU CYCLE DE VIE
+[FR-62] Le PRP tout au long du cycle de vie est calculé pour chaque étape du cycle de vie requise, comme indiqué dans le tableau 2. Les États membres peuvent décider d’exclure du calcul toute étape facultative du cycle de vie, comme indiqué dans le tableau 2.
+[FR-63] Pour chaque étape du cycle de vie, lorsque les informations disponibles au niveau du produit proposent plusieurs scénarios, le calcul au niveau du bâtiment doit être aussi représentatif que possible du projet immobilier ou du bâtiment. Lorsque des informations fiables ne sont pas disponibles ou qu’un calcul simplifié est pertinent, les États membres peuvent décider d’autoriser l’utilisation d’un scénario par défaut pour le calcul, sur la base du principe du scénario le plus défavorable.
+[FR-64] Les États membres peuvent adopter des valeurs par défaut pour toutes les étapes ou sous-phases du cycle de vie conformément aux exigences relatives aux données à utiliser pour le calcul énoncées à la section 3 afin de combler les lacunes dans les données ou lorsqu’il est nécessaire de simplifier le calcul.
+[FR-65] (heading) Tableau 2
+[FR-66] (heading) Phases du cycle de vie à calculer, conformément aux normes EN15978:2011 et prEN15978:2025 et en tenant compte de toute norme ultérieure relative à la durabilité des travaux de construction et de la méthode de calcul pour l’évaluation de la performance environnementale des bâtiments
+[FR-67] A1:
+[FR-68] Matière première utilisée
+[FR-69] A1:
+[FR-70] Extraction et production en amont
+[FR-71] A2:
+[FR-72] Transport
+[FR-73] A2:
+[FR-74] Transport vers l’usine
+[FR-75] A3:
+[FR-76] Fabrication
+[FR-77] A3:
+[FR-78] Fabrication
+[FR-79] A4:
+[FR-80] Transport
+[FR-81] A4:
+[FR-82] Transport
+[FR-83] A5:
+[FR-84] Processus d’installation de construction
+[FR-85] A5:
+[FR-86] Processus d’installation de construction
+[FR-87] B1:
+[FR-88] Utilisation
+[FR-89] B1:
+[FR-90] Utilisation
+[FR-91] B1.1:
+[FR-92] Émissions provenant des matériaux et de la carbonatation
+[FR-93] B1.2:
+[FR-94] Émissions fugitives de réfrigérants
+[FR-95] B2:
+[FR-96] Entretien
+[FR-97] B2:
+[FR-98] Entretien
+[FR-99] B3:
+[FR-100] Réparation
+[FR-101] B3:
+[FR-102] Réparation
+[FR-103] B4:
+[FR-104] Remplacement
+[FR-105] B4:
+[FR-106] Remplacement des éléments de bâtiment
+[FR-107] B5:
+[FR-108] Remise à neuf
+[FR-109] B5:
+[FR-110] Remise à neuf
+[FR-111] B6:
+[FR-112] Énergie consommée en phase opérationnelle
+[FR-113] B6:
+[FR-114] Énergie consommée en phase opérationnelle
+[FR-115] B6.1:
+[FR-116] Systèmes réglementés intégrés au bâtiment (services)
+[FR-117] B6.2:
+[FR-118] Systèmes intégrés (services) non réglementés
+[FR-119] B6.3:
+[FR-120] Autres consommations d’énergie liées aux activités des utilisateurs de bâtiments
+[FR-121] B7:
+[FR-122] Eau consommée en phase opérationnelle
+[FR-123] B7:
+[FR-124] Eau consommée en phase opérationnelle
+[FR-125] B7.1:
+[FR-126] Systèmes essentiels intégrés au bâtiment (toilettes, douches, salles de bains, chauffage, refroidissement, ventilation, humidification et irrigation)
+[FR-127] B7.2:
+[FR-128] Autres systèmes intégrés au bâtiment (piscines, saunas, etc.)
+[FR-129] B7.3:
+[FR-130] Systèmes non intégrés au bâtiment (par exemple, lave-vaisselle, lave-linge, etc.)
+[FR-131] B8:
+[FR-132] Activités des utilisateurs intégrées au bâtiment, non couvertes par B1-B7
+[FR-133] B8.1:
+[FR-134] Transport de personnes à destination et en provenance du bâtiment
+[FR-135] B8.2:
+[FR-136] Recharge des véhicules électriques à l’intérieur du chantier
+[FR-137] B8.3:
+[FR-138] Autres, comme l’utilisation de “consommables” tels que le papier de bureau ou le mobilier et le matériel non fixés au bâtiment
+[FR-139] C1:
+[FR-140] Déconstruction
+[FR-141] C1:
+[FR-142] Déconstruction/démolition
+[FR-143] C2:
+[FR-144] Transport
+[FR-145] C2:
+[FR-146] Transport jusqu’au traitement ou à l’élimination des déchets
+[FR-147] C3:
+[FR-148] Traitement des déchets en vue de leur réutilisation, recyclage et/ou valorisation
+[FR-149] C3:
+[FR-150] Traitement des déchets en vue de leur réutilisation, recyclage et/ou valorisation
+[FR-151] C4:
+[FR-152] Élimination
+[FR-153] C4:
+[FR-154] Élimination des déchets
+[FR-155] D:
+[FR-156] Avantages et charges en dehors de la limite du système
+[FR-157] D1:
+[FR-158] Réutilisation, recyclage et valorisation énergétique résultant des flux nets de matières sortant de la limite du système
+[FR-159] D2:
+[FR-160] Avantages et charges potentiels des services d’utilité publique exportés (par exemple, énergie électrique, énergie thermique, eau potable)
+[FR-161] (heading) 6. ALLOCATION DES ÉMISSIONS LIÉES À LA CONSOMMATION D’ÉNERGIE ET À LA PRODUCTION SUR SITE D’UN BÂTIMENT
+[FR-162] Le tableau 3 présente les trois approches possibles pour répartir les émissions intrinsèques liées à la consommation d’énergie et à la production énergétique sur site d’un bâtiment. Afin de garantir la transparence, la cohérence et la précision du calcul, les États membres choisissent l’une des approches énumérées dans le tableau 3, à savoir l’approche A, l’approche B1 ou l’approche B2. Si l’approche B1 ou B2 est adoptée au niveau national, les États membres mettent à la disposition du public les règles d’allocation choisies nécessaires au calcul conformément au calcul de l’énergie et aux normes applicables.
+[FR-163] Aux fins du calcul du PRP tout au long du cycle de vie, l’allocation des émissions opérationnelles liées à la consommation d’énergie et à la production énergétique sur site d’un bâtiment à toutes les étapes du cycle de vie est effectuée conformément au choix de l’allocation des émissions intrinsèques et conformément à la norme EN 15978.
+[FR-164] (heading) Tableau 3
+[FR-165] (heading) Calcul des émissions intrinsèques de la production d’énergie renouvelable sur site
+[FR-166] B1:
+[FR-167] Allocation proportionnelle au bâtiment sur la base de la part d’énergie captée/produite utilisée pour l’autoconsommation
+[FR-168] B2:
+[FR-169] Allocation au bâtiment pour les composants intégrés dans l’enveloppe du bâtiment et formant sa surface, et allocation proportionnelle des émissions intrinsèques restantes au bâtiment sur la base de la part d’énergie captée/produite utilisée pour l’autoconsommation
+[FR-170] (heading) 7. CHAMP D’APPLICATION DES ÉLÉMENTS DE BÂTIMENT ET DES ÉQUIPEMENTS TECHNIQUES
+[FR-171] Le calcul du PRP tout au long du cycle de vie inclut au minimum les éléments de bâtiment et les équipements techniques énumérés au niveau 2 sous les catégories de structure et de base du tableau 4. Les États membres garantissent un calcul complet et précis du PRP tout au long du cycle de vie, décrivant clairement au niveau national les éléments de bâtiment et l’équipement technique d’un bâtiment requis pour le calcul du PRP tout au long du cycle de vie. À cette fin, les États membres peuvent suivre les exemples présentés aux niveaux 3 et 4 du tableau 4 et prévoir tout écart substantiel dans la législation nationale.
+[FR-172] Les éléments de bâtiment et les équipements ou systèmes techniques couverts par le CPE du bâtiment évalué sont pris en compte dans le calcul si les États membres considèrent que leur propriété et leur entretien relèvent partiellement ou exclusivement de la responsabilité du propriétaire du bâtiment (6), même s’ils sont extérieurs et structurellement indépendants du bâtiment évalué. Lorsque des éléments de bâtiment et des équipements techniques sont extérieurs au bâtiment évalué et structurellement indépendants de celui-ci, les émissions associées à ces éléments de bâtiment et à ces équipements techniques sont prises en compte dans l’analyse du carbone intrinsèque et du carbone opérationnel, mais leur surface de plancher n’est pas prise en compte pour les surfaces de plancher.
+[FR-173] Les États membres peuvent envisager d’adopter des données génériques ou des valeurs par défaut pour tous les éléments mentionnés dans les niveaux du tableau 4, conformément aux exigences relatives aux données à utiliser pour le calcul énoncées à la section 3 afin de combler les lacunes dans les données ou lorsqu’il est nécessaire de simplifier le calcul.
+[FR-174] (heading) Tableau 4
+[FR-175] (heading) Hiérarchie des éléments de bâtiment et des équipements techniques
+[FR-176] —
+[FR-177] finition macadam ou asphalte enrobée,
+[FR-178] —
+[FR-179] maçonnerie, pavage, tuiles, cailloux, pavés,
+[FR-180] —
+[FR-181] graviers, éclats de pierre, copeaux de bois,
+[FR-182] —
+[FR-183] dalles alvéolées pour gazon,
+[FR-184] —
+[FR-185] surfaces conçues pour les aires de jeux, les sports ou d’autres usages spécialisés,
+[FR-186] —
+[FR-187] tous les systèmes nécessaires à la gestion du drainage et/ou de l’atténuation des eaux de surface,
+[FR-188] —
+[FR-189] arches, escaliers et rampes (y compris substructure, pose et finition) à l’extérieur de la ligne de construction désignée.
+[FR-190] (heading) 8. RÉSULTATS DU PRP TOUT AU LONG DU CYCLE DE VIE
+[FR-191] Aux fins de la communication des résultats dans le CPE du bâtiment, le PRP du bâtiment tout au long du cycle de vie est communiqué dans un format transparent, montrant les résultats au moins pour chaque étape du cycle de vie conformément au tableau 5.
+[FR-192] (heading) Tableau 5
+[FR-193] (heading) Informations relatives au PRP tout au long du cycle de vie dans le certificat de performance énergétique (CPE) du bâtiment
+[FR-194] ELI: http://data.europa.eu/eli/reg_del/2026/52/oj
+[FR-195] ISSN 1977-0693 (electronic edition)

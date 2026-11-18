@@ -1,0 +1,1399 @@
+# RELEASE celex_32025R1305
+
+## EN  http://publications.europa.eu/resource/celex/32025R1305
+TITLE: Commission Regulation (EU) 2025/1305 of 2 July 2025 amending Annexes II, III and IV to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for amidosulfuron, azoxystrobin, hexythiazox, isoxaben, picloram, propamocarb, sodium silver thiosulfate and tefluthrin in or on certain products
+[EN-00] (heading) COMMISSION REGULATION (EU) 2025/1305
+[EN-01] (heading) of 2 July 2025
+[EN-02] (heading) amending Annexes II, III and IV to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for amidosulfuron, azoxystrobin, hexythiazox, isoxaben, picloram, propamocarb, sodium silver thiosulfate and tefluthrin in or on certain products
+[EN-03] (heading) (Text with EEA relevance)
+[EN-04] THE EUROPEAN COMMISSION,
+[EN-05] Having regard to the Treaty on the Functioning of the European Union,
+[EN-06] Having regard to Regulation (EC) No 396/2005 of the European Parliament and of the Council of 23 February 2005 on maximum residue levels of pesticides in or on food and feed of plant and animal origin and amending Council Directive 91/414/EEC (1), and in particular Article 5(1) and Article 14(1), point (a), thereof,
+[EN-07] Whereas:
+[EN-08] (1)
+[EN-09] For amidosulfuron, azoxystrobin, hexythiazox, isoxaben, propamocarb and tefluthrin, maximum residue levels (‘MRLs’) were set in Annex II to Regulation (EC) No 396/2005. For picloram, MRLs were set in Part A of Annex III to Regulation (EC) No 396/2005. For sodium silver thiosulfate, no specific MRLs were set. Therefore, for this active substance the default value of 0,01 mg/kg laid down in Article 18(1), point (b), of Regulation (EC) No 396/2005 applies.
+[EN-10] (2)
+[EN-11] As regards azoxystrobin, an application for an import tolerance was submitted for melons and watermelons based on uses in Brazil, pursuant to Article 6(2) and (4) of Regulation (EC) No 396/2005. As regards hexythiazox, such an import tolerance application was submitted for blackberries and raspberries based on uses in the United States.
+[EN-12] (3)
+[EN-13] As regards propamocarb, an application requesting a modification of the existing MRLs was submitted for small radish leaves and radishes, pursuant to Article 6(1) of Regulation (EC) No 396/2005. As regards picloram, such an application was submitted for swine fat and liver, bovine liver, sheep liver, goat liver, equine fat and liver, other farmed terrestrial animals’ fat, liver and ‘others’, and ‘honey and other apiculture products’.
+[EN-14] (4)
+[EN-15] In accordance with Articles 8 and 9 of Regulation (EC) No 396/2005, all those applications were evaluated by the Member States concerned and the evaluation reports were forwarded to the Commission. The Commission forwarded the applications, the evaluation reports and the supporting dossiers to the European Food Safety Authority (‘the Authority’).
+[EN-16] (5)
+[EN-17] The Authority assessed the applications and the evaluation reports, examining in particular the risks to consumers and, where relevant, to animals, and gave reasoned opinions on the proposed MRLs (2). It forwarded those opinions to the applicants, the Commission and the Member States and made them available to the public.
+[EN-18] (6)
+[EN-19] As regards those applications, the Authority concluded that the data were appropriate to derive or confirm the MRL proposals for the commodities under assessment. For picloram, the Authority proposed a new residue definition for enforcement applicable to plant products and honey as ‘picloram, free and conjugated, expressed as picloram’ instead of ‘picloram’ only, based on the metabolic pattern identified in metabolism studies and the capabilities of enforcement analytical methods. For picloram, no change of the existing MRLs for livestock tissues is recommended by the Authority.
+[EN-20] (7)
+[EN-21] It is therefore appropriate to set the requested MRLs for azoxystrobin in melons and watermelons; for hexythiazox in blackberries and raspberries; for picloram in swine fat and liver, bovine liver, sheep liver, goat liver, equine fat and liver, other farmed terrestrial animals’ fat, liver and ‘others’, and ‘honey and other apiculture products’ at the level recommended by the Authority.
+[EN-22] (8)
+[EN-23] For propamocarb, according to Commission Regulation (EU) 2024/3196 (3) small radish leaves are included in Part B of Annex I to Regulation (EC) No 396/2005 to which the same MRLs as to Roman rocket/rucola in Part A of that Annex apply. The Authority noted that the current MRL in Roman rocket/rucola is lower than the proposed MRL in small radish leaves. It concluded that consideration by risk managers is required to decide how to implement the proposed MRL for small radish leaves.
+[EN-24] (9)
+[EN-25] Given that the Authority concluded that the MRL value proposed for radish leaves is safe for consumers considering consumption data for Roman rocket/rucola, it is appropriate to set that MRL for propamocarb in Roman rocket/rucola and in radishes at the level recommended by the Authority.
+[EN-26] (10)
+[EN-27] As regards isoxaben, an application requesting a modification of the existing MRL in dry beans and dry peas was submitted pursuant to Article 6(1) of Regulation (EC) No 396/2005. As regards this application, a Member State made a request to use the fast-track procedure, provided for in the Technical Guidelines on the MRL setting procedure (4), to set an MRL based on residue trials for beans (without pods).
+[EN-28] (11)
+[EN-29] The Authority assessed residue trials on beans (without pods) in the framework of the review of the existing MRLs for isoxaben and gave a reasoned opinion on the proposed MRL (5). That opinion relies on the current scientific and technical knowledge on the subject. As it is appropriate to extrapolate from the residue trials on beans (without pods) to dry beans and dry peas, it is unnecessary to request the Authority to provide a reasoned opinion on beans and peas specifically.
+[EN-30] (12)
+[EN-31] It is therefore appropriate to set the MRL for isoxaben in dry beans and dry peas in Annex II to Regulation (EC) No 396/2005 at the same level as the MRL for beans (without pods).
+[EN-32] (13)
+[EN-33] As regards tefluthrin, an application requesting a modification of the existing MRL for tefluthrin in horseradishes, jerusalem artichokes, parsnips, salsifies and parsley roots was submitted pursuant to Article 6(1) of Regulation (EC) No 396/2005.
+[EN-34] (14)
+[EN-35] As regards that application, a Member State made a request to use the fast-track procedure, provided for in the Technical Guidelines on the MRL setting procedure, to set an MRL based on residue trials on carrots.
+[EN-36] (15)
+[EN-37] The Authority assessed residue trials on carrots in the framework of the review of the existing MRLs for tefluthrin and gave a reasoned opinion on the proposed MRL (6). That opinion relied on the current scientific and technical knowledge on the subject. As it is appropriate to extrapolate from the residue trials on carrots to horseradishes, Jerusalem artichokes, parsnips, salsifies and parsley roots, as confirmed by the Union guidelines on extrapolation of MRLs (7), it is unnecessary to request the Authority to provide a reasoned opinion on horseradishes, jerusalem artichokes, parsnips, salsifies and parsley roots specifically.
+[EN-38] (16)
+[EN-39] It is therefore appropriate to set the MRL for tefluthrin in horseradishes, jerusalem artichokes, parsnips, salsifies and parsley roots in Annex II to Regulation (EC) No 396/2005 at the same level as the MRL for carrots.
+[EN-40] (17)
+[EN-41] As regards amidosulfuron, additional information was submitted for the assessment of confirmatory data to address the data gaps identified following Article 12 of Regulation (EC) No 396/2005 for all representative commodities, including dry commodities (cereals). The applicant submitted information previously unavailable during the MRL review on analytical methods for dry commodities (8). The Authority concluded that the confirmatory data requirement as regards analytical methods for enforcement in dry commodities, specifically on barley, oat, rye and wheat, is satisfactorily met (9).
+[EN-42] (18)
+[EN-43] Therefore, it is appropriate to delete the footnotes for barley, oat, rye and wheat referring to the unavailability of analytical methods and to permanently set MRLs for amidosulfuron in barley, oat, rye and wheat in Annex II to Regulation (EC) No 396/2005.
+[EN-44] (19)
+[EN-45] Sodium silver thiosulfate was approved by Commission Implementing Regulation (EU) No 1195/2013 (10), which provides that only indoor uses in non-edible crops may be authorised for that substance. The conditions of use of that substance are not expected to lead to the presence of residues in food or feed commodities that may pose a risk to the consumer. Additionally, residues of silver from the use of sodium silver thiosulfate cannot be distinguished from residues resulting from the presence of silver in the environment, which occurs at higher levels. Moreover, thiosulfate degrades rapidly in the environment to substances that are also naturally occurring. Given that the Authority did not identify any concerns related to the properties of the substance (11), it is appropriate to include sodium silver thiosulfate in Annex IV to Regulation (EC) No 396/2005.
+[EN-46] (20)
+[EN-47] Regulation (EC) No 396/2005 should therefore be amended accordingly.
+[EN-48] (21)
+[EN-49] The measures provided for in this Regulation are in accordance with the opinion of the Standing Committee on Plants, Animals, Food and Feed,
+[EN-50] HAS ADOPTED THIS REGULATION:
+[EN-51] (heading) Article 1
+[EN-52] Annexes II, III and IV to Regulation (EC) No 396/2005 are amended in accordance with the Annex to this Regulation.
+[EN-53] (heading) Article 2
+[EN-54] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-55] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-56] Done at Brussels, 2 July 2025.
+[EN-57] (heading) ANNEX
+[EN-58] Annexes II, III and IV to Regulation (EC) No 396/2005 are amended as follows:
+[EN-59] (1)
+[EN-60] in Annex II the columns for amidosulfuron, azoxystrobin, hexythiazox, isoxaben, propamocarb and tefluthrin are replaced by the following:
+[EN-61] (heading) ‘ Pesticide residues and maximum residue levels (mg/kg)
+[EN-62] (a)
+[EN-63] grapes
+[EN-64] (b)
+[EN-65] strawberries
+[EN-66] (c)
+[EN-67] cane fruits
+[EN-68] (d)
+[EN-69] other small fruits and berries
+[EN-70] (a)
+[EN-71] edible peel
+[EN-72] (b)
+[EN-73] inedible peel, small
+[EN-74] (c)
+[EN-75] inedible peel, large
+[EN-76] (a)
+[EN-77] potatoes
+[EN-78] (b)
+[EN-79] tropical root and tuber vegetables
+[EN-80] (c)
+[EN-81] other root and tuber vegetables except sugar beets
+[EN-82] (a)
+[EN-83] Solanaceae and Malvaceae
+[EN-84] (b)
+[EN-85] cucurbits with edible peel
+[EN-86] (c)
+[EN-87] cucurbits with inedible peel
+[EN-88] (d)
+[EN-89] sweet corn
+[EN-90] (e)
+[EN-91] other fruiting vegetables
+[EN-92] (a)
+[EN-93] flowering brassica
+[EN-94] (b)
+[EN-95] head brassica
+[EN-96] (c)
+[EN-97] leafy brassica
+[EN-98] (d)
+[EN-99] kohlrabies
+[EN-100] (a)
+[EN-101] lettuces and salad plants
+[EN-102] (b)
+[EN-103] spinaches and similar leaves
+[EN-104] (c)
+[EN-105] grape leaves and similar species
+[EN-106] (d)
+[EN-107] watercresses
+[EN-108] (e)
+[EN-109] witloofs/Belgian endives
+[EN-110] (f)
+[EN-111] herbs and edible flowers
+[EN-112] (a)
+[EN-113] flowers
+[EN-114] (b)
+[EN-115] leaves and herbs
+[EN-116] (c)
+[EN-117] roots
+[EN-118] (d)
+[EN-119] any other parts of the plant
+[EN-120] (a)
+[EN-121] swine
+[EN-122] (b)
+[EN-123] bovine
+[EN-124] (c)
+[EN-125] sheep
+[EN-126] d)
+[EN-127] goat
+[EN-128] (e)
+[EN-129] equine
+[EN-130] (f)
+[EN-131] poultry
+[EN-132] (g)
+[EN-133] other farmed terrestrial animals
+[EN-134] (+)
+[EN-135] Pesticide-product combination for which a footnote exists. The list of footnotes is provided below.
+[EN-136] (heading) Amidosulfuron (R) (A)
+[EN-137] (R)
+[EN-138] The residue definition differs for the following combinations pesticide-code number: Amidosulfuron — code 1000000 except 1040000 : amidosulfuron (sum of amidosulfuron and desmethyl amidosulfuron, expressed as amidosulfuron)
+[EN-139] (A)
+[EN-140] The EU reference labs identified the reference standard for desmethyl amidosulfuron as commercially not available. When re-viewing the MRL, the Commission will take into account the commercial availability of the reference standard referred to in the first sentence by 23 July 2016, or, if that reference standard is not commercially available by that date, the unavailability of it.
+[EN-141] (heading) Azoxystrobin
+[EN-142] The European Food Safety Authority identified some information on toxicity of metabolites as unavailable. When reviewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 5 August 2024, or, if that information is not submitted by that date, the lack of it.
+[EN-143] 1011000 (a) swine
+[EN-144] 1011010 Muscle
+[EN-145] 1011020 Fat
+[EN-146] 1011030 Liver
+[EN-147] 1011040 Kidney
+[EN-148] 1011050 Edible offals (other than liver and kidney)
+[EN-149] 1011990 Others (2)
+[EN-150] 1012000 (b) bovine
+[EN-151] 1012010 Muscle
+[EN-152] 1012020 Fat
+[EN-153] 1012030 Liver
+[EN-154] 1012040 Kidney
+[EN-155] 1012050 Edible offals (other than liver and kidney)
+[EN-156] 1012990 Others (2)
+[EN-157] 1013000 (c) sheep
+[EN-158] 1013010 Muscle
+[EN-159] 1013020 Fat
+[EN-160] 1013030 Liver
+[EN-161] 1013040 Kidney
+[EN-162] 1013050 Edible offals (other than liver and kidney)
+[EN-163] 1013990 Others (2)
+[EN-164] 1014000 d) goat
+[EN-165] 1014010 Muscle
+[EN-166] 1014020 Fat
+[EN-167] 1014030 Liver
+[EN-168] 1014040 Kidney
+[EN-169] 1014050 Edible offals (other than liver and kidney)
+[EN-170] 1014990 Others (2)
+[EN-171] 1016000 (f) poultry
+[EN-172] 1016010 Muscle
+[EN-173] 1016020 Fat
+[EN-174] 1016030 Liver
+[EN-175] 1016040 Kidney
+[EN-176] 1016050 Edible offals (other than liver and kidney)
+[EN-177] 1016990 Others (2)
+[EN-178] 1020000 Milk
+[EN-179] 1020010 Cattle
+[EN-180] 1020020 Sheep
+[EN-181] 1020030 Goat
+[EN-182] 1020040 Horse
+[EN-183] 1020990 Others (2)
+[EN-184] 1030000 Birds eggs
+[EN-185] 1030010 Chicken
+[EN-186] 1030020 Duck
+[EN-187] 1030030 Geese
+[EN-188] 1030040 Quail
+[EN-189] 1030990 Others (2)
+[EN-190] (heading) Hexythiazox (any ratio of constituent isomers) (F)
+[EN-191] (F)
+[EN-192] Fat soluble
+[EN-193] The European Food Safety Authority identified some information on residue trials as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 20 January 2024, or, if that information is not submitted by that date, the lack of it.
+[EN-194] 0140010 Apricots
+[EN-195] 0140020 Cherries (sweet)
+[EN-196] 0140040 Plums
+[EN-197] 0401070 Soyabeans
+[EN-198] The European Food Safety Authority identified some information on analytical methods as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 20 January 2024, or, if that information is not submitted by that date, the lack of it.
+[EN-199] 1010000 Commodities from
+[EN-200] 1011000 (a) swine
+[EN-201] 1011010 Muscle
+[EN-202] 1011020 Fat
+[EN-203] 1011030 Liver
+[EN-204] 1011040 Kidney
+[EN-205] 1011050 Edible offals (other than liver and kidney)
+[EN-206] 1011990 Others (2)
+[EN-207] 1012000 (b) bovine
+[EN-208] 1012010 Muscle
+[EN-209] 1012020 Fat
+[EN-210] 1012030 Liver
+[EN-211] 1012040 Kidney
+[EN-212] 1012050 Edible offals (other than liver and kidney)
+[EN-213] 1012990 Others (2)
+[EN-214] 1013000 (c) sheep
+[EN-215] 1013010 Muscle
+[EN-216] 1013020 Fat
+[EN-217] 1013030 Liver
+[EN-218] 1013040 Kidney
+[EN-219] 1013050 Edible offals (other than liver and kidney)
+[EN-220] 1013990 Others (2)
+[EN-221] 1014000 d) goat
+[EN-222] 1014010 Muscle
+[EN-223] 1014020 Fat
+[EN-224] 1014030 Liver
+[EN-225] 1014040 Kidney
+[EN-226] 1014050 Edible offals (other than liver and kidney)
+[EN-227] 1014990 Others (2)
+[EN-228] 1015000 (e) equine
+[EN-229] 1015010 Muscle
+[EN-230] 1015020 Fat
+[EN-231] 1015030 Liver
+[EN-232] 1015040 Kidney
+[EN-233] 1015050 Edible offals (other than liver and kidney)
+[EN-234] 1015990 Others (2)
+[EN-235] 1016000 (f) poultry
+[EN-236] 1016010 Muscle
+[EN-237] 1016020 Fat
+[EN-238] 1016030 Liver
+[EN-239] 1016040 Kidney
+[EN-240] 1016050 Edible offals (other than liver and kidney)
+[EN-241] 1016990 Others (2)
+[EN-242] 1017000 (g) other farmed terrestrial animals
+[EN-243] 1017010 Muscle
+[EN-244] 1017020 Fat
+[EN-245] 1017030 Liver
+[EN-246] 1017040 Kidney
+[EN-247] 1017050 Edible offals (other than liver and kidney)
+[EN-248] 1017990 Others (2)
+[EN-249] 1020000 Milk
+[EN-250] 1020010 Cattle
+[EN-251] 1020020 Sheep
+[EN-252] 1020030 Goat
+[EN-253] 1020040 Horse
+[EN-254] 1020990 Others (2)
+[EN-255] (heading) Isoxaben
+[EN-256] The European Food Safety Authority identified some information on residue trials as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 6 March 2025, or, if that information is not submitted by that date, the lack of it.
+[EN-257] 0401090 Cotton seeds
+[EN-258] The European Food Safety Authority identified some information on residue trials and analytical methods as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 6 March 2025, or, if that information is not submitted by that date, the lack of it.
+[EN-259] 0631000 (a) flowers
+[EN-260] 0631010 Chamomile
+[EN-261] 0631020 Hibiscus/roselle
+[EN-262] 0631030 Rose
+[EN-263] 0631040 Jasmine
+[EN-264] 0631050 Lime/linden
+[EN-265] The European Food Safety Authority identified some information on analytical methods as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 6 March 2025, or, if that information is not submitted by that date, the lack of it.
+[EN-266] 0633000 (c) roots
+[EN-267] 0633010 Valerian
+[EN-268] 0633020 Ginseng
+[EN-269] 0700000 HOPS
+[EN-270] (heading) Propamocarb (Sum of propamocarb and its salts, expressed as propamocarb) (R)
+[EN-271] (R)
+[EN-272] The residue definition differs for the following combinations pesticide-code number: code 1000000 except 1016000 , 1030000 and 1040000 : N-oxide propamocarb; codes 1016000 and 1030000 : N-desmethyl propamocarb
+[EN-273] The European Food Safety Authority identified some information on residue trials as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 22 March 2016, or, if that information is not submitted by that date, the lack of it.
+[EN-274] 0241020 Cauliflowers
+[EN-275] 0251010 Lamb's lettuces/corn salads
+[EN-276] 0251030 Escaroles/broad-leaved endives
+[EN-277] 0251040 Cresses and other sprouts and shoots
+[EN-278] 0251050 Land cresses
+[EN-279] 0251070 Red mustards
+[EN-280] 0251080 Baby leaf crops (including brassica species)
+[EN-281] 0256000 (f) herbs and edible flowers
+[EN-282] 0256010 Chervil
+[EN-283] 0256020 Chives
+[EN-284] 0256030 Celery leaves
+[EN-285] 0256040 Parsley
+[EN-286] 0256050 Sage
+[EN-287] 0256060 Rosemary
+[EN-288] 0256070 Thyme
+[EN-289] 0256080 Basil and edible flowers
+[EN-290] 0256090 Laurel/bay leaves
+[EN-291] 0256100 Tarragon
+[EN-292] 0256990 Others (2)
+[EN-293] The European Food Safety Authority identified some information on analytical methods as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 22 March 2016, or, if that information is not submitted by that date, the lack of it.
+[EN-294] 1011010 Muscle
+[EN-295] 1011020 Fat
+[EN-296] 1011030 Liver
+[EN-297] 1011040 Kidney
+[EN-298] The European Food Safety Authority identified some information on analytical methods and a feeding study as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 22 March 2016 or, if that information is not submitted by that date, the lack of it.
+[EN-299] 1012010 Muscle
+[EN-300] 1012020 Fat
+[EN-301] 1012030 Liver
+[EN-302] 1012040 Kidney
+[EN-303] 1013010 Muscle
+[EN-304] 1013020 Fat
+[EN-305] 1013030 Liver
+[EN-306] 1013040 Kidney
+[EN-307] 1014010 Muscle
+[EN-308] 1014020 Fat
+[EN-309] 1014030 Liver
+[EN-310] 1014040 Kidney
+[EN-311] 1020000 Milk
+[EN-312] 1020010 Cattle
+[EN-313] 1020020 Sheep
+[EN-314] 1020030 Goat
+[EN-315] 1020040 Horse
+[EN-316] 1020990 Others (2)
+[EN-317] The European Food Safety Authority identified some information on analytical methods and the hen feeding study as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 22 March 2016 or, if that information is not submitted by that date, the lack of it.
+[EN-318] 1016010 Muscle
+[EN-319] 1016020 Fat
+[EN-320] 1016030 Liver
+[EN-321] 1030000 Birds eggs
+[EN-322] 1030010 Chicken
+[EN-323] 1030020 Duck
+[EN-324] 1030030 Geese
+[EN-325] 1030040 Quail
+[EN-326] 1030990 Others (2)
+[EN-327] (heading) Tefluthrin (tefluthrin including other mixtures of constituent isomers (sum of isomers)) (F)
+[EN-328] (F)
+[EN-329] Fat soluble
+[EN-330] The European Food Safety Authority identified some information on residue trials as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-331] 0213030 Celeriacs/turnip rooted celeries
+[EN-332] 0213100 Swedes/rutabagas
+[EN-333] 0213110 Turnips
+[EN-334] The European Food Safety Authority identified some information on metabolism as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-335] 0213080 Radishes
+[EN-336] 1030010 Chicken
+[EN-337] 1030030 Geese
+[EN-338] 1030040 Quail
+[EN-339] The European Food Safety Authority identified some information on residue trials including analyses of metabolites Ia, IV, VI as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-340] 0231010 Tomatoes
+[EN-341] The European Food Safety Authority identified some information on residue trials including analyses of metabolites Ia, IV, VI as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-342] 0231030 Aubergines/eggplants
+[EN-343] 0233010 Melons
+[EN-344] 0233030 Watermelons
+[EN-345] 0234000 (d) sweet corn
+[EN-346] 0251010 Lamb's lettuces/corn salads
+[EN-347] 0251040 Cresses and other sprouts and shoots
+[EN-348] 0251050 Land cresses
+[EN-349] 0251060 Roman rocket/rucola
+[EN-350] 0251070 Red mustards
+[EN-351] 0251080 Baby leaf crops (including brassica species)
+[EN-352] 0270030 Celeries
+[EN-353] 0270040 Florence fennels
+[EN-354] 0500010 Barley
+[EN-355] 0500030 Maize/corn
+[EN-356] 0500040 Common millet/proso millet
+[EN-357] 0500050 Oat
+[EN-358] 0500070 Rye
+[EN-359] 0500080 Sorghum
+[EN-360] 0500090 Wheat
+[EN-361] The European Food Safety Authority identified some information on residue trials including analyses of metabolites Ia, IV and VI, analytical methods and storage stability as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-362] 0270070 Rhubarbs
+[EN-363] The European Food Safety Authority identified some information on residue trials including analyses of metabolites Ia, IV, VI and analytical methods as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-364] 0401050 Sunflower seeds
+[EN-365] 0401070 Soyabeans
+[EN-366] The European Food Safety Authority identified some information on residue trials including analyses of metabolites Ia, IV, VI and analytical methods as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-367] 0401060 Rapeseeds/canola seeds
+[EN-368] 0401090 Cotton seeds
+[EN-369] The European Food Safety Authority identified some information on metabolism and feeding studies as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-370] 1016010 Muscle
+[EN-371] 1016030 Liver
+[EN-372] 1016040 Kidney
+[EN-373] 1016050 Edible offals (other than liver and kidney)
+[EN-374] The European Food Safety Authority identified some information on metabolism and feeding studies as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-375] 1016020 Fat
+[EN-376] The European Food Safety Authority identified some information on metabolism as unavailable. When re-viewing the MRL, the Commission will take into account the information referred to in the first sentence, if it is submitted by 7 July 2023, or, if that information is not submitted by that date, the lack of it.
+[EN-377] 1030020 Duck’
+[EN-378] (2)
+[EN-379] in Annex III, the column for picloram is replaced by the following:
+[EN-380] (heading) ‘ Pesticide residues and maximum residue levels (mg/kg)
+[EN-381] (a)
+[EN-382] grapes
+[EN-383] (b)
+[EN-384] strawberries
+[EN-385] (c)
+[EN-386] cane fruits
+[EN-387] (d)
+[EN-388] other small fruits and berries
+[EN-389] (a)
+[EN-390] edible peel
+[EN-391] (b)
+[EN-392] inedible peel, small
+[EN-393] (c)
+[EN-394] inedible peel, large
+[EN-395] (a)
+[EN-396] potatoes
+[EN-397] (b)
+[EN-398] tropical root and tuber vegetables
+[EN-399] (c)
+[EN-400] other root and tuber vegetables except sugar beets
+[EN-401] (a)
+[EN-402] Solanaceae and Malvaceae
+[EN-403] (b)
+[EN-404] cucurbits with edible peel
+[EN-405] (c)
+[EN-406] cucurbits with inedible peel
+[EN-407] (d)
+[EN-408] sweet corn
+[EN-409] (e)
+[EN-410] other fruiting vegetables
+[EN-411] (a)
+[EN-412] flowering brassica
+[EN-413] (b)
+[EN-414] head brassica
+[EN-415] (c)
+[EN-416] leafy brassica
+[EN-417] (d)
+[EN-418] kohlrabies
+[EN-419] (a)
+[EN-420] lettuces and salad plants
+[EN-421] (b)
+[EN-422] spinaches and similar leaves
+[EN-423] (c)
+[EN-424] grape leaves and similar species
+[EN-425] (d)
+[EN-426] watercresses
+[EN-427] (e)
+[EN-428] witloofs/Belgian endives
+[EN-429] (f)
+[EN-430] herbs and edible flowers
+[EN-431] (a)
+[EN-432] flowers
+[EN-433] (b)
+[EN-434] leaves and herbs
+[EN-435] (c)
+[EN-436] roots
+[EN-437] (d)
+[EN-438] any other parts of the plant
+[EN-439] (a)
+[EN-440] swine
+[EN-441] (b)
+[EN-442] bovine
+[EN-443] (c)
+[EN-444] sheep
+[EN-445] d)
+[EN-446] goat
+[EN-447] (e)
+[EN-448] equine
+[EN-449] (f)
+[EN-450] poultry
+[EN-451] (g)
+[EN-452] other farmed terrestrial animals
+[EN-453] (+)
+[EN-454] Pesticide-product combination for which a footnote exists. The list of footnotes is provided below.
+[EN-455] (heading) Picloram, free and conjugated, expressed as picloram (R)
+[EN-456] (R)
+[EN-457] The residue definition differs for the following combinations pesticide-code number: Code 1000000 except 1040000 : picloram’
+[EN-458] (3)
+[EN-459] in Annex IV the following entry is added:
+[EN-460] ‘ Sodium silver thiosulfate ’.
+[EN-461] ELI: http://data.europa.eu/eli/reg/2025/1305/oj
+[EN-462] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R1305
+TITLE: 
+[DE-00] (heading) VERORDNUNG (EU) 2025/1305 DER KOMMISSION
+[DE-01] (heading) vom 2. Juli 2025
+[DE-02] (heading) zur Änderung der Anhänge II, III und IV der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates hinsichtlich der Rückstandshöchstgehalte für Amidosulfuron, Azoxystrobin, Hexythiazox, Isoxaben, Picloram, Propamocarb, Natriumsilberthiosulfat und Tefluthrin in oder auf bestimmten Erzeugnissen
+[DE-03] (heading) (Text von Bedeutung für den EWR)
+[DE-04] DIE EUROPÄISCHE KOMMISSION —
+[DE-05] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-06] gestützt auf die Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates (1), insbesondere auf Artikel 5 Absatz 1 und Artikel 14 Absatz 1 Buchstabe a,
+[DE-07] in Erwägung nachstehender Gründe:
+[DE-08] (1)
+[DE-09] Für Amidosulfuron, Azoxystrobin, Hexythiazox, Isoxaben, Propamocarb und Tefluthrin wurden in Anhang II der Verordnung (EG) Nr. 396/2005 Rückstandshöchstgehalte (im Folgenden „RHG“) festgelegt. Für Picloram wurden in Anhang III Teil A der Verordnung (EG) Nr. 396/2005 RHG festgelegt. Für Natriumsilberthiosulfat wurden keine spezifischen RGH festgelegt. Daher gilt für diesen Wirkstoff der in Artikel 18 Absatz 1 Buchstabe b der Verordnung (EG) Nr. 396/2005 festgelegte Standardwert von 0,01 mg/kg.
+[DE-10] (2)
+[DE-11] In Bezug auf Azoxystrobin wurde gemäß Artikel 6 Absätze 2 und 4 der Verordnung (EG) Nr. 396/2005 ein Antrag auf eine Einfuhrtoleranz für Melonen und Wassermelonen auf der Grundlage von Verwendungen in Brasilien gestellt. In Bezug auf Hexythiazox wurde ein solcher Antrag auf Einfuhrtoleranz für Brombeeren und Himbeeren auf der Grundlage von Verwendungen in den Vereinigten Staaten gestellt.
+[DE-12] (3)
+[DE-13] In Bezug auf Propamocarb wurde gemäß Artikel 6 Absatz 1 der Verordnung (EG) Nr. 396/2005 ein Antrag auf Änderung der für kleine Rettichblätter und Rettiche geltenden RHG gestellt. In Bezug auf Picloram wurde ein solcher Antrag für Schweinefett und -leber, Rinderleber, Schafleber, Ziegenleber, Equidenfett und -leber, Fett, Leber und „Sonstige“ von sonstigen als Nutztiere gehaltenen Landtieren sowie „Honig und sonstige Imkereierzeugnisse“ gestellt.
+[DE-14] (4)
+[DE-15] Alle diese Anträge wurden gemäß den Artikeln 8 und 9 der Verordnung (EG) Nr. 396/2005 von den betreffenden Mitgliedstaaten bewertet, und die Bewertungsberichte wurden an die Kommission weitergeleitet. Die Kommission leitete die Anträge, die Bewertungsberichte und die beigefügten Unterlagen an die Europäische Behörde für Lebensmittelsicherheit (im Folgenden „Behörde“) weiter.
+[DE-16] (5)
+[DE-17] Die Behörde prüfte die Anträge und Bewertungsberichte, insbesondere im Hinblick auf die Risiken für Verbraucher und gegebenenfalls für Tiere, und gab mit Gründen versehene Stellungnahmen zu den vorgeschlagenen RHG ab (2). Diese Stellungnahmen wurden den Antragstellern, der Kommission und den Mitgliedstaaten übermittelt und der Öffentlichkeit zugänglich gemacht.
+[DE-18] (6)
+[DE-19] In Bezug auf diese Anträge kam die Behörde zu dem Schluss, dass die Daten geeignet sind, die RHG-Vorschläge für die zu bewertenden Waren abzuleiten oder zu bestätigen. Für Picloram schlug die Behörde eine neue Rückstandsdefinition für die Durchsetzung mit Geltung für pflanzliche Erzeugnisse und Honig als „Picloram (frei und konjugiert), ausgedrückt als Picloram“ anstelle von lediglich „Picloram“ vor, und zwar auf der Grundlage des in Metabolismusstudien ermittelten metabolischen Musters und der Leistungsfähigkeit der Analysemethoden für die Durchsetzung. Für Picloram empfiehlt die Behörde keine Änderung der geltenden RHG für Gewebe von Nutztieren.
+[DE-20] (7)
+[DE-21] Es ist daher angezeigt, die beantragten RHG für Azoxystrobin in Melonen und Wassermelonen, für Hexythiazox in Brombeeren und Himbeeren sowie für Picloram in Schweinefett und -leber, Rinderleber, Schafleber, Ziegenleber, Equidenfett und -leber, Fett, Leber und „Sonstiges“ von sonstigen als Nutztieren gehaltenen Landtieren sowie „Honig und sonstigen Imkereierzeugnissen“ auf die von der Behörde empfohlenen Werte festzulegen.
+[DE-22] (8)
+[DE-23] Für Propamocarb sind gemäß der Verordnung (EU) 2024/3196 der Kommission (3) kleine Rettichblätter in Anhang I Teil B der Verordnung (EG) Nr. 396/2005 aufgeführt, für die dieselben RHG wie für Salatrauken/Rucola in Teil A des genannten Anhangs gelten. Die Behörde stellte fest, dass der zurzeit für Salatrauken/Rucola geltende RHG unter dem vorgeschlagenen RHG für kleine Rettichblätter liegt. Sie kam zu dem Schluss, dass für die Entscheidung, wie der vorgeschlagene RHG für kleine Rettichblätter umzusetzen ist, eine weitere Prüfung durch Risikomanager erforderlich ist.
+[DE-24] (9)
+[DE-25] Da die Behörde zu dem Schluss kam, dass der für Rettichblätter vorgeschlagene RHG-Wert unter Berücksichtigung der Verbrauchsdaten für Salatrauken/Rucola sicher ist, ist es angezeigt, diesen RHG für Propamocarb in Salatrauken/Rucola und Rettichen auf den von der Behörde empfohlenen Wert festzulegen.
+[DE-26] (10)
+[DE-27] In Bezug auf Isoxaben wurde gemäß Artikel 6 Absatz 1 der Verordnung (EG) Nr. 396/2005 ein Antrag auf Änderung des geltenden RHG für Isoxaben in getrockneten Bohnen und getrockneten Erbsen gestellt. In Bezug auf diesen Antrag beantragte ein Mitgliedstaat die Anwendung des in den Technischen Leitlinien für das Verfahren zur Festlegung von RHG (4) vorgesehenen „Fast-track“-Verfahrens, um einen RHG auf der Grundlage von Rückstandsuntersuchungen bei Bohnen (ohne Hülsen) festzulegen.
+[DE-28] (11)
+[DE-29] Die Behörde hat im Rahmen der Überprüfung der geltenden RHG für Isoxaben Rückstandsuntersuchungen bei Bohnen (ohne Hülsen) bewertet und eine mit Gründen versehene Stellungnahme zu dem vorgeschlagenen RHG abgegeben (5). Diese Stellungnahme stützt sich auf den derzeitigen einschlägigen wissenschaftlichen und technischen Kenntnisstand. Da es angezeigt ist, die Daten der Rückstandsuntersuchungen bei Bohnen (ohne Hülsen) auf getrocknete Bohnen und getrocknete Erbsen zu extrapolieren, ist es nicht erforderlich, die Behörde um eine mit Gründen versehene Stellungnahme speziell zu Bohnen und Erbsen zu ersuchen.
+[DE-30] (12)
+[DE-31] Daher ist es angezeigt, den RHG für Isoxaben in getrockneten Bohnen und getrockneten Erbsen in Anhang II der Verordnung (EG) Nr. 396/2005 auf den gleichen Wert wie bei Bohnen (ohne Hülsen) festzulegen.
+[DE-32] (13)
+[DE-33] In Bezug auf Tefluthrin wurde gemäß Artikel 6 Absatz 1 der Verordnung (EG) Nr. 396/2005 ein Antrag auf Änderung des geltenden RHG für Tefluthrin in Meerrettichen/Kren, Erdartischocken, Pastinaken, Haferwurz/Purpur-Bocksbart und Petersilienwurzeln gestellt.
+[DE-34] (14)
+[DE-35] In Bezug auf diesen Antrag beantragte ein Mitgliedstaat die Anwendung des in den Technischen Leitlinien für das Verfahren zur Festlegung von RHG vorgesehenen „Fast-track“-Verfahrens, um einen RHG auf der Grundlage von Rückstandsuntersuchungen bei Karotten festzulegen.
+[DE-36] (15)
+[DE-37] Die Behörde hat im Rahmen der Überprüfung der geltenden RHG für Tefluthrin Rückstandsuntersuchungen bei Karotten bewertet und eine mit Gründen versehene Stellungnahme zu dem vorgeschlagenen RHG abgegeben (6). Diese Stellungnahme stützte sich auf den derzeitigen einschlägigen wissenschaftlichen und technischen Kenntnisstand. Da es nach den geltenden EU-Leitlinien für die Extrapolation von RHG (7) angezeigt ist, die Daten der Rückstandsuntersuchungen bei Karotten auf Meerrettiche/Kren, Erdartischocken, Pastinaken, Haferwurz/Purpur-Bocksbart und Petersilienwurzeln zu extrapolieren, ist es nicht erforderlich, die Behörde um eine mit Gründen versehene Stellungnahme speziell zu Meerrettichen/Kren, Erdartischocken, Pastinaken, Haferwurz/Purpur-Bocksbart und Petersilienwurzeln zu ersuchen.
+[DE-38] (16)
+[DE-39] Daher ist es angezeigt, den RHG für Tefluthrin in Meerrettichen/Kren, Erdartischocken, Pastinaken, Haferwurz/Purpur-Bocksbart und Petersilienwurzeln in Anhang II der Verordnung (EG) Nr. 396/2005 auf den gleichen Wert wie bei Karotten festzulegen.
+[DE-40] (17)
+[DE-41] In Bezug auf Amidosulfuron wurden zusätzliche Informationen für die Bewertung bestätigender Daten gemäß Artikel 12 der Verordnung (EG) Nr. 396/2005 vorgelegt, um die festgestellten Datenlücken für alle repräsentativen Waren, einschließlich Trockenwaren (Getreide), zu schließen. Der Antragsteller legte Informationen zu den Analysemethoden bei Trockenwaren vor, die zuvor während der Überprüfung der RHG nicht verfügbar waren (8). Die Behörde kam zu dem Schluss, dass die Anforderungen bezüglich bestätigender Daten im Hinblick auf die Analysemethoden für die Durchsetzung bei Trockenwaren, insbesondere bei Gerste, Hafer, Roggen und Weizen, in zufriedenstellender Weise erfüllt sind (9).
+[DE-42] (18)
+[DE-43] Daher ist es angezeigt, in Anhang II der Verordnung (EG) Nr. 396/2005 die Fußnoten, die sich auf das Nichtvorliegen von Analysemethoden beziehen, für Gerste, Hafer, Roggen und Weizen zu streichen und dauerhaft RHG für Amidosulfuron in Gerste, Hafer, Roggen und Weizen festzulegen.
+[DE-44] (19)
+[DE-45] Natriumsilberthiosulfat wurde mit der Durchführungsverordnung (EU) Nr. 1195/2013 der Kommission (10) genehmigt, worin festgelegt ist, dass für diesen Stoff nur Anwendungen in geschlossenen Räumen in Kulturen, die nicht als Lebens- oder Futtermittel verwendet werden können, zugelassen werden dürfen. Es wird davon ausgegangen, dass die Bedingungen für die Verwendung dieses Stoffs nicht zu Rückständen in Lebens- oder Futtermitteln führen, die ein Risiko für die Verbraucher darstellen könnten. Darüber hinaus können Silberrückstände aus der Verwendung von Natriumsilberthiosulfat nicht von Rückständen aus dem Vorkommen von Silber in der Umwelt unterschieden werden, das in höheren Konzentrationen auftritt. Des Weiteren wird Thiosulfat in der Umwelt rasch zu Stoffen abgebaut, die ebenfalls natürlich vorkommen. Da sich für die Behörde keine Bedenken in Bezug auf die Eigenschaften des Stoffes ergeben haben (11), ist es angezeigt Natriumsilberthiosulfat in den Anhang IV der Verordnung (EG) Nr. 396/2005 aufzunehmen.
+[DE-46] (20)
+[DE-47] Die Verordnung (EG) Nr. 396/2005 sollte daher entsprechend geändert werden.
+[DE-48] (21)
+[DE-49] Die in der vorliegenden Verordnung vorgesehenen Maßnahmen entsprechen der Stellungnahme des Ständigen Ausschusses für Pflanzen, Tiere, Lebensmittel und Futtermittel —
+[DE-50] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-51] (heading) Artikel 1
+[DE-52] Die Anhänge II, III und IV der Verordnung (EG) Nr. 396/2005 werden gemäß dem Anhang der vorliegenden Verordnung geändert.
+[DE-53] (heading) Artikel 2
+[DE-54] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-55] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-56] Brüssel, den 2. Juli 2025
+[DE-57] (heading) ANHANG
+[DE-58] Die Anhänge II, III und IV der Verordnung (EG) Nr. 396/2005 werden wie folgt geändert:
+[DE-59] 1.
+[DE-60] In Anhang II erhalten die Spalten für Amidosulfuron, Azoxystrobin, Hexythiazox, Isoxaben, Propamocarb, und Tefluthrin folgende Fassung:
+[DE-61] (heading) „Rückstände von Schädlingsbekämpfungsmitteln und Rückstandshöchstgehalte (mg/kg)
+[DE-62] a)
+[DE-63] Trauben
+[DE-64] b)
+[DE-65] Erdbeeren
+[DE-66] c)
+[DE-67] Strauchbeerenobst
+[DE-68] d)
+[DE-69] Anderes Kleinobst und Beeren
+[DE-70] a)
+[DE-71] genießbarer Schale
+[DE-72] b)
+[DE-73] nicht genießbarer Schale, klein
+[DE-74] c)
+[DE-75] nicht genießbarer Schale, groß
+[DE-76] a)
+[DE-77] Kartoffeln
+[DE-78] b)
+[DE-79] Tropisches Wurzel- und Knollengemüse
+[DE-80] c)
+[DE-81] Sonstiges Wurzel- und Knollengemüse außer Zuckerrüben
+[DE-82] a)
+[DE-83] Solanaceae und Malvaceae
+[DE-84] b)
+[DE-85] Kürbisgewächse mit genießbarer Schale
+[DE-86] c)
+[DE-87] Kürbisgewächse mit ungenießbarer Schale
+[DE-88] d)
+[DE-89] Zuckermais
+[DE-90] e)
+[DE-91] Sonstiges Fruchtgemüse
+[DE-92] a)
+[DE-93] Blumenkohle
+[DE-94] b)
+[DE-95] Kopfkohle
+[DE-96] c)
+[DE-97] Blattkohle
+[DE-98] d)
+[DE-99] Kohlrabi
+[DE-100] a)
+[DE-101] Kopfsalate und andere Salatarten
+[DE-102] b)
+[DE-103] Spinat und verwandte Arten (Blätter)
+[DE-104] c)
+[DE-105] Traubenblätter und ähnliche Arten
+[DE-106] d)
+[DE-107] Brunnenkresse
+[DE-108] e)
+[DE-109] Chicorée
+[DE-110] f)
+[DE-111] Frische Kräuter und essbare Blüten
+[DE-112] a)
+[DE-113] Blüten
+[DE-114] b)
+[DE-115] Blättern und Kräutern
+[DE-116] c)
+[DE-117] Wurzeln
+[DE-118] d)
+[DE-119] anderen Pflanzenteilen
+[DE-120] a)
+[DE-121] Schweinen
+[DE-122] b)
+[DE-123] Rindern
+[DE-124] c)
+[DE-125] Schafen
+[DE-126] d)
+[DE-127] Ziegen
+[DE-128] e)
+[DE-129] Einhufern
+[DE-130] f)
+[DE-131] Geflügel
+[DE-132] g)
+[DE-133] Sonstigen als Nutztiere gehaltenen Landtieren
+[DE-134] (+)
+[DE-135] Kombination aus Schädlingsbekämpfungsmittel und Erzeugnis, zu der es eine Fußnote gibt. Die Fußnoten sind nachstehend aufgelistet.
+[DE-136] (heading) Amidosulfuron (R) (A)
+[DE-137] (R)
+[DE-138] Die Rückstandsdefinition unterscheidet sich für die folgenden Kombinationen von Schädlingsbekämpfungsmittel und Code-Nummer: Amidosulfuron — Code 1000000 ausgenommen 1040000 : Amidosulfuron (Summe aus Amidosulfuron und Desmethyl-amidosulfuron, ausgedrückt als Amidosulfuron)
+[DE-139] (A)
+[DE-140] Die EU-Referenzlaboratorien haben festgestellt, dass der Referenzstandard für Desmethyl-amidosulfuron kommerziell nicht verfügbar ist. Bei der Überprüfung des Rückstandshöchstgehalts berücksichtigt die Kommission die Verfügbarkeit des im ersten Satz genannten Referenzstandards auf dem Markt, falls dieser bis zum 23. Juli 2016 verfügbar ist, bzw. bei Nichtverfügbarkeit des Referenzstandards bis zu diesem Datum dessen Fehlen.
+[DE-141] (heading) Azoxystrobin
+[DE-142] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zur Toxizität der Metaboliten nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 5. August 2024 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-143] 1011000 a) Schweinen
+[DE-144] 1011010 Muskel
+[DE-145] 1011020 Fett
+[DE-146] 1011030 Leber
+[DE-147] 1011040 Nieren
+[DE-148] 1011050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-149] 1011990 Sonstige (2)
+[DE-150] 1012000 b) Rindern
+[DE-151] 1012010 Muskel
+[DE-152] 1012020 Fett
+[DE-153] 1012030 Leber
+[DE-154] 1012040 Nieren
+[DE-155] 1012050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-156] 1012990 Sonstige (2)
+[DE-157] 1013000 c) Schafen
+[DE-158] 1013010 Muskel
+[DE-159] 1013020 Fett
+[DE-160] 1013030 Leber
+[DE-161] 1013040 Nieren
+[DE-162] 1013050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-163] 1013990 Sonstige (2)
+[DE-164] 1014000 d) Ziegen
+[DE-165] 1014010 Muskel
+[DE-166] 1014020 Fett
+[DE-167] 1014030 Leber
+[DE-168] 1014040 Nieren
+[DE-169] 1014050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-170] 1014990 Sonstige (2)
+[DE-171] 1016000 f) Geflügel
+[DE-172] 1016010 Muskel
+[DE-173] 1016020 Fett
+[DE-174] 1016030 Leber
+[DE-175] 1016040 Nieren
+[DE-176] 1016050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-177] 1016990 Sonstige (2)
+[DE-178] 1020000 Milch
+[DE-179] 1020010 Rinder
+[DE-180] 1020020 Schafe
+[DE-181] 1020030 Ziegen
+[DE-182] 1020040 Pferde
+[DE-183] 1020990 Sonstige (2)
+[DE-184] 1030000 Vogeleier
+[DE-185] 1030010 Huhn
+[DE-186] 1030020 Ente
+[DE-187] 1030030 Gans
+[DE-188] 1030040 Wachtel
+[DE-189] 1030990 Sonstige (2)
+[DE-190] (heading) Hexythiazox (jedes Verhältnis der Isomerbestandteile) (F)
+[DE-191] (F)
+[DE-192] = Fettlöslich
+[DE-193] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 20. Januar 2024 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-194] 0140010 Aprikosen
+[DE-195] 0140020 Kirschen (süß)
+[DE-196] 0140040 Pflaumen
+[DE-197] 0401070 Sojabohnen
+[DE-198] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu den Analysemethoden nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 20. Januar 2024 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-199] 1010000 Waren von
+[DE-200] 1011000 a) Schweinen
+[DE-201] 1011010 Muskel
+[DE-202] 1011020 Fett
+[DE-203] 1011030 Leber
+[DE-204] 1011040 Nieren
+[DE-205] 1011050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-206] 1011990 Sonstige (2)
+[DE-207] 1012000 b) Rindern
+[DE-208] 1012010 Muskel
+[DE-209] 1012020 Fett
+[DE-210] 1012030 Leber
+[DE-211] 1012040 Nieren
+[DE-212] 1012050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-213] 1012990 Sonstige (2)
+[DE-214] 1013000 c) Schafen
+[DE-215] 1013010 Muskel
+[DE-216] 1013020 Fett
+[DE-217] 1013030 Leber
+[DE-218] 1013040 Nieren
+[DE-219] 1013050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-220] 1013990 Sonstige (2)
+[DE-221] 1014000 d) Ziegen
+[DE-222] 1014010 Muskel
+[DE-223] 1014020 Fett
+[DE-224] 1014030 Leber
+[DE-225] 1014040 Nieren
+[DE-226] 1014050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-227] 1014990 Sonstige (2)
+[DE-228] 1015000 e) Einhufern
+[DE-229] 1015010 Muskel
+[DE-230] 1015020 Fett
+[DE-231] 1015030 Leber
+[DE-232] 1015040 Nieren
+[DE-233] 1015050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-234] 1015990 Sonstige (2)
+[DE-235] 1016000 f) Geflügel
+[DE-236] 1016010 Muskel
+[DE-237] 1016020 Fett
+[DE-238] 1016030 Leber
+[DE-239] 1016040 Nieren
+[DE-240] 1016050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-241] 1016990 Sonstige (2)
+[DE-242] 1017000 g) Sonstigen als Nutztiere gehaltenen Landtieren
+[DE-243] 1017010 Muskel
+[DE-244] 1017020 Fett
+[DE-245] 1017030 Leber
+[DE-246] 1017040 Nieren
+[DE-247] 1017050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-248] 1017990 Sonstige (2)
+[DE-249] 1020000 Milch
+[DE-250] 1020010 Rinder
+[DE-251] 1020020 Schafe
+[DE-252] 1020030 Ziegen
+[DE-253] 1020040 Pferde
+[DE-254] 1020990 Sonstige (2)
+[DE-255] (heading) Isoxaben
+[DE-256] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 6. März 2025 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-257] 0401090 Baumwollsamen
+[DE-258] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen und Analysemethoden nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 6. März 2025 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-259] 0631000 a) Blüten
+[DE-260] 0631010 Kamille
+[DE-261] 0631020 Hibiskus
+[DE-262] 0631030 Rose
+[DE-263] 0631040 Jasmin
+[DE-264] 0631050 Linde
+[DE-265] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu den Analysemethoden nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 6. März 2025 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-266] 0633000 c) Wurzeln
+[DE-267] 0633010 Baldrian
+[DE-268] 0633020 Ginseng
+[DE-269] 0700000 HOPFEN
+[DE-270] (heading) Propamocarb (Summe aus Propamocarb und seinen Salzen, ausgedrückt als Propamocarb) (R)
+[DE-271] (R)
+[DE-272] Die Rückstandsdefinition unterscheidet sich für die folgenden Kombinationen von Schädlingsbekämpfungsmittel und Code-Nummer: Code 1000000 , ausgenommen 1016000 , 1030000 und 1040000 : N-Oxid-propamocarb; Codes 1016000 und 1030000 : N-Desmethyl-propamocarb
+[DE-273] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 22. März 2016 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-274] 0241020 Blumenkohle
+[DE-275] 0251010 Feldsalate
+[DE-276] 0251030 Kraussalate/Breitblättrige Endivien
+[DE-277] 0251040 Kressen und andere Sprossen und Keime
+[DE-278] 0251050 Barbarakraut
+[DE-279] 0251070 Roter Senf
+[DE-280] 0251080 Baby-Leaf-Salate (einschließlich der Brassica-Arten)
+[DE-281] 0256000 f) Frische Kräuter und essbare Blüten
+[DE-282] 0256010 Kerbel
+[DE-283] 0256020 Schnittlauch
+[DE-284] 0256030 Sellerieblätter
+[DE-285] 0256040 Petersilie
+[DE-286] 0256050 Salbei
+[DE-287] 0256060 Rosmarin
+[DE-288] 0256070 Thymian
+[DE-289] 0256080 Basilikum und essbare Blüten
+[DE-290] 0256090 Lorbeerblätter
+[DE-291] 0256100 Estragon
+[DE-292] 0256990 Sonstige (2)
+[DE-293] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu den Analysemethoden nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 22. März 2016 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-294] 1011010 Muskel
+[DE-295] 1011020 Fett
+[DE-296] 1011030 Leber
+[DE-297] 1011040 Nieren
+[DE-298] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu den Analysemethoden und einer Fütterungsstudie nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 22. März 2016 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-299] 1012010 Muskel
+[DE-300] 1012020 Fett
+[DE-301] 1012030 Leber
+[DE-302] 1012040 Nieren
+[DE-303] 1013010 Muskel
+[DE-304] 1013020 Fett
+[DE-305] 1013030 Leber
+[DE-306] 1013040 Nieren
+[DE-307] 1014010 Muskel
+[DE-308] 1014020 Fett
+[DE-309] 1014030 Leber
+[DE-310] 1014040 Nieren
+[DE-311] 1020000 Milch
+[DE-312] 1020010 Rinder
+[DE-313] 1020020 Schafe
+[DE-314] 1020030 Ziegen
+[DE-315] 1020040 Pferde
+[DE-316] 1020990 Sonstige (2)
+[DE-317] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu den Analysemethoden und der Fütterungsstudie an Hennen nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 22. März 2016 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-318] 1016010 Muskel
+[DE-319] 1016020 Fett
+[DE-320] 1016030 Leber
+[DE-321] 1030000 Vogeleier
+[DE-322] 1030010 Huhn
+[DE-323] 1030020 Ente
+[DE-324] 1030030 Gans
+[DE-325] 1030040 Wachtel
+[DE-326] 1030990 Sonstige (2)
+[DE-327] (heading) Tefluthrin (Tefluthrin einschließlich anderer Gemische seiner Isomerbestandteile (Summe der Isomere)) (F)
+[DE-328] (F)
+[DE-329] = Fettlöslich
+[DE-330] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-331] 0213030 Knollensellerie
+[DE-332] 0213100 Kohlrüben
+[DE-333] 0213110 Weiße Rüben
+[DE-334] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zum Metabolismus nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-335] 0213080 Rettiche
+[DE-336] 1030010 Huhn
+[DE-337] 1030030 Gans
+[DE-338] 1030040 Wachtel
+[DE-339] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen, einschließlich Analysen der Metaboliten Ia, IV und VI, nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-340] 0231010 Tomaten
+[DE-341] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen, einschließlich Analysen der Metaboliten Ia, IV und VI, nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-342] 0231030 Auberginen/Eierfrüchte
+[DE-343] 0233010 Melonen
+[DE-344] 0233030 Wassermelonen
+[DE-345] 0234000 d) Zuckermais
+[DE-346] 0251010 Feldsalate
+[DE-347] 0251040 Kressen und andere Sprossen und Keime
+[DE-348] 0251050 Barbarakraut
+[DE-349] 0251060 Salatrauken/Rucola
+[DE-350] 0251070 Roter Senf
+[DE-351] 0251080 Baby-Leaf-Salate (einschließlich der Brassica-Arten)
+[DE-352] 0270030 Stangensellerie
+[DE-353] 0270040 Fenchel
+[DE-354] 0500010 Gerste
+[DE-355] 0500030 Mais
+[DE-356] 0500040 Hirse
+[DE-357] 0500050 Hafer
+[DE-358] 0500070 Roggen
+[DE-359] 0500080 Sorghum
+[DE-360] 0500090 Weizen
+[DE-361] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen, einschließlich Analysen der Metaboliten Ia, IV und VI, zu den Analysemetoden und zur Lagerstabilität nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-362] 0270070 Rhabarber
+[DE-363] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen, einschließlich Analysen der Metaboliten Ia, IV und VI, und zu den Analysemethoden nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-364] 0401050 Sonnenblumenkerne
+[DE-365] 0401070 Sojabohnen
+[DE-366] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zu Rückstandsuntersuchungen, einschließlich Analysen der Metaboliten Ia, IV und VI, und zu den Analysemethoden nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-367] 0401060 Rapssamen
+[DE-368] 0401090 Baumwollsamen
+[DE-369] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zum Metabolismus und zu Fütterungsstudien nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-370] 1016010 Muskel
+[DE-371] 1016030 Leber
+[DE-372] 1016040 Nieren
+[DE-373] 1016050 Genießbare Schlachtnebenerzeugnisse (außer Leber und Nieren)
+[DE-374] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zum Metabolismus und zu Fütterungsstudien nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-375] 1016020 Fett
+[DE-376] Die Europäische Behörde für Lebensmittelsicherheit hat festgestellt, dass einige Angaben zum Metabolismus nicht vorliegen. Bei der Überarbeitung des Rückstandshöchstgehalts berücksichtigt die Kommission die im ersten Satz genannten Angaben, falls diese bis zum 7. Juli 2023 vorgelegt werden, oder, falls sie nicht bis zu diesem Datum vorliegen, ihr Fehlen.
+[DE-377] 1030020 Ente“
+[DE-378] 2.
+[DE-379] In Anhang III erhält die Spalte für Picloram folgende Fassung:
+[DE-380] (heading) „Rückstände von Schädlingsbekämpfungsmitteln und Rückstandshöchstgehalte (mg/kg)
+[DE-381] a)
+[DE-382] Trauben
+[DE-383] b)
+[DE-384] Erdbeeren
+[DE-385] c)
+[DE-386] Strauchbeerenobst
+[DE-387] d)
+[DE-388] Anderes Kleinobst und Beeren
+[DE-389] a)
+[DE-390] genießbarer Schale
+[DE-391] b)
+[DE-392] nicht genießbarer Schale, klein
+[DE-393] c)
+[DE-394] nicht genießbarer Schale, groß
+[DE-395] a)
+[DE-396] Kartoffeln
+[DE-397] b)
+[DE-398] Tropisches Wurzel- und Knollengemüse
+[DE-399] c)
+[DE-400] Sonstiges Wurzel- und Knollengemüse außer Zuckerrüben
+[DE-401] a)
+[DE-402] Solanaceae und Malvaceae
+[DE-403] b)
+[DE-404] Kürbisgewächse mit genießbarer Schale
+[DE-405] c)
+[DE-406] Kürbisgewächse mit ungenießbarer Schale
+[DE-407] d)
+[DE-408] Zuckermais
+[DE-409] e)
+[DE-410] Sonstiges Fruchtgemüse
+[DE-411] a)
+[DE-412] Blumenkohle
+[DE-413] b)
+[DE-414] Kopfkohle
+[DE-415] c)
+[DE-416] Blattkohle
+[DE-417] d)
+[DE-418] Kohlrabi
+[DE-419] a)
+[DE-420] Kopfsalate und andere Salatarten
+[DE-421] b)
+[DE-422] Spinat und verwandte Arten (Blätter)
+[DE-423] c)
+[DE-424] Traubenblätter und ähnliche Arten
+[DE-425] d)
+[DE-426] Brunnenkresse
+[DE-427] e)
+[DE-428] Chicorée
+[DE-429] f)
+[DE-430] Frische Kräuter und essbare Blüten
+[DE-431] a)
+[DE-432] Blüten
+[DE-433] b)
+[DE-434] Blättern und Kräutern
+[DE-435] c)
+[DE-436] Wurzeln
+[DE-437] d)
+[DE-438] anderen Pflanzenteilen
+[DE-439] a)
+[DE-440] Schweinen
+[DE-441] b)
+[DE-442] Rindern
+[DE-443] c)
+[DE-444] Schafen
+[DE-445] d)
+[DE-446] Ziegen
+[DE-447] e)
+[DE-448] Einhufern
+[DE-449] f)
+[DE-450] Geflügel
+[DE-451] g)
+[DE-452] Sonstigen als Nutztiere gehaltenen Landtieren
+[DE-453] (+)
+[DE-454] Kombination aus Schädlingsbekämpfungsmittel und Erzeugnis, zu der es eine Fußnote gibt. Die Fußnoten sind nachstehend aufgelistet.
+[DE-455] (heading) Picloram (frei und konjugiert), ausgedrückt als Picloram (R)
+[DE-456] (R)
+[DE-457] Die Rückstandsdefinition unterscheidet sich für die folgenden Kombinationen von Schädlingsbekämpfungsmittel und Code-Nummer: Code 1000000 ausgenommen 1040000 : Picloram“
+[DE-458] 3.
+[DE-459] In Anhang IV wird folgender Eintrag angefügt:
+[DE-460] „ Natriumsilberthiosulfat “.
+[DE-461] ELI: http://data.europa.eu/eli/reg/2025/1305/oj
+[DE-462] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R1305
+TITLE: 
+[FR-00] (heading) RÈGLEMENT (UE) 2025/1305 DE LA COMMISSION
+[FR-01] (heading) du 2 juillet 2025
+[FR-02] (heading) modifiant les annexes II, III et IV du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus d’amidosulfuron, d’azoxystrobine, d’hexythiazox, d’isoxabène, de piclorame, de propamocarbe, de thiosulfate de sodium et d’argent ainsi que de téfluthrine présents dans ou sur certains produits
+[FR-03] (heading) (Texte présentant de l’intérêt pour l’EEE)
+[FR-04] LA COMMISSION EUROPÉENNE,
+[FR-05] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-06] vu le règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil (1), et notamment son article 5, paragraphe 1, et son article 14, paragraphe 1, point a),
+[FR-07] considérant ce qui suit:
+[FR-08] (1)
+[FR-09] Les limites maximales applicables aux résidus (ci-après les «LMR») d’amidosulfuron, d’azoxystrobine, d’hexythiazox, d’isoxabène, de propamocarbe et de téfluthrine ont été fixées à l’annexe II du règlement (CE) no 396/2005. Les LMR de piclorame ont été fixées dans la partie A de l’annexe III du règlement (CE) no 396/2005. Aucune LMR spécifique n’a été fixée pour le thiosulfate de sodium et d’argent. Par conséquent, pour cette substance active, la valeur par défaut de 0,01 mg/kg prévue à l’article 18, paragraphe 1, point b), du règlement (CE) no 396/2005 s’applique.
+[FR-10] (2)
+[FR-11] En ce qui concerne l’azoxystrobine, une demande de tolérance à l’importation en vertu de l’article 6, paragraphes 2 et 4, du règlement (CE) no 396/2005 a été présentée pour les melons et les pastèques sur la base d’utilisations au Brésil. En ce qui concerne l’hexythiazox, une demande de tolérance à l’importation a été introduite pour les mûres et les framboises sur la base d’utilisations aux États-Unis.
+[FR-12] (3)
+[FR-13] En ce qui concerne le propamocarbe, une demande de modification des LMR existantes pour les petites feuilles de radis et les radis a été présentée en application de l’article 6, paragraphe 1, du règlement (CE) no 396/2005. En ce qui concerne le piclorame, une demande similaire a été introduite pour la graisse et le foie de porcins, le foie de bovins, le foie d’ovins, le foie de caprins, la graisse et le foie d’équidés, la graisse, le foie et «autres» des autres animaux terrestres d’élevage et les «miels et autres produits de l’apiculture».
+[FR-14] (4)
+[FR-15] Conformément aux articles 8 et 9 du règlement (CE) no 396/2005, toutes ces demandes ont été évaluées par les États membres concernés et les rapports d’évaluation ont été transmis à la Commission. La Commission a communiqué les demandes, les rapports d’évaluation et les dossiers à l’appui à l’Autorité européenne de sécurité des aliments (ci-après l’«Autorité»).
+[FR-16] (5)
+[FR-17] L’Autorité a examiné les demandes et les rapports d’évaluation, en accordant une attention particulière aux risques pour les consommateurs et, le cas échéant, pour les animaux, et a émis des avis motivés sur les LMR proposées (2). Elle a transmis ces avis aux demandeurs, à la Commission et aux États membres et les a rendus publics.
+[FR-18] (6)
+[FR-19] En ce qui concerne ces demandes, l’Autorité a conclu que les données étaient appropriées afin d’établir ou de confirmer les propositions de LMR pour les produits soumis à évaluation. Pour le piclorame, l’Autorité a proposé une nouvelle définition des résidus pour le contrôle de l’application de la législation applicable aux produits végétaux et au miel, à savoir «piclorame, libre et conjugué, exprimé en piclorame» au lieu de «piclorame» seul, sur la base du schéma métabolique identifié dans les études sur le métabolisme et des capacités des méthodes d’analyse utilisées pour le contrôle de l’application de la législation. Pour le piclorame, aucune modification des LMR existantes pour les tissus du bétail n’est recommandée par l’Autorité.
+[FR-20] (7)
+[FR-21] Il convient dès lors de fixer les LMR demandées pour l’azoxystrobine dans les melons et les pastèques, pour l’hexythiazox dans les mûres et les framboises, ainsi que pour le piclorame dans la graisse et le foie de porcins, le foie de bovins, le foie d’ovins, le foie de caprins, la graisse et le foie d’équidés, la graisse, le foie et «autres» des autres animaux terrestres d’élevage et les «miels et autres produits de l’apiculture» au niveau recommandé par l’Autorité.
+[FR-22] (8)
+[FR-23] En ce qui concerne le propamocarbe, en vertu du règlement (UE) 2024/3196 de la Commission (3), les petites feuilles de radis figurent dans la partie B de l’annexe I du règlement (CE) no 396/2005 et sont soumises aux mêmes LMR que la roquette/rucola figurant dans la partie A de ladite annexe. L’Autorité a noté que la LMR actuelle dans la roquette/rucola était inférieure à la LMR proposée pour les petites feuilles de radis. Elle a conclu qu’un examen par les responsables de la gestion des risques était nécessaire pour décider de la manière d’appliquer la LMR proposée pour les petites feuilles de radis.
+[FR-24] (9)
+[FR-25] Étant donné que l’Autorité a conclu que la LMR proposée pour les feuilles de radis est sans danger pour les consommateurs compte tenu des données relatives à la consommation de roquette/rucola, il convient de fixer cette LMR pour le propamocarbe dans la roquette/rucola et dans les radis au niveau recommandé par l’Autorité.
+[FR-26] (10)
+[FR-27] En ce qui concerne l’isoxabène, une demande de modification de la LMR existante pour les haricots secs et les pois secs a été présentée en application de l’article 6, paragraphe 1, du règlement (CE) no 396/2005. Dans le cadre de cette demande, un État membre a demandé que l’on recoure à la procédure accélérée, prévue dans les lignes directrices techniques relatives à la procédure de fixation des LMR (4), afin de fixer une LMR sur la base des essais relatifs aux résidus effectués sur les haricots (écossés).
+[FR-28] (11)
+[FR-29] L’Autorité a évalué les essais relatifs aux résidus effectués sur les haricots (écossés) dans le cadre du réexamen des LMR existantes pour l’isoxabène et a émis un avis motivé sur la LMR proposée (5). Cet avis se fonde sur l’état actuel des connaissances scientifiques et techniques en la matière. Étant donné qu’il convient d’extrapoler aux haricots secs et aux pois secs les essais relatifs aux résidus effectués sur les haricots (écossés), il n’est pas nécessaire de demander à l’Autorité de rendre un avis motivé spécifiquement sur les haricots et les pois.
+[FR-30] (12)
+[FR-31] Il convient donc de fixer la LMR pour l’isoxabène dans les haricots secs et les pois secs à l’annexe II du règlement (CE) no 396/2005 au même niveau que la LMR pour les haricots (écossés).
+[FR-32] (13)
+[FR-33] En ce qui concerne la téfluthrine, une demande de modification de la LMR existante pour les raiforts, les topinambours, les panais, les salsifis et les persils à grosse racine a été présentée en application de l’article 6, paragraphe 1, du règlement (CE) no 396/2005.
+[FR-34] (14)
+[FR-35] Dans le cadre de cette demande, un État membre a demandé que l’on recoure à la procédure accélérée, prévue dans les lignes directrices techniques relatives à la procédure de fixation des LMR, afin de fixer une LMR fondée sur les essais relatifs aux résidus effectués sur les carottes.
+[FR-36] (15)
+[FR-37] L’Autorité a évalué les essais relatifs aux résidus effectués sur les carottes dans le cadre du réexamen des LMR existantes pour la téfluthrine et a émis un avis motivé sur la LMR proposée (6). Cet avis se fonde sur l’état actuel des connaissances scientifiques et techniques en la matière. Étant donné qu’il convient d’extrapoler aux raiforts, aux topinambours, aux panais, aux salsifis et aux persils à grosse racine les essais relatifs aux résidus effectués sur les carottes, comme le confirment les lignes directrices de l’Union concernant l’extrapolation des LMR (7), il n’est pas nécessaire de demander à l’Autorité de rendre un avis motivé spécifiquement sur les raiforts, les topinambours, les panais, les salsifis et les persils à grosse racine.
+[FR-38] (16)
+[FR-39] Il convient donc de fixer la LMR pour la téfluthrine dans les raiforts, les topinambours, les panais, les salsifis et les persils à grosse racine à l’annexe II du règlement (CE) no 396/2005 au même niveau que la LMR pour les carottes.
+[FR-40] (17)
+[FR-41] En ce qui concerne l’amidosulfuron, des informations supplémentaires ont été fournies aux fins de l’évaluation des données confirmatives afin de combler les lacunes dans les données recensées en application de l’article 12 du règlement (CE) no 396/2005 pour toutes les marchandises représentatives, y compris les produits secs (céréales). Le demandeur a communiqué des informations qui n’étaient pas disponibles précédemment, lors du réexamen des LMR, concernant les méthodes d’analyse pour les produits secs (8). L’Autorité a conclu que l’exigence en matière de données confirmatives en ce qui concerne les méthodes d’analyse utilisées pour le contrôle de l’application de la législation dans le cas des produits secs, en particulier l’orge, l’avoine, le seigle et le froment (blé), était dûment satisfaite (9).
+[FR-42] (18)
+[FR-43] Par conséquent, il convient de supprimer les notes de bas de page concernant l’orge, l’avoine, le seigle et le froment (blé) et faisant référence à l’indisponibilité de méthodes d’analyse et il y a lieu de fixer de manière permanente des LMR pour l’amidosulfuron dans l’orge, l’avoine, le seigle et le froment (blé) à l’annexe II du règlement (CE) no 396/2005.
+[FR-44] (19)
+[FR-45] Le thiosulfate de sodium et d’argent a été approuvé par le règlement d’exécution (UE) no 1195/2013 de la Commission (10), qui prévoit que seules des utilisations en intérieur dans des cultures non comestibles peuvent être autorisées pour cette substance. Les conditions d’utilisation de cette substance ne devraient pas entraîner la présence, dans les denrées alimentaires ou les aliments pour animaux, de résidus susceptibles de présenter un risque pour les consommateurs. En outre, les résidus d’argent provenant de l’utilisation du thiosulfate de sodium et d’argent ne peuvent être distingués des résidus résultant de la présence d’argent dans l’environnement, caractérisée par des niveaux plus élevés. De plus, le thiosulfate se dégrade rapidement dans l’environnement pour produire des substances qui sont également présentes naturellement. Étant donné que l’Autorité n’a relevé aucune préoccupation concernant les propriétés de cette substance (11), il convient d’inscrire le thiosulfate de sodium et d’argent à l’annexe IV du règlement (CE) no 396/2005.
+[FR-46] (20)
+[FR-47] Il convient dès lors de modifier le règlement (CE) no 396/2005 en conséquence.
+[FR-48] (21)
+[FR-49] Les mesures prévues dans le présent règlement sont conformes à l’avis du comité permanent des végétaux, des animaux, des denrées alimentaires et des aliments pour animaux,
+[FR-50] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-51] (heading) Article premier
+[FR-52] Les annexes II, III et IV du règlement (CE) no 396/2005 sont modifiées conformément à l’annexe du présent règlement.
+[FR-53] (heading) Article 2
+[FR-54] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-55] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-56] Fait à Bruxelles, le 2 juillet 2025.
+[FR-57] (heading) ANNEXE
+[FR-58] Les annexes II, III et IV du règlement (CE) no 396/2005 sont modifiées comme suit:
+[FR-59] 1)
+[FR-60] À l’annexe II, les colonnes relatives à l’amidosulfuron, à l’azoxystrobine, à l’hexythiazox, à l’isoxabène, au propamocarbe et à la téfluthrine sont remplacées par le texte suivant:
+[FR-61] (heading) «Résidus de pesticides et teneurs maximales en résidus (mg/kg)
+[FR-62] a)
+[FR-63] Raisins
+[FR-64] b)
+[FR-65] Fraises
+[FR-66] c)
+[FR-67] Fruits de ronces
+[FR-68] d)
+[FR-69] Autres petits fruits et baies
+[FR-70] a)
+[FR-71] à peau comestible
+[FR-72] b)
+[FR-73] à peau non comestible, et de petite taille
+[FR-74] c)
+[FR-75] à peau non comestible, et de grande taille
+[FR-76] a)
+[FR-77] Pommes de terre
+[FR-78] b)
+[FR-79] Légumes-racines et légumes-tubercules tropicaux
+[FR-80] c)
+[FR-81] Autres légumes-racines et légumes-tubercules à l'exception des betteraves sucrières
+[FR-82] a)
+[FR-83] Solanacées et Malvacées
+[FR-84] b)
+[FR-85] Cucurbitacées à peau comestible
+[FR-86] c)
+[FR-87] Cucurbitacées à peau non comestible
+[FR-88] d)
+[FR-89] Maïs doux
+[FR-90] e)
+[FR-91] Autres légumes-fruits
+[FR-92] a)
+[FR-93] Choux (développement de l'inflorescence)
+[FR-94] b)
+[FR-95] Choux pommés
+[FR-96] c)
+[FR-97] Choux feuilles
+[FR-98] d)
+[FR-99] Choux-raves
+[FR-100] a)
+[FR-101] Laitues et salades
+[FR-102] b)
+[FR-103] Épinards et feuilles similaires
+[FR-104] c)
+[FR-105] Feuilles de vigne et espèces similaires
+[FR-106] d)
+[FR-107] Cressons d'eau
+[FR-108] e)
+[FR-109] Endives/Chicons
+[FR-110] f)
+[FR-111] Fines herbes et fleurs comestibles
+[FR-112] a)
+[FR-113] Fleurs
+[FR-114] b)
+[FR-115] Feuilles et autres parties aériennes
+[FR-116] c)
+[FR-117] Racines
+[FR-118] d)
+[FR-119] Toute autre partie de la plante
+[FR-120] a)
+[FR-121] Porcins
+[FR-122] b)
+[FR-123] Bovins
+[FR-124] c)
+[FR-125] Ovins
+[FR-126] d)
+[FR-127] Caprins
+[FR-128] e)
+[FR-129] Équidés
+[FR-130] f)
+[FR-131] Volailles
+[FR-132] g)
+[FR-133] Autres animaux terrestres d'élevage
+[FR-134] (+)
+[FR-135] Combinaison pesticide-produit faisant l’objet d’une note de bas de page. La liste des notes de bas de page figure ci-dessous.
+[FR-136] (heading) Amidosulfuron (R) (D)
+[FR-137] (R)
+[FR-138] = La définition des résidus diffère pour les combinaisons pesticide-code suivantes: Amidosulfuron — code 1000000 excepté le code 1040000 : amidosulfuron (somme de l’amidosulfuron et du desméthylamidosulfuron, exprimée en amidosulfuron)
+[FR-139] (D)
+[FR-140] Les laboratoires de référence de l’UE ont constaté que l’étalon de référence du desméthylamidosulfuron n’était pas disponible sur le marché. Lors du réexamen de la LMR, la Commission tiendra compte de l’étalon de référence visé dans la première phrase s’il est disponible sur le marché au plus tard le 23 juillet 2016 ou prendra note de sa non-disponibilité sur le marché à cette date, le cas échéant.
+[FR-141] (heading) Azoxystrobine
+[FR-142] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur la toxicité des métabolites n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 5 août 2024 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-143] 1011000 a) Porcins
+[FR-144] 1011010 Muscles
+[FR-145] 1011020 Graisse
+[FR-146] 1011030 Foie
+[FR-147] 1011040 Reins
+[FR-148] 1011050 Abats comestibles (autres que le foie et les reins)
+[FR-149] 1011990 Autres (2)
+[FR-150] 1012000 b) Bovins
+[FR-151] 1012010 Muscles
+[FR-152] 1012020 Graisse
+[FR-153] 1012030 Foie
+[FR-154] 1012040 Reins
+[FR-155] 1012050 Abats comestibles (autres que le foie et les reins)
+[FR-156] 1012990 Autres (2)
+[FR-157] 1013000 c) Ovins
+[FR-158] 1013010 Muscles
+[FR-159] 1013020 Graisse
+[FR-160] 1013030 Foie
+[FR-161] 1013040 Reins
+[FR-162] 1013050 Abats comestibles (autres que le foie et les reins)
+[FR-163] 1013990 Autres (2)
+[FR-164] 1014000 d) Caprins
+[FR-165] 1014010 Muscles
+[FR-166] 1014020 Graisse
+[FR-167] 1014030 Foie
+[FR-168] 1014040 Reins
+[FR-169] 1014050 Abats comestibles (autres que le foie et les reins)
+[FR-170] 1014990 Autres (2)
+[FR-171] 1016000 f) Volailles
+[FR-172] 1016010 Muscles
+[FR-173] 1016020 Graisse
+[FR-174] 1016030 Foie
+[FR-175] 1016040 Reins
+[FR-176] 1016050 Abats comestibles (autres que le foie et les reins)
+[FR-177] 1016990 Autres (2)
+[FR-178] 1020000 Lait
+[FR-179] 1020010 Bovins
+[FR-180] 1020020 Ovins
+[FR-181] 1020030 Caprins
+[FR-182] 1020040 Chevaux
+[FR-183] 1020990 Autres (2)
+[FR-184] 1030000 Œufs d’oiseaux
+[FR-185] 1030010 Poule
+[FR-186] 1030020 Cane
+[FR-187] 1030030 Oie
+[FR-188] 1030040 Caille
+[FR-189] 1030990 Autres (2)
+[FR-190] (heading) Hexythiazox (quel que soit le rapport entre les isomères constituants) (L)
+[FR-191] (L)
+[FR-192] Liposoluble
+[FR-193] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 20 janvier 2024 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-194] 0140010 Abricots
+[FR-195] 0140020 Cerises (douces)
+[FR-196] 0140040 Prunes
+[FR-197] 0401070 Fèves de soja
+[FR-198] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les méthodes d’analyse n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 20 janvier 2024 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-199] 1010000 Produits (base:)
+[FR-200] 1011000 a) Porcins
+[FR-201] 1011010 Muscles
+[FR-202] 1011020 Graisse
+[FR-203] 1011030 Foie
+[FR-204] 1011040 Reins
+[FR-205] 1011050 Abats comestibles (autres que le foie et les reins)
+[FR-206] 1011990 Autres (2)
+[FR-207] 1012000 b) Bovins
+[FR-208] 1012010 Muscles
+[FR-209] 1012020 Graisse
+[FR-210] 1012030 Foie
+[FR-211] 1012040 Reins
+[FR-212] 1012050 Abats comestibles (autres que le foie et les reins)
+[FR-213] 1012990 Autres (2)
+[FR-214] 1013000 c) Ovins
+[FR-215] 1013010 Muscles
+[FR-216] 1013020 Graisse
+[FR-217] 1013030 Foie
+[FR-218] 1013040 Reins
+[FR-219] 1013050 Abats comestibles (autres que le foie et les reins)
+[FR-220] 1013990 Autres (2)
+[FR-221] 1014000 d) Caprins
+[FR-222] 1014010 Muscles
+[FR-223] 1014020 Graisse
+[FR-224] 1014030 Foie
+[FR-225] 1014040 Reins
+[FR-226] 1014050 Abats comestibles (autres que le foie et les reins)
+[FR-227] 1014990 Autres (2)
+[FR-228] 1015000 e) Équidés
+[FR-229] 1015010 Muscles
+[FR-230] 1015020 Graisse
+[FR-231] 1015030 Foie
+[FR-232] 1015040 Reins
+[FR-233] 1015050 Abats comestibles (autres que le foie et les reins)
+[FR-234] 1015990 Autres (2)
+[FR-235] 1016000 f) Volailles
+[FR-236] 1016010 Muscles
+[FR-237] 1016020 Graisse
+[FR-238] 1016030 Foie
+[FR-239] 1016040 Reins
+[FR-240] 1016050 Abats comestibles (autres que le foie et les reins)
+[FR-241] 1016990 Autres (2)
+[FR-242] 1017000 g) Autres animaux terrestres d’élevage
+[FR-243] 1017010 Muscles
+[FR-244] 1017020 Graisse
+[FR-245] 1017030 Foie
+[FR-246] 1017040 Reins
+[FR-247] 1017050 Abats comestibles (autres que le foie et les reins)
+[FR-248] 1017990 Autres (2)
+[FR-249] 1020000 Lait
+[FR-250] 1020010 Bovins
+[FR-251] 1020020 Ovins
+[FR-252] 1020030 Caprins
+[FR-253] 1020040 Chevaux
+[FR-254] 1020990 Autres (2)
+[FR-255] (heading) Isoxabène
+[FR-256] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 6 mars 2025 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-257] 0401090 Graines de coton
+[FR-258] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus et sur les méthodes d’analyse n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 6 mars 2025 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-259] 0631000 a) Fleurs
+[FR-260] 0631010 Camomille
+[FR-261] 0631020 Hibiscus/Oseille de Guinée
+[FR-262] 0631030 Rose
+[FR-263] 0631040 Jasmin
+[FR-264] 0631050 Tilleul à grandes feuilles (tilleul)
+[FR-265] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les méthodes d’analyse n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 6 mars 2025 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-266] 0633000 c) Racines
+[FR-267] 0633010 Valériane
+[FR-268] 0633020 Ginseng
+[FR-269] 0700000 HOUBLON
+[FR-270] (heading) Propamocarbe (somme du propamocarbe et de ses sels, exprimée en propamocarbe) (R)
+[FR-271] (R)
+[FR-272] = La définition des résidus diffère pour les combinaisons pesticide-code suivantes: code 1000000 excepté les codes 1016000 , 1030000 et 1040000 : propamocarbe-N-oxyde; codes 1016000 et 1030000 : N-déméthylpropamocarbe
+[FR-273] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 22 mars 2016 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-274] 0241020 Choux-fleurs
+[FR-275] 0251010 Mâches/Salades de blé
+[FR-276] 0251030 Scaroles/Endives à larges feuilles
+[FR-277] 0251040 Cressons et autres pousses
+[FR-278] 0251050 Cressons de terre
+[FR-279] 0251070 Moutarde brune
+[FR-280] 0251080 Jeunes pousses (notamment des espèces de Brassica)
+[FR-281] 0256000 f) Fines herbes et fleurs comestibles
+[FR-282] 0256010 Cerfeuils
+[FR-283] 0256020 Ciboulettes
+[FR-284] 0256030 Feuilles de céleri
+[FR-285] 0256040 Persils
+[FR-286] 0256050 Sauge
+[FR-287] 0256060 Romarin
+[FR-288] 0256070 Thym
+[FR-289] 0256080 Basilics et fleurs comestibles
+[FR-290] 0256090 (Feuilles de) Laurier
+[FR-291] 0256100 Estragon
+[FR-292] 0256990 Autres (2)
+[FR-293] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les méthodes d’analyse n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 22 mars 2016 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-294] 1011010 Muscles
+[FR-295] 1011020 Graisse
+[FR-296] 1011030 Foie
+[FR-297] 1011040 Reins
+[FR-298] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les méthodes d’analyse et une étude sur l’alimentation animale n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 22 mars 2016 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-299] 1012010 Muscles
+[FR-300] 1012020 Graisse
+[FR-301] 1012030 Foie
+[FR-302] 1012040 Reins
+[FR-303] 1013010 Muscles
+[FR-304] 1013020 Graisse
+[FR-305] 1013030 Foie
+[FR-306] 1013040 Reins
+[FR-307] 1014010 Muscles
+[FR-308] 1014020 Graisse
+[FR-309] 1014030 Foie
+[FR-310] 1014040 Reins
+[FR-311] 1020000 Lait
+[FR-312] 1020010 Bovins
+[FR-313] 1020020 Ovins
+[FR-314] 1020030 Caprins
+[FR-315] 1020040 Chevaux
+[FR-316] 1020990 Autres (2)
+[FR-317] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les méthodes d’analyse et l’étude sur l’alimentation des poules n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 22 mars 2016 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-318] 1016010 Muscles
+[FR-319] 1016020 Graisse
+[FR-320] 1016030 Foie
+[FR-321] 1030000 Œufs d’oiseaux
+[FR-322] 1030010 Poule
+[FR-323] 1030020 Cane
+[FR-324] 1030030 Oie
+[FR-325] 1030040 Caille
+[FR-326] 1030990 Autres (2)
+[FR-327] (heading) Téfluthrine [téfluthrine incluant d’autres mélanges d’isomères constituants (somme des isomères)] (L)
+[FR-328] (L)
+[FR-329] Liposoluble
+[FR-330] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-331] 0213030 Céleris-raves/céleris-navets
+[FR-332] 0213100 Rutabagas
+[FR-333] 0213110 Navets
+[FR-334] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur le métabolisme n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-335] 0213080 Radis
+[FR-336] 1030010 Poule
+[FR-337] 1030030 Oie
+[FR-338] 1030040 Caille
+[FR-339] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus, y compris les analyses relatives aux métabolites Ia, IV et VI, n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-340] 0231010 Tomates
+[FR-341] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus, y compris les analyses relatives aux métabolites Ia, IV et VI, n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-342] 0231030 Aubergines
+[FR-343] 0233010 Melons
+[FR-344] 0233030 Pastèques
+[FR-345] 0234000 d) Maïs doux
+[FR-346] 0251010 Mâches/Salades de blé
+[FR-347] 0251040 Cressons et autres pousses
+[FR-348] 0251050 Cressons de terre
+[FR-349] 0251060 Roquette/Rucola
+[FR-350] 0251070 Moutarde brune
+[FR-351] 0251080 Jeunes pousses (notamment des espèces de Brassica)
+[FR-352] 0270030 Céleris
+[FR-353] 0270040 Fenouils
+[FR-354] 0500010 Orge
+[FR-355] 0500030 Maïs
+[FR-356] 0500040 Millet commun/Panic
+[FR-357] 0500050 Avoine
+[FR-358] 0500070 Seigle
+[FR-359] 0500080 Sorgho
+[FR-360] 0500090 Froment (blé)
+[FR-361] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus, y compris les analyses relatives aux métabolites Ia, IV et VI, sur les méthodes d’analyse et sur la stabilité pendant le stockage n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-362] 0270070 Rhubarbes
+[FR-363] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus, y compris les analyses relatives aux métabolites Ia, IV et VI, et sur les méthodes d’analyse n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-364] 0401050 Graines de tournesol
+[FR-365] 0401070 Fèves de soja
+[FR-366] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur les essais relatifs aux résidus, y compris les analyses relatives aux métabolites Ia, IV et VI, et sur les méthodes d’analyse n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-367] 0401060 Graines de colza (grosse navette)
+[FR-368] 0401090 Graines de coton
+[FR-369] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur le métabolisme et les études relatives à l’alimentation animale n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-370] 1016010 Muscles
+[FR-371] 1016030 Foie
+[FR-372] 1016040 Reins
+[FR-373] 1016050 Abats comestibles (autres que le foie et les reins)
+[FR-374] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur le métabolisme et les études relatives à l’alimentation animale n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-375] 1016020 Graisse
+[FR-376] L’Autorité européenne de sécurité des aliments a constaté que certaines informations sur le métabolisme n’étaient pas disponibles. Lors du réexamen de la LMR, la Commission tiendra compte des informations visées dans la première phrase si elles sont fournies au plus tard le 7 juillet 2023 ou prendra note de leur absence si elles ne sont pas fournies à temps.
+[FR-377] 1030020 Cane»
+[FR-378] 2)
+[FR-379] À l’annexe III, la colonne relative au piclorame est remplacée par le texte suivant:
+[FR-380] (heading) «Résidus de pesticides et teneurs maximales en résidus (mg/kg)
+[FR-381] a)
+[FR-382] Raisins
+[FR-383] b)
+[FR-384] Fraises
+[FR-385] c)
+[FR-386] Fruits de ronces
+[FR-387] d)
+[FR-388] Autres petits fruits et baies
+[FR-389] a)
+[FR-390] à peau comestible
+[FR-391] b)
+[FR-392] à peau non comestible, et de petite taille
+[FR-393] c)
+[FR-394] à peau non comestible, et de grande taille
+[FR-395] a)
+[FR-396] Pommes de terre
+[FR-397] b)
+[FR-398] Légumes-racines et légumes-tubercules tropicaux
+[FR-399] c)
+[FR-400] Autres légumes-racines et légumes-tubercules à l'exception des betteraves sucrières
+[FR-401] a)
+[FR-402] Solanacées et Malvacées
+[FR-403] b)
+[FR-404] Cucurbitacées à peau comestible
+[FR-405] c)
+[FR-406] Cucurbitacées à peau non comestible
+[FR-407] d)
+[FR-408] Maïs doux
+[FR-409] e)
+[FR-410] Autres légumes-fruits
+[FR-411] a)
+[FR-412] Choux (développement de l'inflorescence)
+[FR-413] b)
+[FR-414] Choux pommés
+[FR-415] c)
+[FR-416] Choux feuilles
+[FR-417] d)
+[FR-418] Choux-raves
+[FR-419] a)
+[FR-420] Laitues et salades
+[FR-421] b)
+[FR-422] Épinards et feuilles similaires
+[FR-423] c)
+[FR-424] Feuilles de vigne et espèces similaires
+[FR-425] d)
+[FR-426] Cressons d'eau
+[FR-427] e)
+[FR-428] Endives/Chicons
+[FR-429] f)
+[FR-430] Fines herbes et fleurs comestibles
+[FR-431] a)
+[FR-432] Fleurs
+[FR-433] b)
+[FR-434] Feuilles et autres parties aériennes
+[FR-435] c)
+[FR-436] Racines
+[FR-437] d)
+[FR-438] Toute autre partie de la plante
+[FR-439] a)
+[FR-440] Porcins
+[FR-441] b)
+[FR-442] Bovins
+[FR-443] c)
+[FR-444] Ovins
+[FR-445] d)
+[FR-446] Caprins
+[FR-447] e)
+[FR-448] Équidés
+[FR-449] f)
+[FR-450] Volailles
+[FR-451] g)
+[FR-452] Autres animaux terrestres d'élevage
+[FR-453] (+)
+[FR-454] Combinaison pesticide-produit faisant l’objet d’une note de bas de page. La liste des notes de bas de page figure ci-dessous.
+[FR-455] (heading) Piclorame, libre et conjugué, exprimé en piclorame (R)
+[FR-456] (R)
+[FR-457] = La définition des résidus diffère pour les combinaisons pesticide-code suivantes: code 1000000 , excepté le code 1040000 : piclorame»
+[FR-458] 3)
+[FR-459] À l’annexe IV, l’entrée suivante est ajoutée:
+[FR-460] « Thiosulfate de sodium et d’argent ».
+[FR-461] ELI: http://data.europa.eu/eli/reg/2025/1305/oj
+[FR-462] ISSN 1977-0693 (electronic edition)

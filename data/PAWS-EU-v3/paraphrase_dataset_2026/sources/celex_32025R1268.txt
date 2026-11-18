@@ -1,0 +1,481 @@
+# RELEASE celex_32025R1268
+
+## EN  http://publications.europa.eu/resource/celex/32025R1268
+TITLE: Commission Delegated Regulation (EU) 2025/1268 of 6 May 2025 amending Delegated Regulations (EU) 2016/1237 and (EU) 2020/760 as a consequence of the establishment of the Electronic system for Agricultural Non-customs formalities (ELAN)
+[EN-00] (heading) COMMISSION DELEGATED REGULATION (EU) 2025/1268
+[EN-01] (heading) of 6 May 2025
+[EN-02] (heading) amending Delegated Regulations (EU) 2016/1237 and (EU) 2020/760 as a consequence of the establishment of the Electronic system for Agricultural Non-customs formalities (ELAN)
+[EN-03] THE EUROPEAN COMMISSION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union,
+[EN-05] Having regard to Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007 (1), and in particular Articles 177 and 186 thereof,
+[EN-06] Whereas:
+[EN-07] (1)
+[EN-08] Regulation (EU) 2022/2399 of the European Parliament and of the Council (2) establishes a European Union Single Window Environment for Customs (‘EU Single Window Environment for Customs’), which includes an electronic European Union Customs Single Window Certificates Exchange System (EU CSW-CERTEX), the national single window environments for customs, and various Union non-customs systems the use of which is either mandatory or voluntary under Union law.
+[EN-09] (2)
+[EN-10] In order to optimise trade of agricultural products, all documents required in agricultural legislation for fulfilling non-customs formalities should be made available to the customs authorities of Member States in electronic form via the EU Single Window Environment for Customs.
+[EN-11] (3)
+[EN-12] Commission Delegated Regulation (EU) 2025/1269 (3) and Commission Implementing Regulation (EU) 2025/1272 (4) establish an electronic system for agricultural non-customs formalities (‘ELAN’) to make the documents falling under its scope available in electronic form to customs authorities. The development and use of ELAN require the adoption of an adequate legal framework to lay down the rules applicable to the system.
+[EN-13] (4)
+[EN-14] Commission Delegated Regulation (EU) 2016/1237 (5) lays down rules for applying the system of import and export licences for trade of agricultural products and Commission Delegated Regulation (EU) 2020/760 (6) lays down rules for the administration of import and export tariff rate quotas subject to licences. Those Delegated Regulations need to be amended so that the documents under their scope can be made available to the customs authorities of Member States in electronic form via the EU Single Window Environment for Customs.
+[EN-15] (5)
+[EN-16] The electronic exchange of licences via ELAN and EU CSW-CERTEX requires to gradually replace the templates for import and export licences set out in Annex I to Commission Implementing Regulation (EU) 2016/1239 (7) with new data models designed for ELAN, called ELAN1L-AGRIM and ELAN1L-AGREX, that are to allow their use in electronic form via the communication between the national electronic systems, ELAN, and EU CSW-CERTEX. The competent issuing authorities should complete these data models in accordance with the rules laid down in that Implementing Regulation and the instructions published in series C of the Official Journal of the European Union.
+[EN-17] (6)
+[EN-18] This Regulation should take into account that the use of ELAN is to become gradually mandatory in accordance with the dates of the transitional period laid down in Article 6 of Implementing Regulation (EU) 2025/1272. During the transitional period laid down in paragraphs 1 and 2 of that Article, licences may be based on the templates set out in Annex I to Implementing Regulation (EU) 2016/1239. In addition, during the transitional period laid down in Article 6 of Implementing Regulation (EU) 2025/1272 and until the use of ELAN becomes mandatory for customs authorities, documents falling under the scope of ELAN may be printed on paper.
+[EN-19] (7)
+[EN-20] Moreover, the use of documents printed on paper may still be possible when the use of ELAN has become mandatory, as a fallback solution if the system becomes temporarily unavailable. This Regulation should allow for this possibility.
+[EN-21] (8)
+[EN-22] Article 2 of Delegated Regulation (EU) 2016/1237 requires import and export licences to be presented physically at customs authorities. That Article should be adapted to accommodate the use of electronic documents, and the possibility to retrieve them in electronic form from ELAN.
+[EN-23] (9)
+[EN-24] Similarly, where Article 5 of Delegated Regulation (EU) 2016/1237 lays down instructions on how to fill in specific sections of the licences based on the current templates, that Article should be integrated with the instructions on how to fill the new relevant data model.
+[EN-25] (10)
+[EN-26] Article 6 of Delegated Regulation (EU) 2016/1237 allows to transfer licences or their extracts only to a single operator, who in turn can only transfer it back to the original holder. It shall be clarified that, with regard to licences issued according to the ELAN1L-AGRIM data model, in case of transfer back to the titular holder, the licence or extract may be transferred again to another operator.
+[EN-27] (11)
+[EN-28] Article 8 of Delegated Regulation (EU) 2016/1237 requires Member States to notify replacement licences issued in accordance with Article 15(5) of Implementing Regulation (EU) 2016/1239. Article 8 of that Delegated Regulation should therefore cease to apply to electronic replacement licences issued in ELAN or communicated to it. Therefore, that Article 8 should be amended, taking into consideration that licences may still be printed on paper both before the use of ELAN becomes mandatory for all issuing and customs authorities, and on the occasions where ELAN becomes temporarily unavailable. In these cases, the rules on replacement licences set out in Article 8 of that Delegated Regulation and their notification should still apply.
+[EN-29] (12)
+[EN-30] According to Annex I to Delegated Regulation (EU) 2016/1237, the import licence obligation does not apply to imports of garlic since 1 October 2017. Therefore, the obligation to notify ‘B’ licences should be removed from Article 8 of that Delegated Regulation. Similarly, the obligation to issue licences for garlic laid down in Article 10 of that Delegated Regulation should be deleted.
+[EN-31] (13)
+[EN-32] Article 9 of Delegated Regulation (EU) 2016/1237 should clarify that licences issued for imports in the hemp sector are to comply with the new ELAN1L-AGRIM data model.
+[EN-33] (14)
+[EN-34] Article 2 of Delegated Regulation (EU) 2020/760 should include Delegated Regulation (EU) 2025/1269 and Implementing Regulation (EU) 2025/1272 governing ELAN among the list of applicable rules.
+[EN-35] (15)
+[EN-36] Article 5 of Delegated Regulation (EU) 2020/760 requires economic operators to submit the proof of release for free circulation or of export to the licence issuing authorities for the release of securities. That Article should be adapted to clarify that once licences become available in electronic form in ELAN the proof of their use could be retrieved from ELAN.
+[EN-37] (16)
+[EN-38] Article 10 of Delegated Regulation (EU) 2020/760 requires that the customs declaration used to prove the reference quantity of operators bears the number of the invoice. However, following the amendment introduced to that Article by Commission Delegated Regulation (EU) 2023/735 (8), importers are no longer required to prove their reference quantity based on invoices. Therefore, Delegated Regulation (EU) 2020/760 should no longer require that the customs declaration refers to the number of invoices.
+[EN-39] (17)
+[EN-40] The use of electronic licences via ELAN should reduce the obligation for Member States to notify information about the licences. In particular, the unused quantities could be retrieved from ELAN, if both the issuing authorities and the customs authorities of Member States use ELAN. Similarly, Member States issuing licenses in ELAN, or communicating licenses to that system, based on documents issued by third countries, should no longer need to notify those licences to the Commission, as they should be available in ELAN.
+[EN-41] (18)
+[EN-42] Modifications introduced by this Regulation should reflect the fact that the use of ELAN is to become mandatory for all users at the end of the transitional period laid down in Article 6(5) of Implementing Regulation (EU) 2025/1272.
+[EN-43] (19)
+[EN-44] Delegated Regulations (EU) 2016/1237 and (EU) 2020/760 should therefore be amended accordingly.
+[EN-45] (20)
+[EN-46] The requirements mandating digitalisation of the documents required for the release into free circulation and for the export of agricultural products covered by this Regulation affect trans-European digital public services within the meaning of Regulation (EU) 2024/903 of the European Parliament and of the Council (9). Accordingly, an interoperability assessment has been carried out and the resulting report is to be published on the Interoperable Europe Portal.
+[EN-47] (21)
+[EN-48] This Regulation should enter into force on the day following that of its publication in the Official Journal of the European Union, to ensure the correct application of the rules before ELAN will become available to its users for testing purposes,
+[EN-49] HAS ADOPTED THIS REGULATION:
+[EN-50] (heading) Article 1
+[EN-51] Delegated Regulation (EU) 2016/1237 is amended as follows:
+[EN-52] (1)
+[EN-53] Article 1 is amended as follows:
+[EN-54] (a)
+[EN-55] the following point (c) is added:
+[EN-56] ‘(c)
+[EN-57] ‘instructions published in series C of the Official Journal of the European Union’ means the ‘Notice on the instructions on completing the ELAN1L-AGRIM and ELAN1L-AGREX data models’ (*1) referred to in Article 1(1), point (j) of Implementing Regulation (EU) 2016/1239.’;
+[EN-58] (b)
+[EN-59] the following second paragraph is added:
+[EN-60] ‘All definitions laid down in Article 3 of Commission Delegated Regulation (EU) 2025/1269 (*2) and in Article 2 of Commission Implementing Regulation (EU) 2025/1272 (*3) apply to this Regulation.
+[EN-61] (2)
+[EN-62] Article 2 is amended as follows:
+[EN-63] (a)
+[EN-64] in paragraph 1, the introductory sentence is replaced by the following:
+[EN-65] ‘An import licence is required for the following products:’;
+[EN-66] (b)
+[EN-67] in paragraph 2, the introductory sentence is replaced by the following:
+[EN-68] ‘An export licence is required for the following products:’;
+[EN-69] (3)
+[EN-70] in Article 5, paragraph 2 is replaced by the following:
+[EN-71] ‘2. The customs declaration for release for free circulation or for export shall be lodged by:
+[EN-72] (a)
+[EN-73] the titular holder of the licence corresponding to the information provided either in Section “Titular holder” of the licence set out in Annex I.1 to Implementing Regulation (EU) 2016/1239 (“titular holder”) or in accordance with the instructions published in series C of the Official Journal of the European Union. If, in accordance with the transitional rules laid down in Articles 21a to 21d of that Implementing Regulation, the licence is issued in accordance with the model set out in Annex I to that Implementing Regulation, the titular holder shall be indicated in Section 4 of the licence;
+[EN-74] (b)
+[EN-75] the transferee corresponding to the information provided in Section “Transferee” of the licence in accordance with Annex I.1 to Implementing Regulation (EU) 2016/1239. If, in accordance with the transitional rules laid down in Articles 21a to 21d of that Implementing Regulation the licence shall be issued in accordance with the model set out in Annex I to that Implementing Regulation, the transferee shall be indicated in Section 6 of the licence;
+[EN-76] (c)
+[EN-77] an appointed customs representative acting on behalf of the titular holder or transferee as provided for in Article 18 of Regulation (EU) No 952/2013, specifying in the customs declaration that the titular holder or transferee is the person on whose behalf the obligation mentioned in paragraph 1 is carried out.’
+[EN-78] (4)
+[EN-79] in Article 6, paragraph 2 is replaced by the following:
+[EN-80] ‘2. A transfer of rights deriving from a licence or its extract may be made in favour of a single transferee only and shall cover the quantities not yet attributed to the licence or extract.
+[EN-81] When a licence or its extract issued in accordance with Annex I.1 to Implementing Regulation (EU) 2016/1239 is transferred back to the titular holder, the titular holder can transfer it again in favour of another single transferee, within the limits of the quantity not yet attributed to the licence.’
+[EN-82] (5)
+[EN-83] Article 8 is replaced by the following:
+[EN-84] (heading) ‘Article 8
+[EN-85] In accordance with the detailed conditions laid down in the implementing act adopted pursuant to Article 223(3) of Regulation (EU) No 1308/2013, Member States shall notify the Commission of the following:
+[EN-86] (a)
+[EN-87] the replacement licences issued referred to in Article 15(5) of Implementing Regulation (EU) 2016/1239. When Member States make the replacement licences available in the electronic system for agricultural non-customs formalities (ELAN) governed by Delegated Regulation (EU) 2025/1269 and Implementing Regulation (EU) 2025/1272, they shall notify those replacement licences upon request of the Commission;
+[EN-88] (b)
+[EN-89] cases of force majeure referred to in Article 16(3) of Implementing Regulation (EU) 2016/1239;
+[EN-90] (c)
+[EN-91] as regards hemp, the competent authorities for checks referred to in Article 17(2) of Implementing Regulation (EU) 2016/1239;
+[EN-92] (d)
+[EN-93] as regards ethyl alcohol, the import licences issued referred to in Article 19 of Implementing Regulation (EU) 2016/1239;
+[EN-94] (e)
+[EN-95] as regards rice, the quantities referred to in Article 19a of Implementing Regulation (EU) 2016/1239;
+[EN-96] (f)
+[EN-97] irregularities referred to in Article 20(2) of Implementing Regulation (EU) 2016/1239;
+[EN-98] (g)
+[EN-99] the authorities competent for receiving the applications for licences and issuing the licences or replacement licences referred to in Article 20(3) of Implementing Regulation (EU) 2016/1239;
+[EN-100] (h)
+[EN-101] official stamps and, where appropriate, embossing presses referred to in Article 20(4) of Implementing Regulation (EU) 2016/1239.’
+[EN-102] (6)
+[EN-103] in Article 9, paragraph 1 is replaced by the following:
+[EN-104] ‘1. The release for free circulation of hemp products listed in Sections C, D and G of Part I of the Annex to this Regulation shall be subject to an import licence in accordance with Annex I.1 to Implementing Regulation (EU) 2016/1239 (‘ELAN1L-AGRIM’) and the instructions published in series C of the Official Journal of the European Union. During the transitional period laid down in Article 21a of Implementing Regulation (EU) 2016/1239, licences may be issued in accordance with the templates set out in Annex I to that Implementing Regulation.
+[EN-105] The licence shall be issued only where it has been demonstrated to the satisfaction of the Member State where the hemp products are to be released for free circulation that all the conditions laid down in Article 189(1) of Regulation (EU) No 1308/2013 and in this Regulation and the requirements laid down by the Member State concerned pursuant to Article 189(2) of Regulation (EU) No 1308/2013, have been met.’
+[EN-106] (7)
+[EN-107] Article 10 is deleted.
+[EN-108] (heading) Article 2
+[EN-109] Delegated Regulation (EU) 2020/760 is amended as follows:
+[EN-110] (1)
+[EN-111] Article 2 is replaced by the following:
+[EN-112] (heading) ‘Article 2
+[EN-113] Regulation (EU) No 952/2013 of the European Parliament and of the Council (*4) and Commission Delegated Regulations (EU) 2022/127 (*5), (EU) 2015/2446 (*6), (EU) 2016/1237 (*7) and (EU) 2025/1269 (*8), and Commission Implementing Regulations (EU) 2016/1239 (*9) and (EU) 2025/1272 (*10) shall apply, unless otherwise provided for in this Regulation.
+[EN-114] (2)
+[EN-115] in Article 5, paragraph 2 is replaced by the following:
+[EN-116] ‘2. By way of derogation from Article 24(4) of Delegated Regulation (EU) 2022/127, where the release for free circulation in the Union or export from the Union took place within the period of validity of the licence, but the time limit for submission of the proof of that release or export is exceeded, the security shall be forfeited by 3 % for each calendar day by which the time limit is exceeded.
+[EN-117] National competent authorities shall check the use of licences made available via the electronic system for agricultural non-customs formalities (ELAN) referred to in Article 3 of Delegated Regulation (EU) 2025/1269 directly in that system. When the transitional rules laid down in Articles 21a to 21d of Implementing Regulation (EU) 2016/1239 allow customs authorities to make attributions to licences or extracts directly in the national electronic systems of Member States, then the national competent authorities shall check the use of licences directly in those systems. When licences have been used in paper version or paper extracts have been made out of them, the first subparagraph of this paragraph applies.’
+[EN-118] (3)
+[EN-119] Article 10 is amended as follows:
+[EN-120] (a)
+[EN-121] paragraph 1 is replaced by the following:
+[EN-122] ‘1. The reference quantity shall be established on the basis of a certified print out of the customs declaration finalized for release for free circulation. The customs declaration shall indicate, depending on the requirements of each Member State, whether the licence applicant is a declarant as referred to in Article 5, point (15), of Regulation (EU) No 952/2013 or an importer as referred to in Title I, Chapter 3, Group 3, of Annex B to Delegated Regulation (EU) 2015/2446 and in Title II, Group 3, of that Annex.’
+[EN-123] (b)
+[EN-124] paragraph 2 is deleted;
+[EN-125] (4)
+[EN-126] Article 17 is replaced by the following:
+[EN-127] (heading) ‘Article 17
+[EN-128] Member States shall notify the Commission for each tariff quota period of the following information using the notification system established by Delegated Regulation (EU) 2017/1183 and Implementing Regulation (EU) 2017/1185:
+[EN-129] (a)
+[EN-130] the quantities covered by import or export licence applications;
+[EN-131] (b)
+[EN-132] the quantities covered by import or export licences issued. Member States issuing licences using ELAN or transmitting them to that system shall notify them upon request of the Commission;
+[EN-133] (c)
+[EN-134] the non-used quantities covered by unused or partly used import or export licences. Member States issuing licences using ELAN or transmitting them to that system shall notify them upon request of the Commission;
+[EN-135] (d)
+[EN-136] the quantities allocated to operators within a tariff quota for which import or export licences were not issued;
+[EN-137] (e)
+[EN-138] the quantities released for free circulation or exported under the import or export licences issued. Member States issuing licences using ELAN or transmitting them to that system shall notify them upon request of the Commission;
+[EN-139] (f)
+[EN-140] for tariff quotas for which prior registration of operators is required:
+[EN-141] (i)
+[EN-142] the names, the EORI numbers and addresses of operators having received import licences or of the transferees of an import licence;
+[EN-143] (ii)
+[EN-144] for each operator, the quantities applied for;
+[EN-145] (iii)
+[EN-146] applications for registration in the LORI electronic system which have been validated and rejected, registrations which have been withdrawn, and validations and rejections of changes in the LORI record;
+[EN-147] (g)
+[EN-148] for import tariff quotas administered with documents issued by third countries, for each certificate of authenticity, Inward Monitoring Arrangement (‘IMA 1’) certificate, or certificate of eligibility, or the relevant subtype of ELAN1L-TCDOC, referred to in Annex XIV to Implementing Regulation (EU) 2020/761 lodged by an operator, the number of the corresponding licence issued, and the quantities covered. Where both the document issued by third countries and the corresponding licence are available in ELAN, Member States shall simply indicate the number of the ELAN1L-TCDOC in the relevant Section of the ELAN1L-AGRIM. Member States shall still notify the corresponding licence, upon request of the Commission.’
+[EN-149] (heading) Article 3
+[EN-150] The amendments introduced by this Regulation shall be implemented in accordance with the transitional period laid down in Article 6 of Implementing Regulation (EU) 2025/1272 and with the rules applicable during that period to import and export licences and documents issued by third countries laid down in Implementing Regulations (EU) 2016/1239 and (EU) 2020/761, and in Commission Implementing Regulations (EU) 2020/1988 (10) and (EU) 2023/2834 (11).
+[EN-151] (heading) Article 4
+[EN-152] This Regulation shall enter into force on the day following that of its publication in the Official Journal of the European Union.
+[EN-153] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-154] Done at Brussels, 6 May 2025.
+[EN-155] ELI: http://data.europa.eu/eli/reg_del/2025/1268/oj
+[EN-156] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R1268
+TITLE: 
+[DE-00] (heading) DELEGIERTE VERORDNUNG (EU) 2025/1268 DER KOMMISSION
+[DE-01] (heading) vom 6. Mai 2025
+[DE-02] (heading) zur Änderung der Delegierten Verordnungen (EU) 2016/1237 und (EU) 2020/760 infolge der Einrichtung des elektronischen Systems für Agrar-Nichtzollformalitäten (ELAN)
+[DE-03] DIE EUROPÄISCHE KOMMISSION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-05] gestützt auf die Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates (1), insbesondere auf die Artikel 177 und 186,
+[DE-06] in Erwägung nachstehender Gründe:
+[DE-07] (1)
+[DE-08] Mit der Verordnung (EU) 2022/2399 des Europäischen Parlaments und des Rates (2) wurde eine Single-Window-Umgebung der Europäischen Union für den Zoll (im Folgenden „Single-Window-Umgebung der EU für den Zoll“) eingerichtet, die ein elektronisches Single-Window-System der Europäischen Union für den Austausch von Bescheinigungen im Zollbereich (EU CSW-CERTEX), die nationalen Single-Window-Umgebungen für den Zoll und verschiedene Nichtzollsysteme der Union umfasst, deren Nutzung nach Unionsrecht entweder verpflichtend oder freiwillig ist.
+[DE-09] (2)
+[DE-10] Um den Handel mit landwirtschaftlichen Erzeugnissen zu optimieren, sollten alle in den Agrarvorschriften für die Erfüllung von Nichtzollformalitäten erforderlichen Dokumente den Zollbehörden der Mitgliedstaaten in elektronischer Form über die Single-Window-Umgebung der EU für den Zoll zur Verfügung gestellt werden.
+[DE-11] (3)
+[DE-12] Mit der Delegierten Verordnung (EU) 2025/1269 der Kommission (3) und der Durchführungsverordnung (EU) 2025/1272 der Kommission (4) wird ein elektronisches System für Agrar-Nichtzollformalitäten (ELAN) eingerichtet, um den Zollbehörden die in seinen Anwendungsbereich fallenden Dokumente in elektronischer Form zur Verfügung zu stellen. Die Entwicklung und Nutzung des ELAN erfordert die Annahme eines angemessenen Rechtsrahmens zur Festlegung der für das System geltenden Vorschriften.
+[DE-13] (4)
+[DE-14] Die Delegierte Verordnung (EU) 2016/1237 der Kommission (5) enthält Vorschriften für die Anwendung der Regelung über Ein- und Ausfuhrlizenzen für den Handel mit landwirtschaftlichen Erzeugnissen, und die Delegierte Verordnung (EU) 2020/760 der Kommission (6) enthält Vorschriften für die Verwaltung von Ein- und Ausfuhrzollkontingenten, für die eine Lizenzregelung gilt. Diese delegierten Verordnungen müssen geändert werden, damit die in ihren Anwendungsbereich fallenden Dokumente den Zollbehörden der Mitgliedstaaten in elektronischer Form über die Single-Window-Umgebung der EU für den Zoll zur Verfügung gestellt werden können.
+[DE-15] (5)
+[DE-16] Der elektronische Austausch von Lizenzen über das ELAN und EU CSW-CERTEX erfordert, dass die Muster für Ein- und Ausfuhrlizenzen in Anhang I der Durchführungsverordnung (EU) 2016/1239 der Kommission (7) schrittweise durch die für das ELAN entwickelten neuen Datenmuster in elektronischer Form (ELAN1L-AGRIM und ELAN1L-AGREX) ersetzt werden, die die elektronische Kommunikation zwischen den nationalen elektronischen Systemen, dem ELAN und EU CSW-CERTEX ermöglichen. Die zuständigen erteilenden Behörden sollten diese Datenmuster gemäß den Bestimmungen der genannten Durchführungsverordnung und den in Reihe C des Amtsblatts der Europäischen Union veröffentlichten Anweisungen ausfüllen.
+[DE-17] (6)
+[DE-18] In dieser Verordnung sollte berücksichtigt werden, dass die Nutzung des ELAN zu den in Artikel 6 der Durchführungsverordnung (EU) 2025/1272 festgelegten Zeitpunkten schrittweise verbindlich wird. Im Übergangszeitraum gemäß den Absätzen 1 und 2 des genannten Artikels können Lizenzen nach den Mustern in Anhang I der Durchführungsverordnung (EU) 2016/1239 erteilt werden. Darüber hinaus können in den Anwendungsbereich des ELAN fallende Dokumente im Übergangszeitraum gemäß Artikel 6 der Durchführungsverordnung (EU) 2025/1272 und bis zur verpflichtenden Nutzung des ELAN durch die Zollbehörden auf Papier gedruckt werden.
+[DE-19] (7)
+[DE-20] Ferner kann die Verwendung von auf Papier gedruckten Dokumenten auch dann noch möglich sein, wenn die Nutzung des ELAN verpflichtend geworden ist, und zwar als Ausweichlösung, wenn das System vorübergehend nicht zur Verfügung steht. Diese Möglichkeit sollte in der vorliegenden Verordnung vorgesehen werden.
+[DE-21] (8)
+[DE-22] Gemäß Artikel 2 der Delegierten Verordnung (EU) 2016/1237 müssen Ein- und Ausfuhrlizenzen den Zollbehörden physisch vorgelegt werden. Dieser Artikel sollte angepasst werden, um der Verwendung elektronischer Dokumente und der Möglichkeit Rechnung zu tragen, sie in elektronischer Form im ELAN abzurufen.
+[DE-23] (9)
+[DE-24] Ebenso sollte Artikel 5 der Delegierten Verordnung (EU) 2016/1237 in den Fällen, in denen er Anweisungen zum Ausfüllen bestimmter Felder der Lizenzen nach den derzeitigen Mustern enthält, um Anweisungen zum Ausfüllen des neuen einschlägigen Datenmusters ergänzt werden.
+[DE-25] (10)
+[DE-26] Gemäß Artikel 6 der Delegierten Verordnung (EU) 2016/1237 dürfen Lizenzen oder Teillizenzen nur an einen einzigen Marktteilnehmer übertragen werden, der sie wiederum nur an den ursprünglichen Inhaber zurückübertragen darf. Es ist klarzustellen, dass nach dem Datenmuster ELAN1L-AGRIM erteilte Lizenzen oder Teillizenzen im Falle einer Rückübertragung an den Lizenzinhaber erneut an einen anderen Marktteilnehmer übertragen werden können.
+[DE-27] (11)
+[DE-28] Gemäß Artikel 8 der Delegierten Verordnung (EU) 2016/1237 müssen die Mitgliedstaaten Ersatzlizenzen mitteilen, die gemäß Artikel 15 Absatz 5 der Durchführungsverordnung (EU) 2016/1239 erteilt wurden. Artikel 8 der genannten delegierten Verordnung sollte daher nicht für elektronische Ersatzlizenzen gelten, die im ELAN erteilt oder an dieses übermittelt werden. Somit sollte Artikel 8 geändert werden, wobei zu berücksichtigen ist, dass Lizenzen weiterhin auf Papier gedruckt werden dürfen, solange die Nutzung des ELAN nicht für alle erteilenden Behörden und Zollbehörden verpflichtend ist und wenn das ELAN vorübergehend nicht zur Verfügung steht. In diesen Fällen sollten die Vorschriften über Ersatzlizenzen gemäß Artikel 8 der genannten delegierten Verordnung und ihre Mitteilung weiterhin gelten.
+[DE-29] (12)
+[DE-30] Gemäß Anhang I der Delegierten Verordnung (EU) 2016/1237 gilt die Einfuhrlizenzpflicht seit dem 1. Oktober 2017 nicht für Einfuhren von Knoblauch. Daher sollte die Verpflichtung zur Mitteilung von B-Lizenzen aus Artikel 8 der genannten delegierten Verordnung gestrichen werden. Ebenso sollte die Verpflichtung zur Erteilung von Lizenzen für Knoblauch gemäß Artikel 10 der genannten delegierten Verordnung gestrichen werden.
+[DE-31] (13)
+[DE-32] In Artikel 9 der Delegierten Verordnung (EU) 2016/1237 sollte klargestellt werden, dass Lizenzen für Einfuhren im Hanfsektor dem neuen Datenmuster ELAN1L-AGRIM entsprechen müssen.
+[DE-33] (14)
+[DE-34] In Artikel 2 der Delegierten Verordnung (EU) 2020/760 sollten die Delegierte Verordnung (EU) 2025/1269 und die Durchführungsverordnung (EU) 2025/1272 über das ELAN in die Liste der geltenden Vorschriften aufgenommen werden.
+[DE-35] (15)
+[DE-36] Gemäß Artikel 5 der Delegierten Verordnung (EU) 2020/760 müssen die Marktteilnehmer den Lizenz erteilenden Behörden für die Freigabe von Sicherheiten den Nachweis der Überlassung zum zollrechtlich freien Verkehr oder der Ausfuhr vorlegen. Dieser Artikel sollte angepasst werden, um klarzustellen, dass der Nachweis der Verwendung der Lizenzen im ELAN abgerufen werden kann, sobald die Lizenzen in elektronischer Form im ELAN verfügbar sind.
+[DE-37] (16)
+[DE-38] Gemäß Artikel 10 der Delegierten Verordnung (EU) 2020/760 muss die zum Nachweis der Referenzmenge der Marktteilnehmer verwendete Zollanmeldung die Rechnungsnummer enthalten. Nach der Änderung des genannten Artikels durch die Delegierte Verordnung (EU) 2023/735 der Kommission (8) sind die Einführer jedoch nicht mehr verpflichtet, ihre Referenzmenge auf der Grundlage von Rechnungen nachzuweisen. Daher sollte in der Delegierten Verordnung (EU) 2020/760 nicht mehr vorgeschrieben werden, dass in der Zollanmeldung auf die Rechnungsnummer Bezug genommen wird.
+[DE-39] (17)
+[DE-40] Durch die Verwendung von elektronischen Lizenzen im ELAN sollten sich die Mitteilungspflichten der Mitgliedstaaten über die Lizenzen verringern. Insbesondere könnten die ungenutzten Mengen im ELAN abgerufen werden, wenn sowohl die erteilenden Behörden als auch die Zollbehörden der Mitgliedstaaten das ELAN nutzen. Ebenso sollten Mitgliedstaaten, die auf der Grundlage von von Drittländern ausgestellten Dokumenten Lizenzen im ELAN erteilen oder Lizenzen an dieses übermitteln, der Kommission die betreffenden Lizenzen nicht mehr mitteilen müssen, da sie im ELAN verfügbar sein werden.
+[DE-41] (18)
+[DE-42] Bei mit dieser Verordnung eingeführten Änderungen sollte berücksichtigt werden, dass die Nutzung des ELAN am Ende des Übergangszeitraums gemäß Artikel 6 Absatz 5 der Durchführungsverordnung (EU) 2025/1272 für alle Nutzer verpflichtend wird.
+[DE-43] (19)
+[DE-44] Die Delegierten Verordnungen (EU) 2016/1237 und (EU) 2020/760 sollten daher entsprechend geändert werden.
+[DE-45] (20)
+[DE-46] Die Anforderungen zur Digitalisierung der Dokumente, die zur Überlassung landwirtschaftlicher Erzeugnisse zum zollrechtlich freien Verkehr und deren Ausfuhr erforderlich sind, betreffen transeuropäische digitale öffentliche Dienste im Sinne der Verordnung (EU) 2024/903 des Europäischen Parlaments und des Rates (9). Daher wurde eine Bewertung der Interoperabilität durchgeführt und der Bericht dieser Bewertung wird im Portal für ein interoperables Europa veröffentlicht.
+[DE-47] (21)
+[DE-48] Diese Verordnung sollte am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft treten, um die ordnungsgemäße Anwendung der Vorschriften zu gewährleisten, bevor das ELAN den Nutzern zu Testzwecken zur Verfügung gestellt wird —
+[DE-49] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-50] (heading) Artikel 1
+[DE-51] Die Delegierte Verordnung (EU) 2016/1237 wird wie folgt geändert:
+[DE-52] 1.
+[DE-53] Artikel 1 wird wie folgt geändert:
+[DE-54] a)
+[DE-55] Folgender Buchstabe c wird angefügt:
+[DE-56] „c)
+[DE-57] ‚in Reihe C des Amtsblatts der Europäischen Union veröffentlichte Anweisungen‘: die in Artikel 1 Absatz 1 Buchstabe j der Durchführungsverordnung (EU) 2016/1239 genannte ‚Bekanntmachung über die Anweisungen zum Ausfüllen der Datenmuster ELAN1L-AGRIM und ELAN1L-AGREX‘ (*1).
+[DE-58] b)
+[DE-59] Folgender Absatz 2 wird angefügt:
+[DE-60] „Für die vorliegende Verordnung gelten alle Begriffsbestimmungen des Artikels 3 der Delegierten Verordnung (EU) 2025/1269 der Kommission (*2) und des Artikels 2 der Durchführungsverordnung (EU) 2025/1272 der Kommission (*3).
+[DE-61] 2.
+[DE-62] Artikel 2 wird wie folgt geändert:
+[DE-63] a)
+[DE-64] In Absatz 1 erhält der einleitende Satz folgende Fassung:
+[DE-65] „Eine Einfuhrlizenz ist für folgende Erzeugnisse erforderlich:“.
+[DE-66] b)
+[DE-67] In Absatz 2 erhält der einleitende Satz folgende Fassung:
+[DE-68] „Eine Ausfuhrlizenz ist für folgende Erzeugnisse erforderlich:“.
+[DE-69] 3.
+[DE-70] Artikel 5 Absatz 2 erhält folgende Fassung:
+[DE-71] „(2) Die Zollanmeldung zur Überführung in den zollrechtlich freien Verkehr oder zur Ausfuhr erfolgt durch
+[DE-72] a)
+[DE-73] den Lizenzinhaber gemäß den Angaben, die im Feld ‚Lizenzinhaber‘ der Lizenz nach Anhang I.1 der Durchführungsverordnung (EU) 2016/1239 (im Folgenden ‚Lizenzinhaber‘) oder den in Reihe C des Amtsblatts der Europäischen Union veröffentlichten Anweisungen gemacht werden. Wird die Lizenz im Einklang mit den Übergangsbestimmungen der Artikel 21a bis 21d der genannten Durchführungsverordnung nach dem Muster in Anhang I der genannten Durchführungsverordnung erteilt, so ist der Lizenzinhaber in Feld 4 der Lizenz anzugeben;
+[DE-74] b)
+[DE-75] den Übernehmer gemäß den Angaben, die im Feld ‚Übertragung‘ der Lizenz nach Anhang I.1 der Durchführungsverordnung (EU) 2016/1239. Wird die Lizenz im Einklang mit den Übergangsbestimmungen der Artikel 21a bis 21d der genannten Durchführungsverordnung nach dem Muster in Anhang I der genannten Durchführungsverordnung erteilt, so ist der Übernehmer in Feld 6 der Lizenz anzugeben;
+[DE-76] c)
+[DE-77] einen Zollvertreter, der dazu bestellt wurde, im Namen des Lizenzinhabers oder Übernehmers gemäß Artikel 18 der Verordnung (EU) Nr. 952/2013 zu handeln, wobei in der Zollanmeldung anzugeben ist, dass es sich bei der Person, in deren Namen der Verpflichtung gemäß Absatz 1 nachgekommen wird, um den Lizenzinhaber oder den Übernehmer handelt.“
+[DE-78] 4.
+[DE-79] Artikel 6 Absatz 2 erhält folgende Fassung:
+[DE-80] „(2) Die Rechte aus einer Lizenz oder Teillizenz können nur zugunsten eines einzigen Übernehmers je Lizenz und Teillizenz übertragen werden und beziehen sich auf die noch nicht auf der Lizenz oder Teillizenz abgeschriebenen Mengen.
+[DE-81] Wird eine nach Anhang I.1 der Durchführungsverordnung (EU) 2016/1239 erteilte Lizenz oder Teillizenz auf den Lizenzinhaber rückübertragen, so kann der Lizenzinhaber sie im Rahmen der noch nicht auf der Lizenz abgeschriebenen Menge erneut zugunsten eines anderen einzigen Übernehmers übertragen.“
+[DE-82] 5.
+[DE-83] Artikel 8 erhält folgende Fassung:
+[DE-84] (heading) „Artikel 8
+[DE-85] Im Einklang mit den Bedingungen, die in den gemäß Artikel 223 Absatz 3 der Verordnung (EU) Nr. 1308/2013 erlassenen Durchführungsrechtsakten festgelegt sind, teilen die Mitgliedstaaten der Kommission Folgendes mit:
+[DE-86] a)
+[DE-87] die erteilten Ersatzlizenzen gemäß Artikel 15 Absatz 5 der Durchführungsverordnung (EU) 2016/1239. Wenn die Mitgliedstaaten die Ersatzlizenzen im elektronischen System für Agrar-Nichtzollformalitäten (ELAN) gemäß der Delegierten Verordnung (EU) 2025/1269 und der Durchführungsverordnung (EU) 2025/1272 bereitstellen, teilen sie diese Ersatzlizenzen der Kommission auf Anfrage mit;
+[DE-88] b)
+[DE-89] die Fälle höherer Gewalt gemäß Artikel 16 Absatz 3 der Durchführungsverordnung (EU) 2016/1239;
+[DE-90] c)
+[DE-91] in Bezug auf Hanf die zuständigen Kontrollstellen gemäß Artikel 17 Absatz 2 der Durchführungsverordnung (EU) 2016/1239;
+[DE-92] d)
+[DE-93] in Bezug auf Ethylalkohol die erteilten Einfuhrlizenzen gemäß Artikel 19 der Durchführungsverordnung (EU) 2016/1239;
+[DE-94] e)
+[DE-95] in Bezug auf Reis die Mengen gemäß Artikel 19a der Durchführungsverordnung (EU) 2016/1239;
+[DE-96] f)
+[DE-97] Unregelmäßigkeiten gemäß Artikel 20 Absatz 2 der Durchführungsverordnung (EU) 2016/1239;
+[DE-98] g)
+[DE-99] die für die Entgegennahme der Lizenzanträge und die Erteilung der Lizenzen oder Ersatzlizenzen zuständigen Behörden gemäß Artikel 20 Absatz 3 der Durchführungsverordnung (EU) 2016/1239;
+[DE-100] h)
+[DE-101] Abdrucke der amtlichen Stempel und gegebenenfalls der Trockenstempel gemäß Artikel 20 Absatz 4 der Durchführungsverordnung (EU) 2016/1239.“
+[DE-102] 6.
+[DE-103] Artikel 9 Absatz 1 erhält folgende Fassung:
+[DE-104] „(1) Die Überführung der in Teil I Abschnitte C, D und G des Anhangs der vorliegenden Verordnung aufgeführten Hanferzeugnisse in den zollrechtlich freien Verkehr ist an eine Einfuhrlizenz nach Anhang I.1 der Durchführungsverordnung (EU) 2016/1239 (im Folgenden „ELAN1L-AGRIM“) und den in Reihe C des Amtsblatts der Europäischen Union veröffentlichten Anweisungen gebunden. Im Übergangszeitraum gemäß Artikel 21a der Durchführungsverordnung (EU) 2016/1239 können Lizenzen nach den Mustern in Anhang I der genannten Durchführungsverordnung erteilt werden.
+[DE-105] Die Lizenz wird nur erteilt, wenn zur Zufriedenheit des Mitgliedstaats, in dem die Hanferzeugnisse in den zollrechtlich freien Verkehr überführt werden sollen, nachgewiesen worden ist, dass alle Bedingungen gemäß Artikel 189 Absatz 1 der Verordnung (EU) Nr. 1308/2013 und der vorliegenden Verordnung sowie die von dem betreffenden Mitgliedstaat gemäß Artikel 189 Absatz 2 der Verordnung (EU) Nr. 1308/2013 festgelegten Anforderungen eingehalten wurden.“
+[DE-106] 7.
+[DE-107] Artikel 10 wird gestrichen.
+[DE-108] (heading) Artikel 2
+[DE-109] Die Delegierte Verordnung (EU) 2020/760 wird wie folgt geändert:
+[DE-110] 1.
+[DE-111] Artikel 2 erhält folgende Fassung:
+[DE-112] (heading) „Artikel 2
+[DE-113] Sofern in dieser Verordnung nichts anderes vorgesehen ist, gelten die Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates (*4) und die Delegierten Verordnungen (EU) 2022/127 (*5), (EU) 2015/2446 (*6), (EU) 2016/1237 (*7) und (EU) 2025/1269 der Kommission (*8) sowie die Durchführungsverordnungen (EU) 2016/1239 (*9) und (EU) 2025/1272 der Kommission (*10).
+[DE-114] 2.
+[DE-115] Artikel 5 Absatz 2 erhält folgende Fassung:
+[DE-116] „(2) Abweichend von Artikel 24 Absatz 4 der Delegierten Verordnung (EU) 2022/127 verfällt die Sicherheit, wenn die Überlassung zum zollrechtlich freien Verkehr in der Union oder die Ausfuhr aus der Union innerhalb der Gültigkeitsdauer der Lizenz stattgefunden hat, die Frist für die Vorlage des Nachweises der Überlassung oder Ausfuhr jedoch überschritten wird, für jeden Kalendertag der Fristüberschreitung zu 3 %.
+[DE-117] Die zuständigen nationalen Behörden überprüfen die Verwendung von Lizenzen, die im elektronischen System für Agrar-Nichtzollformalitäten (ELAN) gemäß Artikel 3 der Delegierten Verordnung (EU) 2025/1269 bereitgestellt werden, direkt in diesem System. Wenn die Übergangsbestimmungen der Artikel 21a bis 21d der Durchführungsverordnung (EU) 2016/1239 es den Zollbehörden ermöglichen, Abschreibungen auf Lizenzen oder Teillizenzen direkt in den nationalen elektronischen Systemen der Mitgliedstaaten vorzunehmen, überprüfen die zuständigen nationalen Behörden die Verwendung der Lizenzen direkt in diesen Systemen. Für Lizenzen und Teillizenzen auf Papier gilt Unterabsatz 1 des vorliegenden Absatzes.“
+[DE-118] 3.
+[DE-119] Artikel 10 wird wie folgt geändert:
+[DE-120] a)
+[DE-121] Absatz 1 erhält folgende Fassung:
+[DE-122] „(1) Die Referenzmenge wird auf der Grundlage eines beglaubigten Ausdrucks der fertiggestellten Zollanmeldung zur Überlassung zum zollrechtlich freien Verkehr bestimmt. Die Zollanmeldung enthält gemäß den Anforderungen des jeweiligen Mitgliedstaats die Angabe, ob es sich bei dem Lizenzantragsteller um einen Anmelder gemäß Artikel 5 Nummer 15 der Verordnung (EU) Nr. 952/2013 oder um einen Einführer gemäß Anhang B Titel I Kapitel 3 Gruppe 3 der Delegierten Verordnung (EU) 2015/2446 und Titel II Gruppe 3 desselben Anhangs handelt.“
+[DE-123] b)
+[DE-124] Absatz 2 wird gestrichen.
+[DE-125] 4.
+[DE-126] Artikel 17 erhält folgende Fassung:
+[DE-127] (heading) „Artikel 17
+[DE-128] Die Mitgliedstaaten übermitteln der Kommission für jeden Zollkontingentszeitraum mithilfe des mit der Delegierten Verordnung (EU) 2017/1183 und der Durchführungsverordnung (EU) 2017/1185 eingerichteten Mitteilungssystems die folgenden Informationen:
+[DE-129] a)
+[DE-130] die Mengen, für die Einfuhr- oder Ausfuhrlizenzen beantragt wurden;
+[DE-131] b)
+[DE-132] die Mengen, für die Einfuhr- oder Ausfuhrlizenzen erteilt wurden. Die Mitgliedstaaten, die Lizenzen im ELAN erteilen oder an das System übermitteln, teilen diese der Kommission auf Anfrage mit;
+[DE-133] c)
+[DE-134] die nicht in Anspruch genommenen Mengen, die unter nicht verwendete oder nur teilweise verwendete Einfuhr- oder Ausfuhrlizenzen fallen. Die Mitgliedstaaten, die Lizenzen im ELAN erteilen oder an das System übermitteln, teilen diese der Kommission auf Anfrage mit;
+[DE-135] d)
+[DE-136] die den Marktteilnehmern im Rahmen eines Zollkontingents zugeteilten Mengen, für das keine Einfuhr- oder Ausfuhrlizenzen erteilt wurden;
+[DE-137] e)
+[DE-138] die im Rahmen der erteilten Einfuhr- oder Ausfuhrlizenzen zum zollrechtlich freien Verkehr überlassenen oder ausgeführten Mengen. Die Mitgliedstaaten, die Lizenzen im ELAN erteilen oder an das System übermitteln, teilen diese der Kommission auf Anfrage mit;
+[DE-139] f)
+[DE-140] für Zollkontingente, für die die vorherige Registrierung der Marktteilnehmer erforderlich ist:
+[DE-141] i)
+[DE-142] die Namen, EORI-Nummern und Anschriften der Marktteilnehmer, die Einfuhrlizenzen erhalten haben, bzw. der Übernehmer einer Einfuhrlizenz;
+[DE-143] ii)
+[DE-144] für jeden Marktteilnehmer die beantragten Mengen;
+[DE-145] iii)
+[DE-146] validierte bzw. abgelehnte Anträge auf Registrierung im elektronischen System LORI, widerrufene Registrierungen sowie validierte bzw. abgelehnte Änderungen im LORI-Eintrag;
+[DE-147] g)
+[DE-148] im Falle von Einfuhrzollkontingenten, die mit von Drittländern ausgestellten Dokumenten verwaltet werden, für jedes Echtheitszeugnis, jede Bescheinigung ‚Inward Monitoring Arrangement‘ (IMA 1), jede Berechtigungsbescheinigung oder die entsprechende Unterart des ELAN1L-TCDOC nach Anhang XIV der Durchführungsverordnung (EU) 2020/761, das bzw. die von einem Marktteilnehmer eingereicht wird, die Nummer der entsprechenden erteilten Lizenz und die darunter fallenden Mengen. Sind sowohl das vom Drittland ausgestellte Dokument als auch die entsprechende Lizenz im ELAN verfügbar, so geben die Mitgliedstaaten im entsprechenden Feld des ELAN1L-AGRIM lediglich die Nummer des ELAN1L-TCDOC an. Die Mitgliedstaaten teilen der Kommission nach wie vor auf Anfrage die entsprechende Lizenz mit.“
+[DE-149] (heading) Artikel 3
+[DE-150] Die mit der vorliegenden Verordnung eingeführten Änderungen werden im Übergangszeitraum gemäß Artikel 6 der Durchführungsverordnung (EU) 2025/1272 im Einklang mit den in diesen Zeiträumen für Ein- und Ausfuhrlizenzen und von Drittländern ausgestellte Dokumente geltenden Vorschriften der Durchführungsverordnungen (EU) 2016/1239 und (EU) 2020/761 sowie der Durchführungsverordnungen (EU) 2020/1988 (10) und (EU) 2023/2834 der Kommission (11) umgesetzt.
+[DE-151] (heading) Artikel 4
+[DE-152] Diese Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-153] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-154] Brüssel, den 6. Mai 2025
+[DE-155] ELI: http://data.europa.eu/eli/reg_del/2025/1268/oj
+[DE-156] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R1268
+TITLE: 
+[FR-00] (heading) RÈGLEMENT DÉLÉGUÉ (UE) 2025/1268 DE LA COMMISSION
+[FR-01] (heading) du 6 mai 2025
+[FR-02] (heading) modifiant les règlements délégués (UE) 2016/1237 et (UE) 2020/760 à la suite de la mise en place du système électronique pour les formalités agricoles non douanières (ELAN)
+[FR-03] LA COMMISSION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-05] vu le règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du Conseil (1), et notamment ses articles 177 et 186,
+[FR-06] considérant ce qui suit:
+[FR-07] (1)
+[FR-08] Le règlement (UE) 2022/2399 du Parlement européen et du Conseil (2) établit un environnement de guichet unique de l’Union européenne pour les douanes (ci-après dénommé «environnement de guichet unique de l’UE pour les douanes»), qui comprend un système électronique d’échange de certificats dans le cadre du guichet unique de l’Union européenne pour les douanes (EU CSW-CERTEX), les environnements nationaux de guichet unique pour les douanes, et divers systèmes non douaniers de l’Union dont l’utilisation est soit obligatoire, soit facultative en vertu du droit de l’Union.
+[FR-09] (2)
+[FR-10] Afin de faciliter les échanges de produits agricoles, il importe que tous les documents exigés par la législation agricole pour l’accomplissement des formalités non douanières soient mis à la disposition des autorités douanières des États membres sous forme électronique par l’intermédiaire de l’environnement de guichet unique de l’UE pour les douanes.
+[FR-11] (3)
+[FR-12] Le règlement délégué (UE) 2025/1269 de la Commission (3) et le règlement d’exécution (UE) 2025/1272 de la Commission (4) établissent un système électronique pour les formalités agricoles non douanières (ci-après «ELAN») afin de mettre à la disposition des autorités douanières les documents relevant de son champ d’application sous forme électronique. Le développement et l’utilisation d’ELAN nécessitent l’adoption d’un cadre juridique adéquat pour établir les règles applicables au système.
+[FR-13] (4)
+[FR-14] Le règlement délégué (UE) 2016/1237 de la Commission (5) établit les modalités d’application du régime des certificats d’importation et d’exportation pour les échanges de produits agricoles et le règlement délégué (UE) 2020/760 de la Commission (6) établit les règles relatives à la gestion des contingents tarifaires d’importation et d’exportation soumis à des certificats. Ces règlements délégués doivent être modifiés afin que les documents relevant de leur champ d’application puissent être mis à la disposition des autorités douanières des États membres sous forme électronique, par l’intermédiaire de l’environnement de guichet unique de l’UE pour les douanes.
+[FR-15] (5)
+[FR-16] L’échange électronique de certificats via ELAN et EU CSW-CERTEX nécessite de remplacer progressivement les modèles de certificats d’importation et d’exportation figurant à l’annexe I du règlement d’exécution (UE) 2016/1239 de la Commission (7) par de nouveaux modèles de données conçus pour ELAN, appelés ELAN1L-AGRIM et ELAN1L-AGREX, qui doivent permettre leur utilisation sous forme électronique grâce à la communication entre les systèmes électroniques nationaux, ELAN et EU CSW-CERTEX. Les autorités compétentes en matière de délivrance des certificats devraient compléter ces modèles de données conformément aux règles énoncées dans ledit règlement d’exécution et aux instructions publiées au Journal officiel de l’Union européenne, série C.
+[FR-17] (6)
+[FR-18] Le présent règlement devrait tenir compte du fait que l’utilisation d’ELAN deviendra progressivement obligatoire suivant les dates de la période transitoire prévue à l’article 6 du règlement d’exécution (UE) 2025/1272. Pendant la période transitoire prévue aux paragraphes 1 et 2 dudit article, les certificats peuvent être délivrés sur la base des modèles figurant à l’annexe I du règlement d’exécution (UE) 2016/1239. En outre, pendant la période transitoire prévue à l’article 6 du règlement d’exécution (UE) 2025/1272 et jusqu’à ce que l’utilisation d’ELAN devienne obligatoire pour les autorités douanières, les documents relevant du champ d’application d’ELAN pourront être imprimés sur papier.
+[FR-19] (7)
+[FR-20] Au demeurant, il sera encore possible d’utiliser des documents imprimés sur papier lorsque l’utilisation d’ELAN sera devenue obligatoire, comme solution de secours si le système devait être temporairement indisponible. Il convient que le présent règlement prévoie cette possibilité.
+[FR-21] (8)
+[FR-22] L’article 2 du règlement délégué (UE) 2016/1237 exige que les certificats d’importation et d’exportation soient présentés physiquement aux autorités douanières. Il convient d’adapter cet article pour tenir compte de l’utilisation de documents électroniques et de la possibilité de les consulter sous forme électronique dans ELAN.
+[FR-23] (9)
+[FR-24] De même, lorsque l’article 5 du règlement délégué (UE) 2016/1237 prévoit des instructions sur la manière de remplir les cases spécifiques des certificats sur la base des modèles actuels, il convient de compléter cet article par des instructions sur la manière de remplir le nouveau modèle de données pertinent.
+[FR-25] (10)
+[FR-26] Conformément à l’article 6 du règlement délégué (UE) 2016/1237, les certificats ou extraits de certificats ne peuvent être transmis qu’à un seul opérateur, qui à son tour ne peut les rétrocéder qu’au titulaire initial. Il convient de préciser que, en ce qui concerne les certificats délivrés selon le modèle de données ELAN1L-AGRIM, en cas de rétrocession au titulaire, le certificat ou l’extrait peut être transmis à nouveau à un autre opérateur.
+[FR-27] (11)
+[FR-28] L’article 8 du règlement délégué (UE) 2016/1237 impose aux États membres de notifier les certificats de remplacement délivrés conformément à l’article 15, paragraphe 5, du règlement d’exécution (UE) 2016/1239. L’article 8 dudit règlement délégué ne doit donc plus s’appliquer aux certificats électroniques de remplacement délivrés dans ELAN ou transmis à ce système. Par conséquent, il convient de modifier l’article 8 en tenant compte du fait que les certificats peuvent encore être imprimés sur papier avant que l’utilisation d’ELAN ne devienne obligatoire pour toutes les autorités de délivrance et les autorités douanières, ainsi que dans les cas d’indisponibilité temporaire d’ELAN. Dans ces cas, les règles relatives aux certificats de remplacement énoncées à l’article 8 dudit règlement délégué et à leur notification devraient continuer à s’appliquer.
+[FR-29] (12)
+[FR-30] Conformément à l’annexe I du règlement délégué (UE) 2016/1237, l’obligation de présenter un certificat d’importation ne s’applique pas aux importations d’ail depuis le 1er octobre 2017. Par conséquent, il convient de supprimer l’obligation de notification des certificats «B» de l’article 8 dudit règlement délégué. De même, il convient de supprimer l’obligation de délivrer des certificats pour les aulx prévue à l’article 10 dudit règlement délégué.
+[FR-31] (13)
+[FR-32] Il convient de préciser à l’article 9 du règlement délégué (UE) 2016/1237 que les certificats délivrés pour les importations dans le secteur du chanvre doivent être conformes au nouveau modèle de données ELAN1L-AGRIM.
+[FR-33] (14)
+[FR-34] À l’article 2 du règlement délégué (UE) 2020/760, le règlement délégué (UE) 2025/1269 et le règlement d’exécution (UE) 2025/1272 régissant le système ELAN devraient être ajoutés à la liste des règles applicables.
+[FR-35] (15)
+[FR-36] Conformément à l’article 5 du règlement délégué (UE) 2020/760, les opérateurs économiques doivent présenter aux autorités de délivrance des certificats la preuve de la mise en libre pratique ou de l’exportation pour la libération des garanties. Il convient d’adapter cet article afin de préciser que, dès lors que les certificats seront disponibles sous forme électronique dans ELAN, il sera possible d’obtenir la preuve de leur utilisation dans le système.
+[FR-37] (16)
+[FR-38] Conformément à l’article 10 du règlement délégué (UE) 2020/760, la déclaration en douane utilisée pour prouver la quantité de référence des opérateurs doit porter le numéro de la facture. Toutefois, à la suite de la modification apportée à cet article par le règlement délégué (UE) 2023/735 de la Commission (8), les importateurs ne sont plus tenus de prouver leur quantité de référence sur la base de factures. Par conséquent, le règlement délégué (UE) 2020/760 ne devrait plus exiger que la déclaration en douane fasse référence au numéro de facture.
+[FR-39] (17)
+[FR-40] L’utilisation de certificats électroniques via ELAN devrait réduire l’obligation faites aux États membres de communiquer des informations sur les certificats. En particulier, les quantités inutilisées pourraient être consultées sur ELAN, si les autorités de délivrance et les autorités douanières des États membres utilisent toutes deux ELAN. De même, les États membres qui délivrent des certificats dans ELAN ou qui transmettent des certificats à ce système, sur la base de documents délivrés par des pays tiers, ne devraient plus avoir besoin de notifier ces certificats à la Commission, puisqu’ils devraient être disponibles dans ELAN.
+[FR-41] (18)
+[FR-42] Les modifications introduites par le présent règlement devraient tenir compte du fait que l’utilisation d’ELAN deviendra obligatoire pour tous les utilisateurs à la fin de la période transitoire prévue à l’article 6, paragraphe 5, du règlement d’exécution (UE) 2025/1272.
+[FR-43] (19)
+[FR-44] Il convient donc de modifier en conséquence les règlements délégués (UE) 2016/1237 et (UE) 2020/760.
+[FR-45] (20)
+[FR-46] Les exigences imposant la numérisation des documents requis pour la mise en libre pratique et pour l’exportation de produits agricoles couverts par le présent règlement ont une incidence sur les services publics numériques transeuropéens au sens du règlement (UE) 2024/903 du Parlement européen et du Conseil (9). En conséquence, une évaluation de l’interopérabilité a été réalisée et le rapport qui en a résulté sera publié sur le portail «Europe interopérable».
+[FR-47] (21)
+[FR-48] Le présent règlement devrait entrer en vigueur le jour suivant celui de sa publication au Journal officiel de l’Union européenne afin de garantir la bonne application des règles avant qu’ELAN ne soit mis à la disposition de ses utilisateurs à des fins d’essais,
+[FR-49] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-50] (heading) Article premier
+[FR-51] Le règlement délégué (UE) 2016/1237 est modifié comme suit:
+[FR-52] 1)
+[FR-53] L’article 1er est modifié comme suit:
+[FR-54] a)
+[FR-55] le point c) suivant est ajouté:
+[FR-56] «c)
+[FR-57] “instructions publiées au Journal officiel de l’Union européenne, série C”: la “notice relative aux instructions à suivre pour remplir les modèles de données ELAN1L-AGRIM et ELAN1L-AGREX” (*1) visée à l’article 1er, paragraphe 1, point j), du règlement d’exécution (UE) 2016/1239.
+[FR-58] b)
+[FR-59] le deuxième alinéa suivant est ajouté:
+[FR-60] «Toutes les définitions énoncées à l’article 3 du règlement délégué (UE) 2025/1269 de la Commission (*2) et à l’article 2 du règlement d’exécution (UE) 2025/1272 (*3) de la Commission s’appliquent au présent règlement.
+[FR-61] 2)
+[FR-62] L’article 2 est modifié comme suit:
+[FR-63] a)
+[FR-64] au paragraphe 1, la phrase introductive est remplacée par le texte suivant:
+[FR-65] «Un certificat d’importation est exigé pour les produits suivants:»;
+[FR-66] b)
+[FR-67] au paragraphe 2, la phrase introductive est remplacée par le texte suivant:
+[FR-68] «Un certificat d’exportation est exigé pour les produits suivants:».
+[FR-69] 3)
+[FR-70] À l’article 5, le paragraphe 2 est remplacé par le texte suivant:
+[FR-71] «2. La déclaration douanière de mise en libre pratique ou d’exportation est déposée par:
+[FR-72] (a)
+[FR-73] le titulaire du certificat tel qu’indiqué soit dans la case “Titulaire du certificat” du certificat figurant à l’annexe I.1, du règlement d’exécution (UE) 2016/1239 (“Titulaire du certificat”), soit conformément aux instructions publiées au Journal officiel de l’Union européenne, série C. Si, conformément aux dispositions transitoires prévues aux articles 21 bis à 21 quinquies dudit règlement d’exécution, le certificat est délivré selon le modèle figurant à l’annexe I du même règlement d’exécution, le titulaire du certificat est indiqué dans la case 4 du certificat;
+[FR-74] (b)
+[FR-75] le cessionnaire tel qu’indiqué dans la case “Cessionnaire” du certificat conformément à l’annexe I.1 du règlement d’exécution (UE) 2016/1239. Si, conformément aux dispositions transitoires prévues aux articles 21 bis à 21 quinquies dudit règlement d’exécution, le certificat est délivré selon le modèle figurant à l’annexe I du même règlement d’exécution, le cessionnaire est indiqué dans la case 6 du certificat;
+[FR-76] (c)
+[FR-77] un représentant en douane désigné qui agit pour le compte du titulaire ou du cessionnaire, tel que prévu à l’article 18 du règlement (UE) no 952/2013, à condition de spécifier, dans la déclaration en douane, que l’obligation mentionnée au paragraphe 1 est exécutée pour le compte du titulaire ou du cessionnaire.»
+[FR-78] 4)
+[FR-79] À l’article 6, le paragraphe 2 est remplacé par le texte suivant:
+[FR-80] «2. La transmission des droits découlant d’un certificat ou d’un extrait de certificat ne peut intervenir qu’en faveur d’un seul cessionnaire et porte sur les quantités non encore imputées sur le certificat ou sur l’extrait.
+[FR-81] Lorsqu’un certificat ou un extrait de certificat délivré conformément à l’annexe I.1 du règlement d’exécution (UE) 2016/1239 est rétrocédé au titulaire du certificat, ce dernier peut le rétrocéder à nouveau au profit d’un autre cessionnaire unique, dans la limite de la quantité non encore imputée sur le certificat.»
+[FR-82] 5)
+[FR-83] L’article 8 est remplacé par le texte suivant:
+[FR-84] (heading) « Article 8
+[FR-85] Conformément aux modalités énoncées dans l’acte d’exécution adopté en vertu de l’article 223, paragraphe 3, du règlement (UE) no 1308/2013, les États membres notifient à la Commission:
+[FR-86] (a)
+[FR-87] les certificats de remplacement délivrés, visés à l’article 15, paragraphe 5, du règlement d’exécution (UE) 2016/1239. Lorsque les États membres mettent à disposition les certificats de remplacement dans le système électronique pour les formalités agricoles non douanières (ELAN) régi par le règlement délégué (UE) 2025/1269 et par le règlement d’exécution (UE) 2025/1272, ils notifient ces certificats de remplacement à la demande de la Commission;
+[FR-88] (b)
+[FR-89] les cas de force majeure visés à l’article 16, paragraphe 3, du règlement d’exécution (UE) 2016/1239;
+[FR-90] (c)
+[FR-91] en ce qui concerne le chanvre, les autorités compétentes pour effectuer les contrôles visées à l’article 17, paragraphe 2, du règlement d’exécution (UE) 2016/1239;
+[FR-92] (d)
+[FR-93] en ce qui concerne l’alcool éthylique, les certificats d’importation délivrés, visés à l’article 19 du règlement d’exécution (UE) 2016/1239;
+[FR-94] (e)
+[FR-95] en ce qui concerne le riz, les quantités visées à l’article 19 bis du règlement d’exécution (UE) 2016/1239;
+[FR-96] (f)
+[FR-97] les irrégularités visées à l’article 20, paragraphe 2, du règlement d’exécution (UE) 2016/1239;
+[FR-98] (g)
+[FR-99] les autorités compétentes pour recevoir les demandes de certificats et délivrer les certificats ou certificats de remplacement visées à l’article 20, paragraphe 3, du règlement d’exécution (UE) 2016/1239;
+[FR-100] (h)
+[FR-101] les cachets officiels et, le cas échéant, les timbres secs visés à l’article 20, paragraphe 4, du règlement d’exécution (UE) 2016/1239.»
+[FR-102] 6)
+[FR-103] À l’article 9, le paragraphe 1 est remplacé par le texte suivant:
+[FR-104] «1. La mise en libre pratique des produits à base de chanvre énumérés dans la partie I, sections C, D et G, de l’annexe du présent règlement est soumise à la présentation d’un certificat d’importation, conformément à l’annexe I.1 du règlement d’exécution (UE) 2016/1239 (“ELAN1L-AGRIM”) et aux instructions publiées au Journal officiel de l’Union européenne, série C. Au cours de la période transitoire prévue à l’article 21 bis du règlement d’exécution (UE) 2016/1239, les certificats peuvent être délivrés conformément aux modèles établis à l’annexe I dudit règlement d’exécution.
+[FR-105] Le certificat n’est délivré que s’il a été démontré à la satisfaction de l’État membre dans lequel les produits à base de chanvre doivent être mis en libre pratique que toutes les conditions prévues à l’article 189, paragraphe 1, du règlement (UE) no 1308/2013 et dans le présent règlement ainsi que les exigences fixées par l’État membre concerné conformément à l’article 189, paragraphe 2, du règlement (UE) no 1308/2013 ont été remplies.»
+[FR-106] 7)
+[FR-107] L’article 10 est supprimé.
+[FR-108] (heading) Article 2
+[FR-109] Le règlement délégué (UE) 2020/760 est modifié comme suit:
+[FR-110] 1)
+[FR-111] L’article 2 est remplacé par le texte suivant:
+[FR-112] (heading) « Article 2
+[FR-113] Le règlement (UE) no 952/2013 du Parlement européen et du Conseil (*4) et les règlements délégués (UE) 2022/127 (*5), (UE) 2015/2446 (*6), (UE) 2016/1237 (*7) et (UE) 2025/1269 (*8) de la Commission, ainsi que les règlements d’exécution (UE) 2016/1239 (*9) et (UE) 2025/1272 (*10) de la Commission sont applicables, sauf disposition contraire du présent règlement.
+[FR-114] 2)
+[FR-115] À l’article 5, le paragraphe 2 est remplacé par le texte suivant:
+[FR-116] «2. Par dérogation à l’article 24, paragraphe 4, du règlement délégué (UE) 2022/127, lorsque la mise en libre pratique dans l’Union ou l’exportation hors de l’Union a eu lieu pendant la durée de validité du certificat, mais que le délai pour la présentation de la preuve de cette mise en libre pratique ou de cette exportation est dépassé, la garantie reste acquise à raison de 3 % pour chaque jour civil de dépassement du délai.
+[FR-117] Les autorités nationales compétentes vérifient l’utilisation des certificats mis à disposition par l’intermédiaire du système électronique pour les formalités agricoles non douanières (ELAN) visé à l’article 3 du règlement délégué (UE) 2025/1269 directement dans ce système. Lorsque les dispositions transitoires prévues aux articles 21 bis à 21 quinquies du règlement d’exécution (UE) 2016/1239 permettent aux autorités douanières d’effectuer des imputations sur des certificats ou des extraits directement dans les systèmes électroniques nationaux des États membres, les autorités nationales compétentes vérifient l’utilisation des certificats directement dans ces systèmes. Lorsque les certificats ont été utilisés en version papier ou que des extraits sur papier en ont été tirés, le premier alinéa du présent paragraphe s’applique.»
+[FR-118] 3)
+[FR-119] L’article 10 est modifié comme suit:
+[FR-120] a)
+[FR-121] le paragraphe 1 est remplacé par le texte suivant:
+[FR-122] «1. La quantité de référence est établie sur la base de la déclaration en douane complétée pour la mise en libre pratique, imprimée et certifiée conforme. La déclaration en douane indique, en fonction des exigences de chaque État membre, si le demandeur du certificat est un déclarant au sens de l’article 5, point 15, du règlement (UE) no 952/2013 ou un importateur au sens du groupe 3 de l’annexe B, titre I, chapitre 3, du règlement délégué (UE) 2015/2446 et du groupe 3, titre II, de ladite annexe.»
+[FR-123] b)
+[FR-124] le paragraphe 2 est supprimé.
+[FR-125] 4)
+[FR-126] L’article 17 est remplacé par le texte suivant:
+[FR-127] (heading) « Article 17
+[FR-128] Les États membres communiquent à la Commission, pour chaque période contingentaire, les informations suivantes en utilisant le système de notification établi par le règlement délégué (UE) 2017/1183 et le règlement d’exécution (UE) 2017/1185:
+[FR-129] a)
+[FR-130] les quantités pour lesquelles des certificats d’importation ou d’exportation ont été demandés;
+[FR-131] b)
+[FR-132] les quantités pour lesquelles des certificats d’importation ou d’exportation ont été délivrés. Les États membres qui délivrent des certificats par l’intermédiaire d’ELAN ou qui les transmettent à ce système les notifient à la demande de la Commission;
+[FR-133] c)
+[FR-134] les quantités non utilisées sur lesquelles portent des certificats d’importation ou d’exportation non utilisés ou partiellement utilisés. Les États membres qui délivrent des certificats par l’intermédiaire d’ELAN ou qui les transmettent à ce système les notifient à la demande de la Commission;
+[FR-135] d)
+[FR-136] les quantités attribuées aux opérateurs dans le cadre d’un contingent tarifaire pour lequel des certificats d’importation ou d’exportation n’ont pas été délivrés;
+[FR-137] e)
+[FR-138] les quantités mises en libre pratique ou exportées au titre des certificats d’importation ou d’exportation délivrés. Les États membres qui délivrent des certificats par l’intermédiaire d’ELAN ou qui les transmettent à ce système les notifient à la demande de la Commission;
+[FR-139] f)
+[FR-140] pour les contingents tarifaires pour lesquels l’enregistrement préalable des opérateurs est requis:
+[FR-141] i)
+[FR-142] les noms, numéros EORI et adresses des opérateurs ayant reçu des certificats d’importation ou des cessionnaires d’un certificat d’importation;
+[FR-143] ii)
+[FR-144] pour chaque opérateur, les quantités ayant fait l’objet de demandes;
+[FR-145] iii)
+[FR-146] les demandes d’enregistrement dans le système électronique LORI qui ont été validées et rejetées, les enregistrements qui ont été supprimés, ainsi que les validations et les rejets de modifications du dossier LORI;
+[FR-147] g)
+[FR-148] pour les contingents tarifaires d’importation gérés au moyen de documents délivrés par des pays tiers, pour chaque certificat d’authenticité, certificat IMA 1 (Inward Monitoring Arrangement) ou certificat d’éligibilité, ou le sous-type pertinent d’ELAN1L-TCDOC, visé à l’annexe XIV du règlement d’exécution (UE) 2020/761 déposé par un opérateur, le numéro du certificat délivré correspondant et les quantités concernées. Lorsque le document délivré par des pays tiers et le certificat correspondant sont tous deux disponibles dans ELAN, les États membres indiquent simplement le numéro d’ELAN1L-TCDOC dans la case correspondante d’ELAN1L-AGRIM. Les États membres doivent toujours notifier le certificat correspondant, à la demande de la Commission.»
+[FR-149] (heading) Article 3
+[FR-150] Les modifications introduites par le présent règlement sont mises en œuvre conformément à la période transitoire prévue à l’article 6 du règlement d’exécution (UE) 2025/1272 et aux règles applicables pendant cette période aux certificats et documents d’importation et d’exportation délivrés par des pays tiers, prévues dans les règlements d’exécution (UE) 2016/1239 et (UE) 2020/761 et dans les règlements d’exécution (UE) 2020/1988 (10) et (UE) 2023/2834 (11) de la Commission.
+[FR-151] (heading) Article 4
+[FR-152] Le présent règlement entre en vigueur le jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-153] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-154] Fait à Bruxelles, le 6 mai 2025.
+[FR-155] ELI: http://data.europa.eu/eli/reg_del/2025/1268/oj
+[FR-156] ISSN 1977-0693 (electronic edition)

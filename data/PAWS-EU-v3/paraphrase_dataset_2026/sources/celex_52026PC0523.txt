@@ -1,0 +1,4648 @@
+# RELEASE celex_52026PC0523
+
+## EN  http://publications.europa.eu/resource/celex/52026PC0523
+TITLE: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2016/1628 as regards the inclusion of hydrogen as a reference fuel for the testing of an engine type or engine family
+[EN-00] (heading) amending Regulation (EU) 2016/1628 as regards the inclusion of hydrogen as a reference fuel for the testing of an engine type or engine family
+[EN-01] (heading) 1.CONTEXT OF THE PROPOSAL
+[EN-02] (heading) •Reasons for and objectives of the proposal
+[EN-03] Hydrogen is an integral part of the European Union's strategy for achieving climate neutrality by 2050, as outlined in the EU Hydrogen Strategy. The strategy positions hydrogen as a versatile energy carrier capable of decarbonising sectors that are challenging to electrify. By promoting the production and use of renewable and clean hydrogen, the EU aims to scale hydrogen technologies, reduce dependency on fossil fuels, and propel sustainable economic growth. This vision is further supported by the REPowerEU plan, which aims to reduce dependency on fossil fuel imports and accelerate the transition to renewable energy sources, including clean hydrogen production and utilization across various sectors.
+[EN-04] The potential of hydrogen to facilitate decarbonisation is acknowledged within the UNECE framework, where it is considered a viable fuel option for non-road mobile machinery (NRMM). This recognition highlights hydrogen’s environmental benefits and its capacity to significantly lower emissions from NRMM engines. Despite this international acknowledgment, hydrogen is not listed as a reference fuel under Article 25 of Regulation (EU) 2016/1628. The absence of hydrogen in the regulatory framework limits the NRMM sector's ability to transition to more sustainable technologies, hindering the EU's goals of reducing carbon emissions and dependence on fossil fuels as outlined in the European Green Deal. Without recognizing hydrogen as a reference fuel, the EU risks innovation and market entry for hydrogen-powered NRMM, thereby missing out on technological advancement opportunities.
+[EN-05] Therefore the proposal aims at:
+[EN-06] Closing the Regulatory Gap: The primary objective is to amend Regulation (EU) 2016/1628 to include hydrogen as a reference fuel, ensuring that EU regulations are consistent with international standards and aligned with the Union's environmental and climate objectives.
+[EN-07] Facilitate Decarbonization and Enhance Energy Security: By incorporating hydrogen into the regulatory framework, the initiative supports the EU's strategy to reduce carbon emissions and achieve climate neutrality by 2050. It helps reduce reliance on fossil fuels and contributes to a resilient and sustainable energy system.
+[EN-08] Stimulating Innovation and Industrial Competitiveness: Recognising hydrogen as a viable fuel encourages innovation within the NRMM sector, supporting research, development, and deployment of hydrogen technologies. It aligns EU regulations with UNECE standards, facilitating international trade and maintaining the competitiveness of EU manufacturers globally.
+[EN-09] (heading) •Consistency with existing policy provisions in the policy area
+[EN-10] Article 35 of Regulation (EU) 2016/1628 allows for exemptions for new technologies or new concepts, thereby paving the way for innovations to be integrated within the NRMM sector. A manufacturer may apply for an EU type-approval in respect of an engine type or engine family that incorporates new technologies or new concepts. Following the exemption granted to the Netherlands under Article 35, Article 36 obliges the Commission to take necessary steps to adapt the delegated and implementing acts to take account of these technological developments. The inclusion of hydrogen in the list of reference fuels is a precondition for the subsequent amendments to the delegated and implementing acts
+[EN-11] (heading) •Consistency with other Union policies
+[EN-12] The proposal is consistent with existing Union policies aimed at sustainability, climate action, and technological innovation.
+[EN-13] The introduction of hydrogen as a fuel for NRMM is integral to advancing the EU’s climate neutrality goals. The NRMM sector is significantly impacted by the Effort Sharing Regulation (ESR), which is the primary regulatory driver for their decarbonisation. The ESR mandates emissions reductions across non-ETS sectors, including transport, construction, agriculture, and inland navigation, facilitating compliance with EU-wide climate objectives.
+[EN-14] The Clean Industrial Deal underscores the EU’s commitment to transforming its industrial base as part of the Green Deal. By supporting the adoption of hydrogen technologies, the amendment aligns with the objective to transition industries towards low-carbon production processes, enhancing competitiveness and fostering sustainable growth. It also supports the EU Climate Law, which makes climate neutrality by 2050 legally binding and sets a 2030 emissions‑reduction target, by helping cut industrial emissions.
+[EN-15] The proposal is fully aligned with the EU Hydrogen Strategy, which positions hydrogen as a key energy carrier in the EU’s path to climate neutrality. This strategy provides a framework for scaling up hydrogen production and utilisation across various sectors, including transport and industry, aligning with the EU’s overarching climate objectives.
+[EN-16] The amendment is in line with the EU Industrial Maritime Strategy, where hydrogen as reference fuel for NRMM engines is specifically mentioned under Pillar IV - Access to Innovation.
+[EN-17] The amendment is consistent with the Regulation on CO2 emission standards for heavy duty vehicles, which aim to reduce emissions from the transport sector and promote the uptake of zero and low emission vehicles, including hydrogen-powered vehicles. By enabling the use of existing technologies in the NRMM sector, the proposal ensures consistency in how decarbonisation is approached across different types of machinery and vehicles, promoting proven technology for emission reduction.
+[EN-18] (heading) 2.LEGAL BASIS, SUBSIDIARITY AND PROPORTIONALITY
+[EN-19] (heading) •Legal basis
+[EN-20] The legal basis for the proposal is Article 114 of the Treaty on the Functioning of the European Union (TFEU).
+[EN-21] (heading) •Subsidiarity (for non-exclusive competence)
+[EN-22] The NRMM market involves extensive transnational trade. Without a unified EU approach, disparate national regulations could lead to market fragmentation, creating technical barriers to trade and inefficiencies for businesses operating across multiple countries.
+[EN-23] An EU-wide regulatory framework is essential to maintain a level playing field. This prevents fragmentation and facilitates the free movement of goods within the internal market.
+[EN-24] The exclusion of hydrogen from the list of possible fuels for use in NRMM could impede technological innovation and delay the adoption of hydrogen technologies, counteracting shared EU environmental goals and market integration efforts.
+[EN-25] (heading) •Proportionality
+[EN-26] The proposal aligns EU regulations with already established international standards set by the UNECE.
+[EN-27] The initiative does not impose additional costs or new administrative burdens on stakeholders, but it removes obstacles for the placing on the market of innovative new technologies that meet the requirements of international standards. This means any required adjustments are proportionate to the benefits of environmental sustainability and market competitiveness.
+[EN-28] The proposal is designed to facilitate the EU's strategic goals in climate action and technological innovation without imposing unnecessary burdens on businesses or Member States. It is focused specifically on closing the regulatory gap in a way that supports the Union’s broader decarbonization and sustainability objectives.
+[EN-29] The proposal maintains proportionality and ensures that regulatory changes are necessary, suitable, and balanced relative to their anticipated benefits.
+[EN-30] (heading) •Choice of the instrument
+[EN-31] Once the Netherlands have been authorised to grant EU type-approval for hydrogen engines pursuant to Article 35, the Commission shall adapt the Regulations accordingly as laid down in Article 36 of the Regulation. However, the inclusion of new reference fuels like hydrogen is not included in the empowerments granted to the Commission. Therefore, an amendment to the existing regulation is the necessary instrument to achieve this alignment, ensuring regulatory coherence and harmonisation within the internal market.
+[EN-32] (heading) 3.RESULTS OF EX-POST EVALUATIONS, STAKEHOLDER CONSULTATIONS AND IMPACT ASSESSMENTS
+[EN-33] (heading) •Ex-post evaluations/fitness checks of existing legislation
+[EN-34] Not Applicable
+[EN-35] (heading) •Stakeholder consultations
+[EN-36] The elements of the proposal have been discussed with and supported by Member States and stakeholders at the NRMM expert group meetings in September 2024 and October 2025.
+[EN-37] (heading) •Collection and use of expertise
+[EN-38] The amendment is based on established international standards and testing expertise derived from UNECE Regulation No. 49 and the recent amendments to Regulation No. 96 for mono- and dual-fuel engines, which recognise hydrogen as a potential fuel for NRMM engines. Additionally, the process follows the Article 35 procedure of Regulation (EU) 2016/1628, as demonstrated by the authorisation granted to the Netherlands to grant EU type-approval for a hydrogen mono-fuel engine. The certification tests performed by the designated technical service verified compliance with the existing environmental protection standards.
+[EN-39] (heading) •Impact assessment
+[EN-40] The proposal does not require an impact assessment as it is aligned with the existing UNECE Regulation 96, which already recognises hydrogen as a potential fuel. The proposal follows the authorisation granted by the Commission to the Netherlands under Article 35 of the Regulation (EU) 2016/1628 to grant EU type-approval for a hydrogen mono-fuel engine based on extensive documentation. Article 36 of the Regulation stipulates that where the Commission authorises the granting of an exemption pursuant to Article 35, it should immediately take the steps necessary to adapt the delegated or implementing acts concerned to technological developments. Against this background no further impact assessment is necessary.
+[EN-41] (heading) •Regulatory fitness and simplification
+[EN-42] Not Applicable
+[EN-43] (heading) •Fundamental rights
+[EN-44] Not Applicable
+[EN-45] (heading) 4.BUDGETARY IMPLICATIONS
+[EN-46] Not Applicable
+[EN-47] (heading) 5.OTHER ELEMENTS
+[EN-48] (heading) •Implementation plans and monitoring, evaluation and reporting arrangements
+[EN-49] Not Applicable
+[EN-50] (heading) •Detailed explanation of the specific provisions of the proposal
+[EN-51] The amendment makes two targeted changes to Regulation (EU) 2016/1628:
+[EN-52] It adds hydrogen to the list of “reference fuels” used in the type-approval/emissions testing framework.
+[EN-53] It removes a CO₂ information/reporting obligation where the engine is operated solely on hydrogen, because there is no CO₂ of fuel origin from combustion.
+[EN-54] (heading) amending Regulation (EU) 2016/1628 as regards the inclusion of hydrogen as a reference fuel for the testing of an engine type or engine family
+[EN-55] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,
+[EN-56] Having regard to the proposal from the European Commission,
+[EN-57] After transmission of the draft legislative act to the national Parliaments,
+[EN-58] Having regard to the opinion of the European Economic and Social Committee,
+[EN-59] Acting in accordance with the ordinary legislative procedure,
+[EN-60] Whereas:
+[EN-61] (heading) Article 1
+[EN-62] ‘(g) hydrogen.’;
+[EN-63] ‘4. Manufacturers shall make available to OEMs the value of the carbon dioxide (CO2) emissions determined during the EU type-approval process and shall instruct the OEMs to communicate that information, together with explanatory information on the test conditions, to the end-user of the non-road mobile machinery in which the engine is intended to be installed. However, that value is not required for engines operated solely on hydrogen.’
+[EN-64] (heading) Article 2
+[EN-65] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-66] REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+[EN-67] amending Regulation (EU) 2016/1628 as regards the inclusion of hydrogen as a reference fuel for the testing of an engine type or engine family
+[EN-68] The amendment to include hydrogen as a reference fuel for non-road mobile machinery (NRMM) in Regulation (EU) 2016/1628 primarily concerns several key policy areas:
+[EN-69] Environmental and Climate Policy: The proposal aligns with the EU’s broader environmental goals, particularly in terms of reducing emissions and mitigating climate change impacts. It supports initiatives like the European Green Deal, aiming to transform the EU into a sustainable economy with minimal net emissions of greenhouse gases.
+[EN-70] Energy Policy: The inclusion of hydrogen fuel reflects the EU's strategic direction in diversifying energy sources and promoting renewable and clean energy technologies. This is consistent with the EU Hydrogen Strategy, which seeks to leverage hydrogen's potential as a versatile energy carrier.
+[EN-71] Industrial Policy: By fostering the adoption of hydrogen technology, the proposal supports innovation and competitiveness within the EU's NRMM industrial sector. It encourages research and development, leading to technological advancements and the creation of new market opportunities in the NRMM sector.
+[EN-72] Single Market Policy: The harmonization of standards across Member States is crucial for maintaining the integrity of the EU’s internal market. The proposal facilitates the free movement of goods, reduces technical trade barriers, and ensures a level playing field for manufacturers and economic operators.
+[EN-73] Health Policy: By reducing emissions of pollutants, such as nitrogen oxides and particulate matter, the proposal contributes to better air quality and public health outcomes, aligning with EU objectives to improve the well-being of its citizens.
+[EN-74] These policy areas collectively support the EU’s strategic objectives of sustainability, competitiveness, and market harmonization, reflecting an integrated approach to addressing environmental and economic challenges.
+[EN-75] The general objective of amending Regulation (EU) 2016/1628 to include hydrogen as a reference fuel for internal combustion engines used in non-road mobile machinery (NRMM) is to close the existing regulatory gap between the current EU regulations and the international standards set by the UNECE, which already recognise hydrogen as a possible fuel option. This amendment promotes technological advancement and environmental sustainability within the NRMM sector by facilitating the transition to cleaner energy solutions. By addressing this regulatory alignment, the initiative ensures cohesion and consistency in the Union's approach to climate change, innovation, and market harmonization, thereby supporting competitive advantage for EU manufacturers in global markets.
+[EN-76] Specific objective No. 1: Facilitate decarbonization, environmental sustainability, and enhancing energy security
+[EN-77] Hydrogen is a recognised fuel in the EU’s strategy to reduce carbon emissions and achieve climate neutrality by 2050. By including hydrogen into the regulatory framework for NRMM, this initiative contributes directly to the decarbonisation of a traditionally fossil-fuel-dependent sector.
+[EN-78] Diversifying energy sources by including hydrogen helps reduce the EU's dependence on fossil fuels. Through initiatives like the EU Hydrogen Strategy, this move supports the development of a sustainable and secure energy system, contributing to the overall resilience of the EU's energy supply.
+[EN-79] Specific objective 2: Stimulating Innovation and Industrial Competitiveness
+[EN-80] By recognising hydrogen as a reference fuel, the amendment encourages innovation within the NRMM sector, stimulating research and development of new technologies. This initiative supports the objectives of the EU industrial strategy, which seeks to harness and advance new technological solutions.
+[EN-81] The initiative ensures that EU regulations are harmonised with UNECE Regulation No. 96 Revision 04, fostering an integrated approach to NRMM and motor vehicle emissions regulations. This alignment is essential for facilitating international trade and maintaining the competitiveness of EU manufacturers on the global stage.
+[EN-82] Specify the effects which the proposal/initiative should have on the beneficiaries/groups targeted.
+[EN-83] The proposal is expected to deliver significant benefits across multiple dimensions, supporting the EU’s goals for climate neutrality, market integration, and global leadership in clean technology.
+[EN-84] Specific impact 1: Environmental Impact
+[EN-85] The use of hydrogen helps lower emissions of greenhouse gases and pollutants, contributing to improved air quality and supporting the EU’s climate neutrality goals.
+[EN-86] The initiative supports the transition to cleaner energy solutions, fostering a long-term shift towards sustainable industrial practices in the NRMM sector.
+[EN-87] Specific impact 2: Economic Impact
+[EN-88] EU manufacturers and suppliers along the NRMM value chain are expected to benefit from access to a harmonised regulatory framework that aligns with international standards, enhancing competitiveness in both domestic and global markets.
+[EN-89] The regulation fosters technological innovation by promoting research and development of hydrogen technologies, potentially leading to new business opportunities, jobs, and growth within the green economy.
+[EN-90] Specific impact 3: Market and Trade Impact
+[EN-91] The initiative ensures that NRMM products can be seamlessly traded across EU Member States, reducing technical barriers and fostering a more integrated internal market.
+[EN-92] Alignment with international standards facilitates smoother access to global markets, strengthening the EU's export potential.
+[EN-93] Specific impact 4: Regulatory Impact
+[EN-94] The amendment ensures consistent application of environmental regulations across Member States, reducing disparities and simplifying compliance processes for businesses.
+[EN-95] It aligns with and reinforces broader EU policies, such as the European Green Deal and Hydrogen Strategy, by embedding these objectives into regulatory practice.
+[EN-96] Specific impact 5: Stakeholder Impact
+[EN-97] Manufacturers and suppliers will benefit from clear regulatory environment and harmonised NRMM emission regulations, which will enhance their competitiveness.
+[EN-98] Citizens will experience indirect benefits through improved air quality and public health, as reduced emissions from NRMM contribute to a cleaner and healthier environment.
+[EN-99] Specify the indicators for monitoring progress and achievements.
+[EN-100] [...]
+[EN-101] ☐a new action
+[EN-102] ☐a new action following a pilot project/preparatory action
+[EN-103] ☐the extension of an existing action
+[EN-104] ☐a merger or redirection of one or more actions towards another/a new action
+[EN-105] [...]
+[EN-106] Reasons for action at EU level (ex-ante) [...]
+[EN-107] Expected generated EU added value (ex-post) [...]
+[EN-108] [...]
+[EN-109] [...]
+[EN-110] [...]
+[EN-111] ☐limited duration
+[EN-112] ☐in effect from [DD.MM]YYYY to [DD.MM]YYYY
+[EN-113] ☐financial impact from YYYY to YYYY for commitment appropriations and from YYYY to YYYY for payment appropriations.
+[EN-114] ☐unlimited duration
+[EN-115] Implementation with a start-up period from YYYY to YYYY,
+[EN-116] followed by full-scale operation.
+[EN-117] ☐Direct management by the Commission
+[EN-118] ☐by its departments, including by its staff in the Union delegations;
+[EN-119] ☐by the executive agencies
+[EN-120] ☐Shared management with the Member States
+[EN-121] ☐Indirect management by entrusting budget implementation tasks to:
+[EN-122] ☐third countries or the bodies they have designated;
+[EN-123] ☐international organisations and their agencies (to be specified);
+[EN-124] ☐the European Investment Bank and the European Investment Fund;
+[EN-125] ☐bodies referred to in Articles 70 and 71 of the Financial Regulation;
+[EN-126] ☐public law bodies;
+[EN-127] ☐bodies governed by private law with a public service mission to the extent that they are provided with adequate financial guarantees;
+[EN-128] ☐bodies governed by the private law of a Member State that are entrusted with the implementation of a public-private partnership and that are provided with adequate financial guarantees;
+[EN-129] ☐bodies or persons entrusted with the implementation of specific actions in the common foreign and security policy pursuant to Title V of the Treaty on European Union, and identified in the relevant basic act
+[EN-130] ☐bodies established in a Member State, governed by the private law of a Member State or Union law and eligible to be entrusted, in accordance with sector-specific rules, with the implementation of Union funds or budgetary guarantees, to the extent that such bodies are controlled by public law bodies or by bodies governed by private law with a public service mission, and are provided with adequate financial guarantees in the form of joint and several liability by the controlling bodies or equivalent financial guarantees and which may be, for each action, limited to the maximum amount of the Union support.
+[EN-131] Comments
+[EN-132] [...]
+[EN-133] [...]
+[EN-134] [...]
+[EN-135] [...]
+[EN-136] [...]
+[EN-137] [...]
+[EN-138] Existing budget lines
+[EN-139] In order of multiannual financial framework headings and budget lines.
+[EN-140] Heading of multiannual financial framework
+[EN-141] Budget line
+[EN-142] Type of expenditure
+[EN-143] Contribution
+[EN-144] Number
+[EN-145] Diff./Non-diff.
+[EN-146] from EFTA countries
+[EN-147] from candidate countries and potential candidates
+[EN-148] from other third countries
+[EN-149] other assigned revenue
+[EN-150] [XX.YY.YY.YY]
+[EN-151] Diff./Non-diff.
+[EN-152] YES/NO
+[EN-153] YES/NO
+[EN-154] YES/NO
+[EN-155] YES/NO
+[EN-156] [XX.YY.YY.YY]
+[EN-157] Diff./Non-diff.
+[EN-158] YES/NO
+[EN-159] YES/NO
+[EN-160] YES/NO
+[EN-161] YES/NO
+[EN-162] [XX.YY.YY.YY]
+[EN-163] Diff./Non-diff.
+[EN-164] YES/NO
+[EN-165] YES/NO
+[EN-166] YES/NO
+[EN-167] YES/NO
+[EN-168] New budget lines requested
+[EN-169] In order of multiannual financial framework headings and budget lines.
+[EN-170] Heading of multiannual financial framework
+[EN-171] Budget line
+[EN-172] Type of expenditure
+[EN-173] Contribution
+[EN-174] Number
+[EN-175] Diff./non-diff.
+[EN-176] from EFTA countries
+[EN-177] from candidate countries and potential candidates
+[EN-178] from other third countries
+[EN-179] other assigned revenue
+[EN-180] [XX.YY.YY.YY]
+[EN-181] Diff./Non-diff.
+[EN-182] YES/NO
+[EN-183] YES/NO
+[EN-184] YES/NO
+[EN-185] YES/NO
+[EN-186] [XX.YY.YY.YY]
+[EN-187] Diff./Non-diff.
+[EN-188] YES/NO
+[EN-189] YES/NO
+[EN-190] YES/NO
+[EN-191] YES/NO
+[EN-192] [XX.YY.YY.YY]
+[EN-193] Diff./Non-diff.
+[EN-194] YES/NO
+[EN-195] YES/NO
+[EN-196] YES/NO
+[EN-197] YES/NO
+[EN-198] ☐The proposal/initiative does not require the use of operational appropriations
+[EN-199] ☐The proposal/initiative requires the use of operational appropriations, as explained below:
+[EN-200] EUR million (to three decimal places)
+[EN-201] Heading of multiannual financial framework
+[EN-202] Number
+[EN-203] DG: <.......>
+[EN-204] Year 2024
+[EN-205] Year 2025
+[EN-206] Year 2026
+[EN-207] Year 2027
+[EN-208] TOTAL MFF 2021-2027
+[EN-209] Operational appropriations
+[EN-210] Budget line
+[EN-211] Commitments
+[EN-212] (1a)
+[EN-213] 0.000
+[EN-214] Payments
+[EN-215] (2a)
+[EN-216] 0.000
+[EN-217] Budget line
+[EN-218] Commitments
+[EN-219] (1b)
+[EN-220] 0.000
+[EN-221] Payments
+[EN-222] (2b)
+[EN-223] 0.000
+[EN-224] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-225] Budget line
+[EN-226] (3)
+[EN-227] 0.000
+[EN-228] TOTAL appropriations for DG <.......>
+[EN-229] Commitments
+[EN-230] =1a+1b+3
+[EN-231] 0.000
+[EN-232] 0.000
+[EN-233] 0.000
+[EN-234] 0.000
+[EN-235] 0.000
+[EN-236] Payments
+[EN-237] =2a+2b+3
+[EN-238] 0.000
+[EN-239] 0.000
+[EN-240] 0.000
+[EN-241] 0.000
+[EN-242] 0.000
+[EN-243] DG: <.......>
+[EN-244] Year 2024
+[EN-245] Year 2025
+[EN-246] Year 2026
+[EN-247] Year 2027
+[EN-248] TOTAL MFF 2021-2027
+[EN-249] Operational appropriations
+[EN-250] Budget line
+[EN-251] Commitments
+[EN-252] (1a)
+[EN-253] 0.000
+[EN-254] Payments
+[EN-255] (2a)
+[EN-256] 0.000
+[EN-257] Budget line
+[EN-258] Commitments
+[EN-259] (1b)
+[EN-260] 0.000
+[EN-261] Payments
+[EN-262] (2b)
+[EN-263] 0.000
+[EN-264] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-265] Budget line
+[EN-266] (3)
+[EN-267] 0.000
+[EN-268] TOTAL appropriations for DG <.......>
+[EN-269] Commitments
+[EN-270] =1a+1b+3
+[EN-271] 0.000
+[EN-272] 0.000
+[EN-273] 0.000
+[EN-274] 0.000
+[EN-275] 0.000
+[EN-276] Payments
+[EN-277] =2a+2b+3
+[EN-278] 0.000
+[EN-279] 0.000
+[EN-280] 0.000
+[EN-281] 0.000
+[EN-282] 0.000
+[EN-283] Year 2024
+[EN-284] Year 2025
+[EN-285] Year 2026
+[EN-286] Year 2027
+[EN-287] TOTAL MFF 2021-2027
+[EN-288] TOTAL operational appropriations
+[EN-289] Commitments
+[EN-290] (4)
+[EN-291] 0.000
+[EN-292] 0.000
+[EN-293] 0.000
+[EN-294] 0.000
+[EN-295] 0.000
+[EN-296] Payments
+[EN-297] (5)
+[EN-298] 0.000
+[EN-299] 0.000
+[EN-300] 0.000
+[EN-301] 0.000
+[EN-302] 0.000
+[EN-303] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-304] (6)
+[EN-305] 0.000
+[EN-306] 0.000
+[EN-307] 0.000
+[EN-308] 0.000
+[EN-309] 0.000
+[EN-310] TOTAL appropriations under HEADING <....> of the multiannual financial framework
+[EN-311] Commitments
+[EN-312] =4+6
+[EN-313] 0.000
+[EN-314] 0.000
+[EN-315] 0.000
+[EN-316] 0.000
+[EN-317] 0.000
+[EN-318] Payments
+[EN-319] =5+6
+[EN-320] 0.000
+[EN-321] 0.000
+[EN-322] 0.000
+[EN-323] 0.000
+[EN-324] 0.000
+[EN-325] Heading of multiannual financial framework
+[EN-326] Number
+[EN-327] DG: <.......>
+[EN-328] Year 2024
+[EN-329] Year 2025
+[EN-330] Year 2026
+[EN-331] Year 2027
+[EN-332] TOTAL MFF 2021-2027
+[EN-333] Operational appropriations
+[EN-334] Budget line
+[EN-335] Commitments
+[EN-336] (1a)
+[EN-337] 0.000
+[EN-338] Payments
+[EN-339] (2a)
+[EN-340] 0.000
+[EN-341] Budget line
+[EN-342] Commitments
+[EN-343] (1b)
+[EN-344] 0.000
+[EN-345] Payments
+[EN-346] (2b)
+[EN-347] 0.000
+[EN-348] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-349] Budget line
+[EN-350] (3)
+[EN-351] 0.000
+[EN-352] TOTAL appropriations for DG <.......>
+[EN-353] Commitments
+[EN-354] =1a+1b +3
+[EN-355] 0.000
+[EN-356] 0.000
+[EN-357] 0.000
+[EN-358] 0.000
+[EN-359] 0.000
+[EN-360] Payments
+[EN-361] =2a+2b+3
+[EN-362] 0.000
+[EN-363] 0.000
+[EN-364] 0.000
+[EN-365] 0.000
+[EN-366] 0.000
+[EN-367] DG: <.......>
+[EN-368] Year 2024
+[EN-369] Year 2025
+[EN-370] Year 2026
+[EN-371] Year 2027
+[EN-372] TOTAL MFF 2021-2027
+[EN-373] Operational appropriations
+[EN-374] Budget line
+[EN-375] Commitments
+[EN-376] (1a)
+[EN-377] 0.000
+[EN-378] Payments
+[EN-379] (2a)
+[EN-380] 0.000
+[EN-381] Budget line
+[EN-382] Commitments
+[EN-383] (1b)
+[EN-384] 0.000
+[EN-385] Payments
+[EN-386] (2b)
+[EN-387] 0.000
+[EN-388] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-389] Budget line
+[EN-390] (3)
+[EN-391] 0.000
+[EN-392] TOTAL appropriations for DG <.......>
+[EN-393] Commitments
+[EN-394] =1a+1b +3
+[EN-395] 0.000
+[EN-396] 0.000
+[EN-397] 0.000
+[EN-398] 0.000
+[EN-399] 0.000
+[EN-400] Payments
+[EN-401] =2a+2b+3
+[EN-402] 0.000
+[EN-403] 0.000
+[EN-404] 0.000
+[EN-405] 0.000
+[EN-406] 0.000
+[EN-407] Year 2024
+[EN-408] Year 2025
+[EN-409] Year 2026
+[EN-410] Year 2027
+[EN-411] TOTAL MFF 2021-2027
+[EN-412] TOTAL operational appropriations
+[EN-413] Commitments
+[EN-414] (4)
+[EN-415] 0.000
+[EN-416] 0.000
+[EN-417] 0.000
+[EN-418] 0.000
+[EN-419] 0.000
+[EN-420] Payments
+[EN-421] (5)
+[EN-422] 0.000
+[EN-423] 0.000
+[EN-424] 0.000
+[EN-425] 0.000
+[EN-426] 0.000
+[EN-427] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-428] (6)
+[EN-429] 0.000
+[EN-430] 0.000
+[EN-431] 0.000
+[EN-432] 0.000
+[EN-433] 0.000
+[EN-434] TOTAL appropriations under HEADING <....> of the multiannual financial framework
+[EN-435] Commitments
+[EN-436] =4+6
+[EN-437] 0.000
+[EN-438] 0.000
+[EN-439] 0.000
+[EN-440] 0.000
+[EN-441] 0.000
+[EN-442] Payments
+[EN-443] =5+6
+[EN-444] 0.000
+[EN-445] 0.000
+[EN-446] 0.000
+[EN-447] 0.000
+[EN-448] 0.000
+[EN-449] Year 2024
+[EN-450] Year 2025
+[EN-451] Year 2026
+[EN-452] Year 2027
+[EN-453] TOTAL MFF 2021-2027
+[EN-454] TOTAL operational appropriations (all operational headings)
+[EN-455] Commitments
+[EN-456] (4)
+[EN-457] 0.000
+[EN-458] 0.000
+[EN-459] 0.000
+[EN-460] 0.000
+[EN-461] 0.000
+[EN-462] Payments
+[EN-463] (5)
+[EN-464] 0.000
+[EN-465] 0.000
+[EN-466] 0.000
+[EN-467] 0.000
+[EN-468] 0.000
+[EN-469] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes (all operational headings)
+[EN-470] (6)
+[EN-471] 0.000
+[EN-472] 0.000
+[EN-473] 0.000
+[EN-474] 0.000
+[EN-475] 0.000
+[EN-476] TOTAL appropriations Under Heading 1 to 6 of the multiannual financial framework (Reference amount)
+[EN-477] Commitments
+[EN-478] =4+6
+[EN-479] 0.000
+[EN-480] 0.000
+[EN-481] 0.000
+[EN-482] 0.000
+[EN-483] 0.000
+[EN-484] Payments
+[EN-485] =5+6
+[EN-486] 0.000
+[EN-487] 0.000
+[EN-488] 0.000
+[EN-489] 0.000
+[EN-490] 0.000
+[EN-491] Heading of multiannual financial framework
+[EN-492] 7
+[EN-493] ‘Administrative expenditure’
+[EN-494] DG: <.......>
+[EN-495] Year 2024
+[EN-496] Year 2025
+[EN-497] Year 2026
+[EN-498] Year 2027
+[EN-499] TOTAL MFF 2021-2027
+[EN-500] Human resources
+[EN-501] 0.000
+[EN-502] 0.000
+[EN-503] 0.000
+[EN-504] 0.000
+[EN-505] 0.000
+[EN-506] Other administrative expenditure
+[EN-507] 0.000
+[EN-508] 0.000
+[EN-509] 0.000
+[EN-510] 0.000
+[EN-511] 0.000
+[EN-512] TOTAL DG <.......>
+[EN-513] Appropriations
+[EN-514] 0.000
+[EN-515] 0.000
+[EN-516] 0.000
+[EN-517] 0.000
+[EN-518] 0.000
+[EN-519] DG: <.......>
+[EN-520] Year 2024
+[EN-521] Year 2025
+[EN-522] Year 2026
+[EN-523] Year 2027
+[EN-524] TOTAL MFF 2021-2027
+[EN-525] Human resources
+[EN-526] 0.000
+[EN-527] 0.000
+[EN-528] 0.000
+[EN-529] 0.000
+[EN-530] 0.000
+[EN-531] Other administrative expenditure
+[EN-532] 0.000
+[EN-533] 0.000
+[EN-534] 0.000
+[EN-535] 0.000
+[EN-536] 0.000
+[EN-537] TOTAL DG <.......>
+[EN-538] Appropriations
+[EN-539] 0.000
+[EN-540] 0.000
+[EN-541] 0.000
+[EN-542] 0.000
+[EN-543] 0.000
+[EN-544] TOTAL appropriations under HEADING 7 of the multiannual financial framework
+[EN-545] (Total commitments = Total payments)
+[EN-546] 0.000
+[EN-547] 0.000
+[EN-548] 0.000
+[EN-549] 0.000
+[EN-550] 0.000
+[EN-551] EUR million (to three decimal places)
+[EN-552] Year 2024
+[EN-553] Year 2025
+[EN-554] Year 2026
+[EN-555] Year 2027
+[EN-556] TOTAL MFF 2021-2027
+[EN-557] TOTAL appropriations under HEADINGS 1 to 7 of the multiannual financial framework
+[EN-558] Commitments
+[EN-559] 0.000
+[EN-560] 0.000
+[EN-561] 0.000
+[EN-562] 0.000
+[EN-563] 0.000
+[EN-564] Payments
+[EN-565] 0.000
+[EN-566] 0.000
+[EN-567] 0.000
+[EN-568] 0.000
+[EN-569] 0.000
+[EN-570] EUR million (to three decimal places)
+[EN-571] Heading of multiannual financial framework
+[EN-572] Number
+[EN-573] DG: <.......>
+[EN-574] Year 2024
+[EN-575] Year 2025
+[EN-576] Year 2026
+[EN-577] Year 2027
+[EN-578] TOTAL MFF 2021-2027
+[EN-579] Operational appropriations
+[EN-580] Budget line
+[EN-581] Commitments
+[EN-582] (1a)
+[EN-583] 0.000
+[EN-584] Payments
+[EN-585] (2a)
+[EN-586] 0.000
+[EN-587] Budget line
+[EN-588] Commitments
+[EN-589] (1b)
+[EN-590] 0.000
+[EN-591] Payments
+[EN-592] (2b)
+[EN-593] 0.000
+[EN-594] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-595] Budget line
+[EN-596] (3)
+[EN-597] 0.000
+[EN-598] TOTAL appropriations for DG <.......>
+[EN-599] Commitments
+[EN-600] =1a+1b+3
+[EN-601] 0.000
+[EN-602] 0.000
+[EN-603] 0.000
+[EN-604] 0.000
+[EN-605] 0.000
+[EN-606] Payments
+[EN-607] =2a+2b+3
+[EN-608] 0.000
+[EN-609] 0.000
+[EN-610] 0.000
+[EN-611] 0.000
+[EN-612] 0.000
+[EN-613] DG: <.......>
+[EN-614] Year 2024
+[EN-615] Year 2025
+[EN-616] Year 2026
+[EN-617] Year 2027
+[EN-618] TOTAL MFF 2021-2027
+[EN-619] Operational appropriations
+[EN-620] Budget line
+[EN-621] Commitments
+[EN-622] (1a)
+[EN-623] 0.000
+[EN-624] Payments
+[EN-625] (2a)
+[EN-626] 0.000
+[EN-627] Budget line
+[EN-628] Commitments
+[EN-629] (1b)
+[EN-630] 0.000
+[EN-631] Payments
+[EN-632] (2b)
+[EN-633] 0.000
+[EN-634] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-635] Budget line
+[EN-636] (3)
+[EN-637] 0.000
+[EN-638] TOTAL appropriations for DG <.......>
+[EN-639] Commitments
+[EN-640] =1a+1b+3
+[EN-641] 0.000
+[EN-642] 0.000
+[EN-643] 0.000
+[EN-644] 0.000
+[EN-645] 0.000
+[EN-646] Payments
+[EN-647] =2a+2b+3
+[EN-648] 0.000
+[EN-649] 0.000
+[EN-650] 0.000
+[EN-651] 0.000
+[EN-652] 0.000
+[EN-653] Year 2024
+[EN-654] Year 2025
+[EN-655] Year 2026
+[EN-656] Year 2027
+[EN-657] TOTAL MFF 2021-2027
+[EN-658] TOTAL operational appropriations
+[EN-659] Commitments
+[EN-660] (4)
+[EN-661] 0.000
+[EN-662] 0.000
+[EN-663] 0.000
+[EN-664] 0.000
+[EN-665] 0.000
+[EN-666] Payments
+[EN-667] (5)
+[EN-668] 0.000
+[EN-669] 0.000
+[EN-670] 0.000
+[EN-671] 0.000
+[EN-672] 0.000
+[EN-673] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-674] (6)
+[EN-675] 0.000
+[EN-676] 0.000
+[EN-677] 0.000
+[EN-678] 0.000
+[EN-679] 0.000
+[EN-680] TOTAL appropriations under HEADING <....> of the multiannual financial framework
+[EN-681] Commitments
+[EN-682] =4+6
+[EN-683] 0.000
+[EN-684] 0.000
+[EN-685] 0.000
+[EN-686] 0.000
+[EN-687] 0.000
+[EN-688] Payments
+[EN-689] =5+6
+[EN-690] 0.000
+[EN-691] 0.000
+[EN-692] 0.000
+[EN-693] 0.000
+[EN-694] 0.000
+[EN-695] Heading of multiannual financial framework
+[EN-696] Number
+[EN-697] DG: <.......>
+[EN-698] Year 2024
+[EN-699] Year 2025
+[EN-700] Year 2026
+[EN-701] Year 2027
+[EN-702] TOTAL MFF 2021-2027
+[EN-703] Operational appropriations
+[EN-704] Budget line
+[EN-705] Commitments
+[EN-706] (1a)
+[EN-707] 0.000
+[EN-708] Payments
+[EN-709] (2a)
+[EN-710] 0.000
+[EN-711] Budget line
+[EN-712] Commitments
+[EN-713] (1b)
+[EN-714] 0.000
+[EN-715] Payments
+[EN-716] (2b)
+[EN-717] 0.000
+[EN-718] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-719] Budget line
+[EN-720] (3)
+[EN-721] 0.000
+[EN-722] TOTAL appropriations for DG <.......>
+[EN-723] Commitments
+[EN-724] =1a+1b+3
+[EN-725] 0.000
+[EN-726] 0.000
+[EN-727] 0.000
+[EN-728] 0.000
+[EN-729] 0.000
+[EN-730] Payments
+[EN-731] =2a+2b+3
+[EN-732] 0.000
+[EN-733] 0.000
+[EN-734] 0.000
+[EN-735] 0.000
+[EN-736] 0.000
+[EN-737] DG: <.......>
+[EN-738] Year 2024
+[EN-739] Year 2025
+[EN-740] Year 2026
+[EN-741] Year 2027
+[EN-742] TOTAL MFF 2021-2027
+[EN-743] Operational appropriations
+[EN-744] Budget line
+[EN-745] Commitments
+[EN-746] (1a)
+[EN-747] 0.000
+[EN-748] Payments
+[EN-749] (2a)
+[EN-750] 0.000
+[EN-751] Budget line
+[EN-752] Commitments
+[EN-753] (1b)
+[EN-754] 0.000
+[EN-755] Payments
+[EN-756] (2b)
+[EN-757] 0.000
+[EN-758] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-759] Budget line
+[EN-760] (3)
+[EN-761] 0.000
+[EN-762] TOTAL appropriations for DG <.......>
+[EN-763] Commitments
+[EN-764] =1a+1b+3
+[EN-765] 0.000
+[EN-766] 0.000
+[EN-767] 0.000
+[EN-768] 0.000
+[EN-769] 0.000
+[EN-770] Payments
+[EN-771] =2a+2b+3
+[EN-772] 0.000
+[EN-773] 0.000
+[EN-774] 0.000
+[EN-775] 0.000
+[EN-776] 0.000
+[EN-777] Year 2024
+[EN-778] Year 2025
+[EN-779] Year 2026
+[EN-780] Year 2027
+[EN-781] TOTAL MFF 2021-2027
+[EN-782] TOTAL operational appropriations
+[EN-783] Commitments
+[EN-784] (4)
+[EN-785] 0.000
+[EN-786] 0.000
+[EN-787] 0.000
+[EN-788] 0.000
+[EN-789] 0.000
+[EN-790] Payments
+[EN-791] (5)
+[EN-792] 0.000
+[EN-793] 0.000
+[EN-794] 0.000
+[EN-795] 0.000
+[EN-796] 0.000
+[EN-797] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-798] (6)
+[EN-799] 0.000
+[EN-800] 0.000
+[EN-801] 0.000
+[EN-802] 0.000
+[EN-803] 0.000
+[EN-804] TOTAL appropriations under HEADING <....> of the multiannual financial framework
+[EN-805] Commitments
+[EN-806] =4+6
+[EN-807] 0.000
+[EN-808] 0.000
+[EN-809] 0.000
+[EN-810] 0.000
+[EN-811] 0.000
+[EN-812] Payments
+[EN-813] =5+6
+[EN-814] 0.000
+[EN-815] 0.000
+[EN-816] 0.000
+[EN-817] 0.000
+[EN-818] 0.000
+[EN-819] Year 2024
+[EN-820] Year 2025
+[EN-821] Year 2026
+[EN-822] Year 2027
+[EN-823] TOTAL MFF 2021-2027
+[EN-824] TOTAL operational appropriations (all operational headings)
+[EN-825] Commitments
+[EN-826] (4)
+[EN-827] 0.000
+[EN-828] 0.000
+[EN-829] 0.000
+[EN-830] 0.000
+[EN-831] 0.000
+[EN-832] Payments
+[EN-833] (5)
+[EN-834] 0.000
+[EN-835] 0.000
+[EN-836] 0.000
+[EN-837] 0.000
+[EN-838] 0.000
+[EN-839] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes (all operational headings)
+[EN-840] (6)
+[EN-841] 0.000
+[EN-842] 0.000
+[EN-843] 0.000
+[EN-844] 0.000
+[EN-845] 0.000
+[EN-846] TOTAL appropriations under Headings 1 to 6 of the multiannual financial framework (Reference amount)
+[EN-847] Commitments
+[EN-848] =4+6
+[EN-849] 0.000
+[EN-850] 0.000
+[EN-851] 0.000
+[EN-852] 0.000
+[EN-853] 0.000
+[EN-854] Payments
+[EN-855] =5+6
+[EN-856] 0.000
+[EN-857] 0.000
+[EN-858] 0.000
+[EN-859] 0.000
+[EN-860] 0.000
+[EN-861] Heading of multiannual financial framework
+[EN-862] 7
+[EN-863] ‘Administrative expenditure’
+[EN-864] EUR million (to three decimal places)
+[EN-865] DG: <.......>
+[EN-866] Year 2024
+[EN-867] Year 2025
+[EN-868] Year 2026
+[EN-869] Year 2027
+[EN-870] TOTAL MFF 2021-2027
+[EN-871] Human resources
+[EN-872] 0.000
+[EN-873] 0.000
+[EN-874] 0.000
+[EN-875] 0.000
+[EN-876] 0.000
+[EN-877] Other administrative expenditure
+[EN-878] 0.000
+[EN-879] 0.000
+[EN-880] 0.000
+[EN-881] 0.000
+[EN-882] 0.000
+[EN-883] TOTAL DG <.......>
+[EN-884] Appropriations
+[EN-885] 0.000
+[EN-886] 0.000
+[EN-887] 0.000
+[EN-888] 0.000
+[EN-889] 0.000
+[EN-890] DG: <.......>
+[EN-891] Year 2024
+[EN-892] Year 2025
+[EN-893] Year 2026
+[EN-894] Year 2027
+[EN-895] TOTAL MFF 2021-2027
+[EN-896] Human resources
+[EN-897] 0.000
+[EN-898] 0.000
+[EN-899] 0.000
+[EN-900] 0.000
+[EN-901] 0.000
+[EN-902] Other administrative expenditure
+[EN-903] 0.000
+[EN-904] 0.000
+[EN-905] 0.000
+[EN-906] 0.000
+[EN-907] 0.000
+[EN-908] TOTAL DG <.......>
+[EN-909] Appropriations
+[EN-910] 0.000
+[EN-911] 0.000
+[EN-912] 0.000
+[EN-913] 0.000
+[EN-914] 0.000
+[EN-915] TOTAL appropriations under HEADING 7 of the multiannual financial framework
+[EN-916] (Total commitments = Total payments)
+[EN-917] 0.000
+[EN-918] 0.000
+[EN-919] 0.000
+[EN-920] 0.000
+[EN-921] 0.000
+[EN-922] EUR million (to three decimal places)
+[EN-923] Year 2024
+[EN-924] Year 2025
+[EN-925] Year 2026
+[EN-926] Year 2027
+[EN-927] TOTAL MFF 2021-2027
+[EN-928] TOTAL appropriations under HEADINGS 1 to 7 of the multiannual financial framework
+[EN-929] Commitments
+[EN-930] 0.000
+[EN-931] 0.000
+[EN-932] 0.000
+[EN-933] 0.000
+[EN-934] 0.000
+[EN-935] Payments
+[EN-936] 0.000
+[EN-937] 0.000
+[EN-938] 0.000
+[EN-939] 0.000
+[EN-940] 0.000
+[EN-941] Commitment appropriations in EUR million (to three decimal places)
+[EN-942] Indicate objectives and outputs ⇓
+[EN-943] Year 2024
+[EN-944] Year 2025
+[EN-945] Year 2026
+[EN-946] Year 2027
+[EN-947] Enter as many years as necessary to show the duration of the impact (see Section 1.6)
+[EN-948] TOTAL
+[EN-949] OUTPUTS
+[EN-950] Type
+[EN-951] Average cost
+[EN-952] No
+[EN-953] Cost
+[EN-954] No
+[EN-955] Cost
+[EN-956] No
+[EN-957] Cost
+[EN-958] No
+[EN-959] Cost
+[EN-960] No
+[EN-961] Cost
+[EN-962] No
+[EN-963] Cost
+[EN-964] No
+[EN-965] Cost
+[EN-966] Total No
+[EN-967] Total Cost
+[EN-968] SPECIFIC OBJECTIVE No 1 : [...]
+[EN-969] - Output
+[EN-970] - Output
+[EN-971] - Output
+[EN-972] Subtotal for specific objective No 1
+[EN-973] SPECIFIC OBJECTIVE No 2 ...
+[EN-974] - Output
+[EN-975] Subtotal for specific objective No 2
+[EN-976] TOTALS
+[EN-977] ☐The proposal/initiative does not require the use of appropriations of an administrative nature
+[EN-978] ☐The proposal/initiative requires the use of appropriations of an administrative nature, as explained below:
+[EN-979] VOTED APPROPRIATIONS
+[EN-980] Year 2024
+[EN-981] Year 2025
+[EN-982] Year 2026
+[EN-983] Year 2027
+[EN-984] TOTAL MFF 2021-2027
+[EN-985] HEADING 7
+[EN-986] Human resources
+[EN-987] 0.000
+[EN-988] 0.000
+[EN-989] 0.000
+[EN-990] 0.000
+[EN-991] 0.000
+[EN-992] Other administrative expenditure
+[EN-993] 0.000
+[EN-994] 0.000
+[EN-995] 0.000
+[EN-996] 0.000
+[EN-997] 0.000
+[EN-998] Subtotal HEADING 7
+[EN-999] 0.000
+[EN-1000] 0.000
+[EN-1001] 0.000
+[EN-1002] 0.000
+[EN-1003] 0.000
+[EN-1004] Outside HEADING 7
+[EN-1005] Human resources
+[EN-1006] 0.000
+[EN-1007] 0.000
+[EN-1008] 0.000
+[EN-1009] 0.000
+[EN-1010] 0.000
+[EN-1011] Other expenditure of an administrative nature
+[EN-1012] 0.000
+[EN-1013] 0.000
+[EN-1014] 0.000
+[EN-1015] 0.000
+[EN-1016] 0.000
+[EN-1017] Subtotal outside HEADING 7
+[EN-1018] 0.000
+[EN-1019] 0.000
+[EN-1020] 0.000
+[EN-1021] 0.000
+[EN-1022] 0.000
+[EN-1023] TOTAL
+[EN-1024] 0.000
+[EN-1025] 0.000
+[EN-1026] 0.000
+[EN-1027] 0.000
+[EN-1028] 0.000
+[EN-1029] EXTERNAL ASSIGNED REVENUES
+[EN-1030] Year 2024
+[EN-1031] Year 2025
+[EN-1032] Year 2026
+[EN-1033] Year 2027
+[EN-1034] TOTAL MFF 2021-2027
+[EN-1035] HEADING 7
+[EN-1036] Human resources
+[EN-1037] 0.000
+[EN-1038] 0.000
+[EN-1039] 0.000
+[EN-1040] 0.000
+[EN-1041] 0.000
+[EN-1042] Other administrative expenditure
+[EN-1043] 0.000
+[EN-1044] 0.000
+[EN-1045] 0.000
+[EN-1046] 0.000
+[EN-1047] 0.000
+[EN-1048] Subtotal HEADING 7
+[EN-1049] 0.000
+[EN-1050] 0.000
+[EN-1051] 0.000
+[EN-1052] 0.000
+[EN-1053] 0.000
+[EN-1054] Outside HEADING 7
+[EN-1055] Human resources
+[EN-1056] 0.000
+[EN-1057] 0.000
+[EN-1058] 0.000
+[EN-1059] 0.000
+[EN-1060] 0.000
+[EN-1061] Other expenditure of an administrative nature
+[EN-1062] 0.000
+[EN-1063] 0.000
+[EN-1064] 0.000
+[EN-1065] 0.000
+[EN-1066] 0.000
+[EN-1067] Subtotal outside HEADING 7
+[EN-1068] 0.000
+[EN-1069] 0.000
+[EN-1070] 0.000
+[EN-1071] 0.000
+[EN-1072] 0.000
+[EN-1073] TOTAL
+[EN-1074] 0.000
+[EN-1075] 0.000
+[EN-1076] 0.000
+[EN-1077] 0.000
+[EN-1078] 0.000
+[EN-1079] TOTAL VOTED APPROPRIATIONS + EXTERNAL ASSIGNED REVENUES
+[EN-1080] Year 2024
+[EN-1081] Year 2025
+[EN-1082] Year 2026
+[EN-1083] Year 2027
+[EN-1084] TOTAL MFF 2021-2027
+[EN-1085] HEADING 7
+[EN-1086] Human resources
+[EN-1087] 0.000
+[EN-1088] 0.000
+[EN-1089] 0.000
+[EN-1090] 0.000
+[EN-1091] 0.000
+[EN-1092] Other administrative expenditure
+[EN-1093] 0.000
+[EN-1094] 0.000
+[EN-1095] 0.000
+[EN-1096] 0.000
+[EN-1097] 0.000
+[EN-1098] Subtotal HEADING 7
+[EN-1099] 0.000
+[EN-1100] 0.000
+[EN-1101] 0.000
+[EN-1102] 0.000
+[EN-1103] 0.000
+[EN-1104] Outside HEADING 7
+[EN-1105] Human resources
+[EN-1106] 0.000
+[EN-1107] 0.000
+[EN-1108] 0.000
+[EN-1109] 0.000
+[EN-1110] 0.000
+[EN-1111] Other expenditure of an administrative nature
+[EN-1112] 0.000
+[EN-1113] 0.000
+[EN-1114] 0.000
+[EN-1115] 0.000
+[EN-1116] 0.000
+[EN-1117] Subtotal outside HEADING 7
+[EN-1118] 0.000
+[EN-1119] 0.000
+[EN-1120] 0.000
+[EN-1121] 0.000
+[EN-1122] 0.000
+[EN-1123] TOTAL
+[EN-1124] 0.000
+[EN-1125] 0.000
+[EN-1126] 0.000
+[EN-1127] 0.000
+[EN-1128] 0.000
+[EN-1129] The appropriations required for human resources and other expenditure of an administrative nature will be met by appropriations from the DG that are already assigned to management of the action and/or have been redeployed within the DG, together, if necessary, with any additional allocation which may be granted to the managing DG under the annual allocation procedure and in the light of budgetary constraints.
+[EN-1130] ☐The proposal/initiative does not require the use of human resources
+[EN-1131] ☐The proposal/initiative requires the use of human resources, as explained below
+[EN-1132] Estimate to be expressed in full-time equivalent units (FTEs)
+[EN-1133] VOTED APPROPRIATIONS
+[EN-1134] Year 2024
+[EN-1135] Year 2025
+[EN-1136] Year 2026
+[EN-1137] Year 2027
+[EN-1138] Establishment plan posts (officials and temporary staff)
+[EN-1139] 20 01 02 01 (Headquarters and Commission's Representation Offices)
+[EN-1140] 0
+[EN-1141] 0
+[EN-1142] 0
+[EN-1143] 0
+[EN-1144] 20 01 02 03 (EU Delegations)
+[EN-1145] 0
+[EN-1146] 0
+[EN-1147] 0
+[EN-1148] 0
+[EN-1149] 01 01 01 01 (Indirect research)
+[EN-1150] 0
+[EN-1151] 0
+[EN-1152] 0
+[EN-1153] 0
+[EN-1154] 01 01 01 11 (Direct research)
+[EN-1155] 0
+[EN-1156] 0
+[EN-1157] 0
+[EN-1158] 0
+[EN-1159] Other budget lines (specify)
+[EN-1160] 0
+[EN-1161] 0
+[EN-1162] 0
+[EN-1163] 0
+[EN-1164] External staff (in FTEs)
+[EN-1165] 20 02 01 (AC, END from the 'global envelope')
+[EN-1166] 0
+[EN-1167] 0
+[EN-1168] 0
+[EN-1169] 0
+[EN-1170] 20 02 03 (AC, AL, END and JPD in the EU Delegations)
+[EN-1171] 0
+[EN-1172] 0
+[EN-1173] 0
+[EN-1174] 0
+[EN-1175] Admin. support line [XX.01.YY.YY]
+[EN-1176] - at Headquarters
+[EN-1177] 0
+[EN-1178] 0
+[EN-1179] 0
+[EN-1180] 0
+[EN-1181] - in EU Delegations
+[EN-1182] 0
+[EN-1183] 0
+[EN-1184] 0
+[EN-1185] 0
+[EN-1186] 01 01 01 02 (AC, END - Indirect research)
+[EN-1187] 0
+[EN-1188] 0
+[EN-1189] 0
+[EN-1190] 0
+[EN-1191] 01 01 01 12 (AC, END - Direct research)
+[EN-1192] 0
+[EN-1193] 0
+[EN-1194] 0
+[EN-1195] 0
+[EN-1196] Other budget lines (specify) - Heading 7
+[EN-1197] 0
+[EN-1198] 0
+[EN-1199] 0
+[EN-1200] 0
+[EN-1201] Other budget lines (specify) - Outside Heading 7
+[EN-1202] 0
+[EN-1203] 0
+[EN-1204] 0
+[EN-1205] 0
+[EN-1206] TOTAL
+[EN-1207] 0
+[EN-1208] 0
+[EN-1209] 0
+[EN-1210] 0
+[EN-1211] EXTERNAL ASSIGNED REVENUES
+[EN-1212] Year 2024
+[EN-1213] Year 2025
+[EN-1214] Year 2026
+[EN-1215] Year 2027
+[EN-1216] Establishment plan posts (officials and temporary staff)
+[EN-1217] 20 01 02 01 (Headquarters and Commission's Representation Offices)
+[EN-1218] 0
+[EN-1219] 0
+[EN-1220] 0
+[EN-1221] 0
+[EN-1222] 20 01 02 03 (EU Delegations)
+[EN-1223] 0
+[EN-1224] 0
+[EN-1225] 0
+[EN-1226] 0
+[EN-1227] 01 01 01 01 (Indirect research)
+[EN-1228] 0
+[EN-1229] 0
+[EN-1230] 0
+[EN-1231] 0
+[EN-1232] 01 01 01 11 (Direct research)
+[EN-1233] 0
+[EN-1234] 0
+[EN-1235] 0
+[EN-1236] 0
+[EN-1237] Other budget lines (specify)
+[EN-1238] 0
+[EN-1239] 0
+[EN-1240] 0
+[EN-1241] 0
+[EN-1242] External staff (in full time equivalent units)
+[EN-1243] 20 02 01 (AC, END from the global envelope)
+[EN-1244] 0
+[EN-1245] 0
+[EN-1246] 0
+[EN-1247] 0
+[EN-1248] 20 02 03 (AC, AL, END and JPD in the EU Delegations)
+[EN-1249] 0
+[EN-1250] 0
+[EN-1251] 0
+[EN-1252] 0
+[EN-1253] Admin. support line [XX.01.YY.YY]
+[EN-1254] - at Headquarters
+[EN-1255] 0
+[EN-1256] 0
+[EN-1257] 0
+[EN-1258] 0
+[EN-1259] - in EU Delegations
+[EN-1260] 0
+[EN-1261] 0
+[EN-1262] 0
+[EN-1263] 0
+[EN-1264] 01 01 01 02 (AC, END - Indirect research)
+[EN-1265] 0
+[EN-1266] 0
+[EN-1267] 0
+[EN-1268] 0
+[EN-1269] 01 01 01 12 (AC, END - Direct research)
+[EN-1270] 0
+[EN-1271] 0
+[EN-1272] 0
+[EN-1273] 0
+[EN-1274] Other budget lines (specify) - Heading 7
+[EN-1275] 0
+[EN-1276] 0
+[EN-1277] 0
+[EN-1278] 0
+[EN-1279] Other budget lines (specify) - Outside Heading 7
+[EN-1280] 0
+[EN-1281] 0
+[EN-1282] 0
+[EN-1283] 0
+[EN-1284] TOTAL
+[EN-1285] 0
+[EN-1286] 0
+[EN-1287] 0
+[EN-1288] 0
+[EN-1289] TOTAL VOTED APPROPRIATIONS + EXTERNAL ASSIGNED REVENUES
+[EN-1290] Year 2024
+[EN-1291] Year 2025
+[EN-1292] Year 2026
+[EN-1293] Year 2027
+[EN-1294] Establishment plan posts (officials and temporary staff)
+[EN-1295] 20 01 02 01 (Headquarters and Commission's Representation Offices)
+[EN-1296] 0
+[EN-1297] 0
+[EN-1298] 0
+[EN-1299] 0
+[EN-1300] 20 01 02 03 (EU Delegations)
+[EN-1301] 0
+[EN-1302] 0
+[EN-1303] 0
+[EN-1304] 0
+[EN-1305] 01 01 01 01 (Indirect research)
+[EN-1306] 0
+[EN-1307] 0
+[EN-1308] 0
+[EN-1309] 0
+[EN-1310] 01 01 01 11 (Direct research)
+[EN-1311] 0
+[EN-1312] 0
+[EN-1313] 0
+[EN-1314] 0
+[EN-1315] Other budget lines (specify)
+[EN-1316] 0
+[EN-1317] 0
+[EN-1318] 0
+[EN-1319] 0
+[EN-1320] External staff (in full time equivalent units)
+[EN-1321] 20 02 01 (AC, END from the global envelope)
+[EN-1322] 0
+[EN-1323] 0
+[EN-1324] 0
+[EN-1325] 0
+[EN-1326] 20 02 03 (AC, AL, END and JPD in the EU Delegations)
+[EN-1327] 0
+[EN-1328] 0
+[EN-1329] 0
+[EN-1330] 0
+[EN-1331] Admin. support line [XX.01.YY.YY]
+[EN-1332] - at Headquarters
+[EN-1333] 0
+[EN-1334] 0
+[EN-1335] 0
+[EN-1336] 0
+[EN-1337] - in EU Delegations
+[EN-1338] 0
+[EN-1339] 0
+[EN-1340] 0
+[EN-1341] 0
+[EN-1342] 01 01 01 02 (AC, END - Indirect research)
+[EN-1343] 0
+[EN-1344] 0
+[EN-1345] 0
+[EN-1346] 0
+[EN-1347] 01 01 01 12 (AC, END - Direct research)
+[EN-1348] 0
+[EN-1349] 0
+[EN-1350] 0
+[EN-1351] 0
+[EN-1352] Other budget lines (specify) - Heading 7
+[EN-1353] 0
+[EN-1354] 0
+[EN-1355] 0
+[EN-1356] 0
+[EN-1357] Other budget lines (specify) - Outside Heading 7
+[EN-1358] 0
+[EN-1359] 0
+[EN-1360] 0
+[EN-1361] 0
+[EN-1362] TOTAL
+[EN-1363] 0
+[EN-1364] 0
+[EN-1365] 0
+[EN-1366] 0
+[EN-1367] The staff required to implement the proposal (in FTEs):
+[EN-1368] To be covered by current staff available in the Commission services
+[EN-1369] Exceptional additional staff*
+[EN-1370] To be financed under Heading 7 or Research
+[EN-1371] To be financed from BA line
+[EN-1372] To be financed from fees
+[EN-1373] Establishment plan posts
+[EN-1374] N/A
+[EN-1375] External staff (CA, SNEs, INT)
+[EN-1376] Description of tasks to be carried out by:
+[EN-1377] Officials and temporary staff
+[EN-1378] External staff
+[EN-1379] Compulsory: the best estimate of the digital technology-related investments entailed by the proposal/initiative should be included in the table below.
+[EN-1380] Exceptionally, when required for the implementation of the proposal/initiative, the appropriations under Heading 7 should be presented in the designated line.
+[EN-1381] The appropriations under Headings 1-6 should be reflected as "Policy IT expenditure on operational programmes". This expenditure refers to the operational budget to be used to re-use/ buy/ develop IT platforms/ tools directly linked to the implementation of the initiative and their associated investments (e.g. licences, studies, data storage etc). The information provided in this table should be consistent with details presented under Section 4 "Digital dimensions".
+[EN-1382] TOTAL Digital and IT appropriations
+[EN-1383] Year 2024
+[EN-1384] Year 2025
+[EN-1385] Year 2026
+[EN-1386] Year 2027
+[EN-1387] TOTAL MFF 2021-2027
+[EN-1388] HEADING 7
+[EN-1389] IT expenditure (corporate)
+[EN-1390] 0.000
+[EN-1391] 0.000
+[EN-1392] 0.000
+[EN-1393] 0.000
+[EN-1394] 0.000
+[EN-1395] Subtotal HEADING 7
+[EN-1396] 0.000
+[EN-1397] 0.000
+[EN-1398] 0.000
+[EN-1399] 0.000
+[EN-1400] 0.000
+[EN-1401] Outside HEADING 7
+[EN-1402] Policy IT expenditure on operational programmes
+[EN-1403] 0.000
+[EN-1404] 0.000
+[EN-1405] 0.000
+[EN-1406] 0.000
+[EN-1407] 0.000
+[EN-1408] Subtotal outside HEADING 7
+[EN-1409] 0.000
+[EN-1410] 0.000
+[EN-1411] 0.000
+[EN-1412] 0.000
+[EN-1413] 0.000
+[EN-1414] TOTAL
+[EN-1415] 0.000
+[EN-1416] 0.000
+[EN-1417] 0.000
+[EN-1418] 0.000
+[EN-1419] 0.000
+[EN-1420] The proposal/initiative:
+[EN-1421] ☐can be fully financed through redeployment within the relevant heading of the multiannual financial framework (MFF).
+[EN-1422] ☐requires use of the unallocated margin under the relevant heading of the MFF and/or use of the special instruments as defined in the MFF Regulation.
+[EN-1423] ☐requires a revision of the MFF.
+[EN-1424] The proposal/initiative:
+[EN-1425] ☐does not provide for co-financing by third parties
+[EN-1426] ☐provides for the co-financing by third parties estimated below:
+[EN-1427] Appropriations in EUR million (to three decimal places)
+[EN-1428] Year 2024
+[EN-1429] Year 2025
+[EN-1430] Year 2026
+[EN-1431] Year 2027
+[EN-1432] Total
+[EN-1433] Specify the co-financing body
+[EN-1434] TOTAL appropriations co-financed
+[EN-1435] ☐The proposal/initiative has no financial impact on revenue.
+[EN-1436] ☐The proposal/initiative has the following financial impact:
+[EN-1437] ☐on own resources
+[EN-1438] ☐on other revenue
+[EN-1439] ☐please indicate, if the revenue is assigned to expenditure lines
+[EN-1440] EUR million (to three decimal places)
+[EN-1441] Budget revenue line:
+[EN-1442] Appropriations available for the current financial year
+[EN-1443] Impact of the proposal/initiative
+[EN-1444] Year 2024
+[EN-1445] Year 2025
+[EN-1446] Year 2026
+[EN-1447] Year 2027
+[EN-1448] Article ..........
+[EN-1449] For assigned revenue, specify the budget expenditure line(s) affected.
+[EN-1450] [...]
+[EN-1451] Other remarks (e.g. method/formula used for calculating the impact on revenue or any other information).
+[EN-1452] [...]
+[EN-1453] If the policy initiative is assessed as having no requirement of digital relevance, provide an explanation as to why digital means are not used.
+[EN-1454] The proposal has no digital relevance, as it does not introduce any digital obligations, technologies, or data-related requirements. Its sole purpose is to add hydrogen as a reference fuel under Regulation (EU) 2016/1628, thereby enabling the type-approval of hydrogen-fuelled NRMM engines within the existing regulatory framework. The measure is optional in effect, creating a regulatory possibility rather than imposing new technical or digital requirements.
+[EN-1455] Otherwise, please list the requirements of digital relevance in the table below:
+[EN-1456] Reference to the requirement
+[EN-1457] Requirement description
+[EN-1458] Actor(s) affected or concerned by the requirement
+[EN-1459] High-level Processes
+[EN-1460] Categories
+[EN-1461] High-level description of the data in scope and any related standards/specifications
+[EN-1462] Type of data
+[EN-1463] Reference to the requirement(s)
+[EN-1464] Standard and/or specification (if applicable)
+[EN-1465] Type of data #1
+[EN-1466] Type of data #2
+[EN-1467] Alignment with the European Data Strategy
+[EN-1468] Explain how the requirement(s) are aligned with the European Data Strategy
+[EN-1469] [...]
+[EN-1470] Alignment with the once-only principle
+[EN-1471] Explain how the once-only principle has been considered and how the possibility to reuse existing data has been explored
+[EN-1472] [...]
+[EN-1473] Explain how newly created data is findable, accessible, interoperable and reusable, and meets high-quality standards
+[EN-1474] [...]
+[EN-1475] Data flows
+[EN-1476] For each data flow, please fill the table below:
+[EN-1477] Type of data
+[EN-1478] Reference(s) to the requirement(s)
+[EN-1479] Actor who provides the data
+[EN-1480] Actor who receives the data
+[EN-1481] Trigger for the data exchange
+[EN-1482] Frequency (if applicable)
+[EN-1483] Type of data #1
+[EN-1484] Type of data # 2
+[EN-1485] For each digital solution, please provide the reference to the requirement(s) of digital relevance concerning it, a description of the digital solution's mandated functionality, the body that will be responsible for it, and other relevant aspects such as reusability and accessibility. Finally, explain whether the digital solution intends to make use of AI technologies.
+[EN-1486] Digital solution
+[EN-1487] Reference(s) to the requirement(s)
+[EN-1488] Main mandated functionalities
+[EN-1489] Responsible body
+[EN-1490] How is accessibility catered for?
+[EN-1491] How is reusability considered?
+[EN-1492] Use of AI technologies (if applicable)
+[EN-1493] Digital solution #1
+[EN-1494] Digital solution #2
+[EN-1495] For each digital solution, explain how the digital solution complies with the requirements and obligations of the EU cybersecurity framework, and other applicable digital policies and legislative enactments (such as eIDAS, Single Digital Gateway, etc.).
+[EN-1496] Digital solution #1
+[EN-1497] Digital and/or sectorial policy (when these are applicable)
+[EN-1498] Explanation on how it aligns
+[EN-1499] AI Act
+[EN-1500] EU Cybersecurity framework
+[EN-1501] eIDAS
+[EN-1502] Single Digital Gateway and IMI
+[EN-1503] Others
+[EN-1504] Digital solution #2
+[EN-1505] Digital and/or sectorial policy (when these are applicable)
+[EN-1506] Explanation on how it aligns
+[EN-1507] AI Act
+[EN-1508] EU Cybersecurity framework
+[EN-1509] eIDAS
+[EN-1510] Single Digital Gateway and IMI
+[EN-1511] Others
+[EN-1512] Describe the digital public service(s) affected by the requirements
+[EN-1513] Digital public service or category of digital public services
+[EN-1514] Description
+[EN-1515] Reference(s) to the requirement(s)
+[EN-1516] Interoperable Europe Solution(s) (NOT APPLICABLE)
+[EN-1517] Other interoperability solution(s)
+[EN-1518] Digital public service #1
+[EN-1519] Category of digital public services according to COFOG #1
+[EN-1520] Assess the impact of the requirement(s) on cross-border interoperability
+[EN-1521] Digital public service #1
+[EN-1522] Assessment
+[EN-1523] Measure(s)
+[EN-1524] Potential remaining barriers (if applicable)
+[EN-1525] Alignment with existing digital and sectorial policies. Please list the applicable digital and sectorial policies identified
+[EN-1526] Digital or sectorial policy #1 Digital or sectorial policy #2 Digital or sectorial policy #3
+[EN-1527] Barrier #1 Barrier #2 Barrier #3
+[EN-1528] Organisational measures for a smooth cross-border digital public services delivery. Please list the governance measures foreseen
+[EN-1529] Governance measure #1 Governance measure #2 Governance measure #3
+[EN-1530] Barrier #1 Barrier #2 Barrier #3
+[EN-1531] Measures taken to ensure a shared understanding of the data. Please list such measures
+[EN-1532] Measure #1 Measure #2 Measure #3
+[EN-1533] Barrier #1 Barrier #2 Barrier #3
+[EN-1534] Use of commonly agreed open technical specifications and standards. Please list such measures
+[EN-1535] Measure #1 Measure #2 Measure #3
+[EN-1536] Barrier #1 Barrier #2 Barrier #3
+[EN-1537] For each measure to support digital implementation, please fill in the table below
+[EN-1538] Description of the measure
+[EN-1539] Reference(s) to the requirement(s)
+[EN-1540] Commission role (if applicable)
+[EN-1541] Actors to be involved (if applicable)
+[EN-1542] Expected timeline (if applicable)
+[EN-1543] Measure #1
+[EN-1544] Measure #2
+[EN-1545] Measure #3
+
+## DE  http://publications.europa.eu/resource/celex/52026PC0523
+TITLE: 
+[DE-00] (heading) zur Änderung der Verordnung (EU) 2016/1628 hinsichtlich der Einbeziehung von Wasserstoff als Bezugskraftstoff für die Prüfung eines Motortyps oder einer Motorenfamilie
+[DE-01] (heading) 1.KONTEXT DES VORSCHLAGS
+[DE-02] (heading) •Gründe und Ziele des Vorschlags
+[DE-03] Wasserstoff ist ein integraler Bestandteil der Strategie der Europäischen Union zur Verwirklichung der Klimaneutralität bis 2050, wie in der EU-Wasserstoffstrategie dargelegt. In der Strategie wird Wasserstoff als vielseitiger Energieträger anerkannt, mit dem sich Sektoren, deren Elektrifizierung schwierig ist, dekarbonisieren lassen. Durch die Förderung der Erzeugung und Nutzung von erneuerbarem und sauberem Wasserstoff beabsichtigt die EU, Wasserstofftechnologien auszubauen, die Abhängigkeit von fossilen Brennstoffen zu verringern und nachhaltigem Wirtschaftswachstum einen Schub zu verleihen. Diese Vision wird auch durch den REPowerEU-Plan unterstützt, der darauf abzielt, die Abhängigkeit von Einfuhren fossiler Brennstoffe zu verringern und den Übergang zu erneuerbaren Energiequellen, einschließlich der Erzeugung und Nutzung von sauberem Wasserstoff in verschiedenen Sektoren, zu beschleunigen.
+[DE-04] Das Potenzial von Wasserstoff, die Dekarbonisierung zu erleichtern, wird im UNECE-Rahmen anerkannt und Wasserstoff wird als praxistaugliche Kraftstoffoption für bestimmte mobile Maschinen und Geräte angesehen, die nicht für den Straßenverkehr bestimmt sind. Diese Anerkennung verdeutlicht den Nutzen von Wasserstoff für die Umwelt und sein Potenzial, die Emissionen von Motoren von nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten erheblich zu senken. Ungeachtet dieser internationalen Anerkennung ist Wasserstoff nicht als Bezugskraftstoff in Artikel 25 der Verordnung (EU) 2016/1628 aufgeführt. Das Fehlen von Wasserstoff im Rechtsrahmen schränkt die Fähigkeit des Sektors für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte ein, den Übergang zu nachhaltigeren Technologien zu bewältigen und behindert die im europäischen Grünen Deal dargelegten Ziele der EU, die CO2-Emissionen und die Abhängigkeit von fossilen Brennstoffen zu verringern. Wenn die EU Wasserstoff nicht als Bezugskraftstoff anerkennt, gefährdet sie Innovationen und den Markteintritt von wasserstoffbetriebenen nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten, wodurch Möglichkeiten des technologischen Fortschritts ungenutzt bleiben würden.
+[DE-05] Mit dem Vorschlag werden daher die folgenden Zielsetzungen verfolgt:
+[DE-06] Schließung der Regelungslücke: Das vorrangige Ziel besteht darin, die Verordnung (EU) 2016/1628 dahin gehend zu ändern, dass Wasserstoff als Bezugskraftstoff aufgenommen wird, um sicherzustellen, dass die EU-Vorschriften sowohl mit internationalen Standards als auch mit den Umwelt- und Klimazielen der Union im Einklang stehen.
+[DE-07] Erleichterung der Dekarbonisierung und Verbesserung der Energieversorgungssicherheit: Durch die Einbeziehung von Wasserstoff in den Rechtsrahmen unterstützt die Initiative die Strategie der EU zur Verringerung der CO2-Emissionen und zur Verwirklichung der Klimaneutralität bis 2050. Sie trägt dazu bei, die Abhängigkeit von fossilen Brennstoffen zu verringern und ein widerstandsfähiges und nachhaltiges Energiesystem aufzubauen.
+[DE-08] Förderung von Innovation und industrieller Wettbewerbsfähigkeit: Die Anerkennung von Wasserstoff als praxistauglichen Kraftstoff fördert Innovationen im Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte und unterstützt die Forschung, Entwicklung und Einführung von Wasserstofftechnologien. Auf diese Weise werden die EU-Vorschriften an die UNECE-Standards angeglichen, der internationale Handel wird erleichtert und die Wettbewerbsfähigkeit der EU-Hersteller wird weltweit gewahrt.
+[DE-09] (heading) •Kohärenz mit den bestehenden Vorschriften in diesem Bereich
+[DE-10] Artikel 35 der Verordnung (EU) 2016/1628 ermöglicht Ausnahmen für neue Techniken oder neue Konzepte und ebnet damit den Weg für die Integration von Innovationen in den Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte. Ein Hersteller kann eine EU-Typgenehmigung für einen Motortyp oder eine Motorenfamilie beantragen, bei dem oder bei der neue Techniken oder neue Konzepte verwirklicht sind. Nach der den Niederlanden gemäß Artikel 35 gewährten Ausnahme ist die Kommission gemäß Artikel 36 verpflichtet, unverzüglich die notwendigen Schritte zu unternehmen, um die delegierten Rechtsakte oder Durchführungsrechtsakte an diesen technischen Fortschritt anzupassen. Die Aufnahme von Wasserstoff in die Liste der Bezugskraftstoffe ist eine Voraussetzung für die nachfolgenden Änderungen der delegierten Rechtsakte und Durchführungsrechtsakte.
+[DE-11] (heading) •Kohärenz mit der Politik der Union in anderen Bereichen
+[DE-12] Der Vorschlag steht im Einklang mit der bestehenden Politik der Union in den Bereichen Nachhaltigkeit, Klimaschutz und technologische Innovation.
+[DE-13] Die Einführung von Wasserstoff als Kraftstoff für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte ist für die Verwirklichung der Klimaneutralitätsziele der EU von entscheidender Bedeutung. Der Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte wird erheblich von der Lastenteilungsverordnung (ESR) beeinflusst, die die wichtigste regulatorische Triebkraft für die Dekarbonisierung in diesem Bereich ist. Die Lastenteilungsverordnung schreibt Emissionsreduktionen in allen nicht vom EU-Emissionshandelssystem (EHS) erfassten Sektoren vor, darunter Verkehr, Bauwesen, Landwirtschaft und Binnenschifffahrt, um die Einhaltung der EU-weiten Klimaziele zu erleichtern.
+[DE-14] Der Deal für eine saubere Industrie ist Ausdruck der Entschlossenheit der EU, ihre industrielle Basis im Rahmen des Grünen Deals umzugestalten. Durch die Unterstützung der Einführung von Wasserstofftechnologien steht die Änderung im Einklang mit dem Ziel, die Industrien auf CO2-arme Produktionsprozesse umzustellen, die Wettbewerbsfähigkeit zu stärken und nachhaltiges Wachstum zu fördern. Sie unterstützt auch das EU-Klimagesetz, das die Klimaneutralität bis 2050 rechtsverbindlich macht und ein Emissionsreduktionsziel für 2030 festlegt, indem es zur Verringerung der Industrieemissionen beiträgt.
+[DE-15] Der Vorschlag steht voll und ganz im Einklang mit der EU-Wasserstoffstrategie, in der Wasserstoff als wichtiger Energieträger auf dem Weg der EU zur Klimaneutralität eingestuft wird. Diese Strategie bietet einen Rahmen für den Ausbau der Wasserstofferzeugung und -nutzung in verschiedenen Sektoren, einschließlich Verkehr und Industrie, im Einklang mit den übergeordneten Klimazielen der EU.
+[DE-16] Die Änderung steht im Einklang mit der Industriestrategie der EU für die maritime Wirtschaft, in der Wasserstoff als Bezugskraftstoff für Motoren von nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten ausdrücklich unter Säule IV – Zugang zu Innovation – genannt wird.
+[DE-17] Die Änderung steht im Einklang mit der Verordnung über CO2-Emissionsnormen für schwere Nutzfahrzeuge, mit denen darauf abgezielt wird, die Emissionen des Verkehrssektors zu verringern und die breitere Nutzung emissionsfreier und emissionsarmer Fahrzeuge, einschließlich wasserstoffbetriebener Fahrzeuge, zu fördern. Indem der Vorschlag den Einsatz bestehender Technologien im Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte ermöglicht, sorgt er für Kohärenz bei der Dekarbonisierung verschiedener Arten von Maschinen und Fahrzeugen und fördert bewährte Technologien zur Emissionsminderung.
+[DE-18] (heading) 2.RECHTSGRUNDLAGE, SUBSIDIARITÄT UND VERHÄLTNISMÄẞIGKEIT
+[DE-19] (heading) •Rechtsgrundlage
+[DE-20] Rechtsgrundlage für diesen Vorschlag ist Artikel 114 des Vertrags über die Arbeitsweise der Europäischen Union (AEUV).
+[DE-21] (heading) •Subsidiarität (bei nicht ausschließlicher Zuständigkeit)
+[DE-22] Der Markt für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte hat eine weitreichende grenzüberschreitende Handelsdimension. Ohne einen einheitlichen EU-Ansatz könnten unterschiedliche nationale Vorschriften zu einer Marktfragmentierung führen und so technische Handelshemmnisse und Ineffizienzen für Unternehmen verursachen, die in mehreren Ländern tätig sind.
+[DE-23] Ein EU-weiter Rechtsrahmen ist für die Aufrechterhaltung gleicher Wettbewerbsbedingungen unabdingbar. Dies verhindert eine Fragmentierung und erleichtert den freien Warenverkehr im Binnenmarkt.
+[DE-24] Der Ausschluss von Wasserstoff aus der Liste möglicher Kraftstoffe zur Verwendung in nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten könnte technologische Innovationen behindern und die Einführung von Wasserstofftechnologien verzögern, was den gemeinsamen Umweltzielen der EU und den Bemühungen um Marktintegration zuwiderlaufen würde.
+[DE-25] (heading) •Verhältnismäßigkeit
+[DE-26] Mit dem Vorschlag werden die EU-Vorschriften an bereits bestehende, von der UNECE festgelegte internationale Standards angeglichen.
+[DE-27] Die Initiative verursacht den Interessenträgern keine zusätzlichen Kosten oder neuen Verwaltungsaufwand, sondern beseitigt vielmehr Hindernisse für das Inverkehrbringen innovativer neuer Technologien, die den Anforderungen internationaler Standards entsprechen. Dies bedeutet, dass alle erforderlichen Anpassungen in einem angemessenen Verhältnis zu den Vorteilen der ökologischen Nachhaltigkeit und der Wettbewerbsfähigkeit des Marktes stehen.
+[DE-28] Mit dem Vorschlag sollen die strategischen Ziele der EU in den Bereichen Klimaschutz und technologische Innovation gefördert werden, ohne Unternehmen oder Mitgliedstaaten unnötig zu belasten. Der Schwerpunkt liegt insbesondere darauf, die Regelungslücke so zu schließen, dass die umfassenderen Dekarbonisierungs- und Nachhaltigkeitsziele der Union unterstützt werden.
+[DE-29] Der Vorschlag wahrt die Verhältnismäßigkeit und stellt sicher, dass regulatorische Änderungen notwendig, geeignet und im Verhältnis zu ihrem erwarteten Nutzen ausgewogen sind.
+[DE-30] (heading) •Wahl des Instruments
+[DE-31] Sobald die Niederlande gemäß Artikel 35 zur Erteilung einer EU-Typgenehmigung für Wasserstoffmotoren autorisiert wurden, passt die Kommission die Verordnungen gemäß Artikel 36 der Verordnung entsprechend an. Die Aufnahme neuer Bezugskraftstoffe wie Wasserstoff ist jedoch nicht in den der Kommission übertragenen Befugnissen enthalten. Daher stellt eine Änderung der bestehenden Verordnung das notwendige Instrument dar, um diese Angleichung zu erreichen und die regulatorische Kohärenz und Harmonisierung im Binnenmarkt zu gewährleisten.
+[DE-32] (heading) 3.ERGEBNISSE DER EX-POST-BEWERTUNG, DER KONSULTATION DER INTERESSENTRÄGER UND DER FOLGENABSCHÄTZUNG
+[DE-33] (heading) •Ex-post-Bewertung/Eignungsprüfungen bestehender Rechtsvorschriften
+[DE-34] Nicht zutreffend
+[DE-35] (heading) •Konsultation der Interessenträger
+[DE-36] Die Einzelheiten des Vorschlags wurden auf den Sitzungen der Expertengruppe für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte im September 2024 und Oktober 2025 mit den Mitgliedstaaten und Interessenträgern erörtert und von ihnen unterstützt.
+[DE-37] (heading) •Einholung und Nutzung von Expertenwissen
+[DE-38] Die Änderung stützt sich auf etablierte internationale Normen und Prüfexpertise, die sich aus der UN-Regelung Nr. 49 und den jüngsten Änderungen der UN-Regelung Nr. 96 in Bezug auf Einstoff- und Zweistoffmotoren ergeben, in denen Wasserstoff als potenzieller Kraftstoff für Motoren von nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten anerkannt wird. Darüber hinaus folgt das Verfahren dem Verfahren nach Artikel 35 der Verordnung (EU) 2016/1628, wie die den Niederlanden erteilte Autorisierung zur Erteilung einer EU-Typgenehmigung für einen monovalenten Wasserstoffmotor zeigt. Bei den vom benannten technischen Dienst durchgeführten Zertifizierungsprüfungen wurde die Einhaltung der geltenden Umweltschutznormen untersucht.
+[DE-39] (heading) •Folgenabschätzung
+[DE-40] Der Vorschlag erfordert keine Folgenabschätzung, da er mit der bestehenden UN-Regelung Nr. 96 in Einklang steht, in der Wasserstoff bereits als potenzieller Kraftstoff anerkannt wird. Der Vorschlag folgt auf die Autorisierung, die die Kommission den Niederlanden gemäß Artikel 35 der Verordnung (EU) 2016/1628 erteilt hat, um auf der Grundlage umfassender Unterlagen eine EU-Typgenehmigung für einen monovalenten Wasserstoffmotor zu erteilen. In Artikel 36 der Verordnung ist vorgesehen, dass die Kommission, wenn sie die Genehmigung einer Ausnahme gemäß Artikel 35 autorisiert, unverzüglich die notwendigen Schritte unternehmen sollte, um die betreffenden delegierten Rechtsakte oder Durchführungsrechtsakte an den technischen Fortschritt anzupassen. Vor diesem Hintergrund ist keine weitere Folgenabschätzung erforderlich.
+[DE-41] (heading) •Effizienz der Rechtsetzung und Vereinfachung
+[DE-42] Nicht zutreffend
+[DE-43] (heading) •Grundrechte
+[DE-44] Nicht zutreffend
+[DE-45] (heading) 4.AUSWIRKUNGEN AUF DEN HAUSHALT
+[DE-46] Nicht zutreffend
+[DE-47] (heading) 5.WEITERE ANGABEN
+[DE-48] (heading) •Durchführungspläne sowie Überwachungs-, Bewertungs- und Berichterstattungsmodalitäten
+[DE-49] Nicht zutreffend
+[DE-50] (heading) •Ausführliche Erläuterung einzelner Bestimmungen des Vorschlags
+[DE-51] Mit der Änderung werden zwei gezielte Änderungen an der Verordnung (EU) 2016/1628 vorgenommen:
+[DE-52] Wasserstoff wird in die Liste der „Bezugskraftstoffe“ aufgenommen, die im Rahmen der Typgenehmigung/Emissionsprüfung verwendet werden.
+[DE-53] Eine Unterrichtungs- bzw. Meldepflicht in Bezug auf CO2 entfällt, wenn der Motor ausschließlich mit Wasserstoff betrieben wird, da bei der Verbrennung kein CO2 aus Kraftstoffen entsteht.
+[DE-54] (heading) zur Änderung der Verordnung (EU) 2016/1628 hinsichtlich der Einbeziehung von Wasserstoff als Bezugskraftstoff für die Prüfung eines Motortyps oder einer Motorenfamilie
+[DE-55] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 114,
+[DE-56] auf Vorschlag der Europäischen Kommission,
+[DE-57] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-58] nach Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses,
+[DE-59] gemäß dem ordentlichen Gesetzgebungsverfahren,
+[DE-60] in Erwägung nachstehender Gründe:
+[DE-61] (heading) Artikel 1
+[DE-62] „g) Wasserstoff.“
+[DE-63] „(4) Die Hersteller teilen den Originalgeräteherstellern den Wert der Kohlendioxid-Emissionen (CO2) mit, der während des EU-Typgenehmigungsverfahrens ermittelt wurde, und weisen die Originalgerätehersteller an, diese Angabe zusammen mit Erläuterungen zu den Prüfbedingungen dem Endnutzer der/des nicht für den Straßenverkehr bestimmten mobilen Maschine/Geräts mitzuteilen, in die bzw. das der Motor eingebaut werden soll. Dieser Wert ist jedoch für Motoren, die ausschließlich mit Wasserstoff betrieben werden, nicht erforderlich.“
+[DE-64] (heading) Artikel 2
+[DE-65] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-66] VERORDNUNG DES EUROPÄISCHEN PARLAMENTS UND DES RATES
+[DE-67] zur Änderung der Verordnung (EU) 2016/1628 hinsichtlich der Einbeziehung von Wasserstoff als Bezugskraftstoff für die Prüfung eines Motortyps oder einer Motorenfamilie
+[DE-68] Die Änderung zur Aufnahme von Wasserstoff als Bezugskraftstoff für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte in die Verordnung (EU) 2016/1628 betrifft in erster Linie mehrere wichtige Politikbereiche:
+[DE-69] Umwelt- und Klimapolitik: Der Vorschlag steht im Einklang mit den umfassenderen Umweltzielen der EU, insbesondere in Bezug auf die Verringerung der Emissionen und die Abmilderung der Auswirkungen des Klimawandels. Er unterstützt Initiativen wie den europäischen Grünen Deal, mit dem die EU zu einer nachhaltigen Wirtschaft mit minimalen Netto-Treibhausgasemissionen umgestaltet werden soll.
+[DE-70] Energiepolitik: Die Einbeziehung von Wasserstoff spiegelt die strategische Ausrichtung der EU bei der Diversifizierung der Energiequellen und der Förderung von Technologien für erneuerbare und saubere Energie wider. Dies steht im Einklang mit der Wasserstoffstrategie der EU, mit der das Potenzial von Wasserstoff als vielseitiger Energieträger genutzt werden soll.
+[DE-71] Industriepolitik: Durch die Förderung der Einführung von Wasserstofftechnologie unterstützt der Vorschlag Innovation und Wettbewerbsfähigkeit innerhalb des Sektors für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte in der EU. Er fördert Forschung und Entwicklung, was zu technologischen Fortschritten und zur Schaffung neuer Marktchancen im Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte führen wird.
+[DE-72] Binnenmarktpolitik: Die Harmonisierung von Normen in den Mitgliedstaaten ist für die Wahrung der Integrität des EU-Binnenmarkts von entscheidender Bedeutung. Mit dem Vorschlag werden der freie Warenverkehr erleichtert, technische Handelshemmnisse abgebaut und gleiche Wettbewerbsbedingungen für Hersteller und Wirtschaftsteilnehmer gewährleistet.
+[DE-73] Gesundheitspolitik: Durch die Verringerung der Emissionen von Schadstoffen wie Stickoxiden und Feinstaub trägt der Vorschlag zu einer höheren Luftqualität und besseren Ergebnissen im Bereich der öffentlichen Gesundheit bei und steht im Einklang mit den Zielen der EU, das Wohlergehen ihrer Bürgerinnen und Bürger zu verbessern.
+[DE-74] Alle diese Politikbereiche unterstützen die strategischen Ziele der EU hinsichtlich Nachhaltigkeit, Wettbewerbsfähigkeit und Marktharmonisierung und sind Ausdruck eines integrierten Ansatzes zur Bewältigung ökologischer und wirtschaftlicher Herausforderungen.
+[DE-75] Das allgemeine Ziel der Änderung der Verordnung (EU) 2016/1628 zur Aufnahme von Wasserstoff als Bezugskraftstoff für Verbrennungsmotoren in nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten besteht darin, die bestehende Regelungslücke zwischen den geltenden EU-Vorschriften und den von der UNECE festgelegten internationalen Normen zu schließen, in denen Wasserstoff bereits als mögliche Kraftstoffoption anerkannt wird. Mit dieser Änderung werden der technologische Fortschritt und die ökologische Nachhaltigkeit im Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte gefördert, indem der Übergang zu saubereren Energielösungen erleichtert wird. Durch die Angleichung der Rechtsvorschriften sorgt die Initiative für Kohärenz und Einheitlichkeit im Ansatz der Union in Bezug auf Klimawandel, Innovation und Marktharmonisierung und fördert so den Wettbewerbsvorteil für EU-Hersteller auf den Weltmärkten.
+[DE-76] Einzelziel Nr. 1: Förderung der Dekarbonisierung, der ökologischen Nachhaltigkeit und der Energieversorgungssicherheit
+[DE-77] Wasserstoff ist ein in der Strategie der EU zur Verringerung der CO2-Emissionen und zur Verwirklichung der Klimaneutralität bis 2050 anerkannter Kraftstoff. Durch die Einbeziehung von Wasserstoff in den Rechtsrahmen für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte trägt diese Initiative unmittelbar zur Dekarbonisierung eines bisher von fossilen Brennstoffen abhängigen Sektors bei.
+[DE-78] Die Diversifizierung der Energiequellen durch die Einbeziehung von Wasserstoff trägt dazu bei, die Abhängigkeit der EU von fossilen Brennstoffen zu verringern. Durch Initiativen wie die EU-Wasserstoffstrategie unterstützt dieser Schritt die Entwicklung eines nachhaltigen und sicheren Energiesystems und trägt zur allgemeinen Resilienz der Energieversorgung der EU bei.
+[DE-79] Spezifisches Ziel 2: Förderung von Innovation und industrieller Wettbewerbsfähigkeit
+[DE-80] Durch die Anerkennung von Wasserstoff als Bezugskraftstoff wird die Änderung Innovationen im Sektor der nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräte in Gang setzen und so Anreize für die Erforschung und Entwicklung neuer Technologien geben. Mit dieser Initiative werden die Ziele der EU-Industriestrategie unterstützt, mit der neue technologische Lösungen genutzt und vorangebracht werden sollen.
+[DE-81] Durch diese Initiative wird auch sichergestellt, dass die EU-Vorschriften mit UN-Regelung Nr. 96 Revision 04 harmonisiert werden, wodurch ein integrierter Ansatz für Rechtsvorschriften über nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte und über Kraftfahrzeugemissionen gefördert wird. Diese Angleichung ist von entscheidender Bedeutung, um den internationalen Handel zu erleichtern und die Wettbewerbsfähigkeit von Herstellern aus der EU auf der Weltbühne zu erhalten.
+[DE-82] Bitte geben Sie an, wie sich der Vorschlag/die Initiative auf die Begünstigten/Zielgruppen auswirken sollte.
+[DE-83] Der Vorschlag dürfte in mehrfacher Hinsicht erhebliche Vorteile mit sich bringen und die Ziele der EU in Bezug auf Klimaneutralität, Marktintegration und globale Führungsrolle bei sauberen Technologien unterstützen.
+[DE-84] Spezifische Auswirkung 1: Ökologische Auswirkungen
+[DE-85] Die Nutzung von Wasserstoff trägt dazu bei, die Emissionen von Treibhausgasen und Schadstoffen zu senken und auf diese Weise sowohl die Luftqualität zu verbessern als auch die Klimaneutralitätsziele der EU zu unterstützen.
+[DE-86] Mit der Initiative wird der Übergang zu saubereren Energielösungen unterstützt und ein langfristiger Übergang zu nachhaltigen industriellen Verfahren im Sektor für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte gefördert.
+[DE-87] Spezifische Auswirkung 2: Wirtschaftliche Auswirkungen
+[DE-88] Auf der gesamten Wertschöpfungskette dürften die Hersteller und Lieferanten für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte in der EU vom Zugang zu einem harmonisierten Rechtsrahmen, der mit internationalen Standards und Normen im Einklang steht, profitieren, was die Wettbewerbsfähigkeit sowohl auf dem heimischen als auch auf dem globalen Markt steigert.
+[DE-89] Mit der Verordnung wird ein starker Impuls für technologische Innovationen gegeben, indem Forschung und Entwicklung im Bereich der Wasserstofftechnologien gefördert werden, was zu neuen Geschäftsmöglichkeiten, Arbeitsplätzen und Wachstum in der grünen Wirtschaft führen dürfte.
+[DE-90] Spezifische Auswirkung 3: Auswirkungen auf den Markt und den Handel
+[DE-91] Mit der Initiative wird sichergestellt, dass nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte nahtlos zwischen den EU-Mitgliedstaaten gehandelt werden können, wodurch technische Hindernisse abgebaut werden und ein stärker integrierter Binnenmarkt gefördert wird.
+[DE-92] Die Angleichung an internationale Standards und Normen erleichtert den Zugang zu globalen Märkten und stärkt das Exportpotenzial der EU.
+[DE-93] Spezifische Auswirkung 4: Auswirkungen auf Rechtsvorschriften
+[DE-94] Die Änderung gewährleistet eine einheitliche Anwendung von Umweltvorschriften in allen Mitgliedstaaten, verringert Unterschiede und vereinfacht die Einhaltungsverfahren für Unternehmen.
+[DE-95] Sie steht im Einklang mit umfassenderen politischen Maßnahmen der EU wie dem europäischen Grünen Deal und der Wasserstoffstrategie und stärkt diese, indem sie deren Ziele in der Regulierungspraxis verankert.
+[DE-96] Spezifische Auswirkung 5: Auswirkungen auf Interessenträger
+[DE-97] Hersteller und Lieferanten werden von einem klaren Regelungsumfeld und harmonisierten Emissionsvorschriften für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte profitieren, was ihre Wettbewerbsfähigkeit steigern wird.
+[DE-98] Die Bürgerinnen und Bürger werden von indirekten Vorteilen aufgrund einer Verbesserung der Luftqualität und der öffentlichen Gesundheit profitieren, da geringere Emissionen aus nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten zu einer saubereren und gesünderen Umwelt beitragen.
+[DE-99] Bitte geben Sie an, anhand welcher Indikatoren die Fortschritte und Ergebnisse verfolgt werden sollen.
+[DE-100] [...]
+[DE-101] ☐eine neue Maßnahme
+[DE-102] ☐eine neue Maßnahme im Anschluss an ein Pilotprojekt/eine vorbereitende Maßnahme
+[DE-103] ☐die Verlängerung einer bestehenden Maßnahme
+[DE-104] ☐die Zusammenführung mehrerer Maßnahmen oder die Neuausrichtung mindestens einer Maßnahme
+[DE-105] [...]
+[DE-106] Gründe für Maßnahmen auf EU-Ebene (ex ante) […]
+[DE-107] Erwarteter EU-Mehrwert (ex post) […]
+[DE-108] [...]
+[DE-109] [...]
+[DE-110] [...]
+[DE-111] ☐befristete Laufzeit
+[DE-112] ☐Laufzeit [TT.MM.]JJJJ bis [TT.MM.]JJJJ
+[DE-113] ☐finanzielle Auswirkungen auf die Mittel für Verpflichtungen von JJJJ bis JJJJ und auf die Mittel für Zahlungen von JJJJ bis JJJJ
+[DE-114] ☐unbefristete Laufzeit
+[DE-115] Anlaufphase von JJJJ bis JJJJ
+[DE-116] Anschließend reguläre Umsetzung
+[DE-117] ☐Direkte Mittelverwaltung durch die Kommission
+[DE-118] ☐über ihre Dienststellen, einschließlich ihres Personals in den EU-Delegationen
+[DE-119] ☐über die Exekutivagenturen
+[DE-120] ☐Geteilte Mittelverwaltung mit Mitgliedstaaten
+[DE-121] ☐Indirekte Mittelverwaltung durch Übertragung von Haushaltsvollzugsaufgaben an:
+[DE-122] ☐Drittländer oder von diesen benannte Einrichtungen
+[DE-123] ☐internationale Organisationen und deren Agenturen (bitte angeben)
+[DE-124] ☐die Europäische Investitionsbank und den Europäischen Investitionsfonds
+[DE-125] ☐Einrichtungen im Sinne der Artikel 70 und 71 der Haushaltsordnung
+[DE-126] ☐öffentliche Einrichtungen
+[DE-127] ☐privatrechtliche Einrichtungen, die im öffentlichen Auftrag tätig werden, sofern ihnen ausreichende finanzielle Garantien bereitgestellt werden
+[DE-128] ☐privatrechtliche Einrichtungen eines Mitgliedstaats, die mit der Umsetzung einer öffentlich-privaten Partnerschaft betraut werden und denen ausreichende finanzielle Garantien bereitgestellt werden
+[DE-129] ☐Einrichtungen oder Personen, die mit der Durchführung bestimmter Maßnahmen im Bereich der Gemeinsamen Außen- und Sicherheitspolitik im Rahmen des Titels V des Vertrags über die Europäische Union betraut und die in dem maßgeblichen Basisrechtsakt benannt sind
+[DE-130] ☐in einem Mitgliedstaat ansässige Einrichtungen, die dem Privatrecht eines Mitgliedstaats oder dem Unionsrecht unterliegen und im Einklang mit sektorspezifischen Vorschriften für die Betrauung mit der Ausführung von Unionsmitteln oder mit der Erteilung von Haushaltsgarantien in Betracht kommen, insofern diese Einrichtungen von öffentlich-rechtlichen Körperschaften oder von privatrechtlichen, im öffentlichen Auftrag tätig werdenden Einrichtungen kontrolliert und von den Kontrollstellen mit angemessenen finanziellen Garantien mit gesamtschuldnerischer Haftung oder gleichwertigen finanziellen Garantien ausgestattet werden, die bei jeder Maßnahme auf den Höchstbetrag der Unionsunterstützung begrenzt sein können
+[DE-131] Bemerkungen
+[DE-132] [...]
+[DE-133] [...]
+[DE-134] [...]
+[DE-135] [...]
+[DE-136] [...]
+[DE-137] [...]
+[DE-138] Bestehende Haushaltslinien
+[DE-139] In der Reihenfolge der Rubriken des Mehrjährigen Finanzrahmens und der Haushaltslinien.
+[DE-140] Rubrik des Mehrjährigen Finanzrahmens
+[DE-141] Haushaltslinie
+[DE-142] Art der Ausgaben
+[DE-143] Beiträge
+[DE-144] Nummer
+[DE-145] GM/NGM
+[DE-146] von EFTA-Ländern
+[DE-147] von Kandidatenländern und potenziellen Kandidaten
+[DE-148] von anderen Drittländern
+[DE-149] andere zweckgebundene Einnahmen
+[DE-150] [XX.YY.YY.YY]
+[DE-151] GM/NGM
+[DE-152] JA/NEIN
+[DE-153] JA/NEIN
+[DE-154] JA/NEIN
+[DE-155] JA/NEIN
+[DE-156] [XX.YY.YY.YY]
+[DE-157] GM/NGM
+[DE-158] JA/NEIN
+[DE-159] JA/NEIN
+[DE-160] JA/NEIN
+[DE-161] JA/NEIN
+[DE-162] [XX.YY.YY.YY]
+[DE-163] GM/NGM
+[DE-164] JA/NEIN
+[DE-165] JA/NEIN
+[DE-166] JA/NEIN
+[DE-167] JA/NEIN
+[DE-168] Neu zu schaffende Haushaltslinien
+[DE-169] In der Reihenfolge der Rubriken des Mehrjährigen Finanzrahmens und der Haushaltslinien.
+[DE-170] Rubrik des Mehrjährigen Finanzrahmens
+[DE-171] Haushaltslinie
+[DE-172] Art der Ausgaben
+[DE-173] Beiträge
+[DE-174] Nummer
+[DE-175] GM/NGM
+[DE-176] von EFTA-Ländern
+[DE-177] von Kandidatenländern und potenziellen Kandidaten
+[DE-178] von anderen Drittländern
+[DE-179] andere zweckgebundene Einnahmen
+[DE-180] [XX.YY.YY.YY]
+[DE-181] GM/NGM
+[DE-182] JA/NEIN
+[DE-183] JA/NEIN
+[DE-184] JA/NEIN
+[DE-185] JA/NEIN
+[DE-186] [XX.YY.YY.YY]
+[DE-187] GM/NGM
+[DE-188] JA/NEIN
+[DE-189] JA/NEIN
+[DE-190] JA/NEIN
+[DE-191] JA/NEIN
+[DE-192] [XX.YY.YY.YY]
+[DE-193] GM/NGM
+[DE-194] JA/NEIN
+[DE-195] JA/NEIN
+[DE-196] JA/NEIN
+[DE-197] JA/NEIN
+[DE-198] ☐Für den Vorschlag/die Initiative werden keine operativen Mittel benötigt.
+[DE-199] ☐Für den Vorschlag/die Initiative werden die folgenden operativen Mittel benötigt:
+[DE-200] in Mio. EUR (3 Dezimalstellen)
+[DE-201] Rubrik des Mehrjährigen Finanzrahmens
+[DE-202] Nummer
+[DE-203] GD <.......>
+[DE-204] Jahr 2024
+[DE-205] Jahr 2025
+[DE-206] Jahr 2026
+[DE-207] Jahr 2027
+[DE-208] MFR INSGESAMT 2021-2027
+[DE-209] Operative Mittel
+[DE-210] Haushaltslinie
+[DE-211] Verpflichtungen
+[DE-212] (1a)
+[DE-213] 0,000
+[DE-214] Zahlungen
+[DE-215] (2a)
+[DE-216] 0,000
+[DE-217] Haushaltslinie
+[DE-218] Verpflichtungen
+[DE-219] (1b)
+[DE-220] 0,000
+[DE-221] Zahlungen
+[DE-222] (2b)
+[DE-223] 0,000
+[DE-224] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-225] Haushaltslinie
+[DE-226] (3)
+[DE-227] 0,000
+[DE-228] Mittel INSGESAMT für die GD <.......>
+[DE-229] Verpflichtungen
+[DE-230] =1a+1b+3
+[DE-231] 0,000
+[DE-232] 0,000
+[DE-233] 0,000
+[DE-234] 0,000
+[DE-235] 0,000
+[DE-236] Zahlungen
+[DE-237] =2a+2b+3
+[DE-238] 0,000
+[DE-239] 0,000
+[DE-240] 0,000
+[DE-241] 0,000
+[DE-242] 0,000
+[DE-243] GD <.......>
+[DE-244] Jahr 2024
+[DE-245] Jahr 2025
+[DE-246] Jahr 2026
+[DE-247] Jahr 2027
+[DE-248] MFR INSGESAMT 2021-2027
+[DE-249] Operative Mittel
+[DE-250] Haushaltslinie
+[DE-251] Verpflichtungen
+[DE-252] (1a)
+[DE-253] 0,000
+[DE-254] Zahlungen
+[DE-255] (2a)
+[DE-256] 0,000
+[DE-257] Haushaltslinie
+[DE-258] Verpflichtungen
+[DE-259] (1b)
+[DE-260] 0,000
+[DE-261] Zahlungen
+[DE-262] (2b)
+[DE-263] 0,000
+[DE-264] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-265] Haushaltslinie
+[DE-266] (3)
+[DE-267] 0,000
+[DE-268] Mittel INSGESAMT für die GD <.......>
+[DE-269] Verpflichtungen
+[DE-270] =1a+1b+3
+[DE-271] 0,000
+[DE-272] 0,000
+[DE-273] 0,000
+[DE-274] 0,000
+[DE-275] 0,000
+[DE-276] Zahlungen
+[DE-277] =2a+2b+3
+[DE-278] 0,000
+[DE-279] 0,000
+[DE-280] 0,000
+[DE-281] 0,000
+[DE-282] 0,000
+[DE-283] Jahr 2024
+[DE-284] Jahr 2025
+[DE-285] Jahr 2026
+[DE-286] Jahr 2027
+[DE-287] MFR INSGESAMT 2021-2027
+[DE-288] Operative Mittel INSGESAMT
+[DE-289] Verpflichtungen
+[DE-290] (4)
+[DE-291] 0,000
+[DE-292] 0,000
+[DE-293] 0,000
+[DE-294] 0,000
+[DE-295] 0,000
+[DE-296] Zahlungen
+[DE-297] (5)
+[DE-298] 0,000
+[DE-299] 0,000
+[DE-300] 0,000
+[DE-301] 0,000
+[DE-302] 0,000
+[DE-303] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-304] (6)
+[DE-305] 0,000
+[DE-306] 0,000
+[DE-307] 0,000
+[DE-308] 0,000
+[DE-309] 0,000
+[DE-310] Mittel INSGESAMT unter der RUBRIK <…> des Mehrjährigen Finanzrahmens
+[DE-311] Verpflichtungen
+[DE-312] = 4+6
+[DE-313] 0,000
+[DE-314] 0,000
+[DE-315] 0,000
+[DE-316] 0,000
+[DE-317] 0,000
+[DE-318] Zahlungen
+[DE-319] = 5+6
+[DE-320] 0,000
+[DE-321] 0,000
+[DE-322] 0,000
+[DE-323] 0,000
+[DE-324] 0,000
+[DE-325] Rubrik des Mehrjährigen Finanzrahmens
+[DE-326] Nummer
+[DE-327] GD <.......>
+[DE-328] Jahr 2024
+[DE-329] Jahr 2025
+[DE-330] Jahr 2026
+[DE-331] Jahr 2027
+[DE-332] MFR INSGESAMT 2021-2027
+[DE-333] Operative Mittel
+[DE-334] Haushaltslinie
+[DE-335] Verpflichtungen
+[DE-336] (1a)
+[DE-337] 0,000
+[DE-338] Zahlungen
+[DE-339] (2a)
+[DE-340] 0,000
+[DE-341] Haushaltslinie
+[DE-342] Verpflichtungen
+[DE-343] (1b)
+[DE-344] 0,000
+[DE-345] Zahlungen
+[DE-346] (2b)
+[DE-347] 0,000
+[DE-348] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-349] Haushaltslinie
+[DE-350] (3)
+[DE-351] 0,000
+[DE-352] Mittel INSGESAMT für die GD <.......>
+[DE-353] Verpflichtungen
+[DE-354] =1a+1b+3
+[DE-355] 0,000
+[DE-356] 0,000
+[DE-357] 0,000
+[DE-358] 0,000
+[DE-359] 0,000
+[DE-360] Zahlungen
+[DE-361] =2a+2b+3
+[DE-362] 0,000
+[DE-363] 0,000
+[DE-364] 0,000
+[DE-365] 0,000
+[DE-366] 0,000
+[DE-367] GD <.......>
+[DE-368] Jahr 2024
+[DE-369] Jahr 2025
+[DE-370] Jahr 2026
+[DE-371] Jahr 2027
+[DE-372] MFR INSGESAMT 2021-2027
+[DE-373] Operative Mittel
+[DE-374] Haushaltslinie
+[DE-375] Verpflichtungen
+[DE-376] (1a)
+[DE-377] 0,000
+[DE-378] Zahlungen
+[DE-379] (2a)
+[DE-380] 0,000
+[DE-381] Haushaltslinie
+[DE-382] Verpflichtungen
+[DE-383] (1b)
+[DE-384] 0,000
+[DE-385] Zahlungen
+[DE-386] (2b)
+[DE-387] 0,000
+[DE-388] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-389] Haushaltslinie
+[DE-390] (3)
+[DE-391] 0,000
+[DE-392] Mittel INSGESAMT für die GD <.......>
+[DE-393] Verpflichtungen
+[DE-394] =1a+1b+3
+[DE-395] 0,000
+[DE-396] 0,000
+[DE-397] 0,000
+[DE-398] 0,000
+[DE-399] 0,000
+[DE-400] Zahlungen
+[DE-401] =2a+2b+3
+[DE-402] 0,000
+[DE-403] 0,000
+[DE-404] 0,000
+[DE-405] 0,000
+[DE-406] 0,000
+[DE-407] Jahr 2024
+[DE-408] Jahr 2025
+[DE-409] Jahr 2026
+[DE-410] Jahr 2027
+[DE-411] MFR INSGESAMT 2021-2027
+[DE-412] Operative Mittel INSGESAMT
+[DE-413] Verpflichtungen
+[DE-414] (4)
+[DE-415] 0,000
+[DE-416] 0,000
+[DE-417] 0,000
+[DE-418] 0,000
+[DE-419] 0,000
+[DE-420] Zahlungen
+[DE-421] (5)
+[DE-422] 0,000
+[DE-423] 0,000
+[DE-424] 0,000
+[DE-425] 0,000
+[DE-426] 0,000
+[DE-427] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-428] (6)
+[DE-429] 0,000
+[DE-430] 0,000
+[DE-431] 0,000
+[DE-432] 0,000
+[DE-433] 0,000
+[DE-434] Mittel INSGESAMT unter der RUBRIK <…> des Mehrjährigen Finanzrahmens
+[DE-435] Verpflichtungen
+[DE-436] = 4+6
+[DE-437] 0,000
+[DE-438] 0,000
+[DE-439] 0,000
+[DE-440] 0,000
+[DE-441] 0,000
+[DE-442] Zahlungen
+[DE-443] = 5+6
+[DE-444] 0,000
+[DE-445] 0,000
+[DE-446] 0,000
+[DE-447] 0,000
+[DE-448] 0,000
+[DE-449] Jahr 2024
+[DE-450] Jahr 2025
+[DE-451] Jahr 2026
+[DE-452] Jahr 2027
+[DE-453] MFR INSGESAMT 2021-2027
+[DE-454] Operative Mittel INSGESAMT (alle operativen Rubriken)
+[DE-455] Verpflichtungen
+[DE-456] (4)
+[DE-457] 0,000
+[DE-458] 0,000
+[DE-459] 0,000
+[DE-460] 0,000
+[DE-461] 0,000
+[DE-462] Zahlungen
+[DE-463] (5)
+[DE-464] 0,000
+[DE-465] 0,000
+[DE-466] 0,000
+[DE-467] 0,000
+[DE-468] 0,000
+[DE-469] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT (alle operativen Rubriken)
+[DE-470] (6)
+[DE-471] 0,000
+[DE-472] 0,000
+[DE-473] 0,000
+[DE-474] 0,000
+[DE-475] 0,000
+[DE-476] Mittel INSGESAMT unter den Rubriken 1 bis 6 des Mehrjährigen Finanzrahmens (Referenzbetrag)
+[DE-477] Verpflichtungen
+[DE-478] = 4+6
+[DE-479] 0,000
+[DE-480] 0,000
+[DE-481] 0,000
+[DE-482] 0,000
+[DE-483] 0,000
+[DE-484] Zahlungen
+[DE-485] = 5+6
+[DE-486] 0,000
+[DE-487] 0,000
+[DE-488] 0,000
+[DE-489] 0,000
+[DE-490] 0,000
+[DE-491] Rubrik des Mehrjährigen Finanzrahmens
+[DE-492] 7
+[DE-493] „Verwaltungsausgaben“
+[DE-494] GD <.......>
+[DE-495] Jahr 2024
+[DE-496] Jahr 2025
+[DE-497] Jahr 2026
+[DE-498] Jahr 2027
+[DE-499] MFR INSGESAMT 2021-2027
+[DE-500] Personalausgaben
+[DE-501] 0,000
+[DE-502] 0,000
+[DE-503] 0,000
+[DE-504] 0,000
+[DE-505] 0,000
+[DE-506] Sonstige Verwaltungsausgaben
+[DE-507] 0,000
+[DE-508] 0,000
+[DE-509] 0,000
+[DE-510] 0,000
+[DE-511] 0,000
+[DE-512] GD <…> INSGESAMT
+[DE-513] Mittel
+[DE-514] 0,000
+[DE-515] 0,000
+[DE-516] 0,000
+[DE-517] 0,000
+[DE-518] 0,000
+[DE-519] GD <.......>
+[DE-520] Jahr 2024
+[DE-521] Jahr 2025
+[DE-522] Jahr 2026
+[DE-523] Jahr 2027
+[DE-524] MFR INSGESAMT 2021-2027
+[DE-525] Personalausgaben
+[DE-526] 0,000
+[DE-527] 0,000
+[DE-528] 0,000
+[DE-529] 0,000
+[DE-530] 0,000
+[DE-531] Sonstige Verwaltungsausgaben
+[DE-532] 0,000
+[DE-533] 0,000
+[DE-534] 0,000
+[DE-535] 0,000
+[DE-536] 0,000
+[DE-537] GD <…> INSGESAMT
+[DE-538] Mittel
+[DE-539] 0,000
+[DE-540] 0,000
+[DE-541] 0,000
+[DE-542] 0,000
+[DE-543] 0,000
+[DE-544] Mittel INSGESAMT unter der RUBRIK 7 des Mehrjährigen Finanzrahmens
+[DE-545] (Verpflichtungen insges. = Zahlungen insges.)
+[DE-546] 0,000
+[DE-547] 0,000
+[DE-548] 0,000
+[DE-549] 0,000
+[DE-550] 0,000
+[DE-551] in Mio. EUR (3 Dezimalstellen)
+[DE-552] Jahr 2024
+[DE-553] Jahr 2025
+[DE-554] Jahr 2026
+[DE-555] Jahr 2027
+[DE-556] MFR INSGESAMT 2021-2027
+[DE-557] Mittel INSGESAMT unter den RUBRIKEN 1 bis 7 des Mehrjährigen Finanzrahmens
+[DE-558] Verpflichtungen
+[DE-559] 0,000
+[DE-560] 0,000
+[DE-561] 0,000
+[DE-562] 0,000
+[DE-563] 0,000
+[DE-564] Zahlungen
+[DE-565] 0,000
+[DE-566] 0,000
+[DE-567] 0,000
+[DE-568] 0,000
+[DE-569] 0,000
+[DE-570] in Mio. EUR (3 Dezimalstellen)
+[DE-571] Rubrik des Mehrjährigen Finanzrahmens
+[DE-572] Nummer
+[DE-573] GD <.......>
+[DE-574] Jahr 2024
+[DE-575] Jahr 2025
+[DE-576] Jahr 2026
+[DE-577] Jahr 2027
+[DE-578] MFR INSGESAMT 2021-2027
+[DE-579] Operative Mittel
+[DE-580] Haushaltslinie
+[DE-581] Verpflichtungen
+[DE-582] (1a)
+[DE-583] 0,000
+[DE-584] Zahlungen
+[DE-585] (2a)
+[DE-586] 0,000
+[DE-587] Haushaltslinie
+[DE-588] Verpflichtungen
+[DE-589] (1b)
+[DE-590] 0,000
+[DE-591] Zahlungen
+[DE-592] (2b)
+[DE-593] 0,000
+[DE-594] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-595] Haushaltslinie
+[DE-596] (3)
+[DE-597] 0,000
+[DE-598] Mittel INSGESAMT für die GD <.......>
+[DE-599] Verpflichtungen
+[DE-600] =1a+1b+3
+[DE-601] 0,000
+[DE-602] 0,000
+[DE-603] 0,000
+[DE-604] 0,000
+[DE-605] 0,000
+[DE-606] Zahlungen
+[DE-607] =2a+2b+3
+[DE-608] 0,000
+[DE-609] 0,000
+[DE-610] 0,000
+[DE-611] 0,000
+[DE-612] 0,000
+[DE-613] GD <.......>
+[DE-614] Jahr 2024
+[DE-615] Jahr 2025
+[DE-616] Jahr 2026
+[DE-617] Jahr 2027
+[DE-618] MFR INSGESAMT 2021-2027
+[DE-619] Operative Mittel
+[DE-620] Haushaltslinie
+[DE-621] Verpflichtungen
+[DE-622] (1a)
+[DE-623] 0,000
+[DE-624] Zahlungen
+[DE-625] (2a)
+[DE-626] 0,000
+[DE-627] Haushaltslinie
+[DE-628] Verpflichtungen
+[DE-629] (1b)
+[DE-630] 0,000
+[DE-631] Zahlungen
+[DE-632] (2b)
+[DE-633] 0,000
+[DE-634] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-635] Haushaltslinie
+[DE-636] (3)
+[DE-637] 0,000
+[DE-638] Mittel INSGESAMT für die GD <.......>
+[DE-639] Verpflichtungen
+[DE-640] =1a+1b+3
+[DE-641] 0,000
+[DE-642] 0,000
+[DE-643] 0,000
+[DE-644] 0,000
+[DE-645] 0,000
+[DE-646] Zahlungen
+[DE-647] =2a+2b+3
+[DE-648] 0,000
+[DE-649] 0,000
+[DE-650] 0,000
+[DE-651] 0,000
+[DE-652] 0,000
+[DE-653] Jahr 2024
+[DE-654] Jahr 2025
+[DE-655] Jahr 2026
+[DE-656] Jahr 2027
+[DE-657] MFR INSGESAMT 2021-2027
+[DE-658] Operative Mittel INSGESAMT
+[DE-659] Verpflichtungen
+[DE-660] (4)
+[DE-661] 0,000
+[DE-662] 0,000
+[DE-663] 0,000
+[DE-664] 0,000
+[DE-665] 0,000
+[DE-666] Zahlungen
+[DE-667] (5)
+[DE-668] 0,000
+[DE-669] 0,000
+[DE-670] 0,000
+[DE-671] 0,000
+[DE-672] 0,000
+[DE-673] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-674] (6)
+[DE-675] 0,000
+[DE-676] 0,000
+[DE-677] 0,000
+[DE-678] 0,000
+[DE-679] 0,000
+[DE-680] Mittel INSGESAMT unter der RUBRIK <....> des Mehrjährigen Finanzrahmens
+[DE-681] Verpflichtungen
+[DE-682] = 4+6
+[DE-683] 0,000
+[DE-684] 0,000
+[DE-685] 0,000
+[DE-686] 0,000
+[DE-687] 0,000
+[DE-688] Zahlungen
+[DE-689] = 5+6
+[DE-690] 0,000
+[DE-691] 0,000
+[DE-692] 0,000
+[DE-693] 0,000
+[DE-694] 0,000
+[DE-695] Rubrik des Mehrjährigen Finanzrahmens
+[DE-696] Nummer
+[DE-697] GD <.......>
+[DE-698] Jahr 2024
+[DE-699] Jahr 2025
+[DE-700] Jahr 2026
+[DE-701] Jahr 2027
+[DE-702] MFR INSGESAMT 2021-2027
+[DE-703] Operative Mittel
+[DE-704] Haushaltslinie
+[DE-705] Verpflichtungen
+[DE-706] (1a)
+[DE-707] 0,000
+[DE-708] Zahlungen
+[DE-709] (2a)
+[DE-710] 0,000
+[DE-711] Haushaltslinie
+[DE-712] Verpflichtungen
+[DE-713] (1b)
+[DE-714] 0,000
+[DE-715] Zahlungen
+[DE-716] (2b)
+[DE-717] 0,000
+[DE-718] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-719] Haushaltslinie
+[DE-720] (3)
+[DE-721] 0,000
+[DE-722] Mittel INSGESAMT für die GD <.......>
+[DE-723] Verpflichtungen
+[DE-724] =1a+1b+3
+[DE-725] 0,000
+[DE-726] 0,000
+[DE-727] 0,000
+[DE-728] 0,000
+[DE-729] 0,000
+[DE-730] Zahlungen
+[DE-731] =2a+2b+3
+[DE-732] 0,000
+[DE-733] 0,000
+[DE-734] 0,000
+[DE-735] 0,000
+[DE-736] 0,000
+[DE-737] GD <.......>
+[DE-738] Jahr 2024
+[DE-739] Jahr 2025
+[DE-740] Jahr 2026
+[DE-741] Jahr 2027
+[DE-742] MFR INSGESAMT 2021-2027
+[DE-743] Operative Mittel
+[DE-744] Haushaltslinie
+[DE-745] Verpflichtungen
+[DE-746] (1a)
+[DE-747] 0,000
+[DE-748] Zahlungen
+[DE-749] (2a)
+[DE-750] 0,000
+[DE-751] Haushaltslinie
+[DE-752] Verpflichtungen
+[DE-753] (1b)
+[DE-754] 0,000
+[DE-755] Zahlungen
+[DE-756] (2b)
+[DE-757] 0,000
+[DE-758] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-759] Haushaltslinie
+[DE-760] (3)
+[DE-761] 0,000
+[DE-762] Mittel INSGESAMT für die GD <.......>
+[DE-763] Verpflichtungen
+[DE-764] =1a+1b+3
+[DE-765] 0,000
+[DE-766] 0,000
+[DE-767] 0,000
+[DE-768] 0,000
+[DE-769] 0,000
+[DE-770] Zahlungen
+[DE-771] =2a+2b+3
+[DE-772] 0,000
+[DE-773] 0,000
+[DE-774] 0,000
+[DE-775] 0,000
+[DE-776] 0,000
+[DE-777] Jahr 2024
+[DE-778] Jahr 2025
+[DE-779] Jahr 2026
+[DE-780] Jahr 2027
+[DE-781] MFR INSGESAMT 2021-2027
+[DE-782] Operative Mittel INSGESAMT
+[DE-783] Verpflichtungen
+[DE-784] (4)
+[DE-785] 0,000
+[DE-786] 0,000
+[DE-787] 0,000
+[DE-788] 0,000
+[DE-789] 0,000
+[DE-790] Zahlungen
+[DE-791] (5)
+[DE-792] 0,000
+[DE-793] 0,000
+[DE-794] 0,000
+[DE-795] 0,000
+[DE-796] 0,000
+[DE-797] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-798] (6)
+[DE-799] 0,000
+[DE-800] 0,000
+[DE-801] 0,000
+[DE-802] 0,000
+[DE-803] 0,000
+[DE-804] Mittel INSGESAMT unter der RUBRIK <....> des Mehrjährigen Finanzrahmens
+[DE-805] Verpflichtungen
+[DE-806] = 4+6
+[DE-807] 0,000
+[DE-808] 0,000
+[DE-809] 0,000
+[DE-810] 0,000
+[DE-811] 0,000
+[DE-812] Zahlungen
+[DE-813] = 5+6
+[DE-814] 0,000
+[DE-815] 0,000
+[DE-816] 0,000
+[DE-817] 0,000
+[DE-818] 0,000
+[DE-819] Jahr 2024
+[DE-820] Jahr 2025
+[DE-821] Jahr 2026
+[DE-822] Jahr 2027
+[DE-823] MFR INSGESAMT 2021-2027
+[DE-824] Operative Mittel INSGESAMT (alle operativen Rubriken)
+[DE-825] Verpflichtungen
+[DE-826] (4)
+[DE-827] 0,000
+[DE-828] 0,000
+[DE-829] 0,000
+[DE-830] 0,000
+[DE-831] 0,000
+[DE-832] Zahlungen
+[DE-833] (5)
+[DE-834] 0,000
+[DE-835] 0,000
+[DE-836] 0,000
+[DE-837] 0,000
+[DE-838] 0,000
+[DE-839] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT (alle operativen Rubriken)
+[DE-840] (6)
+[DE-841] 0,000
+[DE-842] 0,000
+[DE-843] 0,000
+[DE-844] 0,000
+[DE-845] 0,000
+[DE-846] Mittel INSGESAMT unter den RUBRIKEN 1 bis 6 des Mehrjährigen Finanzrahmens (Referenzbetrag)
+[DE-847] Verpflichtungen
+[DE-848] = 4+6
+[DE-849] 0,000
+[DE-850] 0,000
+[DE-851] 0,000
+[DE-852] 0,000
+[DE-853] 0,000
+[DE-854] Zahlungen
+[DE-855] = 5+6
+[DE-856] 0,000
+[DE-857] 0,000
+[DE-858] 0,000
+[DE-859] 0,000
+[DE-860] 0,000
+[DE-861] Rubrik des Mehrjährigen Finanzrahmens
+[DE-862] 7
+[DE-863] „Verwaltungsausgaben“
+[DE-864] in Mio. EUR (3 Dezimalstellen)
+[DE-865] GD <.......>
+[DE-866] Jahr 2024
+[DE-867] Jahr 2025
+[DE-868] Jahr 2026
+[DE-869] Jahr 2027
+[DE-870] MFR INSGESAMT 2021-2027
+[DE-871] Personalausgaben
+[DE-872] 0,000
+[DE-873] 0,000
+[DE-874] 0,000
+[DE-875] 0,000
+[DE-876] 0,000
+[DE-877] Sonstige Verwaltungsausgaben
+[DE-878] 0,000
+[DE-879] 0,000
+[DE-880] 0,000
+[DE-881] 0,000
+[DE-882] 0,000
+[DE-883] GD <…> INSGESAMT
+[DE-884] Mittel
+[DE-885] 0,000
+[DE-886] 0,000
+[DE-887] 0,000
+[DE-888] 0,000
+[DE-889] 0,000
+[DE-890] GD <.......>
+[DE-891] Jahr 2024
+[DE-892] Jahr 2025
+[DE-893] Jahr 2026
+[DE-894] Jahr 2027
+[DE-895] MFR INSGESAMT 2021-2027
+[DE-896] Personalausgaben
+[DE-897] 0,000
+[DE-898] 0,000
+[DE-899] 0,000
+[DE-900] 0,000
+[DE-901] 0,000
+[DE-902] Sonstige Verwaltungsausgaben
+[DE-903] 0,000
+[DE-904] 0,000
+[DE-905] 0,000
+[DE-906] 0,000
+[DE-907] 0,000
+[DE-908] GD <…> INSGESAMT
+[DE-909] Mittel
+[DE-910] 0,000
+[DE-911] 0,000
+[DE-912] 0,000
+[DE-913] 0,000
+[DE-914] 0,000
+[DE-915] Mittel INSGESAMT unter der RUBRIK 7 des Mehrjährigen Finanzrahmens
+[DE-916] (Verpflichtungen insges. = Zahlungen insges.)
+[DE-917] 0,000
+[DE-918] 0,000
+[DE-919] 0,000
+[DE-920] 0,000
+[DE-921] 0,000
+[DE-922] in Mio. EUR (3 Dezimalstellen)
+[DE-923] Jahr 2024
+[DE-924] Jahr 2025
+[DE-925] Jahr 2026
+[DE-926] Jahr 2027
+[DE-927] MFR INSGESAMT 2021-2027
+[DE-928] Mittel INSGESAMT unter den RUBRIKEN 1 bis 7 des Mehrjährigen Finanzrahmens
+[DE-929] Verpflichtungen
+[DE-930] 0,000
+[DE-931] 0,000
+[DE-932] 0,000
+[DE-933] 0,000
+[DE-934] 0,000
+[DE-935] Zahlungen
+[DE-936] 0,000
+[DE-937] 0,000
+[DE-938] 0,000
+[DE-939] 0,000
+[DE-940] 0,000
+[DE-941] Mittel für Verpflichtungen, in Mio. EUR (3 Dezimalstellen)
+[DE-942] Ziele und Outputs angeben ⇓
+[DE-943] Jahr 2024
+[DE-944] Jahr 2025
+[DE-945] Jahr 2026
+[DE-946] Jahr 2027
+[DE-947] Bei länger andauernden Auswirkungen (siehe 1.6) bitte weitere Spalten einfügen.
+[DE-948] INSGESAMT
+[DE-949] OUTPUTS
+[DE-950] Art
+[DE-951] Durchschnittliche Kosten
+[DE-952] Anzahl
+[DE-953] Kosten
+[DE-954] Anzahl
+[DE-955] Kosten
+[DE-956] Anzahl
+[DE-957] Kosten
+[DE-958] Anzahl
+[DE-959] Kosten
+[DE-960] Anzahl
+[DE-961] Kosten
+[DE-962] Anzahl
+[DE-963] Kosten
+[DE-964] Anzahl
+[DE-965] Kosten
+[DE-966] Insgesamt Anzahl
+[DE-967] Insgesamt Kosten
+[DE-968] EINZELZIEL Nr. 1: [...]
+[DE-969] - Output
+[DE-970] - Output
+[DE-971] - Output
+[DE-972] Zwischensumme für Einzelziel Nr. 1
+[DE-973] EINZELZIEL Nr. 2...
+[DE-974] - Output
+[DE-975] Zwischensumme für Einzelziel Nr. 2
+[DE-976] INSGESAMT
+[DE-977] ☐Für den Vorschlag/die Initiative werden keine Verwaltungsmittel benötigt.
+[DE-978] ☐Für den Vorschlag/die Initiative werden die folgenden Verwaltungsmittel benötigt:
+[DE-979] BEWILLIGTE MITTEL
+[DE-980] Jahr 2024
+[DE-981] Jahr 2025
+[DE-982] Jahr 2026
+[DE-983] Jahr 2027
+[DE-984] MFR INSGESAMT 2021-2027
+[DE-985] RUBRIK 7
+[DE-986] Personalausgaben
+[DE-987] 0,000
+[DE-988] 0,000
+[DE-989] 0,000
+[DE-990] 0,000
+[DE-991] 0,000
+[DE-992] Sonstige Verwaltungsausgaben
+[DE-993] 0,000
+[DE-994] 0,000
+[DE-995] 0,000
+[DE-996] 0,000
+[DE-997] 0,000
+[DE-998] Zwischensumme RUBRIK 7
+[DE-999] 0,000
+[DE-1000] 0,000
+[DE-1001] 0,000
+[DE-1002] 0,000
+[DE-1003] 0,000
+[DE-1004] Außerhalb der RUBRIK 7
+[DE-1005] Personalausgaben
+[DE-1006] 0,000
+[DE-1007] 0,000
+[DE-1008] 0,000
+[DE-1009] 0,000
+[DE-1010] 0,000
+[DE-1011] Sonstige Verwaltungsausgaben
+[DE-1012] 0,000
+[DE-1013] 0,000
+[DE-1014] 0,000
+[DE-1015] 0,000
+[DE-1016] 0,000
+[DE-1017] Zwischensumme außerhalb der RUBRIK 7
+[DE-1018] 0,000
+[DE-1019] 0,000
+[DE-1020] 0,000
+[DE-1021] 0,000
+[DE-1022] 0,000
+[DE-1023] INSGESAMT
+[DE-1024] 0,000
+[DE-1025] 0,000
+[DE-1026] 0,000
+[DE-1027] 0,000
+[DE-1028] 0,000
+[DE-1029] EXTERNE ZWECKGEBUNDENE EINNAHMEN
+[DE-1030] Jahr 2024
+[DE-1031] Jahr 2025
+[DE-1032] Jahr 2026
+[DE-1033] Jahr 2027
+[DE-1034] MFR INSGESAMT 2021-2027
+[DE-1035] RUBRIK 7
+[DE-1036] Personalausgaben
+[DE-1037] 0,000
+[DE-1038] 0,000
+[DE-1039] 0,000
+[DE-1040] 0,000
+[DE-1041] 0,000
+[DE-1042] Sonstige Verwaltungsausgaben
+[DE-1043] 0,000
+[DE-1044] 0,000
+[DE-1045] 0,000
+[DE-1046] 0,000
+[DE-1047] 0,000
+[DE-1048] Zwischensumme RUBRIK 7
+[DE-1049] 0,000
+[DE-1050] 0,000
+[DE-1051] 0,000
+[DE-1052] 0,000
+[DE-1053] 0,000
+[DE-1054] Außerhalb der RUBRIK 7
+[DE-1055] Personalausgaben
+[DE-1056] 0,000
+[DE-1057] 0,000
+[DE-1058] 0,000
+[DE-1059] 0,000
+[DE-1060] 0,000
+[DE-1061] Sonstige Verwaltungsausgaben
+[DE-1062] 0,000
+[DE-1063] 0,000
+[DE-1064] 0,000
+[DE-1065] 0,000
+[DE-1066] 0,000
+[DE-1067] Zwischensumme außerhalb der RUBRIK 7
+[DE-1068] 0,000
+[DE-1069] 0,000
+[DE-1070] 0,000
+[DE-1071] 0,000
+[DE-1072] 0,000
+[DE-1073] INSGESAMT
+[DE-1074] 0,000
+[DE-1075] 0,000
+[DE-1076] 0,000
+[DE-1077] 0,000
+[DE-1078] 0,000
+[DE-1079] INSGESAMT BEWILLIGTE MITTEL + EXTERNE ZWECKGEBUNDENE EINNAHMEN
+[DE-1080] Jahr 2024
+[DE-1081] Jahr 2025
+[DE-1082] Jahr 2026
+[DE-1083] Jahr 2027
+[DE-1084] MFR INSGESAMT 2021-2027
+[DE-1085] RUBRIK 7
+[DE-1086] Personalausgaben
+[DE-1087] 0,000
+[DE-1088] 0,000
+[DE-1089] 0,000
+[DE-1090] 0,000
+[DE-1091] 0,000
+[DE-1092] Sonstige Verwaltungsausgaben
+[DE-1093] 0,000
+[DE-1094] 0,000
+[DE-1095] 0,000
+[DE-1096] 0,000
+[DE-1097] 0,000
+[DE-1098] Zwischensumme RUBRIK 7
+[DE-1099] 0,000
+[DE-1100] 0,000
+[DE-1101] 0,000
+[DE-1102] 0,000
+[DE-1103] 0,000
+[DE-1104] Außerhalb der RUBRIK 7
+[DE-1105] Personalausgaben
+[DE-1106] 0,000
+[DE-1107] 0,000
+[DE-1108] 0,000
+[DE-1109] 0,000
+[DE-1110] 0,000
+[DE-1111] Sonstige Verwaltungsausgaben
+[DE-1112] 0,000
+[DE-1113] 0,000
+[DE-1114] 0,000
+[DE-1115] 0,000
+[DE-1116] 0,000
+[DE-1117] Zwischensumme außerhalb der RUBRIK 7
+[DE-1118] 0,000
+[DE-1119] 0,000
+[DE-1120] 0,000
+[DE-1121] 0,000
+[DE-1122] 0,000
+[DE-1123] INSGESAMT
+[DE-1124] 0,000
+[DE-1125] 0,000
+[DE-1126] 0,000
+[DE-1127] 0,000
+[DE-1128] 0,000
+[DE-1129] Der Mittelbedarf für Personal- und sonstige Verwaltungsausgaben wird durch der Verwaltung der Maßnahme zugeordnete Mittel der GD und/oder durch eine Umschichtung innerhalb der GD gedeckt. Hinzu kommen etwaige zusätzliche Mittel, die der für die Verwaltung der Maßnahme zuständigen GD nach Maßgabe der verfügbaren Mittel im Rahmen der jährlichen Mittelzuweisung zugeteilt werden.
+[DE-1130] ☐Für den Vorschlag/die Initiative wird kein Personal benötigt.
+[DE-1131] ☐Für den Vorschlag/die Initiative wird das folgende Personal benötigt:
+[DE-1132] Schätzung in Vollzeitäquivalenten (VZÄ)
+[DE-1133] BEWILLIGTE MITTEL
+[DE-1134] Jahr 2024
+[DE-1135] Jahr 2025
+[DE-1136] Jahr 2026
+[DE-1137] Jahr 2027
+[DE-1138] Planstellen (Beamte und Bedienstete auf Zeit)
+[DE-1139] 20 01 02 01 (Zentrale Dienststellen und Vertretungen der Kommission)
+[DE-1140] 0
+[DE-1141] 0
+[DE-1142] 0
+[DE-1143] 0
+[DE-1144] 20 01 02 03 (EU-Delegationen)
+[DE-1145] 0
+[DE-1146] 0
+[DE-1147] 0
+[DE-1148] 0
+[DE-1149] 01 01 01 01 (Indirekte Forschung)
+[DE-1150] 0
+[DE-1151] 0
+[DE-1152] 0
+[DE-1153] 0
+[DE-1154] 01 01 01 11 (Direkte Forschung)
+[DE-1155] 0
+[DE-1156] 0
+[DE-1157] 0
+[DE-1158] 0
+[DE-1159] Sonstige Haushaltslinien (bitte angeben)
+[DE-1160] 0
+[DE-1161] 0
+[DE-1162] 0
+[DE-1163] 0
+[DE-1164] Externes Personal (in VZÄ)
+[DE-1165] 20 02 01 (VB und ANS der Globaldotation)
+[DE-1166] 0
+[DE-1167] 0
+[DE-1168] 0
+[DE-1169] 0
+[DE-1170] 20 02 03 (VB, ÖB, ANS und JPD in den EU-Delegationen)
+[DE-1171] 0
+[DE-1172] 0
+[DE-1173] 0
+[DE-1174] 0
+[DE-1175] Haushaltslinie administr. Unterstützung [XX.01.YY.YY]
+[DE-1176] - in den zentralen Dienststellen
+[DE-1177] 0
+[DE-1178] 0
+[DE-1179] 0
+[DE-1180] 0
+[DE-1181] - in den EU-Delegationen
+[DE-1182] 0
+[DE-1183] 0
+[DE-1184] 0
+[DE-1185] 0
+[DE-1186] 01 01 01 02 (VB und ANS – indirekte Forschung)
+[DE-1187] 0
+[DE-1188] 0
+[DE-1189] 0
+[DE-1190] 0
+[DE-1191] 01 01 01 12 (VB und ANS – direkte Forschung)
+[DE-1192] 0
+[DE-1193] 0
+[DE-1194] 0
+[DE-1195] 0
+[DE-1196] Sonstige Haushaltslinien (bitte angeben) – Rubrik 7
+[DE-1197] 0
+[DE-1198] 0
+[DE-1199] 0
+[DE-1200] 0
+[DE-1201] Sonstige Haushaltslinien (bitte angeben) – außerhalb der Rubrik 7
+[DE-1202] 0
+[DE-1203] 0
+[DE-1204] 0
+[DE-1205] 0
+[DE-1206] INSGESAMT
+[DE-1207] 0
+[DE-1208] 0
+[DE-1209] 0
+[DE-1210] 0
+[DE-1211] EXTERNE ZWECKGEBUNDENE EINNAHMEN
+[DE-1212] Jahr 2024
+[DE-1213] Jahr 2025
+[DE-1214] Jahr 2026
+[DE-1215] Jahr 2027
+[DE-1216] Planstellen (Beamte und Bedienstete auf Zeit)
+[DE-1217] 20 01 02 01 (Zentrale Dienststellen und Vertretungen der Kommission)
+[DE-1218] 0
+[DE-1219] 0
+[DE-1220] 0
+[DE-1221] 0
+[DE-1222] 20 01 02 03 (EU-Delegationen)
+[DE-1223] 0
+[DE-1224] 0
+[DE-1225] 0
+[DE-1226] 0
+[DE-1227] 01 01 01 01 (Indirekte Forschung)
+[DE-1228] 0
+[DE-1229] 0
+[DE-1230] 0
+[DE-1231] 0
+[DE-1232] 01 01 01 11 (Direkte Forschung)
+[DE-1233] 0
+[DE-1234] 0
+[DE-1235] 0
+[DE-1236] 0
+[DE-1237] Sonstige Haushaltslinien (bitte angeben)
+[DE-1238] 0
+[DE-1239] 0
+[DE-1240] 0
+[DE-1241] 0
+[DE-1242] Externes Personal (in Vollzeitäquivalenten)
+[DE-1243] 20 02 01 (VB und ANS der Globaldotation)
+[DE-1244] 0
+[DE-1245] 0
+[DE-1246] 0
+[DE-1247] 0
+[DE-1248] 20 02 03 (VB, ÖB, ANS und JPD in den EU-Delegationen)
+[DE-1249] 0
+[DE-1250] 0
+[DE-1251] 0
+[DE-1252] 0
+[DE-1253] Haushaltslinie administr. Unterstützung [XX.01.YY.YY]
+[DE-1254] - in den zentralen Dienststellen
+[DE-1255] 0
+[DE-1256] 0
+[DE-1257] 0
+[DE-1258] 0
+[DE-1259] - in den EU-Delegationen
+[DE-1260] 0
+[DE-1261] 0
+[DE-1262] 0
+[DE-1263] 0
+[DE-1264] 01 01 01 02 (VB und ANS – indirekte Forschung)
+[DE-1265] 0
+[DE-1266] 0
+[DE-1267] 0
+[DE-1268] 0
+[DE-1269] 01 01 01 12 (VB und ANS – direkte Forschung)
+[DE-1270] 0
+[DE-1271] 0
+[DE-1272] 0
+[DE-1273] 0
+[DE-1274] Sonstige Haushaltslinien (bitte angeben) – Rubrik 7
+[DE-1275] 0
+[DE-1276] 0
+[DE-1277] 0
+[DE-1278] 0
+[DE-1279] Sonstige Haushaltslinien (bitte angeben) – außerhalb der Rubrik 7
+[DE-1280] 0
+[DE-1281] 0
+[DE-1282] 0
+[DE-1283] 0
+[DE-1284] INSGESAMT
+[DE-1285] 0
+[DE-1286] 0
+[DE-1287] 0
+[DE-1288] 0
+[DE-1289] INSGESAMT BEWILLIGTE MITTEL + EXTERNE ZWECKGEBUNDENE EINNAHMEN
+[DE-1290] Jahr 2024
+[DE-1291] Jahr 2025
+[DE-1292] Jahr 2026
+[DE-1293] Jahr 2027
+[DE-1294] Planstellen (Beamte und Bedienstete auf Zeit)
+[DE-1295] 20 01 02 01 (Zentrale Dienststellen und Vertretungen der Kommission)
+[DE-1296] 0
+[DE-1297] 0
+[DE-1298] 0
+[DE-1299] 0
+[DE-1300] 20 01 02 03 (EU-Delegationen)
+[DE-1301] 0
+[DE-1302] 0
+[DE-1303] 0
+[DE-1304] 0
+[DE-1305] 01 01 01 01 (Indirekte Forschung)
+[DE-1306] 0
+[DE-1307] 0
+[DE-1308] 0
+[DE-1309] 0
+[DE-1310] 01 01 01 11 (Direkte Forschung)
+[DE-1311] 0
+[DE-1312] 0
+[DE-1313] 0
+[DE-1314] 0
+[DE-1315] Sonstige Haushaltslinien (bitte angeben)
+[DE-1316] 0
+[DE-1317] 0
+[DE-1318] 0
+[DE-1319] 0
+[DE-1320] Externes Personal (in Vollzeitäquivalenten)
+[DE-1321] 20 02 01 (VB und ANS der Globaldotation)
+[DE-1322] 0
+[DE-1323] 0
+[DE-1324] 0
+[DE-1325] 0
+[DE-1326] 20 02 03 (VB, ÖB, ANS und JPD in den EU-Delegationen)
+[DE-1327] 0
+[DE-1328] 0
+[DE-1329] 0
+[DE-1330] 0
+[DE-1331] Haushaltslinie administr. Unterstützung [XX.01.YY.YY]
+[DE-1332] - in den zentralen Dienststellen
+[DE-1333] 0
+[DE-1334] 0
+[DE-1335] 0
+[DE-1336] 0
+[DE-1337] - in den EU-Delegationen
+[DE-1338] 0
+[DE-1339] 0
+[DE-1340] 0
+[DE-1341] 0
+[DE-1342] 01 01 01 02 (VB und ANS – indirekte Forschung)
+[DE-1343] 0
+[DE-1344] 0
+[DE-1345] 0
+[DE-1346] 0
+[DE-1347] 01 01 01 12 (VB und ANS – direkte Forschung)
+[DE-1348] 0
+[DE-1349] 0
+[DE-1350] 0
+[DE-1351] 0
+[DE-1352] Sonstige Haushaltslinien (bitte angeben) – Rubrik 7
+[DE-1353] 0
+[DE-1354] 0
+[DE-1355] 0
+[DE-1356] 0
+[DE-1357] Sonstige Haushaltslinien (bitte angeben) – außerhalb der Rubrik 7
+[DE-1358] 0
+[DE-1359] 0
+[DE-1360] 0
+[DE-1361] 0
+[DE-1362] INSGESAMT
+[DE-1363] 0
+[DE-1364] 0
+[DE-1365] 0
+[DE-1366] 0
+[DE-1367] Für die Durchführung des Vorschlags benötigtes Personal (in VZÄ):
+[DE-1368] Personal aus den Dienststellen der Kommission
+[DE-1369] Zusatzpersonal (ausnahmsweise)*
+[DE-1370] Zu finanzieren aus Rubrik 7 oder Forschung
+[DE-1371] Zu finanzieren aus einer Haushaltslinie für administrative Unterstützung
+[DE-1372] Zu finanzieren aus Gebühren
+[DE-1373] Planstellen
+[DE-1374] Nicht zutreffend
+[DE-1375] Externes Personal (VB, ANS, LAK)
+[DE-1376] Beschreibung der Aufgaben, die ausgeführt werden sollen durch:
+[DE-1377] Beamte und Zeitbedienstete
+[DE-1378] Externes Personal
+[DE-1379] Obligatorisch: In die Tabelle unten ist die bestmögliche Einschätzung der für den Vorschlag/die Initiative erforderlichen Investitionen in digitale Technologien einzutragen.
+[DE-1380] Wenn dies für die Durchführung des Vorschlags/der Initiative erforderlich ist, sollten die Mittel unter Rubrik 7 ausnahmsweise in der dafür vorgesehenen Haushaltslinie ausgewiesen werden.
+[DE-1381] Die Mittel unter den Rubriken 1-6 sollten als „IT-Ausgaben zur Politikunterstützung für operationelle Programme“ ausgewiesen sein. Diese Ausgaben beziehen sich auf die operativen Mittel, die für die Wiederverwendung/den Erwerb/die Entwicklung von IT-Plattformen/Instrumenten verwendet werden, welche in direktem Zusammenhang mit der Durchführung der Initiative und den damit verbundenen Investitionen stehen (z. B. Lizenzen, Studien, Datenspeicherung usw.). Die in dieser Tabelle dargelegten Informationen sollten mit den Angaben in Abschnitt 4 „Digitale Aspekte“ vereinbar sein.
+[DE-1382] Mittel INSGESAMT für Digitales und IT
+[DE-1383] Jahr 2024
+[DE-1384] Jahr 2025
+[DE-1385] Jahr 2026
+[DE-1386] Jahr 2027
+[DE-1387] MFR INSGESAMT 2021-2027
+[DE-1388] RUBRIK 7
+[DE-1389] IT-Ausgaben (intern)
+[DE-1390] 0,000
+[DE-1391] 0,000
+[DE-1392] 0,000
+[DE-1393] 0,000
+[DE-1394] 0,000
+[DE-1395] Zwischensumme RUBRIK 7
+[DE-1396] 0,000
+[DE-1397] 0,000
+[DE-1398] 0,000
+[DE-1399] 0,000
+[DE-1400] 0,000
+[DE-1401] Außerhalb der RUBRIK 7
+[DE-1402] IT-Ausgaben zur Politikunterstützung für operationelle Programme
+[DE-1403] 0,000
+[DE-1404] 0,000
+[DE-1405] 0,000
+[DE-1406] 0,000
+[DE-1407] 0,000
+[DE-1408] Zwischensumme außerhalb der RUBRIK 7
+[DE-1409] 0,000
+[DE-1410] 0,000
+[DE-1411] 0,000
+[DE-1412] 0,000
+[DE-1413] 0,000
+[DE-1414] INSGESAMT
+[DE-1415] 0,000
+[DE-1416] 0,000
+[DE-1417] 0,000
+[DE-1418] 0,000
+[DE-1419] 0,000
+[DE-1420] Der Vorschlag/Die Initiative
+[DE-1421] ☐kann durch Umschichtungen innerhalb der entsprechenden Rubrik des Mehrjährigen Finanzrahmens (MFR) in voller Höhe finanziert werden.
+[DE-1422] ☐erfordert die Inanspruchnahme des verbleibenden Spielraums unter der einschlägigen Rubrik des MFR und/oder den Einsatz der besonderen Instrumente im Sinne der MFR-Verordnung.
+[DE-1423] ☐erfordert eine Änderung des MFR.
+[DE-1424] Der Vorschlag/Die Initiative
+[DE-1425] ☐sieht keine Kofinanzierung durch Dritte vor.
+[DE-1426] ☐sieht folgende Kofinanzierung durch Dritte vor:
+[DE-1427] Mittel in Mio. EUR (3 Dezimalstellen)
+[DE-1428] Jahr 2024
+[DE-1429] Jahr 2025
+[DE-1430] Jahr 2026
+[DE-1431] Jahr 2027
+[DE-1432] Insgesamt
+[DE-1433] Kofinanzierende Einrichtung
+[DE-1434] Kofinanzierung INSGESAMT
+[DE-1435] ☐Der Vorschlag/Die Initiative wirkt sich nicht auf die Einnahmen aus.
+[DE-1436] ☐Der Vorschlag/Die Initiative wirkt sich auf die Einnahmen aus, und zwar:
+[DE-1437] ☐auf die Eigenmittel
+[DE-1438] ☐auf die übrigen Einnahmen
+[DE-1439] ☐Bitte geben Sie an, ob die Einnahmen bestimmten Ausgabenlinien zugeordnet sind.
+[DE-1440] in Mio. EUR (3 Dezimalstellen)
+[DE-1441] Einnahmenlinie:
+[DE-1442] Für das laufende Haushaltsjahr zur Verfügung stehende Mittel
+[DE-1443] Auswirkungen des Vorschlags/der Initiative
+[DE-1444] Jahr 2024
+[DE-1445] Jahr 2025
+[DE-1446] Jahr 2026
+[DE-1447] Jahr 2027
+[DE-1448] Artikel …
+[DE-1449] Bitte geben Sie für die sonstigen zweckgebundenen Einnahmen die betreffende(n) Ausgabenlinie(n) im Haushaltsplan an.
+[DE-1450] [...]
+[DE-1451] Sonstige Anmerkungen (bei der Ermittlung der Auswirkungen auf die Einnahmen verwendete Methode/Formel oder weitere Informationen).
+[DE-1452] [...]
+[DE-1453] Wird festgestellt, dass die politische Initiative keine Anforderungen von digitaler Relevanz aufweist, erläutern Sie bitte, warum keine digitalen Mittel genutzt werden.
+[DE-1454] Der Vorschlag berührt keine digitalen Aspekte, da mit ihm keine Verpflichtungen in Bezug auf Digitales, Technologien oder datenbezogenen Anforderungen eingeführt werden. Sein einziger Zweck besteht darin, Wasserstoff als Bezugskraftstoff gemäß der Verordnung (EU) 2016/1628 hinzuzufügen, wodurch die Typgenehmigung von mit Wasserstoff betriebenen Motoren von nicht für den Straßenverkehr bestimmten mobilen Maschinen und Geräten innerhalb des bestehenden Rechtsrahmens ermöglicht wird. Die Maßnahme eröffnet eine Option und schafft eine Regulierungsmöglichkeit, anstatt neue technische oder digitale Anforderungen aufzuerlegen.
+[DE-1455] Andernfalls führen Sie bitte die Anforderungen von digitaler Relevanz in der nachstehenden Tabelle auf:
+[DE-1456] Anforderung
+[DE-1457] Beschreibung der Anforderung
+[DE-1458] Von der Anforderung betroffene(r) oder betreffende(r) Akteur(e)
+[DE-1459] Verfahren auf übergeordneter Ebene
+[DE-1460] Kategorien
+[DE-1461] Allgemeine Beschreibung der erfassten Daten und aller damit zusammenhängenden Standards/Spezifikationen
+[DE-1462] Art der Daten
+[DE-1463] Anforderung(en)
+[DE-1464] Standard bzw. Norm und/oder Spezifikation (falls zutreffend)
+[DE-1465] Datenart 1
+[DE-1466] Datenart 2
+[DE-1467] Vereinbarkeit mit der europäischen Datenstrategie
+[DE-1468] Erläutern Sie, inwiefern die Anforderung(en) mit der europäischen Datenstrategie vereinbar ist/sind.
+[DE-1469] [...]
+[DE-1470] Vereinbarkeit mit dem Grundsatz der einmaligen Erfassung
+[DE-1471] Erläutern Sie, inwiefern der Grundsatz der einmaligen Erfassung berücksichtigt wurde und inwiefern die Möglichkeit der Weiterverwendung vorhandener Daten geprüft wurde.
+[DE-1472] [...]
+[DE-1473] Erläutern Sie, wie neu geschaffene Daten auffindbar, zugänglich, interoperabel und wiederverwendbar sind und hohen Standards entsprechen.
+[DE-1474] [...]
+[DE-1475] Datenströme
+[DE-1476] Bitte füllen Sie für jeden Datenstrom die nachstehende Tabelle aus:
+[DE-1477] Art der Daten
+[DE-1478] Fundstelle(n) der Anforderung(en)
+[DE-1479] Akteur, der die Daten bereitstellt
+[DE-1480] Akteur, der die Daten empfängt
+[DE-1481] Auslöser für den Datenaustausch
+[DE-1482] Häufigkeit (falls zutreffend)
+[DE-1483] Datenart 1
+[DE-1484] Datenart 2
+[DE-1485] Bitte geben Sie für jede digitale Lösung die sie betreffende(n) Anforderung(en) von digitaler Relevanz, eine Beschreibung der vorgeschriebenen Funktionalität der digitalen Lösung, die Stelle, die dafür zuständig sein wird, und andere relevante Aspekte wie Wiederverwendbarkeit und Zugänglichkeit an. Erläutern Sie bitte abschließend, ob bei der digitalen Lösung der Einsatz von KI-Technologien vorgesehen ist.
+[DE-1486] Digitale Lösung
+[DE-1487] Fundstelle(n) der Anforderung(en)
+[DE-1488] Wichtigste vorgeschriebene Funktionen
+[DE-1489] Zuständige Stelle
+[DE-1490] Wie wird die barrierefreie Zugänglichkeit gewährleistet?
+[DE-1491] Wie wird die Wiederverwendbarkeit berücksichtigt?
+[DE-1492] Einsatz von KI-Technologien (falls zutreffend)
+[DE-1493] Digitale Lösung 1
+[DE-1494] Digitale Lösung 2
+[DE-1495] Erläutern Sie für jede digitale Lösung, inwiefern diese mit den Anforderungen und Verpflichtungen des EU-Rahmens für Cybersicherheit und anderen geltenden digitalen Strategien und Rechtsvorschriften (z. B. eIDAS, zentrales digitales Zugangstor) im Einklang steht.
+[DE-1496] Digitale Lösung 1
+[DE-1497] Digitale und/oder sektorspezifische Strategien (falls anwendbar)
+[DE-1498] Erläuterung der Vereinbarkeit
+[DE-1499] KI-Verordnung
+[DE-1500] EU-Rahmen für Cybersicherheit
+[DE-1501] eIDAS-Verordnung
+[DE-1502] Einheitliches digitales Zugangstor und IMI
+[DE-1503] Sonstige
+[DE-1504] Digitale Lösung 2
+[DE-1505] Digitale und/oder sektorspezifische Strategien (falls anwendbar)
+[DE-1506] Erläuterung der Vereinbarkeit
+[DE-1507] KI-Verordnung
+[DE-1508] EU-Rahmen für Cybersicherheit
+[DE-1509] eIDAS-Verordnung
+[DE-1510] Einheitliches digitales Zugangstor und IMI
+[DE-1511] Sonstige
+[DE-1512] Beschreiben Sie die von den Anforderungen betroffenen digitalen öffentlichen Dienste.
+[DE-1513] Digitaler öffentlicher Dienst oder Kategorie digitaler öffentlicher Dienste
+[DE-1514] Beschreibung
+[DE-1515] Fundstelle(n) der Anforderung(en)
+[DE-1516] Lösung(en) für ein interoperables Europa (NICHT ZUTREFFEND)
+[DE-1517] Andere Interoperabilitätslösung(en)
+[DE-1518] Digitaler öffentlicher Dienst 1
+[DE-1519] Kategorie digitaler öffentlicher Dienste nach COFOG 1
+[DE-1520] Bewerten Sie die Auswirkungen der Anforderung(en) auf die grenzüberschreitende Interoperabilität.
+[DE-1521] Digitaler öffentlicher Dienst 1
+[DE-1522] Bewertung
+[DE-1523] Maßnahme(n)
+[DE-1524] Mögliche verbleibende Hindernisse (falls zutreffend)
+[DE-1525] Vereinbarkeit mit bestehenden digitalen und sektorspezifischen Strategien. Bitte führen Sie die ermittelten anwendbaren digitalen und sektorspezifischen Strategien auf.
+[DE-1526] Digitale oder sektorspezifische Strategie 1 Digitale oder sektorspezifische Strategie 2 Digitale oder sektorspezifische Strategie 3
+[DE-1527] Hindernis 1 Hindernis 2 Hindernis 3
+[DE-1528] Organisatorische Maßnahmen für eine reibungslose grenzüberschreitende Erbringung digitaler öffentlicher Dienste. Bitte führen Sie die geplanten Governance-Maßnahmen auf.
+[DE-1529] Governance-Maßnahme 1 Governance-Maßnahme 2 Governance-Maßnahme 3
+[DE-1530] Hindernis 1 Hindernis 2 Hindernis 3
+[DE-1531] Maßnahmen, die ergriffen wurden, um ein gemeinsames Verständnis der Daten zu gewährleisten. Bitte führen Sie solche Maßnahmen auf.
+[DE-1532] Maßnahme 1 Maßnahme 2 Maßnahme 3
+[DE-1533] Hindernis 1 Hindernis 2 Hindernis 3
+[DE-1534] Verwendung gemeinsam vereinbarter offener technischer Spezifikationen und Standards. Bitte führen Sie solche Maßnahmen auf.
+[DE-1535] Maßnahme 1 Maßnahme 2 Maßnahme 3
+[DE-1536] Hindernis 1 Hindernis 2 Hindernis 3
+[DE-1537] Bitte füllen Sie für jede Unterstützungsmaßnahme für die digitale Umsetzung die nachstehende Tabelle aus:
+[DE-1538] Beschreibung der Maßnahme
+[DE-1539] Fundstelle(n) der Anforderung(en)
+[DE-1540] Rolle der Kommission (falls zutreffend)
+[DE-1541] Zu beteiligende Akteure (falls zutreffend)
+[DE-1542] Voraussichtlicher Zeitplan (falls zutreffend)
+[DE-1543] Maßnahme 1
+[DE-1544] Maßnahme 2
+[DE-1545] Maßnahme 3
+
+## FR  http://publications.europa.eu/resource/celex/52026PC0523
+TITLE: 
+[FR-00] (heading) modifiant le règlement (UE) 2016/1628 en ce qui concerne l’inscription de l’hydrogène en tant que carburant de référence pour l’essai d’un type de moteur ou d’une famille de moteurs
+[FR-01] (heading) 1.CONTEXTE DE LA PROPOSITION
+[FR-02] (heading) •Justification et objectifs de la proposition
+[FR-03] L’hydrogène fait partie intégrante de la stratégie de l’Union européenne pour parvenir à la neutralité climatique d’ici à 2050, comme indiqué dans la stratégie de l’hydrogène pour une Europe climatiquement neutre. La stratégie fait de l’hydrogène un vecteur énergétique polyvalent capable de décarboner des secteurs où l’électrification est difficile. En promouvant la production et l’utilisation d’hydrogène propre et renouvelable, l’UE vise à développer les technologies de l’hydrogène, à réduire la dépendance à l’égard des combustibles fossiles et à favoriser une croissance économique durable. Cette vision est également soutenue par le plan REPowerEU, qui vise à réduire la dépendance à l’égard des importations de combustibles fossiles et à accélérer la transition vers des sources d’énergie renouvelables, notamment la production et l’utilisation d’hydrogène propre dans différents secteurs.
+[FR-04] Le rôle que peut jouer l’hydrogène pour faciliter la décarbonation est reconnu dans le cadre de la Commission économique pour l’Europe des Nations unies (CEE-ONU), où il est considéré comme une option de carburant viable pour les engins mobiles non routiers (EMNR). Cette reconnaissance met en évidence les avantages environnementaux de l’hydrogène et sa capacité à réduire considérablement les émissions générées par les moteurs des EMNR. Malgré cette reconnaissance internationale, l’hydrogène ne figure pas sur la liste des carburants de référence figurant à l’article 25 du règlement (UE) 2016/1628. L’absence de l’hydrogène du cadre réglementaire limite la capacité du secteur des EMNR à passer à des technologies plus durables, ce qui entrave la réalisation des objectifs de l’UE en matière de réduction des émissions de carbone et de la dépendance à l’égard des combustibles fossiles énoncés dans le pacte vert pour l’Europe. En l’absence d’une reconnaissance de l’hydrogène comme carburant de référence, l’innovation et la mise sur le marché d’EMNR fonctionnant à l’hydrogène dans l’Union européenne pourraient être freinées, la privant ainsi de possibilités de progrès technologiques.
+[FR-05] Par conséquent, la proposition vise à:
+[FR-06] combler le vide réglementaire: l’objectif premier est de modifier le règlement (UE) 2016/1628 afin d’y mentionner l’hydrogène en tant que carburant de référence, en veillant à ce que les règlements de l’UE soient conformes aux normes internationales et en harmonie avec les objectifs environnementaux et climatiques de l’Union;
+[FR-07] faciliter la décarbonation et renforcer la sécurité énergétique: en intégrant l’hydrogène dans le cadre réglementaire, l’initiative soutient la stratégie de l’UE visant à réduire les émissions de carbone et à parvenir à la neutralité climatique d’ici à 2050. Cela contribue à réduire la dépendance à l’égard des combustibles fossiles et à mettre en place un système énergétique résilient et durable;
+[FR-08] stimuler l’innovation et la compétitivité industrielle: reconnaître l’hydrogène comme carburant viable encourage l’innovation dans le secteur des EMNR, en soutenant la recherche, le développement et le déploiement des technologies de l’hydrogène. Il en résultera une harmonisation des règlements de l’UE et des normes de la CEE-ONU, ce qui facilitera le commerce international et maintiendra la compétitivité des constructeurs de l’UE à l’échelle mondiale.
+[FR-09] (heading) •Cohérence avec les dispositions existantes dans le domaine d’action
+[FR-10] L’article 35 du règlement (UE) 2016/1628 prévoit des dérogations pour les nouvelles technologies ou les nouveaux concepts, ouvrant ainsi la voie à l’intégration des innovations dans le secteur des EMNR. Un constructeur peut demander une réception UE par type pour un type de moteurs ou une famille de moteurs intégrant de nouvelles technologies ou de nouveaux concepts. À la suite de la dérogation accordée aux Pays-Bas au titre de l’article 35, l’article 36 oblige la Commission à prendre les mesures nécessaires pour adapter les actes délégués et les actes d’exécution afin de tenir compte de ces évolutions technologiques. L’inscription de l’hydrogène sur la liste des carburants de référence est une condition préalable aux modifications ultérieures des actes délégués et des actes d’exécution.
+[FR-11] (heading) •Cohérence avec les autres politiques de l’Union
+[FR-12] La proposition est cohérente avec les politiques existantes de l’Union en matière de durabilité, d’action pour le climat et d’innovation technologique.
+[FR-13] L’introduction de l’hydrogène en tant que carburant pour les EMNR fait partie intégrante de la réalisation des objectifs de neutralité climatique de l’UE. Le secteur des EMNR est fortement touché par le règlement sur la répartition de l’effort (RRE), qui est le principal moteur de leur décarbonation du point de vue réglementaire. Le RRE impose des réductions des émissions dans les secteurs non concernés par le SEQE, notamment les transports, la construction, l’agriculture et la navigation intérieure, facilitant ainsi le respect des objectifs climatiques à l’échelle de l’UE.
+[FR-14] Le pacte pour une industrie propre met en évidence la ferme volonté de l’UE de transformer sa base industrielle dans le cadre du pacte vert. En favorisant l’adoption des technologies de l’hydrogène, la modification est conforme à l’objectif de transition des industries vers des procédés de production à faible émission de carbone, de renforcement de la compétitivité et de promotion d’une croissance durable. Elle concourt aussi à la mise en œuvre de la loi européenne sur le climat, qui rend la neutralité climatique d’ici 2050 juridiquement contraignante et fixe un objectif de réduction des émissions à l’horizon 2030, en contribuant à la réduction des émissions industrielles.
+[FR-15] La proposition est pleinement alignée sur la stratégie de l’UE pour l’hydrogène, qui fait de l’hydrogène un vecteur énergétique essentiel sur la voie de la neutralité climatique de l’Union. Cette stratégie fournit un cadre pour accroître la production et l’utilisation de l’hydrogène dans différents secteurs, notamment les transports et l’industrie, en s’alignant sur les objectifs climatiques généraux de l’UE.
+[FR-16] La modification est conforme à la stratégie maritime industrielle de l’UE, dans laquelle l’hydrogène est spécifiquement mentionné dans le pilier IV — Accéder à l’innovation, en tant que carburant de référence pour les moteurs d’EMNR.
+[FR-17] La modification est cohérente avec le règlement relatif aux normes en matière d’émissions de CO2 pour les véhicules utilitaires lourds, qui vise à réduire les émissions du secteur des transports et à promouvoir l’adoption des véhicules à émission nulle et à faibles émissions, y compris les véhicules fonctionnant à l’hydrogène. En permettant l’utilisation des technologies existantes dans le secteur des EMNR, la proposition garantit la cohérence dans l’approche de la décarbonation en fonction des différents types de machines et de véhicules, en promouvant les technologies de réduction des émissions qui ont fait leurs preuves.
+[FR-18] (heading) 2.BASE JURIDIQUE, SUBSIDIARITÉ ET PROPORTIONNALITÉ
+[FR-19] (heading) •Base juridique
+[FR-20] La base juridique de la proposition est l’article 114 du traité sur le fonctionnement de l’Union européenne (TFUE).
+[FR-21] (heading) •Subsidiarité (en cas de compétence non exclusive)
+[FR-22] Le marché des EMNR implique un commerce transnational étendu. En l’absence d’une approche unifiée au niveau de l’UE, des réglementations nationales disparates pourraient entraîner une fragmentation du marché, créant des obstacles techniques au commerce et des inefficacités pour les entreprises exerçant leurs activités dans plusieurs pays.
+[FR-23] Un cadre réglementaire à l’échelle de l’UE est essentiel pour maintenir des conditions de concurrence équitables. Il permet d’éviter la fragmentation et facilite la libre circulation des marchandises au sein du marché intérieur.
+[FR-24] La non-inscription de l’hydrogène de la liste des carburants susceptibles d’être utilisés dans les EMNR pourrait entraver l’innovation technologique et retarder l’adoption des technologies de l’hydrogène, ce qui irait à l’encontre des objectifs environnementaux communs de l’UE et des efforts d’intégration sur le marché.
+[FR-25] (heading) •Proportionnalité
+[FR-26] La proposition aligne les règlements de l’UE sur les normes internationales déjà établies par la CEE-ONU.
+[FR-27] L’initiative n’impose pas de coûts supplémentaires ni de nouvelles charges administratives aux parties prenantes, mais elle supprime les obstacles à la mise sur le marché de nouvelles technologies innovantes qui satisfont aux exigences des normes internationales. Tout ajustement nécessaire est donc proportionné aux avantages de la durabilité environnementale et de la compétitivité du marché.
+[FR-28] La proposition a pour objectif de faciliter la réalisation des objectifs stratégiques de l’UE en matière d’action pour le climat et d’innovation technologique sans imposer de charges inutiles aux entreprises ou aux États membres. Elle vise spécifiquement à combler le vide réglementaire d’une manière qui concourt aux objectifs plus larges de l’Union relatifs à la décarbonation et à la durabilité.
+[FR-29] La proposition maintient la proportionnalité et garantit que les modifications réglementaires sont nécessaires, appropriées et équilibrées par rapport aux avantages escomptés.
+[FR-30] (heading) •Choix de l’instrument
+[FR-31] Lorsque les Pays-Bas sont autorisés à accorder la réception UE par type pour les moteurs à hydrogène en application de l’article 35, la Commission adapte les règlements en conséquence, comme le prévoit l’article 36 du règlement. Toutefois, l’inscription de nouveaux carburants de référence, tels que l’hydrogène, ne fait pas partie des habilitations accordées à la Commission. Par conséquent, une modification du règlement existant est l’instrument nécessaire pour parvenir à cet alignement, en garantissant la cohérence et l’harmonisation réglementaires au sein du marché intérieur.
+[FR-32] (heading) 3.RÉSULTATS DES ÉVALUATIONS EX POST, DES CONSULTATIONS DES PARTIES INTÉRESSÉES ET DES ANALYSES D’IMPACT
+[FR-33] (heading) •Évaluations ex post/bilans de qualité de la législation existante
+[FR-34] Sans objet
+[FR-35] (heading) •Consultation des parties intéressées
+[FR-36] Les éléments de la proposition ont été examinés et soutenus par les États membres et les parties prenantes lors des réunions du groupe d’experts sur les EMNR en septembre 2024 et octobre 2025.
+[FR-37] (heading) •Obtention et utilisation d’expertise
+[FR-38] La modification se fonde sur les normes internationales établies et l’expertise en matière d’essais découlant du règlement nº 49 de la CEE-ONU et des récents amendements du règlement nº 96 concernant les monocarburants et les bicarburants, qui reconnaissent l’hydrogène comme un carburant potentiel pour les moteurs des engins mobiles non routiers. En outre, le processus suit la procédure prévue à l’article 35 du règlement (UE) 2016/1628, comme en témoigne l’autorisation octroyée aux Pays-Bas d’accorder la réception UE par type concernant un moteur monocarburant à hydrogène. Les essais de certification effectués par le service technique désigné ont permis de vérifier la conformité avec les normes existantes en matière de protection de l’environnement.
+[FR-39] (heading) •Analyse d’impact
+[FR-40] La proposition ne nécessite pas d’analyse d’impact, étant donné qu’elle est alignée sur l’actuel règlement nº 96 de la CEE-ONU, qui reconnaît déjà l’hydrogène comme un carburant potentiel. La proposition fait suite à l’autorisation accordée par la Commission aux Pays-Bas, en application de l’article 35 du règlement (UE) 2016/1628, d’accorder la réception UE par type pour un moteur monocarburant à hydrogène sur la base d’une documentation détaillée. L’article 36 du règlement prévoit que, lorsque la Commission autorise une dérogation au titre de l’article 35, elle doit immédiatement prendre les mesures nécessaires pour adapter au progrès technologique les actes délégués ou les actes d’exécution concernés. Dans ce contexte, aucune autre analyse d’impact n’est nécessaire.
+[FR-41] (heading) •Réglementation affûtée et simplification
+[FR-42] Sans objet
+[FR-43] (heading) •Droits fondamentaux
+[FR-44] Sans objet
+[FR-45] (heading) 4.INCIDENCE BUDGÉTAIRE
+[FR-46] Sans objet
+[FR-47] (heading) 5.AUTRES ÉLÉMENTS
+[FR-48] (heading) •Plans de mise en œuvre et modalités de suivi, d’évaluation et d’information
+[FR-49] Sans objet
+[FR-50] (heading) •Explication détaillée de certaines dispositions de la proposition
+[FR-51] La modification apporte deux modifications ciblées au règlement (UE) 2016/1628:
+[FR-52] l’hydrogène est ajouté à la liste des «carburants de référence» utilisés dans le cadre des essais de réception par type/d’émissions;
+[FR-53] l’obligation d’information/de déclaration des émissions de CO2 est supprimée lorsque le moteur fonctionne exclusivement à l’hydrogène, puisque la combustion du carburant ne produit pas de CO2.
+[FR-54] (heading) modifiant le règlement (UE) 2016/1628 en ce qui concerne l’inscription de l’hydrogène en tant que carburant de référence pour l’essai d’un type de moteur ou d’une famille de moteurs
+[FR-55] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 114,
+[FR-56] vu la proposition de la Commission européenne,
+[FR-57] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-58] vu l’avis du Comité économique et social européen,
+[FR-59] statuant conformément à la procédure législative ordinaire,
+[FR-60] considérant ce qui suit:
+[FR-61] (heading) Article premier
+[FR-62] «g) hydrogène.»;
+[FR-63] «4. Le constructeur met à la disposition des FEO la valeur des émissions de dioxyde de carbone (CO2) établie durant le processus de réception UE par type et leur donne pour instruction de communiquer cette information, accompagnée d’explications sur les conditions d’essai, à l’utilisateur final de l’engin mobile non routier sur lequel le moteur est destiné à être installé. Néanmoins, cette valeur n’est pas requise pour les moteurs fonctionnant exclusivement à l’hydrogène.»
+[FR-64] (heading) Article 2
+[FR-65] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-66] RÈGLEMENT DU PARLEMENT EUROPÉEN ET DU CONSEIL
+[FR-67] modifiant le règlement (UE) 2016/1628 en ce qui concerne l’inscription de l’hydrogène en tant que carburant de référence pour l’essai d’un type de moteur ou d’une famille de moteurs
+[FR-68] La modification visant à inscrire l’hydrogène en tant que carburant de référence pour les engins mobiles non routiers (EMNR) dans le règlement (UE) 2016/1628 concerne principalement plusieurs domaines d’action clés:
+[FR-69] Politique en matière d’environnement et de climat: la proposition s’aligne sur les objectifs environnementaux plus larges de l’UE, notamment en ce qui concerne la réduction des émissions et l’atténuation des effets du changement climatique. Elle soutient des initiatives telles que le pacte vert pour l’Europe, qui vise à faire de l’UE une économie durable générant un minimum d’émissions nettes de gaz à effet de serre.
+[FR-70] Politique énergétique: l’inclusion de l’hydrogène comme carburant reflète l’orientation stratégique de l’UE en matière de diversification des sources d’énergie et de promotion des technologies énergétiques renouvelables et propres. Cela est conforme à la stratégie de l’UE pour l’hydrogène, qui vise à tirer parti du potentiel de l’hydrogène en tant que vecteur énergétique polyvalent.
+[FR-71] Politique industrielle: en encourageant l’adoption de la technologie de l’hydrogène, la proposition soutient l’innovation et la compétitivité dans le secteur industriel des EMNR de l’UE. Elle promeut la recherche et le développement, ce qui conduit à des progrès technologiques et à la création de nouveaux débouchés commerciaux dans le secteur des EMNR.
+[FR-72] Politique du marché unique: l’harmonisation des normes entre les États membres est essentielle pour préserver l’intégrité du marché intérieur de l’UE. La proposition facilite la libre circulation des marchandises, réduit les obstacles techniques au commerce et garantit des conditions de concurrence équitables pour les fabricants et les opérateurs économiques.
+[FR-73] Politique en matière de santé: en réduisant les émissions de polluants, tels que les oxydes d’azote et les particules, la proposition contribue à améliorer la qualité de l’air et les résultats en matière de santé publique, en s’alignant sur les objectifs de l’UE visant à accroître le bien-être de ses citoyens.
+[FR-74] Ces domaines d’action concourent collectivement aux objectifs stratégiques de l’UE en matière de durabilité, de compétitivité et d’harmonisation du marché, ce qui reflète le recours à une approche intégrée pour relever les défis environnementaux et économiques.
+[FR-75] L’objectif général de la modification du règlement (UE) 2016/1628 visant à ajouter l’hydrogène en tant que carburant de référence pour les engins mobiles non routiers (EMNR) est de remédier au décalage réglementaire existant entre les règlements actuels de l’UE et les normes internationales fixées par la CEE-ONU, lesquelles reconnaissent déjà l’hydrogène comme un carburant possible. Cette modification promeut le progrès technologique et la durabilité environnementale dans le secteur des EMNR en facilitant la transition vers des solutions énergétiques plus propres. En effectuant cette harmonisation réglementaire, l’initiative garantit la cohésion et la cohérence de l’approche de l’Union en matière de changement climatique, d’innovation et d’harmonisation du marché, renforçant ainsi la compétitivité des fabricants de l’UE sur les marchés mondiaux.
+[FR-76] Objectif spécifique nº 1: faciliter la décarbonation, la durabilité environnementale et renforcer la sécurité énergétique
+[FR-77] L’hydrogène est un carburant reconnu dans la stratégie de l’UE visant à réduire les émissions de carbone et à parvenir à la neutralité climatique d’ici à 2050. En incluant l’hydrogène dans le cadre réglementaire applicable aux EMNR, cette initiative contribue directement à la décarbonation d’un secteur traditionnellement dépendant des combustibles fossiles.
+[FR-78] L’inclusion de l’hydrogène diversifie les sources d’énergie et contribue à réduire la dépendance de l’UE à l’égard des combustibles fossiles. Grâce à des initiatives telles que la stratégie de l’UE pour l’hydrogène, cette démarche soutient le développement d’un système énergétique durable et sûr, contribuant ainsi à la résilience globale de l’approvisionnement énergétique de l’UE.
+[FR-79] Objectif spécifique nº 2: stimuler l’innovation et la compétitivité industrielle
+[FR-80] En reconnaissant l’hydrogène comme carburant de référence, la modification encourage l’innovation dans le secteur des EMNR, en stimulant la recherche et le développement de nouvelles technologies. Cette initiative concourt aux objectifs de la stratégie industrielle de l’UE, qui vise à exploiter et à faire progresser de nouvelles solutions technologiques.
+[FR-81] Elle harmonise les règlements de l’UE avec le règlement nº 96 de la CEE-ONU, révision 4, favorisant ainsi une approche intégrée des règlements relatifs aux EMNR et aux émissions des véhicules à moteur. Cette harmonisation est essentielle pour faciliter le commerce international et maintenir la compétitivité des fabricants de l’UE sur la scène mondiale.
+[FR-82] Préciser les effets que la proposition/l’initiative devrait avoir sur les bénéficiaires/la population visée.
+[FR-83] La proposition devrait apporter des avantages multidimensionnels considérables, en concourant aux objectifs de l’UE en matière de neutralité climatique et d’intégration du marché, et en renforçant le leadership mondial de l’Union dans le domaine des technologies propres.
+[FR-84] Incidence spécifique nº 1: incidences sur l’environnement
+[FR-85] L’utilisation de l’hydrogène contribue à réduire les émissions de gaz à effet de serre et de polluants, contribuant ainsi à améliorer la qualité de l’air et à soutenir les objectifs de neutralité climatique de l’UE.
+[FR-86] L’initiative porte la transition vers des solutions énergétiques plus propres, favorisant une transition à long terme vers des pratiques industrielles durables dans le secteur des EMNR.
+[FR-87] Incidence spécifique nº 2: incidences économiques
+[FR-88] Les fabricants et fournisseurs de l’UE tout au long de la chaîne de valeur des EMNR devraient bénéficier de l’accès à un cadre réglementaire harmonisé qui s’aligne sur les normes internationales, renforçant ainsi leur compétitivité sur les marchés nationaux et mondiaux.
+[FR-89] Le règlement favorise l’innovation technologique en promouvant la recherche et le développement dans le domaine des technologies de l’hydrogène, ce qui pourrait créer de nouveaux débouchés commerciaux et des emplois et favoriser la croissance au sein de l’économie verte.
+[FR-90] Incidence spécifique nº 3: incidence sur le marché et le commerce
+[FR-91] L’initiative garantit les échanges sans heurts des produits du secteur des EMNR entre les États membres de l’Union, ce qui réduit les obstacles techniques et favorise un marché intérieur plus intégré.
+[FR-92] L’alignement sur les normes internationales permet d’accéder plus facilement aux marchés mondiaux, renforçant ainsi le potentiel d’exportation de l’UE.
+[FR-93] Incidence spécifique nº 4: incidence réglementaire
+[FR-94] La modification garantit une application cohérente des réglementations environnementales dans les États membres, en réduisant les disparités et en simplifiant les procédures de mise en conformité pour les entreprises.
+[FR-95] Elle s’aligne sur les politiques plus larges de l’UE, telles que le pacte vert pour l’Europe et la stratégie de l’hydrogène, et les renforce, en intégrant ces objectifs dans la pratique réglementaire.
+[FR-96] Incidence spécifique nº 5: incidence sur les parties prenantes
+[FR-97] Les constructeurs et les fournisseurs bénéficieront d’un environnement réglementaire clair et de réglementations harmonisées en matière d’émissions des EMNR, ce qui renforcera leur compétitivité.
+[FR-98] Les citoyens bénéficieront indirectement de l’amélioration de la qualité de l’air et de la santé publique, étant donné que la réduction des émissions des EMNR contribue à un environnement plus propre et plus sain.
+[FR-99] Préciser les indicateurs permettant de suivre l’avancement et les réalisations.
+[FR-100] [...]
+[FR-101] ☐une action nouvelle
+[FR-102] ☐une action nouvelle à la suite d’un projet pilote/d’une action préparatoire
+[FR-103] ☐la prolongation d’une action existante
+[FR-104] ☐une fusion ou une réorientation d’une ou de plusieurs actions vers une autre action/une action nouvelle
+[FR-105] [...]
+[FR-106] Justification de l’action au niveau de l’UE (ex ante) [...]
+[FR-107] Valeur ajoutée de l’UE escomptée (ex post) [...]
+[FR-108] [...]
+[FR-109] [...]
+[FR-110] [...]
+[FR-111] ☐durée limitée
+[FR-112] ☐en vigueur à partir de/du [JJ.MM]AAAA jusqu’en/au [JJ.MM]AAAA
+[FR-113] ☐incidence financière de AAAA jusqu’en AAAA pour les crédits d’engagement et de AAAA jusqu’en AAAA pour les crédits de paiement
+[FR-114] ☐durée illimitée
+[FR-115] Mise en œuvre avec une période de montée en puissance de AAAA jusqu’en AAAA,
+[FR-116] puis un fonctionnement en rythme de croisière au-delà.
+[FR-117] ☐Gestion directe par la Commission:
+[FR-118] ☐dans ses services, y compris par l’intermédiaire de son personnel dans les délégations de l’Union;
+[FR-119] ☐par les agences exécutives.
+[FR-120] ☐Gestion partagée avec les États membres
+[FR-121] ☐Gestion indirecte en confiant des tâches d’exécution budgétaire:
+[FR-122] ☐à des pays tiers ou des organismes qu’ils ont désignés;
+[FR-123] ☐à des organisations internationales et à leurs agences (à préciser);
+[FR-124] ☐à la Banque européenne d’investissement et au Fonds européen d’investissement;
+[FR-125] ☐aux organismes visés aux articles 70 et 71 du règlement financier;
+[FR-126] ☐à des établissements de droit public;
+[FR-127] ☐à des entités de droit privé investies d’une mission de service public, pour autant qu’elles soient dotées de garanties financières suffisantes;
+[FR-128] ☐à des entités de droit privé d’un État membre qui sont chargées de la mise en œuvre d’un partenariat public-privé et dotées de garanties financières suffisantes;
+[FR-129] ☐à des organismes ou des personnes chargés de l’exécution d’actions spécifiques relevant de la politique étrangère et de sécurité commune, en vertu du titre V du traité sur l’Union européenne, identifiés dans l’acte de base concerné;
+[FR-130] ☐à des entités établies dans un État membre, régies par le droit privé d’un État membre ou par le droit de l’Union et qui peuvent se voir confier, conformément à la réglementation sectorielle, l’exécution des fonds de l’Union ou des garanties budgétaires, dans la mesure où ces entités sont contrôlées par des établissements de droit public ou par des entités de droit privé investies d’une mission de service public et disposent des garanties financières appropriées sous la forme d’une responsabilité solidaire des entités de contrôle ou des garanties financières équivalentes et qui peuvent être, pour chaque action, limitées au montant maximal du soutien de l’Union.
+[FR-131] Remarques
+[FR-132] [...]
+[FR-133] [...]
+[FR-134] [...]
+[FR-135] [...]
+[FR-136] [...]
+[FR-137] [...]
+[FR-138] Lignes budgétaires existantes
+[FR-139] Dans l’ordre des rubriques du cadre financier pluriannuel et des lignes budgétaires.
+[FR-140] Rubrique du cadre financier pluriannuel
+[FR-141] Ligne budgétaire
+[FR-142] Nature de la dépense
+[FR-143] Participation
+[FR-144] Numéro
+[FR-145] CD/CND
+[FR-146] de pays AELE
+[FR-147] de pays candidats et pays candidats potentiels
+[FR-148] d’autres pays tiers
+[FR-149] autres recettes affectées
+[FR-150] [XX.YY.YY.YY]
+[FR-151] CD/CND
+[FR-152] OUI/NON
+[FR-153] OUI/NON
+[FR-154] OUI/NON
+[FR-155] OUI/NON
+[FR-156] [XX.YY.YY.YY]
+[FR-157] CD/CND
+[FR-158] OUI/NON
+[FR-159] OUI/NON
+[FR-160] OUI/NON
+[FR-161] OUI/NON
+[FR-162] [XX.YY.YY.YY]
+[FR-163] CD/CND
+[FR-164] OUI/NON
+[FR-165] OUI/NON
+[FR-166] OUI/NON
+[FR-167] OUI/NON
+[FR-168] Nouvelles lignes budgétaires, dont la création est demandée
+[FR-169] Dans l’ordre des rubriques du cadre financier pluriannuel et des lignes budgétaires.
+[FR-170] Rubrique du cadre financier pluriannuel
+[FR-171] Ligne budgétaire
+[FR-172] Nature de la dépense
+[FR-173] Participation
+[FR-174] Numéro
+[FR-175] CD/CND
+[FR-176] de pays AELE
+[FR-177] de pays candidats et pays candidats potentiels
+[FR-178] d’autres pays tiers
+[FR-179] autres recettes affectées
+[FR-180] [XX.YY.YY.YY]
+[FR-181] CD/CND
+[FR-182] OUI/NON
+[FR-183] OUI/NON
+[FR-184] OUI/NON
+[FR-185] OUI/NON
+[FR-186] [XX.YY.YY.YY]
+[FR-187] CD/CND
+[FR-188] OUI/NON
+[FR-189] OUI/NON
+[FR-190] OUI/NON
+[FR-191] OUI/NON
+[FR-192] [XX.YY.YY.YY]
+[FR-193] CD/CND
+[FR-194] OUI/NON
+[FR-195] OUI/NON
+[FR-196] OUI/NON
+[FR-197] OUI/NON
+[FR-198] ☐La proposition/l’initiative n’engendre pas l’utilisation de crédits opérationnels
+[FR-199] ☐La proposition/l’initiative engendre l’utilisation de crédits opérationnels, comme expliqué ci-après:
+[FR-200] En Mio EUR (à la 3e décimale)
+[FR-201] Rubrique du cadre financier pluriannuel
+[FR-202] Numéro
+[FR-203] DG: <.......>
+[FR-204] Année 2024
+[FR-205] Année 2025
+[FR-206] Année 2026
+[FR-207] Année 2027
+[FR-208] TOTAL CFP 2021-2027
+[FR-209] Crédits opérationnels
+[FR-210] Ligne budgétaire
+[FR-211] Engagements
+[FR-212] (1a)
+[FR-213] 0,000
+[FR-214] Paiements
+[FR-215] (2a)
+[FR-216] 0,000
+[FR-217] Ligne budgétaire
+[FR-218] Engagements
+[FR-219] (1b)
+[FR-220] 0,000
+[FR-221] Paiements
+[FR-222] (2b)
+[FR-223] 0,000
+[FR-224] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-225] Ligne budgétaire
+[FR-226] (3)
+[FR-227] 0,000
+[FR-228] TOTAL des crédits pour la DG <.......>
+[FR-229] Engagements
+[FR-230] =1a+1b+3
+[FR-231] 0,000
+[FR-232] 0,000
+[FR-233] 0,000
+[FR-234] 0,000
+[FR-235] 0,000
+[FR-236] Paiements
+[FR-237] =2a+2b+3
+[FR-238] 0,000
+[FR-239] 0,000
+[FR-240] 0,000
+[FR-241] 0,000
+[FR-242] 0,000
+[FR-243] DG: <.......>
+[FR-244] Année 2024
+[FR-245] Année 2025
+[FR-246] Année 2026
+[FR-247] Année 2027
+[FR-248] TOTAL CFP 2021-2027
+[FR-249] Crédits opérationnels
+[FR-250] Ligne budgétaire
+[FR-251] Engagements
+[FR-252] (1a)
+[FR-253] 0,000
+[FR-254] Paiements
+[FR-255] (2a)
+[FR-256] 0,000
+[FR-257] Ligne budgétaire
+[FR-258] Engagements
+[FR-259] (1b)
+[FR-260] 0,000
+[FR-261] Paiements
+[FR-262] (2b)
+[FR-263] 0,000
+[FR-264] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-265] Ligne budgétaire
+[FR-266] (3)
+[FR-267] 0,000
+[FR-268] TOTAL des crédits pour la DG <.......>
+[FR-269] Engagements
+[FR-270] =1a+1b+3
+[FR-271] 0,000
+[FR-272] 0,000
+[FR-273] 0,000
+[FR-274] 0,000
+[FR-275] 0,000
+[FR-276] Paiements
+[FR-277] =2a+2b+3
+[FR-278] 0,000
+[FR-279] 0,000
+[FR-280] 0,000
+[FR-281] 0,000
+[FR-282] 0,000
+[FR-283] Année 2024
+[FR-284] Année 2025
+[FR-285] Année 2026
+[FR-286] Année 2027
+[FR-287] TOTAL CFP 2021-2027
+[FR-288] TOTAL des crédits opérationnels
+[FR-289] Engagements
+[FR-290] (4)
+[FR-291] 0,000
+[FR-292] 0,000
+[FR-293] 0,000
+[FR-294] 0,000
+[FR-295] 0,000
+[FR-296] Paiements
+[FR-297] (5)
+[FR-298] 0,000
+[FR-299] 0,000
+[FR-300] 0,000
+[FR-301] 0,000
+[FR-302] 0,000
+[FR-303] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-304] (6)
+[FR-305] 0,000
+[FR-306] 0,000
+[FR-307] 0,000
+[FR-308] 0,000
+[FR-309] 0,000
+[FR-310] TOTAL des crédits pour la RUBRIQUE <…> du cadre financier pluriannuel
+[FR-311] Engagements
+[FR-312] =4+6
+[FR-313] 0,000
+[FR-314] 0,000
+[FR-315] 0,000
+[FR-316] 0,000
+[FR-317] 0,000
+[FR-318] Paiements
+[FR-319] =5+6
+[FR-320] 0,000
+[FR-321] 0,000
+[FR-322] 0,000
+[FR-323] 0,000
+[FR-324] 0,000
+[FR-325] Rubrique du cadre financier pluriannuel
+[FR-326] Numéro
+[FR-327] DG: <.......>
+[FR-328] Année 2024
+[FR-329] Année 2025
+[FR-330] Année 2026
+[FR-331] Année 2027
+[FR-332] TOTAL CFP 2021-2027
+[FR-333] Crédits opérationnels
+[FR-334] Ligne budgétaire
+[FR-335] Engagements
+[FR-336] (1a)
+[FR-337] 0,000
+[FR-338] Paiements
+[FR-339] (2a)
+[FR-340] 0,000
+[FR-341] Ligne budgétaire
+[FR-342] Engagements
+[FR-343] (1b)
+[FR-344] 0,000
+[FR-345] Paiements
+[FR-346] (2b)
+[FR-347] 0,000
+[FR-348] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-349] Ligne budgétaire
+[FR-350] (3)
+[FR-351] 0,000
+[FR-352] TOTAL des crédits pour la DG <.......>
+[FR-353] Engagements
+[FR-354] =1a+1b+3
+[FR-355] 0,000
+[FR-356] 0,000
+[FR-357] 0,000
+[FR-358] 0,000
+[FR-359] 0,000
+[FR-360] Paiements
+[FR-361] =2a+2b+3
+[FR-362] 0,000
+[FR-363] 0,000
+[FR-364] 0,000
+[FR-365] 0,000
+[FR-366] 0,000
+[FR-367] DG: <.......>
+[FR-368] Année 2024
+[FR-369] Année 2025
+[FR-370] Année 2026
+[FR-371] Année 2027
+[FR-372] TOTAL CFP 2021-2027
+[FR-373] Crédits opérationnels
+[FR-374] Ligne budgétaire
+[FR-375] Engagements
+[FR-376] (1a)
+[FR-377] 0,000
+[FR-378] Paiements
+[FR-379] (2a)
+[FR-380] 0,000
+[FR-381] Ligne budgétaire
+[FR-382] Engagements
+[FR-383] (1b)
+[FR-384] 0,000
+[FR-385] Paiements
+[FR-386] (2b)
+[FR-387] 0,000
+[FR-388] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-389] Ligne budgétaire
+[FR-390] (3)
+[FR-391] 0,000
+[FR-392] TOTAL des crédits pour la DG <.......>
+[FR-393] Engagements
+[FR-394] =1a+1b+3
+[FR-395] 0,000
+[FR-396] 0,000
+[FR-397] 0,000
+[FR-398] 0,000
+[FR-399] 0,000
+[FR-400] Paiements
+[FR-401] =2a+2b+3
+[FR-402] 0,000
+[FR-403] 0,000
+[FR-404] 0,000
+[FR-405] 0,000
+[FR-406] 0,000
+[FR-407] Année 2024
+[FR-408] Année 2025
+[FR-409] Année 2026
+[FR-410] Année 2027
+[FR-411] TOTAL CFP 2021-2027
+[FR-412] TOTAL des crédits opérationnels
+[FR-413] Engagements
+[FR-414] (4)
+[FR-415] 0,000
+[FR-416] 0,000
+[FR-417] 0,000
+[FR-418] 0,000
+[FR-419] 0,000
+[FR-420] Paiements
+[FR-421] (5)
+[FR-422] 0,000
+[FR-423] 0,000
+[FR-424] 0,000
+[FR-425] 0,000
+[FR-426] 0,000
+[FR-427] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-428] (6)
+[FR-429] 0,000
+[FR-430] 0,000
+[FR-431] 0,000
+[FR-432] 0,000
+[FR-433] 0,000
+[FR-434] TOTAL des crédits pour la RUBRIQUE <…> du cadre financier pluriannuel
+[FR-435] Engagements
+[FR-436] =4+6
+[FR-437] 0,000
+[FR-438] 0,000
+[FR-439] 0,000
+[FR-440] 0,000
+[FR-441] 0,000
+[FR-442] Paiements
+[FR-443] =5+6
+[FR-444] 0,000
+[FR-445] 0,000
+[FR-446] 0,000
+[FR-447] 0,000
+[FR-448] 0,000
+[FR-449] Année 2024
+[FR-450] Année 2025
+[FR-451] Année 2026
+[FR-452] Année 2027
+[FR-453] TOTAL CFP 2021-2027
+[FR-454] TOTAL des crédits opérationnels (toutes les rubriques opérationnelles)
+[FR-455] Engagements
+[FR-456] (4)
+[FR-457] 0,000
+[FR-458] 0,000
+[FR-459] 0,000
+[FR-460] 0,000
+[FR-461] 0,000
+[FR-462] Paiements
+[FR-463] (5)
+[FR-464] 0,000
+[FR-465] 0,000
+[FR-466] 0,000
+[FR-467] 0,000
+[FR-468] 0,000
+[FR-469] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques (toutes les rubriques opérationnelles)
+[FR-470] (6)
+[FR-471] 0,000
+[FR-472] 0,000
+[FR-473] 0,000
+[FR-474] 0,000
+[FR-475] 0,000
+[FR-476] TOTAL des crédits pour les rubriques 1 à 6 du cadre financier pluriannuel (Montant de référence)
+[FR-477] Engagements
+[FR-478] =4+6
+[FR-479] 0,000
+[FR-480] 0,000
+[FR-481] 0,000
+[FR-482] 0,000
+[FR-483] 0,000
+[FR-484] Paiements
+[FR-485] =5+6
+[FR-486] 0,000
+[FR-487] 0,000
+[FR-488] 0,000
+[FR-489] 0,000
+[FR-490] 0,000
+[FR-491] Rubrique du cadre financier pluriannuel
+[FR-492] 7
+[FR-493] «Dépenses administratives»
+[FR-494] DG: <.......>
+[FR-495] Année 2024
+[FR-496] Année 2025
+[FR-497] Année 2026
+[FR-498] Année 2027
+[FR-499] TOTAL CFP 2021-2027
+[FR-500] Ressources humaines
+[FR-501] 0,000
+[FR-502] 0,000
+[FR-503] 0,000
+[FR-504] 0,000
+[FR-505] 0,000
+[FR-506] Autres dépenses administratives
+[FR-507] 0,000
+[FR-508] 0,000
+[FR-509] 0,000
+[FR-510] 0,000
+[FR-511] 0,000
+[FR-512] TOTAL DG <….>
+[FR-513] Crédits
+[FR-514] 0,000
+[FR-515] 0,000
+[FR-516] 0,000
+[FR-517] 0,000
+[FR-518] 0,000
+[FR-519] DG: <.......>
+[FR-520] Année 2024
+[FR-521] Année 2025
+[FR-522] Année 2026
+[FR-523] Année 2027
+[FR-524] TOTAL CFP 2021-2027
+[FR-525] Ressources humaines
+[FR-526] 0,000
+[FR-527] 0,000
+[FR-528] 0,000
+[FR-529] 0,000
+[FR-530] 0,000
+[FR-531] Autres dépenses administratives
+[FR-532] 0,000
+[FR-533] 0,000
+[FR-534] 0,000
+[FR-535] 0,000
+[FR-536] 0,000
+[FR-537] TOTAL DG <….>
+[FR-538] Crédits
+[FR-539] 0,000
+[FR-540] 0,000
+[FR-541] 0,000
+[FR-542] 0,000
+[FR-543] 0,000
+[FR-544] TOTAL des crédits pour la RUBRIQUE 7 du cadre financier pluriannuel
+[FR-545] (Total engagements = Total paiements)
+[FR-546] 0,000
+[FR-547] 0,000
+[FR-548] 0,000
+[FR-549] 0,000
+[FR-550] 0,000
+[FR-551] En Mio EUR (à la 3e décimale)
+[FR-552] Année 2024
+[FR-553] Année 2025
+[FR-554] Année 2026
+[FR-555] Année 2027
+[FR-556] TOTAL CFP 2021-2027
+[FR-557] TOTAL des crédits pour les RUBRIQUES 1 à 7 du cadre financier pluriannuel
+[FR-558] Engagements
+[FR-559] 0,000
+[FR-560] 0,000
+[FR-561] 0,000
+[FR-562] 0,000
+[FR-563] 0,000
+[FR-564] Paiements
+[FR-565] 0,000
+[FR-566] 0,000
+[FR-567] 0,000
+[FR-568] 0,000
+[FR-569] 0,000
+[FR-570] En Mio EUR (à la 3e décimale)
+[FR-571] Rubrique du cadre financier pluriannuel
+[FR-572] Numéro
+[FR-573] DG: <.......>
+[FR-574] Année 2024
+[FR-575] Année 2025
+[FR-576] Année 2026
+[FR-577] Année 2027
+[FR-578] TOTAL CFP 2021-2027
+[FR-579] Crédits opérationnels
+[FR-580] Ligne budgétaire
+[FR-581] Engagements
+[FR-582] (1a)
+[FR-583] 0,000
+[FR-584] Paiements
+[FR-585] (2a)
+[FR-586] 0,000
+[FR-587] Ligne budgétaire
+[FR-588] Engagements
+[FR-589] (1b)
+[FR-590] 0,000
+[FR-591] Paiements
+[FR-592] (2b)
+[FR-593] 0,000
+[FR-594] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-595] Ligne budgétaire
+[FR-596] (3)
+[FR-597] 0,000
+[FR-598] TOTAL des crédits pour la DG <.......>
+[FR-599] Engagements
+[FR-600] =1a+1b+3
+[FR-601] 0,000
+[FR-602] 0,000
+[FR-603] 0,000
+[FR-604] 0,000
+[FR-605] 0,000
+[FR-606] Paiements
+[FR-607] =2a+2b+3
+[FR-608] 0,000
+[FR-609] 0,000
+[FR-610] 0,000
+[FR-611] 0,000
+[FR-612] 0,000
+[FR-613] DG: <.......>
+[FR-614] Année 2024
+[FR-615] Année 2025
+[FR-616] Année 2026
+[FR-617] Année 2027
+[FR-618] TOTAL CFP 2021-2027
+[FR-619] Crédits opérationnels
+[FR-620] Ligne budgétaire
+[FR-621] Engagements
+[FR-622] (1a)
+[FR-623] 0,000
+[FR-624] Paiements
+[FR-625] (2a)
+[FR-626] 0,000
+[FR-627] Ligne budgétaire
+[FR-628] Engagements
+[FR-629] (1b)
+[FR-630] 0,000
+[FR-631] Paiements
+[FR-632] (2b)
+[FR-633] 0,000
+[FR-634] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-635] Ligne budgétaire
+[FR-636] (3)
+[FR-637] 0,000
+[FR-638] TOTAL des crédits pour la DG <.......>
+[FR-639] Engagements
+[FR-640] =1a+1b+3
+[FR-641] 0,000
+[FR-642] 0,000
+[FR-643] 0,000
+[FR-644] 0,000
+[FR-645] 0,000
+[FR-646] Paiements
+[FR-647] =2a+2b+3
+[FR-648] 0,000
+[FR-649] 0,000
+[FR-650] 0,000
+[FR-651] 0,000
+[FR-652] 0,000
+[FR-653] Année 2024
+[FR-654] Année 2025
+[FR-655] Année 2026
+[FR-656] Année 2027
+[FR-657] TOTAL CFP 2021-2027
+[FR-658] TOTAL des crédits opérationnels
+[FR-659] Engagements
+[FR-660] (4)
+[FR-661] 0,000
+[FR-662] 0,000
+[FR-663] 0,000
+[FR-664] 0,000
+[FR-665] 0,000
+[FR-666] Paiements
+[FR-667] (5)
+[FR-668] 0,000
+[FR-669] 0,000
+[FR-670] 0,000
+[FR-671] 0,000
+[FR-672] 0,000
+[FR-673] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-674] (6)
+[FR-675] 0,000
+[FR-676] 0,000
+[FR-677] 0,000
+[FR-678] 0,000
+[FR-679] 0,000
+[FR-680] TOTAL des crédits pour la RUBRIQUE <…> du cadre financier pluriannuel
+[FR-681] Engagements
+[FR-682] =4+6
+[FR-683] 0,000
+[FR-684] 0,000
+[FR-685] 0,000
+[FR-686] 0,000
+[FR-687] 0,000
+[FR-688] Paiements
+[FR-689] =5+6
+[FR-690] 0,000
+[FR-691] 0,000
+[FR-692] 0,000
+[FR-693] 0,000
+[FR-694] 0,000
+[FR-695] Rubrique du cadre financier pluriannuel
+[FR-696] Numéro
+[FR-697] DG: <.......>
+[FR-698] Année 2024
+[FR-699] Année 2025
+[FR-700] Année 2026
+[FR-701] Année 2027
+[FR-702] TOTAL CFP 2021-2027
+[FR-703] Crédits opérationnels
+[FR-704] Ligne budgétaire
+[FR-705] Engagements
+[FR-706] (1a)
+[FR-707] 0,000
+[FR-708] Paiements
+[FR-709] (2a)
+[FR-710] 0,000
+[FR-711] Ligne budgétaire
+[FR-712] Engagements
+[FR-713] (1b)
+[FR-714] 0,000
+[FR-715] Paiements
+[FR-716] (2b)
+[FR-717] 0,000
+[FR-718] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-719] Ligne budgétaire
+[FR-720] (3)
+[FR-721] 0,000
+[FR-722] TOTAL des crédits pour la DG <.......>
+[FR-723] Engagements
+[FR-724] =1a+1b+3
+[FR-725] 0,000
+[FR-726] 0,000
+[FR-727] 0,000
+[FR-728] 0,000
+[FR-729] 0,000
+[FR-730] Paiements
+[FR-731] =2a+2b+3
+[FR-732] 0,000
+[FR-733] 0,000
+[FR-734] 0,000
+[FR-735] 0,000
+[FR-736] 0,000
+[FR-737] DG: <.......>
+[FR-738] Année 2024
+[FR-739] Année 2025
+[FR-740] Année 2026
+[FR-741] Année 2027
+[FR-742] TOTAL CFP 2021-2027
+[FR-743] Crédits opérationnels
+[FR-744] Ligne budgétaire
+[FR-745] Engagements
+[FR-746] (1a)
+[FR-747] 0,000
+[FR-748] Paiements
+[FR-749] (2a)
+[FR-750] 0,000
+[FR-751] Ligne budgétaire
+[FR-752] Engagements
+[FR-753] (1b)
+[FR-754] 0,000
+[FR-755] Paiements
+[FR-756] (2b)
+[FR-757] 0,000
+[FR-758] Crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-759] Ligne budgétaire
+[FR-760] (3)
+[FR-761] 0,000
+[FR-762] TOTAL des crédits pour la DG <.......>
+[FR-763] Engagements
+[FR-764] =1a+1b+3
+[FR-765] 0,000
+[FR-766] 0,000
+[FR-767] 0,000
+[FR-768] 0,000
+[FR-769] 0,000
+[FR-770] Paiements
+[FR-771] =2a+2b+3
+[FR-772] 0,000
+[FR-773] 0,000
+[FR-774] 0,000
+[FR-775] 0,000
+[FR-776] 0,000
+[FR-777] Année 2024
+[FR-778] Année 2025
+[FR-779] Année 2026
+[FR-780] Année 2027
+[FR-781] TOTAL CFP 2021-2027
+[FR-782] TOTAL des crédits opérationnels
+[FR-783] Engagements
+[FR-784] (4)
+[FR-785] 0,000
+[FR-786] 0,000
+[FR-787] 0,000
+[FR-788] 0,000
+[FR-789] 0,000
+[FR-790] Paiements
+[FR-791] (5)
+[FR-792] 0,000
+[FR-793] 0,000
+[FR-794] 0,000
+[FR-795] 0,000
+[FR-796] 0,000
+[FR-797] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-798] (6)
+[FR-799] 0,000
+[FR-800] 0,000
+[FR-801] 0,000
+[FR-802] 0,000
+[FR-803] 0,000
+[FR-804] TOTAL des crédits pour la RUBRIQUE <…> du cadre financier pluriannuel
+[FR-805] Engagements
+[FR-806] =4+6
+[FR-807] 0,000
+[FR-808] 0,000
+[FR-809] 0,000
+[FR-810] 0,000
+[FR-811] 0,000
+[FR-812] Paiements
+[FR-813] =5+6
+[FR-814] 0,000
+[FR-815] 0,000
+[FR-816] 0,000
+[FR-817] 0,000
+[FR-818] 0,000
+[FR-819] Année 2024
+[FR-820] Année 2025
+[FR-821] Année 2026
+[FR-822] Année 2027
+[FR-823] TOTAL CFP 2021-2027
+[FR-824] TOTAL des crédits opérationnels (toutes les rubriques opérationnelles)
+[FR-825] Engagements
+[FR-826] (4)
+[FR-827] 0,000
+[FR-828] 0,000
+[FR-829] 0,000
+[FR-830] 0,000
+[FR-831] 0,000
+[FR-832] Paiements
+[FR-833] (5)
+[FR-834] 0,000
+[FR-835] 0,000
+[FR-836] 0,000
+[FR-837] 0,000
+[FR-838] 0,000
+[FR-839] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques (toutes les rubriques opérationnelles)
+[FR-840] (6)
+[FR-841] 0,000
+[FR-842] 0,000
+[FR-843] 0,000
+[FR-844] 0,000
+[FR-845] 0,000
+[FR-846] TOTAL des crédits pour les rubriques 1 à 6 du cadre financier pluriannuel (montant de référence)
+[FR-847] Engagements
+[FR-848] =4+6
+[FR-849] 0,000
+[FR-850] 0,000
+[FR-851] 0,000
+[FR-852] 0,000
+[FR-853] 0,000
+[FR-854] Paiements
+[FR-855] =5+6
+[FR-856] 0,000
+[FR-857] 0,000
+[FR-858] 0,000
+[FR-859] 0,000
+[FR-860] 0,000
+[FR-861] Rubrique du cadre financier pluriannuel
+[FR-862] 7
+[FR-863] «Dépenses administratives»
+[FR-864] En Mio EUR (à la 3e décimale)
+[FR-865] DG: <.......>
+[FR-866] Année 2024
+[FR-867] Année 2025
+[FR-868] Année 2026
+[FR-869] Année 2027
+[FR-870] TOTAL CFP 2021-2027
+[FR-871] Ressources humaines
+[FR-872] 0,000
+[FR-873] 0,000
+[FR-874] 0,000
+[FR-875] 0,000
+[FR-876] 0,000
+[FR-877] Autres dépenses administratives
+[FR-878] 0,000
+[FR-879] 0,000
+[FR-880] 0,000
+[FR-881] 0,000
+[FR-882] 0,000
+[FR-883] TOTAL DG <….>
+[FR-884] Crédits
+[FR-885] 0,000
+[FR-886] 0,000
+[FR-887] 0,000
+[FR-888] 0,000
+[FR-889] 0,000
+[FR-890] DG: <.......>
+[FR-891] Année 2024
+[FR-892] Année 2025
+[FR-893] Année 2026
+[FR-894] Année 2027
+[FR-895] TOTAL CFP 2021-2027
+[FR-896] Ressources humaines
+[FR-897] 0,000
+[FR-898] 0,000
+[FR-899] 0,000
+[FR-900] 0,000
+[FR-901] 0,000
+[FR-902] Autres dépenses administratives
+[FR-903] 0,000
+[FR-904] 0,000
+[FR-905] 0,000
+[FR-906] 0,000
+[FR-907] 0,000
+[FR-908] TOTAL DG <….>
+[FR-909] Crédits
+[FR-910] 0,000
+[FR-911] 0,000
+[FR-912] 0,000
+[FR-913] 0,000
+[FR-914] 0,000
+[FR-915] TOTAL des crédits pour la RUBRIQUE 7 du cadre financier pluriannuel
+[FR-916] (Total engagements = Total paiements)
+[FR-917] 0,000
+[FR-918] 0,000
+[FR-919] 0,000
+[FR-920] 0,000
+[FR-921] 0,000
+[FR-922] En Mio EUR (à la 3e décimale)
+[FR-923] Année 2024
+[FR-924] Année 2025
+[FR-925] Année 2026
+[FR-926] Année 2027
+[FR-927] TOTAL CFP 2021-2027
+[FR-928] TOTAL des crédits pour les RUBRIQUES 1 à 7 du cadre financier pluriannuel
+[FR-929] Engagements
+[FR-930] 0,000
+[FR-931] 0,000
+[FR-932] 0,000
+[FR-933] 0,000
+[FR-934] 0,000
+[FR-935] Paiements
+[FR-936] 0,000
+[FR-937] 0,000
+[FR-938] 0,000
+[FR-939] 0,000
+[FR-940] 0,000
+[FR-941] Crédits d’engagement en Mio EUR (à la 3e décimale)
+[FR-942] Indiquer les objectifs et les réalisations ⇓
+[FR-943] Année 2024
+[FR-944] Année 2025
+[FR-945] Année 2026
+[FR-946] Année 2027
+[FR-947] Insérer autant d’années que nécessaire, pour refléter la durée de l’incidence (voir section 1.6)
+[FR-948] TOTAL
+[FR-949] RÉALISATIONS (outputs)
+[FR-950] Type
+[FR-951] Coût moyen
+[FR-952] Nbre
+[FR-953] Coût
+[FR-954] Nbre
+[FR-955] Coût
+[FR-956] Nbre
+[FR-957] Coût
+[FR-958] Nbre
+[FR-959] Coût
+[FR-960] Nbre
+[FR-961] Coût
+[FR-962] Nbre
+[FR-963] Coût
+[FR-964] Nbre
+[FR-965] Coût
+[FR-966] Nbre total
+[FR-967] Coût total
+[FR-968] OBJECTIF SPÉCIFIQUE nº 1: [...]
+[FR-969] - Réalisation
+[FR-970] - Réalisation
+[FR-971] - Réalisation
+[FR-972] Sous-total objectif spécifique nº 1
+[FR-973] OBJECTIF SPÉCIFIQUE nº 2…
+[FR-974] - Réalisation
+[FR-975] Sous-total objectif spécifique nº 2
+[FR-976] TOTAUX
+[FR-977] ☐La proposition/l’initiative n’engendre pas l’utilisation de crédits de nature administrative.
+[FR-978] ☐La proposition/l’initiative engendre l’utilisation de crédits de nature administrative, comme expliqué ci-après:
+[FR-979] CRÉDITS VOTÉS
+[FR-980] Année 2024
+[FR-981] Année 2025
+[FR-982] Année 2026
+[FR-983] Année 2027
+[FR-984] TOTAL CFP 2021-2027
+[FR-985] RUBRIQUE 7
+[FR-986] Ressources humaines
+[FR-987] 0,000
+[FR-988] 0,000
+[FR-989] 0,000
+[FR-990] 0,000
+[FR-991] 0,000
+[FR-992] Autres dépenses administratives
+[FR-993] 0,000
+[FR-994] 0,000
+[FR-995] 0,000
+[FR-996] 0,000
+[FR-997] 0,000
+[FR-998] Sous-total RUBRIQUE 7
+[FR-999] 0,000
+[FR-1000] 0,000
+[FR-1001] 0,000
+[FR-1002] 0,000
+[FR-1003] 0,000
+[FR-1004] Hors RUBRIQUE 7
+[FR-1005] Ressources humaines
+[FR-1006] 0,000
+[FR-1007] 0,000
+[FR-1008] 0,000
+[FR-1009] 0,000
+[FR-1010] 0,000
+[FR-1011] Autres dépenses de nature administrative
+[FR-1012] 0,000
+[FR-1013] 0,000
+[FR-1014] 0,000
+[FR-1015] 0,000
+[FR-1016] 0,000
+[FR-1017] Sous-total hors RUBRIQUE 7
+[FR-1018] 0,000
+[FR-1019] 0,000
+[FR-1020] 0,000
+[FR-1021] 0,000
+[FR-1022] 0,000
+[FR-1023] TOTAL
+[FR-1024] 0,000
+[FR-1025] 0,000
+[FR-1026] 0,000
+[FR-1027] 0,000
+[FR-1028] 0,000
+[FR-1029] RECETTES AFFECTÉES EXTERNES
+[FR-1030] Année 2024
+[FR-1031] Année 2025
+[FR-1032] Année 2026
+[FR-1033] Année 2027
+[FR-1034] TOTAL CFP 2021-2027
+[FR-1035] RUBRIQUE 7
+[FR-1036] Ressources humaines
+[FR-1037] 0,000
+[FR-1038] 0,000
+[FR-1039] 0,000
+[FR-1040] 0,000
+[FR-1041] 0,000
+[FR-1042] Autres dépenses administratives
+[FR-1043] 0,000
+[FR-1044] 0,000
+[FR-1045] 0,000
+[FR-1046] 0,000
+[FR-1047] 0,000
+[FR-1048] Sous-total RUBRIQUE 7
+[FR-1049] 0,000
+[FR-1050] 0,000
+[FR-1051] 0,000
+[FR-1052] 0,000
+[FR-1053] 0,000
+[FR-1054] Hors RUBRIQUE 7
+[FR-1055] Ressources humaines
+[FR-1056] 0,000
+[FR-1057] 0,000
+[FR-1058] 0,000
+[FR-1059] 0,000
+[FR-1060] 0,000
+[FR-1061] Autres dépenses de nature administrative
+[FR-1062] 0,000
+[FR-1063] 0,000
+[FR-1064] 0,000
+[FR-1065] 0,000
+[FR-1066] 0,000
+[FR-1067] Sous-total hors RUBRIQUE 7
+[FR-1068] 0,000
+[FR-1069] 0,000
+[FR-1070] 0,000
+[FR-1071] 0,000
+[FR-1072] 0,000
+[FR-1073] TOTAL
+[FR-1074] 0,000
+[FR-1075] 0,000
+[FR-1076] 0,000
+[FR-1077] 0,000
+[FR-1078] 0,000
+[FR-1079] TOTAL CRÉDITS VOTÉS + RECETTES AFFECTÉES EXTERNES
+[FR-1080] Année 2024
+[FR-1081] Année 2025
+[FR-1082] Année 2026
+[FR-1083] Année 2027
+[FR-1084] TOTAL CFP 2021-2027
+[FR-1085] RUBRIQUE 7
+[FR-1086] Ressources humaines
+[FR-1087] 0,000
+[FR-1088] 0,000
+[FR-1089] 0,000
+[FR-1090] 0,000
+[FR-1091] 0,000
+[FR-1092] Autres dépenses administratives
+[FR-1093] 0,000
+[FR-1094] 0,000
+[FR-1095] 0,000
+[FR-1096] 0,000
+[FR-1097] 0,000
+[FR-1098] Sous-total RUBRIQUE 7
+[FR-1099] 0,000
+[FR-1100] 0,000
+[FR-1101] 0,000
+[FR-1102] 0,000
+[FR-1103] 0,000
+[FR-1104] Hors RUBRIQUE 7
+[FR-1105] Ressources humaines
+[FR-1106] 0,000
+[FR-1107] 0,000
+[FR-1108] 0,000
+[FR-1109] 0,000
+[FR-1110] 0,000
+[FR-1111] Autres dépenses de nature administrative
+[FR-1112] 0,000
+[FR-1113] 0,000
+[FR-1114] 0,000
+[FR-1115] 0,000
+[FR-1116] 0,000
+[FR-1117] Sous-total hors RUBRIQUE 7
+[FR-1118] 0,000
+[FR-1119] 0,000
+[FR-1120] 0,000
+[FR-1121] 0,000
+[FR-1122] 0,000
+[FR-1123] TOTAL
+[FR-1124] 0,000
+[FR-1125] 0,000
+[FR-1126] 0,000
+[FR-1127] 0,000
+[FR-1128] 0,000
+[FR-1129] Les besoins en crédits pour les ressources humaines et les autres dépenses de nature administrative seront couverts par les crédits de la DG déjà affectés à la gestion de l’action et/ou redéployés en interne au sein de la DG, complétés le cas échéant par toute dotation additionnelle qui pourrait être allouée à la DG gestionnaire dans le cadre de la procédure d’allocation annuelle et compte tenu des contraintes budgétaires existantes.
+[FR-1130] ☐La proposition/l’initiative n’engendre pas l’utilisation de ressources humaines.
+[FR-1131] ☐La proposition/l’initiative engendre l’utilisation de ressources humaines, comme expliqué ci-après:
+[FR-1132] Estimation à exprimer en équivalents temps plein (ETP)
+[FR-1133] CRÉDITS VOTÉS
+[FR-1134] Année 2024
+[FR-1135] Année 2025
+[FR-1136] Année 2026
+[FR-1137] Année 2027
+[FR-1138] Emplois du tableau des effectifs (fonctionnaires et agents temporaires)
+[FR-1139] 20 01 02 01 (Au siège et dans les bureaux de représentation de la Commission)
+[FR-1140] 0
+[FR-1141] 0
+[FR-1142] 0
+[FR-1143] 0
+[FR-1144] 20 01 02 03 (Délégations de l’UE)
+[FR-1145] 0
+[FR-1146] 0
+[FR-1147] 0
+[FR-1148] 0
+[FR-1149] 01 01 01 01 (Recherche indirecte)
+[FR-1150] 0
+[FR-1151] 0
+[FR-1152] 0
+[FR-1153] 0
+[FR-1154] 01 01 01 11 (Recherche directe)
+[FR-1155] 0
+[FR-1156] 0
+[FR-1157] 0
+[FR-1158] 0
+[FR-1159] Autres lignes budgétaires (à préciser)
+[FR-1160] 0
+[FR-1161] 0
+[FR-1162] 0
+[FR-1163] 0
+[FR-1164] Personnel externe (en ETP)
+[FR-1165] 20 02 01 (AC, END de l’«enveloppe globale»)
+[FR-1166] 0
+[FR-1167] 0
+[FR-1168] 0
+[FR-1169] 0
+[FR-1170] 20 02 03 (AC, AL, END et JPD dans les délégations de l’UE)
+[FR-1171] 0
+[FR-1172] 0
+[FR-1173] 0
+[FR-1174] 0
+[FR-1175] Ligne d’appui administratif [XX.01.YY.YY]
+[FR-1176] - au siège
+[FR-1177] 0
+[FR-1178] 0
+[FR-1179] 0
+[FR-1180] 0
+[FR-1181] - dans les délégations de l’UE
+[FR-1182] 0
+[FR-1183] 0
+[FR-1184] 0
+[FR-1185] 0
+[FR-1186] 01 01 01 02 (AC, END - Recherche indirecte)
+[FR-1187] 0
+[FR-1188] 0
+[FR-1189] 0
+[FR-1190] 0
+[FR-1191] 01 01 01 12 (AC, END - Recherche directe)
+[FR-1192] 0
+[FR-1193] 0
+[FR-1194] 0
+[FR-1195] 0
+[FR-1196] Autres lignes budgétaires (à préciser) - Rubrique 7
+[FR-1197] 0
+[FR-1198] 0
+[FR-1199] 0
+[FR-1200] 0
+[FR-1201] Autres lignes budgétaires (à préciser) - Hors rubrique 7
+[FR-1202] 0
+[FR-1203] 0
+[FR-1204] 0
+[FR-1205] 0
+[FR-1206] TOTAL
+[FR-1207] 0
+[FR-1208] 0
+[FR-1209] 0
+[FR-1210] 0
+[FR-1211] RECETTES AFFECTÉES EXTERNES
+[FR-1212] Année 2024
+[FR-1213] Année 2025
+[FR-1214] Année 2026
+[FR-1215] Année 2027
+[FR-1216] Emplois du tableau des effectifs (fonctionnaires et agents temporaires)
+[FR-1217] 20 01 02 01 (Au siège et dans les bureaux de représentation de la Commission)
+[FR-1218] 0
+[FR-1219] 0
+[FR-1220] 0
+[FR-1221] 0
+[FR-1222] 20 01 02 03 (Délégations de l’UE)
+[FR-1223] 0
+[FR-1224] 0
+[FR-1225] 0
+[FR-1226] 0
+[FR-1227] 01 01 01 01 (Recherche indirecte)
+[FR-1228] 0
+[FR-1229] 0
+[FR-1230] 0
+[FR-1231] 0
+[FR-1232] 01 01 01 11 (Recherche directe)
+[FR-1233] 0
+[FR-1234] 0
+[FR-1235] 0
+[FR-1236] 0
+[FR-1237] Autres lignes budgétaires (à préciser)
+[FR-1238] 0
+[FR-1239] 0
+[FR-1240] 0
+[FR-1241] 0
+[FR-1242] Personnel externe (en équivalents temps plein)
+[FR-1243] 20 02 01 (AC, END de l’«enveloppe globale»)
+[FR-1244] 0
+[FR-1245] 0
+[FR-1246] 0
+[FR-1247] 0
+[FR-1248] 20 02 03 (AC, AL, END et JPD dans les délégations de l’UE)
+[FR-1249] 0
+[FR-1250] 0
+[FR-1251] 0
+[FR-1252] 0
+[FR-1253] Ligne d’appui administratif [XX.01.YY.YY]
+[FR-1254] - au siège
+[FR-1255] 0
+[FR-1256] 0
+[FR-1257] 0
+[FR-1258] 0
+[FR-1259] - dans les délégations de l’UE
+[FR-1260] 0
+[FR-1261] 0
+[FR-1262] 0
+[FR-1263] 0
+[FR-1264] 01 01 01 02 (AC, END - Recherche indirecte)
+[FR-1265] 0
+[FR-1266] 0
+[FR-1267] 0
+[FR-1268] 0
+[FR-1269] 01 01 01 12 (AC, END - Recherche directe)
+[FR-1270] 0
+[FR-1271] 0
+[FR-1272] 0
+[FR-1273] 0
+[FR-1274] Autres lignes budgétaires (à préciser) - Rubrique 7
+[FR-1275] 0
+[FR-1276] 0
+[FR-1277] 0
+[FR-1278] 0
+[FR-1279] Autres lignes budgétaires (à préciser) - Hors rubrique 7
+[FR-1280] 0
+[FR-1281] 0
+[FR-1282] 0
+[FR-1283] 0
+[FR-1284] TOTAL
+[FR-1285] 0
+[FR-1286] 0
+[FR-1287] 0
+[FR-1288] 0
+[FR-1289] TOTAL CRÉDITS VOTÉS + RECETTES AFFECTÉES EXTERNES
+[FR-1290] Année 2024
+[FR-1291] Année 2025
+[FR-1292] Année 2026
+[FR-1293] Année 2027
+[FR-1294] Emplois du tableau des effectifs (fonctionnaires et agents temporaires)
+[FR-1295] 20 01 02 01 (Au siège et dans les bureaux de représentation de la Commission)
+[FR-1296] 0
+[FR-1297] 0
+[FR-1298] 0
+[FR-1299] 0
+[FR-1300] 20 01 02 03 (Délégations de l’UE)
+[FR-1301] 0
+[FR-1302] 0
+[FR-1303] 0
+[FR-1304] 0
+[FR-1305] 01 01 01 01 (Recherche indirecte)
+[FR-1306] 0
+[FR-1307] 0
+[FR-1308] 0
+[FR-1309] 0
+[FR-1310] 01 01 01 11 (Recherche directe)
+[FR-1311] 0
+[FR-1312] 0
+[FR-1313] 0
+[FR-1314] 0
+[FR-1315] Autres lignes budgétaires (à préciser)
+[FR-1316] 0
+[FR-1317] 0
+[FR-1318] 0
+[FR-1319] 0
+[FR-1320] Personnel externe (en équivalents temps plein)
+[FR-1321] 20 02 01 (AC, END de l’«enveloppe globale»)
+[FR-1322] 0
+[FR-1323] 0
+[FR-1324] 0
+[FR-1325] 0
+[FR-1326] 20 02 03 (AC, AL, END et JPD dans les délégations de l’UE)
+[FR-1327] 0
+[FR-1328] 0
+[FR-1329] 0
+[FR-1330] 0
+[FR-1331] Ligne d’appui administratif [XX.01.YY.YY]
+[FR-1332] - au siège
+[FR-1333] 0
+[FR-1334] 0
+[FR-1335] 0
+[FR-1336] 0
+[FR-1337] - dans les délégations de l’UE
+[FR-1338] 0
+[FR-1339] 0
+[FR-1340] 0
+[FR-1341] 0
+[FR-1342] 01 01 01 02 (AC, END - Recherche indirecte)
+[FR-1343] 0
+[FR-1344] 0
+[FR-1345] 0
+[FR-1346] 0
+[FR-1347] 01 01 01 12 (AC, END - Recherche directe)
+[FR-1348] 0
+[FR-1349] 0
+[FR-1350] 0
+[FR-1351] 0
+[FR-1352] Autres lignes budgétaires (à préciser) - Rubrique 7
+[FR-1353] 0
+[FR-1354] 0
+[FR-1355] 0
+[FR-1356] 0
+[FR-1357] Autres lignes budgétaires (à préciser) - Hors rubrique 7
+[FR-1358] 0
+[FR-1359] 0
+[FR-1360] 0
+[FR-1361] 0
+[FR-1362] TOTAL
+[FR-1363] 0
+[FR-1364] 0
+[FR-1365] 0
+[FR-1366] 0
+[FR-1367] Personnel nécessaire à la mise en œuvre de la proposition (en ETP):
+[FR-1368] À couvrir par le personnel actuellement disponible dans les services de la Commission
+[FR-1369] Personnel supplémentaire exceptionnel*
+[FR-1370] À financer sur la rubrique 7 ou la recherche
+[FR-1371] À financer sur la ligne BA
+[FR-1372] À financer sur les redevances
+[FR-1373] Emplois du tableau des effectifs
+[FR-1374] s.o.
+[FR-1375] Personnel externe (AC, END, INT)
+[FR-1376] Description des tâches à effectuer par:
+[FR-1377] les fonctionnaires et agents temporaires
+[FR-1378] le personnel externe
+[FR-1379] Obligatoire: il convient d’indiquer dans le tableau figurant ci-dessous la meilleure estimation des investissements liés aux technologies numériques découlant de la proposition/de l’initiative.
+[FR-1380] À titre exceptionnel, lorsque la mise en œuvre de la proposition/de l’initiative l’exige, les crédits de la rubrique 7 doivent être présentés sur la ligne spécifique.
+[FR-1381] Les crédits des rubriques 1-6 doivent être présentés comme des «Dépenses pour les systèmes informatiques soutenant une politique consacrées aux programmes opérationnels». Ces dépenses correspondent au budget opérationnel à affecter à la réutilisation/à l’achat/au développement de plateformes et d’outils informatiques directement liés à la mise en œuvre de l’initiative et aux investissements qui y sont associés (par exemple, licences, études, stockage de données, etc.). Les informations figurant dans ce tableau doivent être cohérentes avec les données détaillées présentées à la section 4 «Dimensions numériques».
+[FR-1382] TOTAL des crédits numériques et informatiques
+[FR-1383] Année 2024
+[FR-1384] Année 2025
+[FR-1385] Année 2026
+[FR-1386] Année 2027
+[FR-1387] TOTAL CFP 2021-2027
+[FR-1388] RUBRIQUE 7
+[FR-1389] Dépenses informatiques (institutionnelles)
+[FR-1390] 0,000
+[FR-1391] 0,000
+[FR-1392] 0,000
+[FR-1393] 0,000
+[FR-1394] 0,000
+[FR-1395] Sous-total RUBRIQUE 7
+[FR-1396] 0,000
+[FR-1397] 0,000
+[FR-1398] 0,000
+[FR-1399] 0,000
+[FR-1400] 0,000
+[FR-1401] Hors RUBRIQUE 7
+[FR-1402] Dépenses pour les systèmes informatiques soutenant une politique consacrées aux programmes opérationnels
+[FR-1403] 0,000
+[FR-1404] 0,000
+[FR-1405] 0,000
+[FR-1406] 0,000
+[FR-1407] 0,000
+[FR-1408] Sous-total hors RUBRIQUE 7
+[FR-1409] 0,000
+[FR-1410] 0,000
+[FR-1411] 0,000
+[FR-1412] 0,000
+[FR-1413] 0,000
+[FR-1414] TOTAL
+[FR-1415] 0,000
+[FR-1416] 0,000
+[FR-1417] 0,000
+[FR-1418] 0,000
+[FR-1419] 0,000
+[FR-1420] La proposition/l’initiative:
+[FR-1421] ☐peut être intégralement financée par voie de redéploiement au sein de la rubrique concernée du cadre financier pluriannuel (CFP).
+[FR-1422] ☐nécessite l’utilisation de la marge non allouée sous la rubrique correspondante du CFP et/ou le recours aux instruments spéciaux comme le prévoit le règlement CFP.
+[FR-1423] ☐nécessite une révision du CFP.
+[FR-1424] La proposition/l’initiative:
+[FR-1425] ☐ne prévoit pas de cofinancement par des tierces parties
+[FR-1426] ☐prévoit le cofinancement par des tierces parties estimé ci‑après:
+[FR-1427] Crédits en Mio EUR (à la 3e décimale)
+[FR-1428] Année 2024
+[FR-1429] Année 2025
+[FR-1430] Année 2026
+[FR-1431] Année 2027
+[FR-1432] Total
+[FR-1433] Préciser l’organisme de cofinancement
+[FR-1434] TOTAL crédits cofinancés
+[FR-1435] ☐La proposition/l’initiative est sans incidence financière sur les recettes.
+[FR-1436] ☐La proposition/l’initiative a une incidence financière décrite ci‑après:
+[FR-1437] ☐sur les ressources propres
+[FR-1438] ☐sur les autres recettes
+[FR-1439] ☐veuillez indiquer si les recettes sont affectées à des lignes de dépenses
+[FR-1440] En Mio EUR (à la 3e décimale)
+[FR-1441] Ligne budgétaire de recettes:
+[FR-1442] Montants inscrits pour l’exercice en cours
+[FR-1443] Incidence de la proposition/de l’initiative
+[FR-1444] Année 2024
+[FR-1445] Année 2025
+[FR-1446] Année 2026
+[FR-1447] Année 2027
+[FR-1448] Article ..........
+[FR-1449] Pour les recettes affectées, préciser la(les) ligne(s) budgétaire(s) de dépenses concernée(s).
+[FR-1450] [...]
+[FR-1451] Autres remarques (relatives, par exemple, à la méthode/formule utilisée pour le calcul de l’incidence sur les recettes ou toute autre information).
+[FR-1452] [...]
+[FR-1453] Si l’initiative est considérée comme n’ayant pas d’exigences pertinentes en matière numérique, expliquer pourquoi les moyens numériques ne sont pas utilisés.
+[FR-1454] La proposition n’a pas de pertinence numérique, étant donné qu’elle n’introduit aucune obligation, technologie ou exigence en matière de données numériques. Son seul objectif est d’ajouter l’hydrogène comme carburant de référence au titre du règlement (UE) 2016/1628, permettant ainsi la réception par type des moteurs des EMNR fonctionnant à l’hydrogène dans le cadre réglementaire existant. Dans les faits, la mesure est facultative, créant une possibilité au niveau de la réglementation sans imposer de nouvelles exigences techniques ou numériques.
+[FR-1455] Dans le cas contraire, énumérer les exigences pertinentes en matière numérique dans le tableau ci-dessous:
+[FR-1456] Référence à l’exigence
+[FR-1457] Description de l’exigence
+[FR-1458] Acteurs visés ou concernés par l’exigence
+[FR-1459] Processus généraux
+[FR-1460] Catégories
+[FR-1461] Description générale des données relevant du champ d’application et de toute norme/spécification connexe
+[FR-1462] Type de données
+[FR-1463] Référence à la ou aux exigences
+[FR-1464] Norme et/ou spécification (le cas échéant)
+[FR-1465] Type de données #1
+[FR-1466] Type de données #2
+[FR-1467] Alignement sur la stratégie européenne pour les données
+[FR-1468] Expliquer comment la ou les exigences sont alignées sur la stratégie européenne pour les données
+[FR-1469] [...]
+[FR-1470] Alignement sur le principe «une fois pour toutes»
+[FR-1471] Expliquer comment le principe «une fois pour toutes» a été pris en considération et de quelle manière la possibilité de réutiliser des données existantes a été étudiée
+[FR-1472] [...]
+[FR-1473] Expliquer comment les données nouvellement créées sont faciles à trouver, accessibles, interopérables et réutilisables, et répondent à des normes de qualité élevée
+[FR-1474] [...]
+[FR-1475] Flux de données
+[FR-1476] Pour chaque flux de données, veuillez remplir le tableau ci-dessous:
+[FR-1477] Type de données
+[FR-1478] Référence(s) à l’exigence ou aux exigences
+[FR-1479] Acteur qui fournit les données
+[FR-1480] Acteur qui reçoit les données
+[FR-1481] Déclencheur de l’échange de données
+[FR-1482] Fréquence (le cas échéant)
+[FR-1483] Type de données #1
+[FR-1484] Type de données #2
+[FR-1485] Pour chaque solution numérique, fournir la référence à l’exigence ou aux exigences pertinentes en matière numérique et une description de la fonctionnalité requise de la solution numérique, et indiquer l’organisme qui en sera responsable, ainsi que d’autres aspects pertinents, tels que la possibilité de réutilisation et l’accessibilité. Enfin, expliquer si la solution numérique prévoit d’utiliser les technologies de l’IA.
+[FR-1486] Solution numérique
+[FR-1487] Référence(s) à la ou aux exigences
+[FR-1488] Principales fonctionnalités requises
+[FR-1489] Organisme responsable
+[FR-1490] Comment l’accessibilité est-elle prise en compte?
+[FR-1491] Comment la possibilité de réutilisation est-elle envisagée?
+[FR-1492] Utilisation des technologies de l’IA (le cas échéant)
+[FR-1493] Solution numérique #1
+[FR-1494] Solution numérique #2
+[FR-1495] Pour chaque solution numérique, expliquer comment la solution numérique se conforme aux exigences et obligations du cadre de l’UE en matière de cybersécurité, ainsi qu’aux autres politiques numériques et aux dispositions législatives applicables (eIDAS, portail numérique unique, etc.).
+[FR-1496] Solution numérique #1
+[FR-1497] Politique numérique et/ou sectorielle (le cas échéant)
+[FR-1498] Expliquer de quelle manière la solution s’aligne sur l’élément en question
+[FR-1499] Règlement sur l’IA
+[FR-1500] Cadre de l’UE en matière de cybersécurité
+[FR-1501] eIDAS
+[FR-1502] Portail numérique unique et IMI
+[FR-1503] Autres
+[FR-1504] Solution numérique #2
+[FR-1505] Politique numérique et/ou sectorielle (le cas échéant)
+[FR-1506] Expliquer de quelle manière la solution s’aligne sur l’élément en question
+[FR-1507] Règlement sur l’IA
+[FR-1508] Cadre de l’UE en matière de cybersécurité
+[FR-1509] eIDAS
+[FR-1510] Portail numérique unique et IMI
+[FR-1511] Autres
+[FR-1512] Décrire le ou les services publics numériques concernés par les exigences
+[FR-1513] Service public numérique ou catégorie de services publics numériques
+[FR-1514] Description
+[FR-1515] Référence(s) à la ou aux exigences
+[FR-1516] Solution(s) interopérable(s) pour l’Europe (SANS OBJET)
+[FR-1517] Autre(s) solution(s) d’interopérabilité
+[FR-1518] Service public numérique #1
+[FR-1519] Catégorie de services publics numériques selon la CFAP #1
+[FR-1520] Évaluer l’incidence de la ou des exigences sur l’interopérabilité transfrontière
+[FR-1521] Service public numérique #1
+[FR-1522] Évaluation
+[FR-1523] Mesure(s)
+[FR-1524] Obstacles potentiels restants (le cas échéant)
+[FR-1525] Alignement sur les politiques numériques et sectorielles existantes. Énumérer les politiques numériques et sectorielles applicables recensées.
+[FR-1526] Politique numérique ou sectorielle #1 Politique numérique ou sectorielle #2 Politique numérique ou sectorielle #3
+[FR-1527] Obstacle #1 Obstacle #2 Obstacle #3
+[FR-1528] Mesures organisationnelles en faveur d’une fourniture transfrontière sans heurts de services publics numériques. Énumérer les mesures de gouvernance prévues.
+[FR-1529] Mesure de gouvernance #1 Mesure de gouvernance #2 Mesure de gouvernance #3
+[FR-1530] Obstacle #1 Obstacle #2 Obstacle #3
+[FR-1531] Mesures prises pour garantir une compréhension commune des données. Énumérer ces mesures.
+[FR-1532] Mesure #1 Mesure #2 Mesure #3
+[FR-1533] Obstacle #1 Obstacle #2 Obstacle #3
+[FR-1534] Utilisation de spécifications et de normes techniques ouvertes retenues d’un commun accord. Énumérer ces mesures.
+[FR-1535] Mesure #1 Mesure #2 Mesure #3
+[FR-1536] Obstacle #1 Obstacle #2 Obstacle #3
+[FR-1537] Pour chaque mesure de soutien à la mise en œuvre numérique, compléter le tableau ci-dessous
+[FR-1538] Description de la mesure
+[FR-1539] Référence(s) à la ou aux exigences
+[FR-1540] Rôle de la Commission (le cas échéant)
+[FR-1541] Acteurs à associer (le cas échéant)
+[FR-1542] Calendrier prévu (le cas échéant)
+[FR-1543] Mesure #1
+[FR-1544] Mesure #2
+[FR-1545] Mesure #3

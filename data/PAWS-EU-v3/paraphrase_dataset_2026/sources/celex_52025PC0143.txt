@@ -1,0 +1,343 @@
+# RELEASE celex_52025PC0143
+
+## EN  http://publications.europa.eu/resource/celex/52025PC0143
+TITLE: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/1727 as regards the extension of the timeframe for the establishment of the Eurojust case management system
+[EN-00] (heading) amending Regulation (EU) 2018/1727 as regards the extension of the timeframe for the establishment of the Eurojust case management system
+[EN-01] (heading) 1.CONTEXT OF THE PROPOSAL
+[EN-02] (heading) •Reasons for and objectives of the proposal
+[EN-03] Eurojust, the European Union Agency for Criminal Justice Cooperation, supports the cooperation and coordination between national competent authorities in the investigation and prosecution of serious cross-border crime cases.
+[EN-04] The National Member of the Member State requesting Eurojust’s support opens a case in the Eurojust Case Management System (CMS) and uses this IT-system to exchange case related information with the National Members of the other Member States (or liaison prosecutors in case of third countries) involved in the specific case. The purpose of the CMS is to facilitate the storage and exchange of sensitive personal operational data in a secure manner, in full compliance with data protection safeguards, and respecting strict retention periods. The CMS is thereby the beating heart of Eurojust’s support to national authorities.
+[EN-05] The current CMS is technically outdated, which was one of the reasons for the Commission to propose an amendment to the Eurojust Regulation in 2021, which was adopted as Regulation (EU) 2023/2131 as regards digital information exchange in terrorism cases. The latter Regulation includes provisions on the CMS enabling a new, more flexible technical design, and providing for a transitional period, which allows the continued use of the ‘old’ CMS until 1 December 2025. The Commission’s proposal was accompanied by a legislative financial statement to ensure that Eurojust would receive the necessary financial and human resources to set-up the new CMS with all necessary functionalities until this deadline.
+[EN-06] In a letter to the Commission sent in December 2024, Eurojust raised its concern about its ability to comply with the statutory deadline for the set-up of the new CMS. This has been confirmed in later discussions. The main reasons for the delay are difficulties with the external contractor supporting the development of the ‘new’ CMS. Additionally, the migration of data from the ‘old’ to the ‘new’ CMS and the verification of data is taking much more time than anticipated, in particular as it requires manual interventions due to the complicated structure of the ‘old’ CMS and the involvement of the national desks.
+[EN-07] The Eurojust Regulation obliges Eurojust to store all operational personal data in the CMS and sets out a prohibition to store operational personal data elsewhere. The relevant transitional provision in the Eurojust Regulation was proposed with the explicit purpose to allow Eurojust to continue to use the old CMS until the statutory deadline of 1 December 2025, but at the same time to set a final time limit to such use.
+[EN-08] Using the ‘old’ CMS beyond the transitional period provided for in the Eurojust Regulation would expose Eurojust to liability for the unlawful processing of operational personal data. Such unlawful processing of data could be challenged in national judicial procedures and ultimately be brought before the European Court of Justice. National courts might consequently consider information and evidence exchanged with the support of Eurojust inadmissible, which could have a negative impact on the prosecution of the crime at hand, and which could have a significant negative impact on the combat against serious cross-border crime and the security in the Union.
+[EN-09] As the transitional rules for Eurojust’s “Core International Crimes Evidence Database”, in which evidence relating to international crimes including the crime of aggression against Ukraine is stored, and which was established based on Regulation (EU) 2022/838, are also linked to the statutory deadline of 1 December 2025, such concerns apply equally to evidence stored in that database. The failure to integrate that database into the ‘new’ CMS and the continued processing of data outside of the ‘new’ CMS after 1 December 2025 could negatively impact the admissibility of the evidence collected in the framework of the International Centre for the Prosecution of the Crime of Aggression against Ukraine, embedded in Eurojust, which could even have adverse effects on prosecutions before a future Special Tribunal for the Crime of Aggression against Ukraine.
+[EN-10] Therefore, the Commission is proposing a technical amendment to the relevant provision of the Eurojust Regulation to ensure that the use of the ‘old’ CMS remains lawful until the "new" CMS is fully operational, and the relevant data has been transferred to the ‘new’ CMS.
+[EN-11] (heading) •Consistency with existing policy provisions in the policy area
+[EN-12] The set-up of a new, state-of-the-art CMS for Eurojust, including a better integrated, updated European Judicial Counter-Terrorism Register, is in line with the Digitalisation of Justice Strategy, the EU Security Union Strategy and the Counter-Terrorism Agenda for the European Union.
+[EN-13] (heading) •Consistency with other Union policies
+[EN-14] The proposal is in line with the European data protection acquis. It sets out clear transitional rules applicable to the continued use of the ‘old’ CMS and the starting of the ‘new’ CMS and sets clear safeguards for the transitional period.
+[EN-15] The proposal is also in line with the overall digitalisation of the Area of Freedom, Security and Justice, in particular the interoperability framework. The ‘new’ CMS will enhance interoperability with other IT-systems established in the Area of Freedom Security and Justice and will facilitate exchanges and searches in the European Search Portal.
+[EN-16] (heading) 2.LEGAL BASIS, SUBSIDIARITY AND PROPORTIONALITY
+[EN-17] (heading) •Legal basis
+[EN-18] The legal basis of the amendment of Eurojust’s legal basis is Article 85 Treaty on the Functioning of the European Union (TFEU). Under Art. 85 TFEU, Eurojust’s structure, operation, field of action and tasks are to be determined by a regulation. This also includes the establishment and functioning of the Agency’s CMS.
+[EN-19] (heading) •Subsidiarity (for non-exclusive competence)
+[EN-20] According to the principle of subsidiarity laid down in Article 5(3) of the Treaty on European Union (TEU), action at EU level should only be taken when the aims cannot be sufficiently achieved by Member States alone and can therefore, by reason of the scale or effects of the proposed action, be better achieved at EU level. There is also a need to match the nature and intensity of a given measure to the identified problem.
+[EN-21] There is a specific need for EU action because the measures envisaged have an intrinsic EU dimension. They aim at improving the ability of Eurojust to act, through the exchange of operational personal data in the CMS in a secure manner. It is Eurojust’s mission to support and strengthen coordination and cooperation between national judicial authorities in relation to serious crime, including terrorism, affecting two or more Member States or requiring a prosecution on common bases. This objective can only be achieved at the EU level, in line with the subsidiarity principle. Member States cannot create a more appropriate legal framework for dealing with possible delays in the set-up of the ‘new’ CMS. It is therefore up to the EU to establish the legally binding instruments to achieve these results in line with the powers conferred upon it by the EU treaties.
+[EN-22] (heading) •Proportionality
+[EN-23] According to the principle of proportionality laid down in Article 5(4) TEU, there is a need to match the nature and intensity of a given measure to the identified problem. All problems addressed in this proposal call for EU-level support for Member States to tackle these problems effectively.
+[EN-24] This proposal aims at mitigating the delay in the set-up of the 'new' CMS and its significant consequences, by proposing a technical amendment of the relevant provision of the Eurojust Regulation to ensure that the use of the ‘old’ CMS remains lawful until the ‘new’ CMS is fully operational. Without this amendment, Eurojust is unable to continue storing operational personal data in the ‘old’ CMS after the expiry of the current statutory deadline, while it cannot store these data elsewhere. Consequently, it will not be able to fulfil its crucial role in supporting and strengthening cooperation between Member States’ national authorities in the investigation and prosecution of serious forms of crime, including terrorism. To enable Eurojust to fully perform its crucial task, it is necessary to ensure a transitional period that allows the migration from the ‘old’ to the ‘new’ CMS.
+[EN-25] Therefore, in line with the principle of proportionality, the proposal does not go beyond what is necessary to achieve this objective.
+[EN-26] (heading) •Choice of the instrument
+[EN-27] Under Article 85(1) TFEU, Eurojust's legal framework shall be defined by a Regulation. Any amendment of this legal framework also requires a regulation.
+[EN-28] (heading) 3.RESULTS OF EX-POST EVALUATIONS, STAKEHOLDER CONSULTATIONS AND IMPACT ASSESSMENTS
+[EN-29] (heading) •Ex-post evaluations/fitness checks of existing legislation
+[EN-30] Not Applicable
+[EN-31] (heading) •Stakeholder consultations
+[EN-32] Not Applicable
+[EN-33] (heading) •Collection and use of expertise
+[EN-34] Not Applicable
+[EN-35] (heading) •Impact assessment
+[EN-36] Not Applicable
+[EN-37] (heading) •Regulatory fitness and simplification
+[EN-38] Not Applicable
+[EN-39] (heading) •Fundamental rights
+[EN-40] The Eurojust CMS has been established to ensure the secure handling of operational personal data and compliance with retention periods set out in the Eurojust Regulation. To avoid any circumvention of these rules, the Eurojust Regulation prohibits to store operational personal data anywhere outside the CMS.
+[EN-41] To migrate data from the ‘old’ CMS to the ‘new’ CMS and to verify the correctness of the migrated data, the two systems will need to run in parallel for a certain period. That will lead to a duplication of data and impact the principle of data minimisation. However, the purpose of this temporary duplication is to enable the secure transition to the new technical infrastructure, which will consider the data protection by design principle and ensure at the same time highest ICT security standards and therefore provide better data protection safeguards by default. There is also no other, quicker means to migrate the data from the ’old’ to the ‘new’ CMS. Much of the data stored, for example attachments, have individualised access rights, which need to be maintained manually in the migration. In addition, each national desk stored data in a different manner, which is why this data needs to be migrated with support and involvement of the staff of each national desk. The migration is therefore also dependent on their workload and availability. The duplication is limited to the extent necessary. Eurojust may only use the ‘old’ CMS until the migration and verification of data is concluded, with a fixed maximum time limit of 1 December 2027. Therefore, this impact on data minimisation is justified.
+[EN-42] (heading) 4.BUDGETARY IMPLICATIONS
+[EN-43] This proposal does not have any budgetary implication for the EU budget.
+[EN-44] (heading) 5.OTHER ELEMENTS
+[EN-45] (heading) •Implementation plans and monitoring, evaluation and reporting arrangements
+[EN-46] Not Applicable
+[EN-47] (heading) •Explanatory documents (for directives)
+[EN-48] Not Applicable
+[EN-49] (heading) •Detailed explanation of the specific provisions of the proposal
+[EN-50] The proposed amendment extends the statutory deadline set out in Article 80(9) of Regulation (EU) 2018/1727 for maintaining the ‘old’ CMS and the establishment of the ‘new’ CMS from 1 December 2025 to 1 December 2027. This change will give Eurojust two additional years to ensure a successful transition to the ‘new’ case management system.
+[EN-51] In addition, following the last half-sentence of Article 80(9) of Regulation (EU) 2018/1727, which provides that the ‘old’ CMS would need to stop operations, when the ‘new’ CMS has taken up operations, an additional half-sentence is added to ensure that Eurojust can migrate the data from the ‘old’ CMS to the ‘new’ CMS. The migration from the ‘old’ to the ‘new’ CMS requires significant manual intervention as every national desk of Eurojust stores information and attachments in a different way, a process which will require several months. After the data has been migrated, its accuracy will need to be verified before the ‘old’ CMS can stop operations. However, this transitional phase must be limited in time. The ‘old’ CMS may only be used until the ‘new’ CMS is in place and the migration and verification of the accuracy of the data have been completed, or until the final statutory deadline of 1 December 2027, beyond which the ‘old’ CMS may not be used anymore. This extended statutory deadline gives Eurojust enough time to establish the ‘new’ CMS, while setting a maximum time limit in the legal basis itself.
+[EN-52] (heading) amending Regulation (EU) 2018/1727 as regards the extension of the timeframe for the establishment of the Eurojust case management system
+[EN-53] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 85 thereof,
+[EN-54] Having regard to the proposal from the European Commission,
+[EN-55] After transmission of the draft legislative act to the national parliaments,
+[EN-56] Acting in accordance with the ordinary legislative procedure,
+[EN-57] Whereas:
+[EN-58] (heading) Article 1
+[EN-59] In Article 80 of Regulation (EU) 2018/1727, paragraph 9 is replaced by the following:
+[EN-60] '9. Eurojust may continue to use the case management system composed of temporary work files and an index until 1 December 2027, unless the new case management system is already in place, and the migration of the data from the case management system composed of temporary work files and an index, and verification of their accuracy have been completed before.’
+[EN-61] (heading) Article 2
+[EN-62] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-63] (heading) 1.FRAMEWORK OF THE PROPOSAL/INITIATIVE
+[EN-64] (heading) 1.1.Title of the proposal/initiative
+[EN-65] Proposal for a Regulation of the European Parliament and the Council on the extension of the timeframe for the establishment of the Eurojust Case Management System and amending Regulation (EU) 2018/1727
+[EN-66] (heading) 1.2.Policy area(s) concerned
+[EN-67] Policy area: Justice and fundamental rights
+[EN-68] Activity: Investing in people, social cohesion and values
+[EN-69] 071007: European Union Agency for Criminal Justice Cooperation (Eurojust)
+[EN-70] (heading) 1.3.Objective(s)
+[EN-71] (heading) 1.3.1.General objective(s)
+[EN-72] Based on amending Regulation 2023/2131, Eurojust is working on the set-up of a new case management system (CMS). Due to delays in the development by the external contractor and the long period the migration of data will require, Eurojust will not be able to set-up the “new” CMS and to migrate all operational data from the “old” to the “new” CMS within the legal deadline. The overall objective is to ensure the continued legality of data processing at Eurojust by extending the legal deadline for the set-up of the “new” CMS.
+[EN-73] (heading) 1.3.2.Specific objective(s)
+[EN-74] The specific objective derives from the general objective as outlined above:
+[EN-75] Specific objective 1:
+[EN-76] To ensure that prosecution cases at national level supported by Eurojust cannot be challenged based on the claim that Eurojust held data in an unlawful manner.
+[EN-77] Specific objective 2:
+[EN-78] To ensure that Eurojust can test the new system and migrate the operational data from the old to the “new” CMS.
+[EN-79] (heading) 1.3.3.Expected result(s) and impact
+[EN-80] Specify the effects which the proposal/initiative should have on the beneficiaries/groups targeted.
+[EN-81] Smoothen the transition from the “old” to the “new” CMS and ensure the legality of the data throughout the process.
+[EN-82] (heading) 1.3.4.Indicators of performance
+[EN-83] Specify the indicators for monitoring progress and achievements.
+[EN-84] - Setup of the new CMS and migration of data from the “old” to the “new” CMS by the 1 December 2027.
+[EN-85] (heading) 1.4.The proposal/initiative relates to:
+[EN-86]  a new action
+[EN-87]  a new action following a pilot project / preparatory action
+[EN-88]  the extension of an existing action
+[EN-89]  a merger or redirection of one or more actions towards another/a new action
+[EN-90] (heading) 1.5.Grounds for the proposal/initiative
+[EN-91] (heading) 1.5.1.Requirement(s) to be met in the short or long term including a detailed timeline for roll-out of the implementation of the initiative
+[EN-92] Eurojust will have to finalise the development, consult the European Data Protection Supervisor, set-up and test the “new” CMS and migrate the operational data from the “old” to the “new” CMS and verify the correctness of the data until 1 December 2027.
+[EN-93] (heading) 1.5.2.Added value of EU involvement (it may result from different factors, e.g. coordination gains, legal certainty, greater effectiveness or complementarities). For the purposes of this section 'added value of EU involvement' is the value resulting from EU action, that is additional to the value that would have been otherwise created by Member States alone.
+[EN-94] The “new” CMS will render Eurojust’s support to national competent authorities more efficient and facilitate the work of the Eurojust national desks significantly by digitalising processes. It will enable better identification of cross-border links between cases opened in different Member States and therefore enhance the fight against serious cross-border crime.
+[EN-95] (heading) 1.5.3.Lessons learned from similar experiences in the past
+[EN-96] The development of large IT projects often entails significant delays as the development is difficult to predict. Also here, the development was delayed by difficulties with the external contractor and unexpectedly and unpredictably long period, which the migration of operational data from the “old” to the “new” CMS will require. Hence, the deadline is extended for another two years.
+[EN-97] (heading) 1.5.4.Compatibility with the multiannual financial framework and possible synergies with other appropriate instruments
+[EN-98] This proposal does not have any budgetary implication for the EU budget. The budgetary impact for the set-up of the “new” CMS is already covered by the legislative financial statement accompagnying Regulation (EU) 2023/2131.
+[EN-99] (heading) 1.5.5.Assessment of the different available financing options, including scope for redeployment
+[EN-100] This initiative is already covered by the legislative financial statement accompanying Regulation (EU) 2023/2131.
+[EN-101] (heading) 1.6.Duration of the proposal/initiative and of its financial impact
+[EN-102] Not applicable
+[EN-103] (heading) 1.7.Method(s) of budget implementation planned
+[EN-104] Not applicable
+[EN-105] (heading) 2.MANAGEMENT MEASURES
+[EN-106] Not applicable
+[EN-107] (heading) 3.ESTIMATED FINANCIAL IMPACT OF THE PROPOSAL/INITIATIVE
+[EN-108] Not applicable
+[EN-109] (heading) 4.Digital dimensions
+[EN-110] This proposal provides for the extension of the timeframe for the establishment of the new Eurojust case management system in order to allow Eurojust to test and ensure the operationality and interoperability of this new system, as well as to allow the relevant data migration. Although the proposal amends the Regulation (EU) 2018/1727, which is part of the digitalisation of justice package, it does not introduce any new requirements of digital relevance. Consequently, the ‘digital by default’ principle does not apply. While the establishment of the “new” CMS is clearly of high digital relevance, it falls outside the scope of this digital statement.
+
+## DE  http://publications.europa.eu/resource/celex/52025PC0143
+TITLE: 
+[DE-00] (heading) zur Änderung der Verordnung (EU) 2018/1727 hinsichtlich der Verlängerung des Zeitrahmens für die Einrichtung des Fallbearbeitungssystems von Eurojust
+[DE-01] (heading) 1KONTEXT DES VORSCHLAGS
+[DE-02] (heading) •Gründe und Ziele des Vorschlags
+[DE-03] Eurojust, die Agentur der Europäischen Union für justizielle Zusammenarbeit in Strafsachen, unterstützt die Zusammenarbeit und Koordinierung zwischen den zuständigen nationalen Behörden bei der Ermittlung und Verfolgung von Fällen schwerer grenzüberschreitender Kriminalität.
+[DE-04] Das nationale Mitglied des Mitgliedstaats, der Eurojust um Unterstützung ersucht, legt einen Fall im Fallbearbeitungssystem von Eurojust an und nutzt dieses IT-System, um fallbezogene Informationen mit den nationalen Mitgliedern der an dem konkreten Fall beteiligten anderen Mitgliedstaaten (oder mit Verbindungsstaatsanwälten im Falle von Drittstaaten) auszutauschen. Das Fallbearbeitungssystem soll die sichere Speicherung und den sicheren Austausch sensibler operativer personenbezogener Daten unter uneingeschränkter Einhaltung der Datenschutzgarantien und unter Wahrung strenger Speicherfristen erleichtern. Das Fallbearbeitungssystem ist somit das Herzstück der Unterstützung der nationalen Behörden durch Eurojust.
+[DE-05] Das derzeitige Fallbearbeitungssystem ist technisch veraltet, was einer der Gründe für die Kommission war, im Jahr 2021 eine Änderung der Eurojust-Verordnung vorzuschlagen, die als Verordnung (EU) 2023/2131 im Hinblick auf digitalen Informationsaustausch in Terrorismusfällen angenommen wurde. Die letztgenannte Verordnung enthält Bestimmungen über das Fallbearbeitungssystem, die eine neue, flexiblere technische Gestaltung ermöglichen und einen Übergangszeitraum vorsehen, der die weitere Nutzung des „alten“ Fallbearbeitungssystems bis zum 1. Dezember 2025 ermöglicht. Dem Vorschlag der Kommission war ein Finanzbogen beigefügt, um sicherzustellen, dass Eurojust die erforderlichen finanziellen und personellen Ressourcen erhält, um das neue Fallbearbeitungssystem mit allen erforderlichen Funktionen bis zu dieser Frist einzurichten.
+[DE-06] In einem Schreiben an die Kommission vom Dezember 2024 äußerte Eurojust Bedenken hinsichtlich seiner Fähigkeit, die gesetzliche Frist für die Einrichtung des neuen Fallbearbeitungssystems einzuhalten. Dies wurde in späteren Diskussionen bestätigt. Der Verzögerung liegen hauptsächlich Schwierigkeiten mit dem externen Auftragnehmer zugrunde, der die Entwicklung des „neuen“ Fallbearbeitungssystems unterstützt. Darüber hinaus beansprucht die Migration von Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem und die Überprüfung der Daten viel mehr Zeit als erwartet, insbesondere da aufgrund der komplizierten Struktur des „alten“ Fallbearbeitungssystems manuelle Eingriffe erforderlich sind und die nationalen Verbindungsbüros einbezogen werden müssen.
+[DE-07] Die Eurojust-Verordnung verpflichtet Eurojust, alle operativen personenbezogenen Daten im Fallbearbeitungssystem zu speichern, und verbietet deren anderweitige Speicherung. Die entsprechende Übergangsbestimmung in der Eurojust-Verordnung wurde mit dem ausdrücklichen Zweck vorgeschlagen, Eurojust zu ermöglichen, das alte Fallbearbeitungssystem bis zur gesetzlichen Frist vom 1. Dezember 2025 weiter zu nutzen, zugleich aber eine letzte Frist für diese Nutzung festzulegen.
+[DE-08] Die Verwendung des „alten“ Fallbearbeitungssystems über den in der Eurojust-Verordnung vorgesehenen Übergangszeitraum hinaus würde Eurojust für die unrechtmäßige Verarbeitung operativer personenbezogener Daten haftbar machen. Eine solche unrechtmäßige Datenverarbeitung könnte in nationalen Gerichtsverfahren angefochten und letztlich vor den Europäischen Gerichtshof gebracht werden. Die nationalen Gerichte könnten daher Informationen und Beweismittel, die mit Unterstützung von Eurojust ausgetauscht werden, für unzulässig erachten, was sich negativ auf die Verfolgung der betreffenden Straftat auswirken und die Bekämpfung der schweren grenzüberschreitenden Kriminalität und die Sicherheit in der Union erheblich beeinträchtigen könnte.
+[DE-09] Da die Übergangsbestimmungen für die auf der Grundlage der Verordnung (EU) 2022/838 eingerichtete „Datenbank für Beweismittel für Kernverbrechen des Völkerstrafrechts“ von Eurojust, in der Beweismittel im Zusammenhang mit internationalen Straftaten, einschließlich des Verbrechens der Aggression gegen die Ukraine, gespeichert werden, ebenfalls mit der gesetzlichen Frist vom 1. Dezember 2025 verknüpft sind, gelten diese Bedenken auch für in dieser Datenbank gespeicherte Beweismittel. Das Versäumnis, diese Datenbank in das „neue“ Fallbearbeitungssystem zu integrieren, und die fortdauernde Verarbeitung von Daten außerhalb des „neuen“ Fallbearbeitungssystems nach dem 1. Dezember 2025 könnten sich negativ auf die Zulässigkeit der Beweismittel auswirken, die im Rahmen des in Eurojust eingegliederten Internationalen Zentrums für die Strafverfolgung des Verbrechens der Aggression gegen die Ukraine erhoben wurden, was sogar nachteilige Auswirkungen auf die Strafverfolgung vor einem künftigen Sondergerichtshof für das Verbrechen der Aggression gegen die Ukraine haben könnte.
+[DE-10] Daher schlägt die Kommission eine technische Änderung der betreffenden Bestimmung der Eurojust-Verordnung vor, um sicherzustellen, dass die Verwendung des „alten“ Fallbearbeitungssystems rechtmäßig bleibt, bis das „neue“ Fallbearbeitungssystem voll funktionsfähig ist und die einschlägigen Daten an das „neue“ Fallbearbeitungssystem übermittelt wurden.
+[DE-11] (heading) •Kohärenz mit den bestehenden Vorschriften in diesem Bereich
+[DE-12] Die Einrichtung eines neuen, hochmodernen Fallbearbeitungssystems für Eurojust, das auch ein besser integriertes und aktualisiertes europäisches Justizielles Terrorismusregister enthalten soll, steht im Einklang mit der Strategie für die Digitalisierung der Justiz, der EU-Strategie für eine Sicherheitsunion und der EU-Agenda für Terrorismusbekämpfung.
+[DE-13] (heading) •Kohärenz mit der Politik der Union in anderen Bereichen
+[DE-14] Der Vorschlag steht im Einklang mit dem Besitzstand der Union im Bereich des Datenschutzes. Er enthält klare Übergangsbestimmungen für die weitere Nutzung des „alten“ Fallbearbeitungssystems und die Inbetriebnahme des „neuen“ Fallbearbeitungssystems sowie klare Garantien für den Übergangszeitraum.
+[DE-15] Der Vorschlag steht auch im Einklang mit der allgemeinen Digitalisierung des Raums der Freiheit, der Sicherheit und des Rechts, insbesondere mit dem Interoperabilitätsrahmen. Das „neue“ Fallbearbeitungssystem soll die Interoperabilität mit anderen IT-Systemen im Raum der Freiheit, der Sicherheit und des Rechts verbessern und den Austausch und die Suche im Europäischen Suchportal erleichtern.
+[DE-16] (heading) 2RECHTSGRUNDLAGE, SUBSIDIARITÄT UND VERHÄLTNISMÄẞIGKEIT
+[DE-17] (heading) •Rechtsgrundlage
+[DE-18] Die Rechtsgrundlage für die Änderung der Rechtsgrundlage von Eurojust bildet Artikel 85 des Vertrags über die Arbeitsweise der Europäischen Union (AEUV). Gemäß Artikel 85 AEUV werden der Aufbau, die Arbeitsweise, der Tätigkeitsbereich und die Aufgaben von Eurojust in einer Verordnung festgelegt. Dies schließt auch die Einrichtung und die Funktionsweise des Fallbearbeitungssystems der Agentur ein.
+[DE-19] (heading) •Subsidiarität (bei nicht ausschließlicher Zuständigkeit)
+[DE-20] Gemäß dem Subsidiaritätsprinzip in Artikel 5 Absatz 3 des Vertrags über die Europäische Union sollte die EU nur dann tätig werden, wenn die Ziele auf Ebene der Mitgliedstaaten nicht ausreichend erreicht werden können und daher wegen des Umfangs und der Wirkungen der vorgeschlagenen Maßnahme besser auf Unionsebene zu verwirklichen sind. Außerdem müssen Art und Intensität einer bestimmten Maßnahme auf das festgestellte Problem abgestimmt werden.
+[DE-21] Es besteht ein besonderer Handlungsbedarf für die EU, da die geplanten Maßnahmen eine EU-Dimension aufweisen. Sie zielen darauf ab, die Handlungsfähigkeit von Eurojust durch den sicheren Austausch operativer personenbezogener Daten im Fallbearbeitungssystem zu verbessern. Eurojust hat die Aufgabe, die Koordinierung und Zusammenarbeit zwischen den nationalen Justizbehörden bei schweren Straftaten einschließlich Terrorismus, die zwei oder mehr Mitgliedstaaten betreffen oder eine Strafverfolgung auf gemeinsamer Grundlage erfordern, zu unterstützen und zu verstärken. Dieses Ziel kann im Einklang mit dem Subsidiaritätsprinzip nur auf EU-Ebene erreicht werden. Die Mitgliedstaaten können keinen geeigneteren Rechtsrahmen für den Umgang mit möglichen Verzögerungen bei der Einrichtung des „neuen“ Fallbearbeitungssystems schaffen. Es ist daher Aufgabe der EU, im Rahmen der ihr durch die EU-Verträge übertragenen Befugnisse die rechtlich verbindlichen Instrumente zur Erreichung dieser Ergebnisse zu schaffen.
+[DE-22] (heading) •Verhältnismäßigkeit
+[DE-23] Gemäß dem in Artikel 5 Absatz 4 EUV verankerten Grundsatz der Verhältnismäßigkeit müssen Art und Ausmaß einer Maßnahme auf das festgestellte Problem abgestimmt sein. Alle im vorliegenden Vorschlag angesprochenen Probleme erfordern eine Unterstützung der Mitgliedstaaten auf EU-Ebene, um diese Probleme wirksam anzugehen.
+[DE-24] Mit diesem Vorschlag sollen die Verzögerungen bei der Einrichtung des „neuen“ Fallbearbeitungssystems und ihre erheblichen Folgen abgemildert werden, indem eine technische Änderung der betreffenden Bestimmung der Eurojust-Verordnung vorgeschlagen wird, um sicherzustellen, dass die Nutzung des „alten“ Fallbearbeitungssystems rechtmäßig bleibt, bis das „neue“ Fallbearbeitungssystem voll funktionsfähig ist. Ohne diese Änderung ist Eurojust nicht in der Lage, operative personenbezogene Daten nach Ablauf der geltenden gesetzlichen Frist im „alten“ Fallbearbeitungssystem zu speichern; Eurojust darf diese Daten aber auch nicht anderweitig speichern. Folglich wird die Agentur nicht in der Lage sein, ihre entscheidende Rolle bei der Unterstützung und Stärkung der Zusammenarbeit zwischen den nationalen Behörden der Mitgliedstaaten bei der Ermittlung und Verfolgung von schweren Formen der Kriminalität, einschließlich des Terrorismus, wahrzunehmen. Damit Eurojust seine entscheidende Aufgabe in vollem Umfang erfüllen kann, muss ein Übergangszeitraum sichergestellt werden, der die Migration vom „alten“ zum „neuen“ Fallbearbeitungssystem ermöglicht.
+[DE-25] Daher geht der vorliegende Vorschlag entsprechend dem Grundsatz der Verhältnismäßigkeit nicht über das zur Erreichung seines Ziels erforderliche Maß hinaus.
+[DE-26] (heading) •Wahl des Instruments
+[DE-27] Gemäß Artikel 85 Absatz 1 AEUV wird der Rechtsrahmen von Eurojust durch eine Verordnung festgelegt. Jede Änderung dieses Rechtsrahmens erfordert auch eine Verordnung.
+[DE-28] (heading) 3ERGEBNISSE DER EX-POST-BEWERTUNG, DER KONSULTATION DER INTERESSENTRÄGER UND DER FOLGENABSCHÄTZUNG
+[DE-29] (heading) •Ex-post-Bewertung/Eignungsprüfungen bestehender Rechtsvorschriften
+[DE-30] entfällt
+[DE-31] (heading) •Konsultation der Interessenträger
+[DE-32] entfällt
+[DE-33] (heading) •Einholung und Nutzung von Expertenwissen
+[DE-34] entfällt
+[DE-35] (heading) •Folgenabschätzung
+[DE-36] entfällt
+[DE-37] (heading) •Effizienz der Rechtsetzung und Vereinfachung
+[DE-38] entfällt
+[DE-39] (heading) •Grundrechte
+[DE-40] Das Fallbearbeitungssystem von Eurojust wurde eingerichtet, um den sicheren Umgang mit operativen personenbezogenen Daten und die Einhaltung der in der Eurojust-Verordnung festgelegten Speicherfristen zu gewährleisten. Um eine Umgehung dieser Vorschriften zu vermeiden, ist es nach der Eurojust-Verordnung verboten, operative personenbezogene Daten außerhalb des Fallbearbeitungssystems zu speichern.
+[DE-41] Um Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem zu migrieren und die Richtigkeit der migrierten Daten zu überprüfen, müssen die beiden Systeme für einen bestimmten Zeitraum parallel laufen. Dies wird zu einer Duplizierung von Daten führen und sich auf den Grundsatz der Datenminimierung auswirken. Zweck dieser vorübergehenden Duplizierung ist es jedoch, den sicheren Übergang zu der neuen technischen Infrastruktur zu ermöglichen, die dem Grundsatz des Datenschutzes durch Technikgestaltung Rechnung trägt und gleichzeitig höchsten IKT-Sicherheitsstandards genügt und somit bessere Datenschutzgarantien durch datenschutzfreundliche Voreinstellungen bietet. Es gibt auch keine andere, schnellere Möglichkeit, die Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem zu migrieren. Für viele der gespeicherten Daten, so etwa Anhänge, gelten individualisierte Zugriffsrechte, die bei der Migration manuell verwaltet werden müssen. Darüber hinaus hat jedes nationale Verbindungsbüro Daten auf unterschiedliche Weise gespeichert, weshalb diese Daten mit Unterstützung und Beteiligung des Personals jedes nationalen Verbindungsbüros migriert werden müssen. Die Migration hängt daher auch von der Arbeitsbelastung und Verfügbarkeit dieses Personals ab. Die Duplizierung ist auf das erforderliche Maß beschränkt. Eurojust darf das „alte“ Fallbearbeitungssystem nur verwenden, bis die Migration und Überprüfung der Daten abgeschlossen ist, wobei als maximale Frist der 1. Dezember 2027 festgelegt worden ist. Daher ist diese Auswirkung auf die Datenminimierung gerechtfertigt.
+[DE-42] (heading) 4AUSWIRKUNGEN AUF DEN HAUSHALT
+[DE-43] Der Vorschlag hat keine Auswirkungen auf den EU-Haushalt.
+[DE-44] (heading) 5WEITERE ANGABEN
+[DE-45] (heading) •Durchführungspläne sowie Monitoring-, Bewertungs- und Berichterstattungsmodalitäten
+[DE-46] entfällt
+[DE-47] (heading) •Erläuternde Dokumente (bei Richtlinien)
+[DE-48] entfällt
+[DE-49] (heading) •Ausführliche Erläuterung einzelner Bestimmungen des Vorschlags
+[DE-50] Mit der vorgeschlagenen Änderung wird die in Artikel 80 Absatz 9 der Verordnung (EU) 2018/1727 festgelegte gesetzliche Frist für die Beibehaltung des „alten“ Fallbearbeitungssystems und die Einrichtung des „neuen“ Fallbearbeitungssystems vom 1. Dezember 2025 bis zum 1. Dezember 2027 verlängert. Durch diese Änderung erhält Eurojust zwei weitere Jahre, um einen erfolgreichen Übergang zum „neuen“ Fallbearbeitungssystem zu gewährleisten.
+[DE-51] Zudem wird nach Artikel 80 Absatz 9 letzter Halbsatz der Verordnung (EU) 2018/1727, wonach das „alte“ Fallbearbeitungssystem den Betrieb einstellen müsste, wenn das „neue“ Fallbearbeitungssystem den Betrieb aufgenommen hat, ein zusätzlicher Halbsatz hinzugefügt, um sicherzustellen, dass Eurojust die Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem migrieren kann. Die Migration vom „alten“ zum „neuen“ Fallbearbeitungssystem erfordert erhebliche manuelle Eingriffe, da jedes nationale Verbindungsbüro von Eurojust Informationen und Anhänge auf unterschiedliche Weise speichert, sodass dieser Vorgang mehrere Monate in Anspruch nehmen wird. Nachdem die Daten migriert wurden, muss ihre Richtigkeit überprüft werden, bevor das „alte“ Fallbearbeitungssystem den Betrieb einstellen kann. Diese Übergangsphase muss jedoch zeitlich begrenzt sein. Das „alte“ Fallbearbeitungssystem darf nur verwendet werden, bis das „neue“ Fallbearbeitungssystem eingerichtet ist und die Migration und die Überprüfung der Richtigkeit der Daten abgeschlossen sind, wobei die endgültige gesetzliche Frist der 1. Dezember 2027 ist; nach Ablauf dieser Frist darf das „alte“ Fallbearbeitungssystem nicht mehr verwendet werden. Mit dieser verlängerten gesetzlichen Frist erhält Eurojust genügend Zeit, um das „neue“ Fallbearbeitungssystem einzurichten, und wird zugleich eine maximale Frist in der Rechtsgrundlage selbst festgelegt.
+[DE-52] (heading) zur Änderung der Verordnung (EU) 2018/1727 hinsichtlich der Verlängerung des Zeitrahmens für die Einrichtung des Fallbearbeitungssystems von Eurojust
+[DE-53] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 85,
+[DE-54] auf Vorschlag der Europäischen Kommission,
+[DE-55] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-56] gemäß dem ordentlichen Gesetzgebungsverfahren,
+[DE-57] in Erwägung nachstehender Gründe:
+[DE-58] (heading) Artikel 1
+[DE-59] Artikel 80 Absatz 9 der Verordnung (EU) 2018/1727 erhält folgende Fassung:
+[DE-60] „(9) Eurojust kann das Fallbearbeitungssystem, das aus befristet geführten Arbeitsdateien und einem Index besteht, bis zum 1. Dezember 2027 weiterverwenden, es sei denn, das neue Fallbearbeitungssystem ist bereits eingerichtet und die Migration der Daten von dem aus befristet geführten Arbeitsdateien und einem Index bestehenden Fallbearbeitungssystem sowie die Überprüfung ihrer Richtigkeit wurden zuvor abgeschlossen.“
+[DE-61] (heading) Artikel 2
+[DE-62] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-63] (heading) 1RAHMEN DES VORSCHLAGS/DER INITIATIVE
+[DE-64] (heading) 1.1Bezeichnung des Vorschlags/der Initiative
+[DE-65] Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates zur Verlängerung des Zeitrahmens für die Einrichtung des Fallbearbeitungssystems von Eurojust und zur Änderung der Verordnung (EU) 2018/1727
+[DE-66] (heading) 1.2Politikbereich(e)
+[DE-67] Politikbereich: Justiz und Grundrechte
+[DE-68] Tätigkeit: In Menschen investieren, sozialer Zusammenhalt und Werte
+[DE-69] 071007: Agentur der Europäischen Union für justizielle Zusammenarbeit in Strafsachen (Eurojust)
+[DE-70] (heading) 1.3Ziel(e)
+[DE-71] (heading) 1.3.1Allgemeine(s) Ziel(e)
+[DE-72] Auf der Grundlage der Änderungsverordnung (EU) 2023/2131 arbeitet Eurojust an der Einrichtung eines neuen Fallbearbeitungssystems. Aufgrund von Verzögerungen bei der Entwicklung durch den externen Auftragnehmer und des langen Zeitraums, den die Datenmigration erfordert, wird Eurojust nicht in der Lage sein, innerhalb der gesetzlichen Frist das „neue“ Fallbearbeitungssystem einzurichten und alle operativen Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem zu migrieren. Das übergeordnete Ziel besteht darin, die fortlaufende Rechtmäßigkeit der Datenverarbeitung bei Eurojust durch eine Verlängerung der gesetzlichen Frist für die Einrichtung des „neuen“ Fallbearbeitungssystems zu gewährleisten.
+[DE-73] (heading) 1.3.2Einzelziel(e)
+[DE-74] Das Einzelziel ergibt sich aus dem oben dargelegten allgemeinen Ziel:
+[DE-75] Einzelziel Nr. 1:
+[DE-76] Es soll sichergestellt werden, dass Fälle von Strafverfolgung auf nationaler Ebene, die von Eurojust unterstützt werden, nicht unter Berufung darauf angefochten werden können, Eurojust habe Daten unrechtmäßig gespeichert.
+[DE-77] Einzelziel Nr. 2:
+[DE-78] Es soll sichergestellt werden, dass Eurojust das neue System testen und die operativen Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem migrieren kann.
+[DE-79] (heading) 1.3.3Erwartete Ergebnisse und Auswirkungen
+[DE-80] Bitte geben Sie an, wie sich der Vorschlag/die Initiative auf die Begünstigten/Zielgruppen auswirken sollte.
+[DE-81] Erleichterung des Übergangs vom „alten“ zum „neuen“ Fallbearbeitungssystem und Sicherstellung der Rechtmäßigkeit der Datenverarbeitung während des gesamten Prozesses.
+[DE-82] (heading) 1.3.4Leistungsindikatoren
+[DE-83] Bitte geben Sie an, anhand welcher Indikatoren die Fortschritte und Ergebnisse verfolgt werden sollen.
+[DE-84] – Einrichtung des neuen Fallbearbeitungssystems und Datenmigration vom „alten“ zum „neuen“ Fallbearbeitungssystem bis zum 1. Dezember 2027.
+[DE-85] (heading) 1.4Der Vorschlag/Die Initiative betrifft
+[DE-86]  eine neue Maßnahme
+[DE-87]  eine neue Maßnahme im Anschluss an ein Pilotprojekt/eine vorbereitende Maßnahme
+[DE-88]  die Verlängerung einer bestehenden Maßnahme
+[DE-89]  die Zusammenführung mehrerer Maßnahmen oder die Neuausrichtung mindestens einer Maßnahme
+[DE-90] (heading) 1.5Begründung des Vorschlags/der Initiative
+[DE-91] (heading) 1.5.1Kurz- oder langfristig zu deckender Bedarf, einschließlich einer detaillierten Zeitleiste für die Durchführung der Initiative
+[DE-92] Eurojust muss bis zum 1. Dezember 2027 die Entwicklung abschließen, den Europäischen Datenschutzbeauftragten konsultieren, das „neue“ Fallbearbeitungssystem einrichten und testen, die operativen Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem migrieren und die Richtigkeit der Daten überprüfen.
+[DE-93] (heading) 1.5.2Mehrwert aufgrund des Tätigwerdens der EU (kann sich aus unterschiedlichen Faktoren ergeben, z. B. Vorteile durch Koordinierung, Rechtssicherheit, größerer Wirksamkeit oder Komplementarität). Für die Zwecke dieses Abschnitts bezeichnet der Ausdruck „Mehrwert aufgrund des Tätigwerdens der EU“ den Wert, der sich aus dem Tätigwerden der EU ergibt und den Wert ergänzt, der andernfalls allein von den Mitgliedstaaten geschaffen worden wäre.
+[DE-94] Das „neue“ Fallbearbeitungssystem wird die Unterstützung der zuständigen nationalen Behörden durch Eurojust effizienter machen und die Arbeit der nationalen Eurojust-Verbindungsbüros durch die Digitalisierung der Verfahren erheblich erleichtern. Es wird eine bessere Ermittlung grenzüberschreitender Verbindungen zwischen in verschiedenen Mitgliedstaaten eingeleiteten Fällen ermöglichen und somit die Bekämpfung der schweren grenzüberschreitenden Kriminalität verbessern.
+[DE-95] (heading) 1.5.3Aus früheren ähnlichen Maßnahmen gewonnene Erkenntnisse
+[DE-96] Die Entwicklung großer IT-Projekte bringt aufgrund unvorhersehbarer Umstände häufig erhebliche Verzögerungen mit sich. Auch hier verzögerte sich die Entwicklung durch Schwierigkeiten mit dem externen Auftragnehmer sowie unerwartete und unvorhersehbar lange Zeiträume, die die Migration operativer Daten vom „alten“ zum „neuen“ Fallbearbeitungssystem erfordern wird. Daher wird die Frist um weitere zwei Jahre verlängert.
+[DE-97] (heading) 1.5.4Vereinbarkeit mit dem Mehrjährigen Finanzrahmen sowie mögliche Synergieeffekte mit anderen geeigneten Instrumenten
+[DE-98] Der Vorschlag hat keine Auswirkungen auf den EU-Haushalt. Die Auswirkungen der Einrichtung des „neuen“ Fallbearbeitungssystems auf den Haushalt sind bereits im Finanzbogen zur Verordnung (EU) 2023/2131 aufgeführt.
+[DE-99] (heading) 1.5.5Bewertung der verschiedenen verfügbaren Finanzierungsoptionen, einschließlich der Möglichkeiten für eine Umschichtung
+[DE-100] Diese Initiative ist bereits im Finanzbogen zur Verordnung (EU) 2023/2131 aufgeführt.
+[DE-101] (heading) 1.6Laufzeit der vorgeschlagenen Maßnahme/der Initiative und Dauer der finanziellen Auswirkungen
+[DE-102] entfällt
+[DE-103] (heading) 1.7Vorgeschlagene Haushaltsvollzugsart(en)
+[DE-104] entfällt
+[DE-105] (heading) 2VERWALTUNGSMAẞNAHMEN
+[DE-106] entfällt
+[DE-107] (heading) 3GESCHÄTZTE FINANZIELLE AUSWIRKUNGEN DES VORSCHLAGS/DER INITIATIVE
+[DE-108] entfällt
+[DE-109] (heading) 4Digitale Aspekte
+[DE-110] Dieser Vorschlag sieht eine Verlängerung des Zeitrahmens für die Einrichtung des neuen Fallbearbeitungssystems von Eurojust vor, damit Eurojust die Funktionsfähigkeit und Interoperabilität dieses neuen Systems testen und sicherstellen und die entsprechende Datenmigration durchführen kann. Mit dem Vorschlag wird zwar die Verordnung (EU) 2018/1727 geändert, die Teil des Pakets zur Digitalisierung der Justiz ist, doch werden keine neuen Anforderungen von digitaler Relevanz eingeführt. Folglich findet der Grundsatz „standardmäßig digital“ keine Anwendung. Die Einrichtung des „neuen“ Fallbearbeitungssystems ist zwar eindeutig von großer digitaler Relevanz, fällt aber nicht in den Anwendungsbereich dieses Digitalbogens.
+
+## FR  http://publications.europa.eu/resource/celex/52025PC0143
+TITLE: 
+[FR-00] (heading) modifiant le règlement (UE) 2018/1727 en ce qui concerne la prorogation du délai pour la mise en place du système de gestion des dossiers d’Eurojust
+[FR-01] (heading) 1.CONTEXTE DE LA PROPOSITION
+[FR-02] (heading) •Justification et objectifs de la proposition
+[FR-03] Eurojust, l’Agence de l’Union européenne pour la coopération judiciaire en matière pénale, appuie la coordination et la coopération entre les autorités nationales chargées des enquêtes et des poursuites dans les affaires de criminalité transfrontière grave.
+[FR-04] Le membre national de l’État membre qui demande le soutien d’Eurojust ouvre un dossier dans le système de gestion des dossiers (CMS) d’Eurojust et utilise ce système informatique pour échanger des informations relatives à ce dossier avec les membres nationaux des autres États membres (ou les procureurs de liaison dans le cas de pays tiers) concernés par le dossier en question. Le CMS a pour objet de faciliter le stockage et l’échange sécurisés des données opérationnelles à caractère personnel sensibles, dans le plein respect des garanties en matière de protection des données et la stricte observation des durées de conservation. Le CMS est donc au cœur du soutien apporté par Eurojust aux autorités nationales.
+[FR-05] Le CMS actuel est techniquement obsolète, ce qui a été l’une des raisons pour lesquelles la Commission a proposé une modification du règlement Eurojust en 2021, modification qui a pris la forme du règlement (UE) 2023/2131 en ce qui concerne l’échange d’informations numériques dans les affaires de terrorisme. Ce dernier règlement comprend des dispositions relatives au CMS qui permettent une conception technique nouvelle et plus souple et qui prévoient une période transitoire, de sorte que l’«ancien» CMS pourra continuer d’être utilisé jusqu’au 1er décembre 2025. La proposition de la Commission était accompagnée d’une fiche financière législative afin de garantir qu’Eurojust recevrait, jusqu’à cette échéance, les ressources financières et humaines nécessaires pour mettre en place le nouveau CMS doté de toutes les fonctionnalités requises.
+[FR-06] Dans une lettre envoyée à la Commission en décembre 2024, Eurojust a fait part de ses craintes quant à sa capacité à respecter le délai légal fixé pour la mise en place du nouveau CMS. Celles-ci se sont confirmées lors de discussions ultérieures. Les principales raisons du retard pris sont les difficultés rencontrées avec le contractant externe chargé de soutenir le développement du «nouveau» CMS. En outre, la migration des données de l’«ancien» vers le «nouveau» CMS et la vérification de ces données prennent beaucoup plus de temps que prévu, notamment parce qu’elles nécessitent des interventions manuelles du fait de la complexité de la structure de l’«ancien» CMS et de la participation des bureaux nationaux.
+[FR-07] Le règlement Eurojust oblige Eurojust à stocker toutes les données opérationnelles à caractère personnel dans le CMS et interdit de stocker ces données à un autre endroit. La disposition transitoire pertinente du règlement Eurojust a été proposée dans le but explicite de permettre à Eurojust de continuer à utiliser l’ancien CMS jusqu’à l’échéance légale du 1er décembre 2025, tout en fixant un délai ultime à cette utilisation.
+[FR-08] L’utilisation de l’«ancien» CMS au-delà de la période transitoire prévue par le règlement Eurojust exposerait Eurojust au risque d’un traitement illicite de données opérationnelles à caractère personnel. Ce traitement illicite de données pourrait être contesté dans le cadre de procédures judiciaires nationales et, en dernier ressort, être porté devant la Cour de justice de l’Union européenne. Des juridictions nationales pourraient dès lors considérer des informations et éléments de preuve échangés avec le concours d’Eurojust comme irrecevables, ce qui pourrait avoir une incidence négative sur les poursuites concernant l’infraction en cause, et ce qui pourrait grandement porter atteinte à la lutte contre les formes graves de criminalité transfrontière et à la sécurité dans l’Union.
+[FR-09] Étant donné que les règles transitoires applicables à la base de données d’Eurojust sur les preuves de grands crimes internationaux, dans laquelle sont stockés des éléments de preuve relatifs à des crimes internationaux, y compris le crime d’agression contre l’Ukraine, et qui ont été établies sur le fondement du règlement (UE) 2022/838, sont également liées au délai légal du 1er décembre 2025, ces préoccupations valent également pour les éléments de preuve stockés dans cette base de données. L’absence d’intégration de cette base de données dans le «nouveau» CMS et la poursuite du traitement des données en dehors du «nouveau» CMS après le 1er décembre 2025 pourraient compromettre la recevabilité des éléments de preuve recueillis dans le cadre du centre international chargé des poursuites pour le crime d’agression contre l’Ukraine, intégré au sein d’Eurojust, ce qui pourrait même avoir des effets négatifs sur les poursuites devant un futur tribunal spécial chargé de juger le crime d’agression contre l’Ukraine.
+[FR-10] Par conséquent, la Commission propose une modification technique de la disposition pertinente du règlement Eurojust afin de garantir que l’utilisation de l’«ancien» CMS reste licite jusqu’à ce que le «nouveau» CMS soit pleinement opérationnel et que les données pertinentes aient été transférées vers ce dernier.
+[FR-11] (heading) •Cohérence avec les dispositions existantes dans le domaine d’action
+[FR-12] La mise en place d’un nouveau CMS, à la pointe de la technologie, pour Eurojust, comprenant un registre judiciaire européen antiterroriste mieux intégré et mis à jour, est conforme à la stratégie de numérisation de la justice, à la stratégie de l’UE pour l’union de la sécurité et au programme de lutte antiterroriste pour l’UE
+[FR-13] (heading) •Cohérence avec les autres politiques de l’Union
+[FR-14] La présente proposition est conforme à l’acquis européen en matière de protection des données. Elle fixe des règles transitoires claires pour la poursuite de l’utilisation de l’«ancien» CMS et pour la mise en service du «nouveau» CMS, et prévoit des garanties claires pour la période transitoire.
+[FR-15] La présente proposition est également conforme à la numérisation globale de l’espace de liberté, de sécurité et de justice, en particulier au cadre d’interopérabilité. Le «nouveau» CMS améliorera l’interopérabilité avec d’autres systèmes informatiques mis en place au sein de l’espace de liberté, de sécurité et de justice et facilitera les échanges et les recherches sur le portail de recherche européen.
+[FR-16] (heading) 2.BASE JURIDIQUE, SUBSIDIARITÉ ET PROPORTIONNALITÉ
+[FR-17] (heading) •Base juridique
+[FR-18] La base juridique de la modification de la base juridique d’Eurojust est l’article 85 du traité sur le fonctionnement de l’Union européenne (TFUE). Conformément à l’article 85 du TFUE, la structure, le fonctionnement, le domaine d’action et les tâches d’Eurojust sont déterminés par voie de règlements. Cela inclut également la mise en place et le fonctionnement du CMS de l’Agence.
+[FR-19] (heading) •Subsidiarité (en cas de compétence non exclusive)
+[FR-20] Selon le principe de subsidiarité, tel qu’il est énoncé à l’article 5, paragraphe 3, du traité sur l’Union européenne (TUE), l’Union devrait intervenir seulement lorsque les objectifs ne peuvent pas être atteints de manière suffisante par les seuls États membres, mais peuvent l’être mieux, en raison des dimensions ou des effets de l’action envisagée, au niveau de l’Union. La nature et l’intensité d’une mesure donnée doivent correspondre au problème détecté.
+[FR-21] Une action spécifique de l’UE est nécessaire du fait de la dimension européenne intrinsèque des mesures envisagées. Ces mesures visent à améliorer la capacité d’action d’Eurojust, grâce à l’échange sécurisé de données opérationnelles à caractère personnel dans le CMS. Eurojust a pour mission d’appuyer et de renforcer la coordination et la coopération entre les autorités judiciaires nationales en cas de criminalité grave, y compris de terrorisme, affectant deux ou plusieurs États membres ou exigeant une poursuite sur des bases communes. Cet objectif ne peut être atteint qu’au niveau de l’UE, conformément au principe de subsidiarité. Les États membres ne peuvent pas créer un cadre juridique plus approprié pour faire face à d’éventuels retards dans la mise en place du «nouveau» CMS. Il incombe donc à l’UE d’établir des instruments juridiquement contraignants pour atteindre ces objectifs, dans les limites des pouvoirs qui lui sont conférés par les traités de l’UE.
+[FR-22] (heading) •Proportionnalité
+[FR-23] Conformément au principe de proportionnalité établi à l’article 5, paragraphe 4, du TUE, la nature et l’intensité d’une mesure donnée doivent correspondre au problème détecté. Tous les problèmes abordés dans la présente proposition nécessitent un soutien à l’échelle de l’UE pour que les États membres puissent y répondre efficacement.
+[FR-24] La présente proposition vise à limiter le retard pris dans la mise en place du «nouveau» CMS et à en atténuer les principales conséquences, en proposant une modification technique de la disposition pertinente du règlement Eurojust afin de garantir que l’utilisation de l’«ancien» CMS reste licite jusqu’à ce que le «nouveau» soit pleinement opérationnel. Sans cette modification, Eurojust ne pourra pas continuer à stocker des données opérationnelles à caractère personnel dans l’«ancien» CMS après l’expiration du délai légal actuel, alors qu’elle n’est pas autorisée à stocker ces données à un autre endroit. Elle ne sera donc pas en mesure de remplir sa mission essentielle, à savoir appuyer et renforcer la coopération entre les autorités nationales des États membres chargées des enquêtes et des poursuites relatives aux formes graves de criminalité, y compris le terrorisme. Afin de permettre à Eurojust de s’acquitter pleinement de cette mission essentielle, il est nécessaire de prévoir une période transitoire qui permette la migration de l’«ancien» vers le «nouveau» CMS.
+[FR-25] Par conséquent, conformément au principe de proportionnalité, la proposition n’excède pas ce qui est nécessaire pour atteindre cet objectif.
+[FR-26] (heading) •Choix de l’instrument
+[FR-27] Conformément à l’article 85, paragraphe 1, du TFUE, le cadre juridique d’Eurojust est défini par un règlement. Toute modification de ce cadre juridique nécessite également l’adoption d’un règlement.
+[FR-28] (heading) 3.RÉSULTATS DES ÉVALUATIONS EX POST, DES CONSULTATIONS DES PARTIES INTÉRESSÉES ET DES ANALYSES D’IMPACT
+[FR-29] (heading) •Évaluations ex post/bilans de qualité de la législation existante
+[FR-30] Sans objet
+[FR-31] (heading) •Consultation des parties intéressées
+[FR-32] Sans objet
+[FR-33] (heading) •Obtention et utilisation d’expertise
+[FR-34] Sans objet
+[FR-35] (heading) •Analyse d’impact
+[FR-36] Sans objet
+[FR-37] (heading) •Réglementation affûtée et simplification
+[FR-38] Sans objet
+[FR-39] (heading) •Droits fondamentaux
+[FR-40] Le CMS d’Eurojust a été mis en place pour garantir le traitement sécurisé des données opérationnelles à caractère personnel et le respect des durées de conservation fixées dans le règlement Eurojust. Afin d’éviter tout contournement de ces règles, le règlement Eurojust interdit de stocker des données opérationnelles à caractère personnel en dehors du CMS.
+[FR-41] Pour faire migrer les données de l’«ancien» vers le «nouveau» CMS et vérifier l’exactitude des données migrées, les deux systèmes devront fonctionner en parallèle pendant une certaine période. Cela entraînera une duplication des données et aura une incidence sur le principe de minimisation des données. Toutefois, l’objectif de cette duplication temporaire est de permettre une transition sûre vers la nouvelle infrastructure technique, qui tiendra compte du principe de protection des données dès la conception et garantira dans le même temps les normes de sécurité des TIC les plus élevées et offrira donc de meilleures garanties en matière de protection des données par défaut. Il n’existe pas non plus d’autre moyen plus rapide de faire migrer les données de l’«ancien» vers le «nouveau» CMS. Une grande partie des données stockées, par exemple les pièces jointes, font l’objet de droits d’accès individuels, qui doivent être maintenus manuellement lors de la migration. En outre, comme chaque bureau national stockait les données d’une manière différente, le personnel de chaque bureau national devra être associé à la migration de ces données. La migration sera donc également tributaire de la charge de travail et de la disponibilité du personnel. La duplication sera limitée à ce qui est nécessaire. Eurojust ne pourra utiliser l’«ancien» CMS que jusqu’à la fin de la migration et de la vérification des données, la date butoir étant fixée au 1er décembre 2027. Cette incidence sur la minimisation des données est dès lors justifiée.
+[FR-42] (heading) 4.INCIDENCE BUDGÉTAIRE
+[FR-43] La proposition n’a aucune incidence sur le budget de l’Union.
+[FR-44] (heading) 5.AUTRES ÉLÉMENTS
+[FR-45] (heading) •Plans de mise en œuvre et modalités de suivi, d’évaluation et d’information
+[FR-46] Sans objet
+[FR-47] (heading) •Documents explicatifs (pour les directives)
+[FR-48] Sans objet
+[FR-49] (heading) •Explication détaillée de certaines dispositions de la proposition
+[FR-50] La modification proposée proroge, du 1er décembre 2025 au 1er décembre 2027, le délai légal fixé à l’article 80, paragraphe 9, du règlement (UE) 2018/1727 pour le maintien de l’«ancien» CMS et la mise en place du «nouveau» CMS. Cette modification donnera à Eurojust deux années supplémentaires pour mener à bien la transition vers le «nouveau» système de gestion des dossiers.
+[FR-51] En outre, après la seconde moitié de phrase de l’article 80, paragraphe 9, du règlement (UE) 2018/1727, qui prévoit que l’«ancien» CMS devra cesser de fonctionner lorsque le «nouveau» sera mis en service, une autre moitié de phrase est ajoutée afin de permettre à Eurojust de faire migrer les données de l’«ancien» vers le «nouveau» CMS. La migration des données de l’«ancien» vers le «nouveau» CMS nécessitera une intervention manuelle importante, étant donné que chaque bureau national d’Eurojust stocke les informations et les pièces jointes d’une manière différente, un processus qui prendra plusieurs mois. Après la migration des données, il conviendra de vérifier leur exactitude avant que l’«ancien» CMS cesse de fonctionner. Toutefois, cette phase transitoire devra être limitée. L’«ancien» CMS ne pourra être utilisé que jusqu’à ce que le «nouveau» CMS soit en place et que la migration et la vérification de l’exactitude des données aient été achevées, ou jusqu’à la date limite légale (prorogée) du 1er décembre 2027, au-delà de laquelle son utilisation ne sera plus autorisée. Cette prorogation donne à Eurojust suffisamment de temps pour mettre en place le «nouveau» CMS, tout en fixant une date butoir dans la base juridique elle-même.
+[FR-52] (heading) modifiant le règlement (UE) 2018/1727 en ce qui concerne la prorogation du délai pour la mise en place du système de gestion des dossiers d’Eurojust
+[FR-53] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 85,
+[FR-54] vu la proposition de la Commission européenne,
+[FR-55] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-56] statuant conformément à la procédure législative ordinaire,
+[FR-57] considérant ce qui suit:
+[FR-58] (heading) Article premier
+[FR-59] À l’article 80 du règlement (UE) 2018/1727, le paragraphe 9 est remplacé par le texte suivant:
+[FR-60] «9. Eurojust peut continuer à utiliser le système de gestion des dossiers composé de fichiers de travail temporaires et d’un index jusqu’au 1er décembre 2027, à moins que le nouveau système de gestion des dossiers ne soit déjà en place, et que la migration des données du système de gestion des dossiers composé de fichiers de travail temporaires et d’un index, et la vérification de leur exactitude n’aient été achevées auparavant.».
+[FR-61] (heading) Article 2
+[FR-62] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-63] (heading) 1.CADRE DE LA PROPOSITION/DE L’INITIATIVE
+[FR-64] (heading) 1.1.Dénomination de la proposition/de l’initiative
+[FR-65] Proposition de règlement du Parlement européen et du Conseil relatif à la prorogation du délai pour la mise en place du système de gestion des dossiers d’Eurojust et modifiant le règlement (UE) 2018/1727
+[FR-66] (heading) 1.2.Domaine(s) politique(s) concerné(s)
+[FR-67] Domaine(s) politique(s): justice et droits fondamentaux
+[FR-68] Activité: investir dans le capital humain, la cohésion sociale et les valeurs
+[FR-69] 071007: Agence de l’Union européenne pour la coopération judiciaire en matière pénale (Eurojust)
+[FR-70] (heading) 1.3.Objectif(s)
+[FR-71] (heading) 1.3.1Objectif général / objectifs généraux
+[FR-72] Sur le fondement du règlement modificatif (UE) 2023/2131, Eurojust travaille à la mise en place d’un nouveau système de gestion des dossiers (CMS). En raison du retard pris par le contractant externe dans le développement et de la longue période nécessaire à la migration des données, Eurojust ne sera pas en mesure de mettre en place le «nouveau» CMS et de faire migrer toutes les données opérationnelles de l’«ancien» vers le «nouveau» CMS dans le délai légal. L’objectif général est de garantir que le traitement des données au sein d’Eurojust reste licite, en prorogeant le délai légal prévu pour la mise en place du «nouveau» CMS.
+[FR-73] (heading) 1.3.2Objectif(s) spécifique(s)
+[FR-74] L’objectif spécifique découle de l’objectif général décrit ci-dessus:
+[FR-75] Objectif spécifique nº 1:
+[FR-76] Faire en sorte que des poursuites menées au niveau national avec le concours d’Eurojust ne puissent être contestées au motif qu’Eurojust détenait des données de manière illicite.
+[FR-77] Objectif spécifique nº 2:
+[FR-78] Faire en sorte qu’Eurojust puisse tester le nouveau système et faire migrer les données opérationnelles de l’ancien vers le «nouveau» CMS.
+[FR-79] (heading) 1.3.3Résultat(s) et incidence(s) attendus
+[FR-80] Préciser les effets que la proposition/l’initiative devrait avoir sur les bénéficiaires/la population visée.
+[FR-81] Faciliter la transition de l’«ancien» au «nouveau» CMS et garantir la licéité de la détention des données tout au long du processus.
+[FR-82] (heading) 1.3.4Indicateurs de performance
+[FR-83] Préciser les indicateurs permettant de suivre l’avancement et les réalisations.
+[FR-84] - Mise en place du nouveau CMS et migration des données de l’«ancien» vers le «nouveau» CMS d’ici au 1er décembre 2027.
+[FR-85] (heading) 1.4.La proposition/l’initiative porte sur:
+[FR-86]  une action nouvelle
+[FR-87]  une action nouvelle suite à un projet pilote/une action préparatoire
+[FR-88]  la prolongation d’une action existante
+[FR-89]  une fusion ou une réorientation d’une ou de plusieurs actions vers une autre action/une action nouvelle
+[FR-90] (heading) 1.5.Justification(s) de la proposition/de l’initiative
+[FR-91] (heading) 1.5.1Besoin(s) à satisfaire à court ou à long terme, assorti(s) d’un calendrier détaillé pour la mise en œuvre de l’initiative
+[FR-92] Eurojust devra achever le développement, consulter le Contrôleur européen de la protection des données, mettre en place et tester le «nouveau» CMS ainsi que faire migrer les données opérationnelles de l’«ancien» vers le «nouveau» CMS et vérifier leur exactitude d’ici au 1er décembre 2027.
+[FR-93] (heading) 1.5.2Valeur ajoutée de l’intervention de l’UE (celle-ci peut résulter de différents facteurs, par exemple gains de coordination, sécurité juridique, efficacité accrue, complémentarités, etc.). Aux fins de la présente section, on entend par «valeur ajoutée de l’intervention de l’UE» la valeur découlant de l’intervention de l’UE qui vient s’ajouter à la valeur qui, sans cela, aurait été générée par la seule action des États membres.
+[FR-94] Le «nouveau» CMS rendra le soutien apporté par Eurojust aux autorités nationales compétentes plus efficace et facilitera considérablement le travail des bureaux nationaux d’Eurojust en numérisant les processus. Il permettra de mieux établir les liens transfrontières existant entre des affaires ouvertes dans différents États membres et, partant, de renforcer la lutte contre la grande criminalité transfrontière.
+[FR-95] (heading) 1.5.3Leçons tirées d’expériences similaires
+[FR-96] Le développement de grands projets informatiques entraîne souvent des retards importants, car le développement est difficile à prévoir. Dans le cas présent également, le développement a été retardé en raison des difficultés rencontrées avec le contractant externe et du caractère inattendu et imprévisible de la longue période qui sera nécessaire pour faire migrer les données opérationnelles de l’«ancien» système de gestion des données vers le «nouveau». Par conséquent, le délai est prorogé de deux ans supplémentaires.
+[FR-97] (heading) 1.5.4Compatibilité avec le cadre financier pluriannuel et synergies éventuelles avec d’autres instruments appropriés
+[FR-98] La présente proposition n’a aucune incidence sur le budget de l’Union. L’incidence budgétaire de la mise en place du «nouveau» CMS fait déjà l’objet de la fiche financière législative accompagnant le règlement (UE) 2023/2131.
+[FR-99] (heading) 1.5.5Évaluation des différentes possibilités de financement disponibles, y compris des possibilités de redéploiement
+[FR-100] La présente initiative fait déjà l’objet de la fiche financière législative accompagnant le règlement (UE) 2023/2131.
+[FR-101] (heading) 1.6.Durée de la proposition/de l’initiative et de son incidence financière
+[FR-102] Sans objet
+[FR-103] (heading) 1.7.Mode(s) d’exécution budgétaire prévu(s)
+[FR-104] Sans objet
+[FR-105] (heading) 2.MESURES DE GESTION
+[FR-106] Sans objet
+[FR-107] (heading) 3.INCIDENCE FINANCIÈRE ESTIMÉE DE LA PROPOSITION/DE L’INITIATIVE
+[FR-108] Sans objet
+[FR-109] (heading) 4.Dimensions numériques
+[FR-110] La présente proposition prévoit la prorogation du délai fixé pour la mise en place du nouveau système de gestion des dossiers d’Eurojust, afin de permettre à Eurojust de tester et de garantir le fonctionnement et l’interopérabilité de ce nouveau système, ainsi que de permettre la migration des données concernées. Bien qu’elle modifie le règlement (UE) 2018/1727, qui fait partie du train de mesures sur la numérisation de la justice, la présente proposition n’introduit aucune nouvelle exigence pertinente en matière numérique. Par conséquent, le principe du «numérique par défaut» ne s’applique pas. Si la mise en place du «nouveau» CMS revêt clairement une grande pertinence en matière numérique, elle ne relève pas de la présente fiche numérique.

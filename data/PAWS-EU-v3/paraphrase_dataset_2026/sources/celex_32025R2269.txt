@@ -1,0 +1,310 @@
+# RELEASE celex_32025R2269
+
+## EN  http://publications.europa.eu/resource/celex/32025R2269
+TITLE: Commission Regulation (EU) 2025/2269 of 12 November 2025 correcting Regulation (EU) 2022/1616 as regards labelling of recycled plastic, the development of recycling technologies and the transfer of authorisations
+[EN-00] (heading) COMMISSION REGULATION (EU) 2025/2269
+[EN-01] (heading) of 12 November 2025
+[EN-02] (heading) correcting Regulation (EU) 2022/1616 as regards labelling of recycled plastic, the development of recycling technologies and the transfer of authorisations
+[EN-03] (heading) (Text with EEA relevance)
+[EN-04] THE EUROPEAN COMMISSION,
+[EN-05] Having regard to the Treaty on the Functioning of the European Union,
+[EN-06] Having regard to Regulation (EC) No 1935/2004 of the European Parliament and of the Council of 27 October 2004 on materials and articles intended to come into contact with food and repealing Directives 80/590/EEC and 89/109/EEC (1), and in particular Article 5(1), second subparagraph, points (h), (i), (k) and (n), thereof,
+[EN-07] Whereas:
+[EN-08] (1)
+[EN-09] Commission Regulation (EU) 2022/1616 (2) lays down rules concerning recycled plastic materials and articles intended to come into contact with food. During the implementation of that Regulation some errors have been identified.
+[EN-10] (2)
+[EN-11] Article 4, paragraph 1, of Regulation (EU) 2022/1616 refers to requirements which recycled plastic materials and articles are to meet during their manufacture. As paragraph 8 also lays down such a requirement, it needs to also be referred to in paragraph 1.
+[EN-12] (3)
+[EN-13] In Article 5, paragraph 3, of Regulation (EU) 2022/1616, it should be clarified that it concerns the labelling of containers transporting recycled plastic for the purpose of providing information on the recycled plastic instead of on the composition of the containers themselves.
+[EN-14] (4)
+[EN-15] Article 10 of Regulation (EU) 2022/1616 lays down obligations for the developer of novel recycling technologies to notify these to the Commission and to the competent authorities of the Member State in the territory of which the developer is located. However, Article 10, paragraph 4, requires that at the time of the notification, the recycler is also to publish a detailed report concerning the safety of the manufactured plastic on its website. As Article 10 provides for obligations of the developer and not the recycler, and the publication of the detailed report is a task of the developer, the first sentence of Article 10, paragraph 4, should refer to the developer.
+[EN-16] (5)
+[EN-17] Article 10, paragraph 8, of Regulation (EU) 2022/1616 erroneously refers to the requirements set out in paragraphs 1 to 7, and to the requirements forthcoming from paragraph 8, instead of to the requirements set out in paragraphs 1 to 6, and to the requirements forthcoming from paragraph 7.
+[EN-18] (6)
+[EN-19] Article 11, paragraph 6, of Regulation (EU) 2022/1616 refers to paragraphs 3 and 4 thereof, instead of to paragraphs 4 and 5.
+[EN-20] (7)
+[EN-21] Article 12, paragraph 3, of Regulation (EU) 2022/1616 incorrectly refers to ‘supporting documentation’ instead of to the ‘supplementary information’, which is the subject matter of that Article.
+[EN-22] (8)
+[EN-23] Article 14, paragraph 4, and Article 18, paragraph 1, of Regulation (EU) 2022/1616, provide that the European Food Safety Authority (‘the Authority’) is to publish an opinion. Likewise, in Article 23, paragraph 3, reference is made to the opinion of the Authority published in accordance with Article 18, paragraph 1. Since publication of an opinion may take place significantly after the adoption and given the wording used in Article 10, paragraph 1, of Regulation (EC) No 1935/2004, the respective phrases in Articles 14 and 18 should not refer to the publication of opinions but to such opinions being given. Likewise, Article 23, paragraph 3, should be reworded accordingly.
+[EN-24] (9)
+[EN-25] Article 14, paragraph 5, of Regulation (EU) 2022/1616 allows the Authority to extent the duration of its assessment. However, it refers incorrectly to the period provided for in paragraph 3, while such period is set out in paragraph 4.
+[EN-26] (10)
+[EN-27] According to Article 14, paragraph 6, of Regulation (EU) 2022/1616, the Authority may request the developer of novel technology to supplement information available to it with information compiled in accordance with Articles 10 and 12. The reference to Article 10 in its entirety in that provision is incorrect as certain information compiled in accordance with Article 10 is intended only for the competent authorities of the Member States and is not relevant to the work of the Authority. Only the information referred to in paragraphs 3, 4, and 5 is of potential relevance to its activities. Therefore, Article 14, paragraph 6, should be corrected accordingly.
+[EN-28] (11)
+[EN-29] In Article 14 of Regulation (EU) 2022/1616, paragraph 7 provides that the Commission may decide to adjust the time limits referred to in paragraphs 3, 4 and 5 of that Article for the assessment of a specific novel technology, after consultation of the Authority and of the developers of that technology. The text should be corrected to refer to paragraphs 4, 5 and 6, because paragraph 6 contains a reference to a time limit, while paragraph 3 does not.
+[EN-30] (12)
+[EN-31] Article 14, paragraph 8, second subparagraph of Regulation (EU) 2022/1616 provides that the Authority is to provide confidential treatment to supplementary information it requests on aspects specific to individual recycling processes and installations used by a recycler. However, information referred to in Article 12(1)(b) and (e), and Article 12, paragraph 3, is not to be treated as confidential. Article 12(1)(a) and (c) both refer to information that is intended to be public, respectively to a short summary of the novel technology and to a block diagram of the manufacturing sequence at the recycling facility. Article 12(1)(b) and (d) refer to similar information, but at a much higher level of detail, respectively to a long summary of the applied recycling installation and to a piping and instrumentation diagram of the decontamination process that is much more detailed than the block diagram. Public disclosure of that detailed information could undermine the commercial interests of the recycler and the developer without providing information meaningful to facilitating public understanding of the novel technology. Therefore, the information contained in Article 12(1)(b) and (d) may be treated as confidential, while the information in Article 12(1)(a) and (c) may not be treated as such. Moreover, Article 12(1)(e) referred to in Article 14, paragraph 8, does not exist. Therefore, it is appropriate to replace the present reference to Article 12(1)(b) and (e) with a reference to Article 12(1)(a) and (c).
+[EN-32] (13)
+[EN-33] Article 22, paragraph 4, of Regulation (EU) 2022/1616 requires that in case of a transfer of the authorisation of a recycling process to a third party, this third party is to contact the Commission by means of a registered letter, whilst the authorisation holder is to notify the Commission. However, the means by which the latter notification is to occur is omitted. In order to ensure legal certainty, it is appropriate to correct the first sentence of that paragraph by adding the mode by which the notification is to take place.
+[EN-34] (14)
+[EN-35] Annex III, Part A, of Regulation (EU) 2022/1616 includes three footnotes, marked respectively with one, two and three asterisks. The footnote marked with three asterisks applies to fields 3.1.3 and 3.2.1 which both concern restrictions. However, in the header of these two fields a double asterisk is used. Therefore, it is appropriate to correct the reference in those two field headers.
+[EN-36] (15)
+[EN-37] These errors in Regulation (EU) 2022/1616 affect all language versions.
+[EN-38] (16)
+[EN-39] Regulation (EU) 2022/1616 should therefore be corrected accordingly.
+[EN-40] (17)
+[EN-41] The measures provided for in this Regulation are in accordance with the opinion of the Standing Committee on Plants, Animals, Food and Feed,
+[EN-42] HAS ADOPTED THIS REGULATION:
+[EN-43] (heading) Article 1
+[EN-44] Regulation (EU) 2022/1616 is corrected as follows:
+[EN-45] (1)
+[EN-46] in Article 4, paragraph 1 is replaced by the following:
+[EN-47] ‘1. Recycled plastic materials and articles shall only be placed on the market where the requirements set out in paragraphs 2 to 8 are met during their manufacture.’
+[EN-48] (2)
+[EN-49] in Article 5, the first sentence of paragraph 3 is replaced by the following:
+[EN-50] ‘Recycled plastic delivered to converters shall bear a label affixed to each container showing the symbol defined in Annex II to Regulation (EC) No 1935/2004, followed by:’;
+[EN-51] (3)
+[EN-52] Article 10 is corrected as follows:
+[EN-53] (a)
+[EN-54] in paragraph 4, the first sentence is replaced by the following:
+[EN-55] ‘At the time of the notification, the developer shall also publish a detailed initial report on its website using the URL provided in accordance with paragraph 2, concerning the safety of the manufactured plastic based on the information provided in paragraph 3.’;
+[EN-56] (b)
+[EN-57] in paragraph 8, the first subparagraph is replaced by the following:
+[EN-58] ‘A competent authority that was notified in accordance with paragraph 2 shall verify within 5 months from the notification whether the requirements set out in paragraphs 1 to 6 are met and verify the requirements forthcoming from paragraph 7 regularly thereafter.’;
+[EN-59] (4)
+[EN-60] in Article 11, paragraph 6 is replaced by the following:
+[EN-61] ‘6. The supplementary information referred to in paragraph 4 including any supporting documentation, and the compliance monitoring summary sheet referred to in paragraph 5 shall be provided to the developer and to the competent authorities on their request.’
+[EN-62] (5)
+[EN-63] in Article 12, the introductory wording of paragraph 3 is replaced by the following:
+[EN-64] ‘For the purpose of paragraph 1, point (b), the supplementary information shall include at least the following elements:’;
+[EN-65] (6)
+[EN-66] Article 14 is corrected as follows:
+[EN-67] (a)
+[EN-68] the first sentence of paragraph 4 is replaced by the following:
+[EN-69] ‘Within 1 year after receiving the request for assessing the novel technology, the Authority shall give an opinion concerning the outcome of its assessment.’;
+[EN-70] (b)
+[EN-71] paragraph 5 is replaced by the following:
+[EN-72] ‘5. Where the Authority considers that it needs to involve new experts to assess a novel technology, it may extend the period provided for in paragraph 4 by up to 1 year.’
+[EN-73] (c)
+[EN-74] in paragraph 6, the first sentence is replaced by the following:
+[EN-75] ‘Where needed for completing its assessment, the Authority may request the developers of the novel technologies under assessment to supplement the information available to it with information compiled in accordance with Article 10(3), (4), and (5) and Article 12, as well as with other information or explanations that it deems necessary for that purpose, and within time limits it specifies, which shall not exceed 1 year in total.’;
+[EN-76] (d)
+[EN-77] paragraph 7 is replaced by the following:
+[EN-78] ‘7. The Commission may decide to adjust the time limits referred to in paragraph 4, 5 and 6 for the assessment of a specific novel technology, after consultation of the Authority and of the developers of that technology.’
+[EN-79] (e)
+[EN-80] in paragraph 8, second subparagraph, the last sentence is replaced by the following:
+[EN-81] ‘Information referred to in Article 12(1)(a) and (c), and Article 12(3) shall not be treated as confidential.’;
+[EN-82] (7)
+[EN-83] in Article 18, the first subparagraph of paragraph 1 is replaced by the following:
+[EN-84] ‘The Authority shall give an opinion within a time limit of 6 months from the receipt of a valid application as to whether the recycling process is capable of applying the suitable recycling technology it uses so that plastic materials and articles manufactured with it meet Article 3 of Regulation (EC) No 1935/2004 and are microbiologically safe.’;
+[EN-85] (8)
+[EN-86] in Article 22, the first sentence of paragraph 4, is replaced by the following:
+[EN-87] ‘In case the modification concerns a transfer of the authorisation of a recycling process to a third party, the current authorisation holder of the authorised process shall notify the Commission by registered letter before the transfer, indicating the name, address and contact information of that third party.’;
+[EN-88] (9)
+[EN-89] in Article 23, the first sentence of paragraph 3 is replaced by the following:
+[EN-90] ‘Based on the opinion of the Authority given in accordance with Article 18(1), the Commission may decide to amend or revoke the authorisation.’;
+[EN-91] (10)
+[EN-92] in Annex III, Part A, Section 3, field 3.1.3 and 3.2.1, in the second column, the headings are replaced by the following:
+[EN-93] ‘Restrictions of use (***)’.
+[EN-94] (heading) Article 2
+[EN-95] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-96] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-97] Done at Brussels, 12 November 2025.
+[EN-98] ELI: http://data.europa.eu/eli/reg/2025/2269/oj
+[EN-99] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R2269
+TITLE: 
+[DE-00] (heading) VERORDNUNG (EU) 2025/2269 DER KOMMISSION
+[DE-01] (heading) vom 12. November 2025
+[DE-02] (heading) zur Berichtigung der Verordnung (EU) 2022/1616 hinsichtlich der Kennzeichnung von recyceltem Kunststoff, der Entwicklung von Recyclingtechnologien und der Übertragung von Zulassungen
+[DE-03] (heading) (Text von Bedeutung für den EWR)
+[DE-04] DIE EUROPÄISCHE KOMMISSION —
+[DE-05] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-06] gestützt auf die Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (1), insbesondere auf Artikel 5 Absatz 1 Unterabsatz 2 Buchstaben h, i, k und n,
+[DE-07] in Erwägung nachstehender Gründe:
+[DE-08] (1)
+[DE-09] Die Verordnung (EU) 2022/1616 der Kommission (2) enthält Vorschriften in Bezug auf Materialien und Gegenstände aus recyceltem Kunststoff, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen. Im Verlauf der Durchführung der genannten Verordnung wurden einige Fehler festgestellt.
+[DE-10] (2)
+[DE-11] Artikel 4 Absatz 1 der Verordnung (EU) 2022/1616 betrifft die Anforderungen, die Materialien und Gegenstände aus recyceltem Kunststoff bei ihrer Herstellung erfüllen müssen. Da in Absatz 8 auch eine solche Anforderung festgelegt ist, muss auf diese in Absatz 1 ebenfalls hingewiesen werden.
+[DE-12] (3)
+[DE-13] In Artikel 5 Absatz 3 der Verordnung (EU) 2022/1616 sollte klargestellt werden, dass die Kennzeichnung der Behälter für den Transport von recyceltem Kunststoff zur Information über den recycelten Kunststoff anstatt über die Zusammensetzung der Behälter selbst dienen soll.
+[DE-14] (4)
+[DE-15] In Artikel 10 der Verordnung (EU) 2022/1616 sind die die Verpflichtungen des Entwicklers neuartiger Recyclingtechnologien festgelegt, diese der Kommission und den zuständigen Behörden des Mitgliedstaats zu melden, in dessen Hoheitsgebiet der Entwickler ansässig ist. Artikel 10 Absatz 4 sieht jedoch vor, dass der Recycler zum Zeitpunkt der Meldung außerdem einen ausführlichen Bericht über die Sicherheit des hergestellten Kunststoffs auf seiner Website veröffentlicht. Da Artikel 10 die Verpflichtungen des Entwicklers und nicht des Recyclers enthält und die Veröffentlichung des ausführlichen Berichts Aufgabe des Entwicklers ist, sollte der erste Satz von Artikel 10 Absatz 4 auf den Entwickler Bezug nehmen.
+[DE-16] (5)
+[DE-17] Artikel 10 Absatz 8 der Verordnung (EU) 2022/1616 nimmt irrtümlich Bezug auf die Anforderungen gemäß den Absätzen 1 bis 7 sowie die Anforderungen gemäß Absatz 8 anstatt auf die Anforderungen gemäß den Absätzen 1 bis 6 sowie die Anforderungen gemäß Absatz 7.
+[DE-18] (6)
+[DE-19] Artikel 11 Absatz 6 der Verordnung (EU) 2022/1616 nimmt Bezug auf die Absätze 3 und 4 anstatt auf die Absätze 4 und 5.
+[DE-20] (7)
+[DE-21] In Artikel 12 Absatz 3 der Verordnung (EU) 2022/1616 ist fälschlicherweise von Belegen anstatt von zusätzlichen Informationen die Rede, was der Gegenstand des genannten Artikels ist.
+[DE-22] (8)
+[DE-23] Artikel 14 Absatz 4 und Artikel 18 Absatz 1 der Verordnung (EU) 2022/1616 sehen vor, dass die Europäische Behörde für Lebensmittelsicherheit (im Folgenden „Behörde“) eine Stellungnahme veröffentlicht. Ebenso wird in Artikel 23 Absatz 3 auf die gemäß Artikel 18 Absatz 1 veröffentlichte Stellungnahme der Behörde Bezug genommen. Da die Veröffentlichung einer Stellungnahme geraume Zeit nach deren Annahme erfolgen kann und in Anbetracht der in Artikel 10 Absatz 1 der Verordnung (EG) Nr. 1935/2004 verwendeten Formulierung sollte an den betreffenden Stellen in den Artikeln 14 und 18 nicht auf die Veröffentlichung der Stellungnahmen, sondern auf die Abgabe solcher Stellungnahmen Bezug genommen werden. In gleicher Weise sollte Artikel 23 Absatz 3 neu gefasst werden.
+[DE-24] (9)
+[DE-25] Artikel 14 Absatz 5 der Verordnung (EU) 2022/1616 erlaubt der Behörde die Verlängerung der Frist für ihre Bewertung. Allerdings wird dort fälschlicherweise auf die in Absatz 3 vorgesehene Frist Bezug genommen, wohingegen eine solche Frist in Absatz 4 festgelegt ist.
+[DE-26] (10)
+[DE-27] Gemäß Artikel 14 Absatz 6 der Verordnung (EU) 2022/1616 kann die Behörde den Entwickler der neuartigen Technologie ersuchen, die ihr zur Verfügung stehenden Informationen durch Informationen, die gemäß den Artikeln 10 und 12 zusammengestellt wurden, zu ergänzen. Die Bezugnahme auf Artikel 10 in seiner Gesamtheit in dieser Bestimmung ist unzutreffend, da bestimmte gemäß Artikel 10 zusammengestellte Informationen nur für die zuständigen Behörden der Mitgliedstaaten bestimmt und für die Arbeit der Behörde nicht relevant sind. Lediglich die in den Absätzen 3, 4 und 5 genannten Informationen sind möglicherweise für ihre Arbeit relevant. Daher sollte Artikel 14 Absatz 6 entsprechend berichtigt werden.
+[DE-28] (11)
+[DE-29] Gemäß Artikel 14 Absatz 7 der Verordnung (EU) 2022/1616 kann die Kommission nach Anhörung der Behörde und der Entwickler dieser Technologie beschließen, die in den Absätzen 3, 4 und 5 des Artikels genannten Fristen für die Bewertung einer bestimmten neuartigen Technologie anzupassen. Der Wortlaut sollte dahingehend berichtigt werden, dass auf die Absätze 4, 5 und 6 Bezug genommen wird, da Absatz 6 eine Bezugnahme auf eine Frist enthält, Absatz 3 hingegen nicht.
+[DE-30] (12)
+[DE-31] Artikel 14 Absatz 8 Unterabsatz 2 der Verordnung (EU) 2022/1616 sieht vor, dass die Behörde die von ihr angeforderten zusätzlichen Informationen zu spezifischen Aspekten einzelner Recyclingverfahren und -anlagen, die von einem Recycler verwendet werden, vertraulich behandelt. Die in Artikel 12 Absatz 1 Buchstaben b und e und in Artikel 12 Absatz 3 genannten Informationen dürfen jedoch nicht vertraulich behandelt werden. Artikel 12 Absatz 1 Buchstaben a und c nimmt Bezug auf Informationen, die für die Öffentlichkeit bestimmt sind, nämlich auf eine kurze Zusammenfassung der neuartigen Technologie und auf ein Blockdiagramm, aus dem die Abfolge der Herstellungsstufen der Recyclinganlage hervorgeht. Artikel 12 Absatz 1 Buchstaben b und d nimmt Bezug auf ähnliche, jedoch wesentlich umfangreichere Informationen, nämlich auf eine ausführliche Zusammenfassung mit einer Beschreibung der gesamten Recyclinganlage und des angewandten Verfahrens sowie auf ein Rohrleitungs- und Instrumentenfließschema des Dekontaminierungsverfahrens, das viel genauer ist als das Blockdiagramm. Die Offenlegung dieser detaillierten Informationen könnte die wirtschaftlichen Interessen des Recyclers und des Entwicklers beeinträchtigen, ohne dass dadurch die Öffentlichkeit die neuartige Technologie besser versteht. Daher dürfen die in Artikel 12 Absatz 1 Buchstaben b und d genannten Informationen vertraulich behandelt werden, wohingegen dies für die in Artikel 12 Absatz 1 Buchstaben a und c genannten Informationen nicht gilt. Des Weiteren existiert der in Artikel 14 Absatz 8 genannte Artikel 12 Absatz 1 Buchstabe e nicht. Daher sollte die derzeitige Bezugnahme auf Artikel 12 Absatz 1 Buchstaben b und e durch eine Bezugnahme auf Artikel 12 Absatz 1 Buchstaben a und c ersetzt werden.
+[DE-32] (13)
+[DE-33] Artikel 22 Absatz 4 der Verordnung (EU) 2022/1616 schreibt vor, dass sich im Fall einer Übertragung der Zulassung eines Recyclingverfahrens auf einen Dritten dieser Dritte per Einschreiben mit der Kommission in Verbindung zu setzen hat, während der Zulassungsinhaber die Übertragung der Kommission mitteilen muss. Auf welchem Wege diese letztere Mitteilung zu erfolgen hat, wird jedoch nicht gesagt. Um die Rechtssicherheit zu gewährleisten, sollte der erste Satz des genannten Absatzes berichtigt werden, indem hinzugefügt wird, auf welchem Wege die Mitteilung vorzunehmen ist.
+[DE-34] (14)
+[DE-35] Anhang III Teil A der Verordnung (EU) 2022/1616 enthält drei Fußnoten, die jeweils mit einem, zwei bzw. drei Sternchen versehen sind. Die mit drei Sternchen versehene Fußnote gilt für die Nummern 3.1.3 und 3.2.1, die beide Beschränkungen betreffen. In diesen beiden Nummern erscheinen jedoch nur zwei Sternchen. Daher sollte die Bezugnahme in diesen beiden Nummern entsprechend berichtigt werden.
+[DE-36] (15)
+[DE-37] Diese Fehler in der Verordnung (EU) 2022/1616 betreffen alle Sprachfassungen.
+[DE-38] (16)
+[DE-39] Die Verordnung (EU) 2022/1616 sollte daher entsprechend berichtigt werden.
+[DE-40] (17)
+[DE-41] Die in dieser Verordnung vorgesehenen Maßnahmen entsprechen der Stellungnahme des Ständigen Ausschusses für Pflanzen, Tiere, Lebensmittel und Futtermittel —
+[DE-42] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-43] (heading) Artikel 1
+[DE-44] Die Verordnung (EU) 2022/1616 wird wie folgt berichtigt:
+[DE-45] 1.
+[DE-46] Artikel 4 Absatz 1 erhält folgende Fassung:
+[DE-47] „(1) Das Inverkehrbringen von Materialien und Gegenständen aus recyceltem Kunststoff ist nur dann zulässig, wenn bei ihrer Herstellung die Anforderungen der Absätze 2 bis 8 erfüllt werden.“
+[DE-48] 2.
+[DE-49] Artikel 5 Absatz 3 Satz 1 erhält folgende Fassung:
+[DE-50] „An Verarbeiter gelieferter recycelter Kunststoff ist auf jedem Behälter mit einem Etikett zu versehen, auf dem sich das in Anhang II der Verordnung (EG) Nr. 1935/2004 festgelegte Symbol befindet, gefolgt von:“.
+[DE-51] 3.
+[DE-52] Artikel 10 wird wie folgt berichtigt:
+[DE-53] a)
+[DE-54] Absatz 4 Satz 1 erhält folgende Fassung:
+[DE-55] „Zum Zeitpunkt der Meldung veröffentlicht der Entwickler auf seiner Website unter der gemäß Absatz 2 angegebenen URL außerdem einen ausführlichen ersten Bericht über die Sicherheit des hergestellten Kunststoffs basierend auf den in Absatz 3 genannten Informationen.“
+[DE-56] b)
+[DE-57] Absatz 8 Unterabsatz 1 erhält folgende Fassung:
+[DE-58] „Eine gemäß Absatz 2 benachrichtigte zuständige Behörde überprüft innerhalb von fünf Monaten nach der Meldung, ob die Anforderungen gemäß den Absätzen 1 bis 6 erfüllt sind, und überprüft danach regelmäßig die Einhaltung der Anforderungen gemäß Absatz 7.“
+[DE-59] 4.
+[DE-60] Artikel 11 Absatz 6 erhält folgende Fassung:
+[DE-61] „(6) Die in Absatz 4 genannten zusätzlichen Informationen, einschließlich etwaiger Belege, und die Zusammenfassung der Konformitätsüberwachung gemäß Absatz 5 sind dem Entwickler und den zuständigen Behörden auf Anfrage zu übermitteln.“
+[DE-62] 5.
+[DE-63] In Artikel 12 Absatz 3 erhält der einleitende Satz folgende Fassung:
+[DE-64] „Für die Zwecke von Absatz 1 Buchstabe b umfassen die zusätzlichen Informationen mindestens Folgendes:“.
+[DE-65] 6.
+[DE-66] Artikel 14 wird wie folgt berichtigt:
+[DE-67] a)
+[DE-68] Absatz 4 Satz 1 erhält folgende Fassung:
+[DE-69] „Innerhalb eines Jahres nach Eingang des Antrags auf Bewertung der neuartigen Technologie gibt die Behörde eine Stellungnahme zum Ergebnis ihrer Bewertung ab.“
+[DE-70] b)
+[DE-71] Absatz 5 erhält folgende Fassung:
+[DE-72] „(5) Ist die Behörde der Auffassung, dass sie neue Sachverständige hinzuziehen muss, um eine neuartige Technologie zu bewerten, kann sie die in Absatz 4 vorgesehene Frist um bis zu ein Jahr verlängern.“
+[DE-73] c)
+[DE-74] Absatz 6 Satz 1 erhält folgende Fassung:
+[DE-75] „Wenn dies für den Abschluss ihrer Bewertung erforderlich ist, kann die Behörde die Entwickler der zu bewertenden neuartigen Technologien ersuchen, die ihr zur Verfügung stehenden Informationen durch Informationen, die gemäß Artikel 10 Absätze 3, 4 und 5 sowie Artikel 12 zusammengestellt wurden, sowie um weitere Informationen oder Erläuterungen, die sie zu diesem Zweck für erforderlich hält, zu ergänzen, und zwar innerhalb der von ihr festgelegten Fristen, die insgesamt ein Jahr nicht überschreiten dürfen.“
+[DE-76] d)
+[DE-77] Absatz 7 erhält folgende Fassung:
+[DE-78] „(7) Die Kommission kann nach Anhörung der Behörde und der Entwickler dieser Technologie beschließen, die in den Absätzen 4, 5 und 6 genannten Fristen für die Bewertung einer bestimmten neuartigen Technologie anzupassen.“
+[DE-79] e)
+[DE-80] Absatz 8 Unterabsatz 2 letzter Satz erhält folgende Fassung:
+[DE-81] „Die in Artikel 12 Absatz 1 Buchstaben a und c und Artikel 12 Absatz 3 genannten Informationen dürfen nicht vertraulich behandelt werden.“
+[DE-82] 7.
+[DE-83] Artikel 18 Absatz 1 Unterabsatz 1 erhält folgende Fassung:
+[DE-84] „Die Behörde gibt innerhalb einer Frist von sechs Monaten nach Eingang eines gültigen Antrags eine Stellungnahme dazu ab, ob bei dem Recyclingverfahren die verwendete geeignete Recyclingtechnologie so eingesetzt werden kann, dass die damit hergestellten Materialien und Gegenstände aus Kunststoff Artikel 3 der Verordnung (EG) Nr. 1935/2004 entsprechen und mikrobiologisch sicher sind.“
+[DE-85] 8.
+[DE-86] Artikel 22 Absatz 4 Satz 1 erhält folgende Fassung:
+[DE-87] „Betrifft die Änderung die Übertragung der Zulassung eines Recyclingverfahrens auf einen Dritten, so teilt der derzeitige Zulassungsinhaber des zugelassenen Verfahrens dies der Kommission vor der Übertragung per Einschreiben unter Angabe des Namens, der Anschrift und der Kontaktdaten dieses Dritten mit.“
+[DE-88] 9.
+[DE-89] Artikel 23 Absatz 3 Satz 1 erhält folgende Fassung:
+[DE-90] „Auf der Grundlage der gemäß Artikel 18 Absatz 1 abgegebenen Stellungnahme der Behörde kann die Kommission beschließen, die Zulassung zu ändern oder zu widerrufen.“
+[DE-91] 10.
+[DE-92] Anhang III TEIL A Teil 3 Nummern 3.1.3 und 3.2.1 erhalten in der zweiten Spalte folgende Fassung:
+[DE-93] „Verwendungsbeschränkungen (***)“.
+[DE-94] (heading) Artikel 2
+[DE-95] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-96] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-97] Brüssel, den 12. November 2025
+[DE-98] ELI: http://data.europa.eu/eli/reg/2025/2269/oj
+[DE-99] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R2269
+TITLE: 
+[FR-00] (heading) RÈGLEMENT (UE) 2025/2269 DE LA COMMISSION
+[FR-01] (heading) du 12 novembre 2025
+[FR-02] (heading) rectifiant le règlement (UE) 2022/1616 en ce qui concerne l’étiquetage des matières plastiques recyclées, le développement de technologies de recyclage et le transfert d’autorisations
+[FR-03] (heading) (Texte présentant de l’intérêt pour l’EEE)
+[FR-04] LA COMMISSION EUROPÉENNE,
+[FR-05] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-06] vu le règlement (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE (1), et notamment son article 5, paragraphe 1, second alinéa, points h), i), k) et n),
+[FR-07] considérant ce qui suit:
+[FR-08] (1)
+[FR-09] Le règlement (UE) 2022/1616 de la Commission (2) établit des règles concernant les matériaux et objets en matière plastique recyclée destinés à entrer en contact avec des denrées alimentaires. Au cours de sa mise en œuvre, des erreurs ont été constatées.
+[FR-10] (2)
+[FR-11] L’article 4, paragraphe 1, du règlement (UE) 2022/1616 vise les exigences que les matériaux et objets en matière plastique recyclée doivent respecter au cours de leur fabrication. Comme le paragraphe 8 prévoit lui aussi une telle exigence, il doit être également mentionné au paragraphe 1.
+[FR-12] (3)
+[FR-13] À l’article 5, paragraphe 3, du règlement (UE) 2022/1616, il convient de préciser qu’il est question de l’étiquetage des conteneurs transportant des matières plastiques recyclées, dont le but est de fournir des informations sur la matière plastique recyclée plutôt que sur la composition des conteneurs eux-mêmes.
+[FR-14] (4)
+[FR-15] L’article 10 du règlement (UE) 2022/1616 dispose que le concepteur d’une nouvelle technologie de recyclage est tenu de la notifier à la Commission et aux autorités compétentes de l’État membre sur le territoire duquel il est établi. Toutefois, l’article 10, paragraphe 4, exige qu’au moment de la notification, le recycleur publie également sur son site web un rapport détaillé concernant le caractère sûr de la matière plastique fabriquée. Étant donné que l’article 10 prévoit des obligations, non pas pour le recycleur, mais pour le concepteur et que la publication du rapport détaillé incombe à ce dernier, la première phrase de l’article 10, paragraphe 4, devrait faire référence au concepteur.
+[FR-16] (5)
+[FR-17] L’article 10, paragraphe 8, du règlement (UE) 2022/1616 renvoie à tort aux exigences énoncées aux paragraphes 1 à 7 et aux exigences découlant du paragraphe 8, au lieu des exigences énoncées aux paragraphes 1 à 6 et des exigences découlant du paragraphe 7.
+[FR-18] (6)
+[FR-19] L’article 11, paragraphe 6, du règlement (UE) 2022/1616 renvoie à ses paragraphes 3 et 4, au lieu des paragraphes 4 et 5.
+[FR-20] (7)
+[FR-21] L’article 12, paragraphe 3, du règlement (UE) 2022/1616 mentionne erronément les «documents justificatifs» au lieu des «informations supplémentaires», qui font l’objet de cet article.
+[FR-22] (8)
+[FR-23] L’article 14, paragraphe 4, et l’article 18, paragraphe 1, du règlement (UE) 2022/1616 disposent que l’Autorité européenne de sécurité des aliments (ci-après l’«Autorité») doit publier un avis. De même, l’article 23, paragraphe 3, évoque l’avis de l’Autorité publié conformément à l’article 18, paragraphe 1. Étant donné que la publication d’un avis peut avoir lieu bien après l’adoption et compte tenu des termes utilisés à l’article 10, paragraphe 1, du règlement (CE) no 1935/2004, les libellés respectifs des articles 14 et 18 devraient faire référence, non pas à la publication d’avis, mais au fait qu’un avis est rendu. De même, l’article 23, paragraphe 3, devrait être reformulé en conséquence.
+[FR-24] (9)
+[FR-25] L’article 14, paragraphe 5, du règlement (UE) 2022/1616 autorise l’Autorité à prolonger la durée de son évaluation. Cependant, il indique à tort que cette période est prévue au paragraphe 3, alors qu’elle est précisée au paragraphe 4.
+[FR-26] (10)
+[FR-27] Conformément à l’article 14, paragraphe 6, du règlement (UE) 2022/1616, l’Autorité peut demander aux concepteurs des nouvelles technologies de compléter les informations dont elle dispose par des informations compilées conformément aux articles 10 et 12. Dans cette disposition, la référence à l’article 10 dans son intégralité est incorrecte car certaines informations compilées conformément à l’article 10 ne sont destinées qu’aux autorités compétentes des États membres et ne sont pas pertinentes pour les travaux de l’Autorité. Seules les informations visées aux paragraphes 3, 4 et 5 présentent un intérêt potentiel pour ses activités. Il convient donc de rectifier l’article 14, paragraphe 6, en conséquence.
+[FR-28] (11)
+[FR-29] À l’article 14 du règlement (UE) 2022/1616, le paragraphe 7 dispose que la Commission peut décider d’adapter les délais prévus aux paragraphes 3, 4 et 5 dudit article pour l’évaluation d’une nouvelle technologie spécifique, après consultation de l’Autorité et des concepteurs de cette technologie. Le texte devrait être rectifié afin de renvoyer aux paragraphes 4, 5 et 6, puisque le paragraphe 6, contrairement au paragraphe 3, contient une référence à un délai.
+[FR-30] (12)
+[FR-31] L’article 14, paragraphe 8, deuxième alinéa, du règlement (UE) 2022/1616 dispose que l’Autorité doit assurer le traitement confidentiel des informations complémentaires qu’elle demande sur des aspects spécifiques aux différents procédés de recyclage et installations utilisés par un recycleur donné. Cependant, les informations visées à l’article 12, paragraphe 1, points b) et e), et à l’article 12, paragraphe 3, ne doivent pas être traitées comme des informations confidentielles. À l’article 12, paragraphe 1, les points a) et c) font tous deux référence à des informations destinées au public, respectivement à une description synthétique de la nouvelle technologie et à un schéma fonctionnel montrant la séquence de fabrication dans l’installation de recyclage. L’article 12, paragraphe 1, points b) et d), fait référence à des informations similaires, mais beaucoup plus détaillées, respectivement à un document récapitulatif décrivant l’ensemble de l’installation de recyclage ainsi que le procédé qu’elle applique et à un schéma de tuyauterie et d’instrumentation du processus de décontamination qui est beaucoup plus détaillé que le schéma fonctionnel. La publication de ces informations détaillées pourrait nuire aux intérêts commerciaux du recycleur et du concepteur, sans pour autant fournir des informations utiles au public pour mieux comprendre la nouvelle technologie. Par conséquent, les informations figurant à l’article 12, paragraphe 1, points b) et d), peuvent être traitées de manière confidentielle, tandis que les informations visées à l’article 12, paragraphe 1, points a) et c), peuvent ne pas l’être. En outre, l’article 12, paragraphe 1, point e), visé à l’article 14, paragraphe 8, n’existe pas. Il convient dès lors de remplacer l’actuelle référence à l’article 12, paragraphe 1, points b) et e), par une référence à l’article 12, paragraphe 1, points a) et c).
+[FR-32] (13)
+[FR-33] L’article 22, paragraphe 4, du règlement (UE) 2022/1616 dispose qu’en cas de transfert à un tiers de l’autorisation relative à un procédé de recyclage, ce tiers doit prendre contact avec la Commission par lettre recommandée; le titulaire de l’autorisation, quant à lui, doit en informer la Commission, mais il n’est pas précisé par quel moyen. Afin de garantir la sécurité juridique, il convient de rectifier la première phrase de ce paragraphe en ajoutant le moyen par lequel la notification doit avoir lieu.
+[FR-34] (14)
+[FR-35] L’annexe III, partie A, du règlement (UE) 2022/1616 comporte trois notes de bas de page portant respectivement un, deux et trois astérisques. La note de bas de page portant trois astérisques s’applique aux champs 3.1.3 et 3.2.1, qui concernent tous deux les restrictions d’utilisation. Or l’intitulé de ces deux champs comporte un double astérisque. Par conséquent, il convient de corriger la référence dans ces deux intitulés.
+[FR-36] (15)
+[FR-37] Ces erreurs dans le règlement (UE) 2022/1616 concernent toutes les versions linguistiques.
+[FR-38] (16)
+[FR-39] Il convient dès lors de rectifier le règlement (UE) 2022/1616 en conséquence.
+[FR-40] (17)
+[FR-41] Les mesures prévues par le présent règlement sont conformes à l’avis du comité permanent des végétaux, des animaux, des denrées alimentaires et des aliments pour animaux,
+[FR-42] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-43] (heading) Article premier
+[FR-44] Le règlement (UE) 2022/1616 est rectifié comme suit:
+[FR-45] 1)
+[FR-46] à l’article 4, le paragraphe 1 est remplacé par le texte suivant:
+[FR-47] «1. Les matériaux et objets en matière plastique recyclée ne sont mis sur le marché que si les exigences énoncées aux paragraphes 2 à 8 sont respectées au cours de leur fabrication.»
+[FR-48] 2)
+[FR-49] à l’article 5, paragraphe 3, la première phrase est remplacée par le texte suivant:
+[FR-50] «Les matières plastiques recyclées livrées aux transformateurs portent une étiquette apposée sur chaque conteneur, portant le symbole défini à l’annexe II du règlement (CE) no 1935/2004, suivi par:»;
+[FR-51] 3)
+[FR-52] l’article 10 est rectifié comme suit:
+[FR-53] a)
+[FR-54] au paragraphe 4, la première phrase est remplacée par le texte suivant:
+[FR-55] «Au moment de la notification, le concepteur publie également un rapport initial détaillé sur son site web en utilisant l’URL fournie conformément au paragraphe 2, concernant le caractère sûr de la matière plastique fabriquée, sur la base des informations prévues au paragraphe 3.»;
+[FR-56] b)
+[FR-57] au paragraphe 8, le premier alinéa est remplacé par le texte suivant:
+[FR-58] «Une autorité compétente qui a été notifiée du développement d’une nouvelle technologie conformément au paragraphe 2 vérifie, dans un délai de cinq mois à compter de la notification, si les exigences énoncées aux paragraphes 1 à 6 sont respectées, et vérifie ensuite régulièrement les exigences découlant du paragraphe 7.»;
+[FR-59] 4)
+[FR-60] à l’article 11, le paragraphe 6 est remplacé par le texte suivant:
+[FR-61] «6. Les informations supplémentaires visées au paragraphe 4, y compris tout document justificatif, ainsi que la fiche récapitulative de contrôle de la conformité visée au paragraphe 5, sont fournies, sur demande, au concepteur et aux autorités compétentes.»
+[FR-62] 5)
+[FR-63] à l’article 12, la partie introductive du paragraphe 3 est remplacée par le texte suivant:
+[FR-64] «Aux fins du paragraphe 1, point b), les informations supplémentaires contiennent au minimum les éléments suivants:»;
+[FR-65] 6)
+[FR-66] l’article 14 est rectifié comme suit:
+[FR-67] a)
+[FR-68] la première phrase du paragraphe 4 est remplacée par le texte suivant:
+[FR-69] «Dans un délai d’un an à compter de la réception de la demande d’évaluation de la nouvelle technologie, l’Autorité rend un avis sur le résultat de son évaluation.»;
+[FR-70] b)
+[FR-71] le paragraphe 5 est remplacé par le texte suivant:
+[FR-72] «5. Lorsque l’Autorité estime qu’elle doit faire appel à de nouveaux experts pour évaluer une nouvelle technologie, elle peut prolonger d’un an maximum la période prévue au paragraphe 4.»
+[FR-73] c)
+[FR-74] au paragraphe 6, la première phrase est remplacée par le texte suivant:
+[FR-75] «Lorsque cela est nécessaire pour mener à bien son évaluation, l’Autorité peut demander aux concepteurs des nouvelles technologies faisant l’objet de l’évaluation de compléter les informations dont elle dispose par des informations compilées conformément à l’article 10, paragraphes 3, 4 et 5, et à l’article 12, ainsi que par d’autres informations ou explications qu’elle juge nécessaires à cette fin, et dans les délais qu’elle fixe, lesquels ne dépassent pas un an au total.»;
+[FR-76] d)
+[FR-77] le paragraphe 7 est remplacé par le texte suivant:
+[FR-78] «7. La Commission peut décider d’adapter les délais prévus aux paragraphes 4, 5 et 6 pour l’évaluation d’une nouvelle technologie spécifique, après consultation de l’Autorité et des concepteurs de cette technologie.»
+[FR-79] e)
+[FR-80] au paragraphe 8, deuxième alinéa, la dernière phrase est remplacée par le texte suivant:
+[FR-81] «Les informations visées à l’article 12, paragraphe 1, points a) et c), et à l’article 12, paragraphe 3, ne sont pas traitées comme des informations confidentielles.»;
+[FR-82] 7)
+[FR-83] à l’article 18, paragraphe 1, le premier alinéa est remplacé par le texte suivant:
+[FR-84] «L’Autorité rend, dans un délai de six mois à compter de la réception d’une demande valable, un avis indiquant si le procédé de recyclage permet d’appliquer la technologie de recyclage appropriée qu’il utilise de manière que les matériaux et objets en matière plastique fabriqués à l’aide de cette technologie soient conformes à l’article 3 du règlement (CE) no 1935/2004 et sûrs sur le plan microbiologique.»;
+[FR-85] 8)
+[FR-86] à l’article 22, paragraphe 4, la première phrase est remplacée par le texte suivant:
+[FR-87] «Si la modification concerne le transfert à un tiers de l’autorisation relative à un procédé de recyclage, l’actuel titulaire de l’autorisation en informe la Commission par lettre recommandée avant le transfert, en indiquant le nom, l’adresse et les coordonnées dudit tiers.»;
+[FR-88] 9)
+[FR-89] à l’article 23, paragraphe 3, la première phrase est remplacée par le texte suivant:
+[FR-90] «Sur la base de l’avis rendu par l’Autorité conformément à l’article 18, paragraphe 1, la Commission peut décider de modifier ou de révoquer l’autorisation.»;
+[FR-91] 10)
+[FR-92] à l’annexe III, partie A, section 3, champs 3.1.3 et 3.2.1, dans la deuxième colonne, les intitulés sont remplacés par le texte suivant:
+[FR-93] «Restrictions d’utilisation (***)».
+[FR-94] (heading) Article 2
+[FR-95] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-96] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-97] Fait à Bruxelles, le 12 novembre 2025.
+[FR-98] ELI: http://data.europa.eu/eli/reg/2025/2269/oj
+[FR-99] ISSN 1977-0693 (electronic edition)

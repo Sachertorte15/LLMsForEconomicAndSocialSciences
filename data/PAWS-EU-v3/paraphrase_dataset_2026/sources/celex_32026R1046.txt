@@ -1,0 +1,158 @@
+# RELEASE celex_32026R1046
+
+## EN  http://publications.europa.eu/resource/celex/32026R1046
+TITLE: Regulation (EU) 2026/1046 of the European Parliament and of the Council of 29 April 2026 amending Regulation (EU) 2019/1242 as regards the calculation of emission credits for heavy-duty vehicles for the reporting periods of the years 2025 to 2029 (Text with EEA relevance)
+[EN-00] (heading) REGULATION (EU) 2026/1046 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+[EN-01] (heading) of 29 April 2026
+[EN-02] (heading) amending Regulation (EU) 2019/1242 as regards the calculation of emission credits for heavy-duty vehicles for the reporting periods of the years 2025 to 2029
+[EN-03] (heading) (Text with EEA relevance)
+[EN-04] THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION,
+[EN-05] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,
+[EN-06] Having regard to the proposal from the European Commission,
+[EN-07] After transmission of the draft legislative act to the national parliaments,
+[EN-08] Having regard to the opinion of the European Economic and Social Committee (1),
+[EN-09] After consulting the Committee of the Regions,
+[EN-10] Acting in accordance with the ordinary legislative procedure (2),
+[EN-11] Whereas:
+[EN-12] (1)
+[EN-13] Regulation (EU) 2019/1242 of the European Parliament and of the Council (3) sets out the CO2 targets for new heavy-duty vehicles. Those targets form a key part of the Union framework to reduce by 2030 net greenhouse gas emissions by at least 55 % below 1990 levels and to reach economy-wide climate neutrality by 2050.
+[EN-14] (2)
+[EN-15] Regulation (EU) 2019/1242 sets progressively stricter CO2 emissions reduction targets for manufacturers. Those targets provide long-term certainty and predictability for investors along the value chain, while allowing sufficient lead-in time for a just transition towards climate neutrality. It is therefore essential that the level of the CO2 emissions reduction targets established under Regulation (EU) 2019/1242 remain unchanged.
+[EN-16] (3)
+[EN-17] In order to facilitate compliance with the targets applicable as of 2030 and in light of the delay in the deployment of the public charging infrastructure along motorways for heavy-duty vehicles, manufacturers should be able to generate more emission credits before that year, which might also incentivise the earlier deployment of zero-emission heavy-duty vehicles.
+[EN-18] (4)
+[EN-19] During the reporting periods of the years 2025 to 2029, manufacturers should collect emission credits if their specific CO2 emissions are below the specific CO2 emissions target rather than below the CO2 emissions reduction trajectory.
+[EN-20] (5)
+[EN-21] As the deployment of zero-emission urban buses is already advanced and their use is not negatively affected by a possible lack of public charging infrastructure along motorways, this Regulation should not apply to urban buses.
+[EN-22] (6)
+[EN-23] Since the objective of this Regulation to provide vehicles manufacturers with an additional flexibility for their compliance, while maintaining the level of ambition of the CO2 reduction targets, cannot be sufficiently achieved by the Member States, but can rather, by reason of the scale and effects of the action, be better achieved at Union level, the Union may adopt measures, in accordance with the principle of subsidiarity as set out in Article 5 of the Treaty on European Union. In accordance with the principle of proportionality, as set out in that Article, this Regulation does not go beyond what is necessary in order to achieve that objective.
+[EN-24] (7)
+[EN-25] Regulation (EU) 2019/1242 should therefore be amended accordingly,
+[EN-26] HAVE ADOPTED THIS REGULATION:
+[EN-27] (heading) Article 1
+[EN-28] Regulation (EU) 2019/1242 is amended as follows:
+[EN-29] (1)
+[EN-30] In Article 7(1), point (a) is replaced by the following:
+[EN-31] ‘(a)
+[EN-32] the difference between the CO2 emissions reduction trajectory as referred to in paragraph 2 for the reporting period of the year 2025 and the average specific CO2 emissions of that manufacturer for the reporting periods of the years 2025 to 2029 and the difference between the CO2 emissions reduction trajectory for reporting periods of years other than 2025 to 2029 and the average specific CO2 emissions of that manufacturer for the same reporting period, if that difference is positive (“emission credits”); or’
+[EN-33] ;
+[EN-34] (2)
+[EN-35] Annex I is amended in accordance with the Annex to this Regulation.
+[EN-36] (heading) Article 2
+[EN-37] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-38] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-39] Done at Strasbourg, 29 April 2026.
+[EN-40] (heading) ANNEX
+[EN-41] Annex I of Regulation (EU) 2019/1242 is amended as follows:
+[EN-42] (1)
+[EN-43] the table in point 5.2. is replaced by the following:
+[EN-44] (2)
+[EN-45] in point 5.2. the following is added:
+[EN-46] ‘Where ET2025(NO)Y and ET2025(M)Y are defined as follows:
+[EN-47] ’.
+[EN-48] ELI: http://data.europa.eu/eli/reg/2026/1046/oj
+[EN-49] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32026R1046
+TITLE: 
+[DE-00] (heading) VERORDNUNG (EU) 2026/1046 DES EUROPÄISCHEN PARLAMENTS UND DES RATES
+[DE-01] (heading) vom 29. April 2026
+[DE-02] (heading) zur Änderung der Verordnung (EU) 2019/1242 hinsichtlich der Berechnung von Emissionsgutschriften für schwere Nutzfahrzeuge für die Berichtszeiträume der Jahre 2025 bis 2029
+[DE-03] (heading) (Text von Bedeutung für den EWR)
+[DE-04] DAS EUROPÄISCHE PARLAMENT UND DER RAT DER EUROPÄISCHEN UNION —
+[DE-05] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 192 Absatz 1,
+[DE-06] auf Vorschlag der Europäischen Kommission,
+[DE-07] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-08] nach Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses (1),
+[DE-09] nach Anhörung des Ausschusses der Regionen,
+[DE-10] gemäß dem ordentlichen Gesetzgebungsverfahren (2),
+[DE-11] in Erwägung nachstehender Gründe:
+[DE-12] (1)
+[DE-13] In der Verordnung (EU) 2019/1242 des Europäischen Parlaments und des Rates (3) sind die CO2-Ziele für neue schwere Nutzfahrzeuge festgelegt. Diese Ziele sind ein wesentlicher Bestandteil des Unionsrahmens zur Verringerung der Nettotreibhausgasemissionen bis 2030 um mindestens 55 % gegenüber dem Stand von 1990 und zur Erreichung der gesamtwirtschaftlichen Klimaneutralität bis 2050.
+[DE-14] (2)
+[DE-15] In der Verordnung (EU) 2019/1242 sind zunehmend strenge CO2-Emissionsreduktionszielvorgaben für Hersteller festgelegt. Diese Ziele bieten Investoren entlang der Wertschöpfungskette langfristige Sicherheit und Berechenbarkeit und sehen gleichzeitig ausreichend Vorlaufzeit für einen gerechten Übergang zur Klimaneutralität vor. Daher ist es unabdingbar, die Höhe der in der Verordnung (EU) 2019/1242 festgelegten CO2-Emissionsreduktionszielvorgaben unverändert beizubehalten.
+[DE-16] (3)
+[DE-17] Um die Einhaltung der ab 2030 geltenden Zielvorgaben zu erleichtern und angesichts der Verzögerungen beim Ausbau der öffentlichen Ladeinfrastruktur für schwere Nutzfahrzeuge entlang der Autobahnen, sollten die Hersteller vor diesem Jahr mehr Emissionsgutschriften erlangen können, was auch Anreize für eine frühere Einführung emissionsfreier schwerer Nutzfahrzeuge schaffen könnte.
+[DE-18] (4)
+[DE-19] In den Berichtszeiträumen der Jahre 2025 bis 2029 sollten die Hersteller Emissionsgutschriften erlangen, wenn ihre spezifischen CO2-Emissionen unter dem spezifischen CO2-Emissionsreduktionsziel liegen, anstatt wenn sie unter der CO2-Emissionsreduktionskurve liegen.
+[DE-20] (5)
+[DE-21] Da die Einführung emissionsfreier Stadtbusse bereits weit fortgeschritten ist und ihre Nutzung nicht durch einen möglichen Mangel an öffentlicher Ladeinfrastruktur entlang der Autobahnen beeinträchtigt wird, sollte diese Verordnung nicht für Stadtbusse gelten.
+[DE-22] (6)
+[DE-23] Da das Ziel dieser Verordnung, nämlich Fahrzeugherstellern zusätzliche Flexibilität bei der Einhaltung der Vorschriften zu bieten und gleichzeitig die ehrgeizigen CO2-Reduktionsziele beizubehalten, von den Mitgliedstaaten nicht ausreichend verwirklicht werden kann, sondern vielmehr und wegen des Umfangs und der Wirkungen der Maßnahme auf Unionsebene besser zu verwirklichen ist, kann die Union im Einklang mit dem in Artikel 5 des Vertrags über die Europäische Union verankerten Subsidiaritätsprinzip tätig werden. Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Verordnung nicht über das für die Verwirklichung dieses Ziels erforderliche Maß hinaus.
+[DE-24] (7)
+[DE-25] Die Verordnung (EU) 2019/1242 sollte daher entsprechend geändert werden —
+[DE-26] HABEN FOLGENDE VERORDNUNG ERLASSEN:
+[DE-27] (heading) Artikel 1
+[DE-28] Die Verordnung (EU) 2019/1242 wird wie folgt geändert:
+[DE-29] 1.
+[DE-30] Artikel 7 Absatz 1 Buchstabe a erhält folgende Fassung:
+[DE-31] „a)
+[DE-32] der Differenz zwischen der CO2-Emissionsreduktionskurve gemäß Absatz 2 für den Berichtszeitraum des Jahres 2025 und den durchschnittlichen spezifischen CO2-Emissionen des Herstellers für die Berichtszeiträume der Jahre 2025 bis 2029 und der Differenz zwischen der CO2-Emissionsreduktionskurve für alle anderen Berichtszeiträume außer denen der Jahre 2025 bis 2029 und den durchschnittlichen spezifischen CO2-Emissionen des Herstellers für denselben Berichtszeitraum, wenn die Differenz positiv ist (‚Emissionsgutschriften‘), oder“
+[DE-33] 2.
+[DE-34] Anhang I wird gemäß dem Anhang der vorliegenden Verordnung geändert.
+[DE-35] (heading) Artikel 2
+[DE-36] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-37] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-38] Geschehen zu Straßburg am 29. April 2026.
+[DE-39] (heading) ANHANG
+[DE-40] Anhang I der Verordnung (EU) 2019/1242 wird wie folgt geändert:
+[DE-41] 1.
+[DE-42] Die Tabelle unter Nummer 5.2 erhält folgende Fassung:
+[DE-43] 2.
+[DE-44] Unter Nummer 5.2 wird Folgendes angefügt:
+[DE-45] „Dabei sind ET2025(NO)Y und ET2025(M)Y folgendermaßen definiert:
+[DE-46] “.
+[DE-47] ELI: http://data.europa.eu/eli/reg/2026/1046/oj
+[DE-48] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32026R1046
+TITLE: 
+[FR-00] (heading) RÈGLEMENT (UE) 2026/1046 DU PARLEMENT EUROPÉEN ET DU CONSEIL
+[FR-01] (heading) du 29 avril 2026
+[FR-02] (heading) modifiant le règlement (UE) 2019/1242 en ce qui concerne le calcul des crédits d’émission des véhicules utilitaires lourds pour les périodes de communication des rapports des années 2025 à 2029
+[FR-03] (heading) (Texte présentant de l’intérêt pour l’EEE)
+[FR-04] LE PARLEMENT EUROPÉEN ET LE CONSEIL DE L’UNION EUROPÉENNE,
+[FR-05] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 192, paragraphe 1,
+[FR-06] vu la proposition de la Commission européenne,
+[FR-07] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-08] vu l’avis du Comité économique et social européen (1),
+[FR-09] après consultation du Comité des régions,
+[FR-10] statuant conformément à la procédure législative ordinaire (2),
+[FR-11] considérant ce qui suit:
+[FR-12] (1)
+[FR-13] Le règlement (UE) 2019/1242 du Parlement européen et du Conseil (3) fixe les objectifs en matière d’émissions de CO2 pour les véhicules utilitaires lourds neufs. Ces objectifs constituent une partie essentielle du cadre de l’Union pour réduire, d’ici à 2030, les émissions nettes de gaz à effet de serre d’au moins 55 % par rapport aux niveaux de 1990 et parvenir à la neutralité climatique pour l’ensemble de l’économie d’ici à 2050.
+[FR-14] (2)
+[FR-15] Le règlement (UE) 2019/1242 fixe des objectifs de plus en plus stricts de réduction des émissions de CO2 pour les constructeurs. Ces objectifs offrent une sécurité et une prévisibilité à long terme pour les investisseurs tout au long de la chaîne de valeur, tout en laissant suffisamment de temps pour une transition juste vers la neutralité climatique. Il est donc essentiel que le niveau des objectifs de réduction des émissions de CO2 fixés au titre du règlement (UE) 2019/1242 reste inchangé.
+[FR-16] (3)
+[FR-17] Afin de faciliter le respect des objectifs applicables à compter de 2030 et compte tenu du retard dans le déploiement des infrastructures publiques de rechargement le long des autoroutes destinées aux véhicules utilitaires lourds, il y a lieu de permettre aux constructeurs de générer davantage de crédits d’émission avant ladite année, ce qui pourrait également encourager le déploiement plus rapide de véhicules utilitaires lourds à émission nulle.
+[FR-18] (4)
+[FR-19] Au cours des périodes de communication des rapports des années 2025 à 2029, les constructeurs devraient percevoir des crédits d’émission si leurs émissions spécifiques de CO2 sont inférieures à l’objectif d’émissions spécifiques de CO2 plutôt qu’à la trajectoire de réduction des émissions de CO2.
+[FR-20] (5)
+[FR-21] Étant donné que le déploiement d’autobus urbains à émission nulle est déjà avancé et que le manque éventuel d’infrastructures publiques de rechargement le long des autoroutes ne compromet pas l’utilisation de ces véhicules, le présent règlement ne devrait pas s’appliquer aux autobus urbains.
+[FR-22] (6)
+[FR-23] Étant donné que l’objectif du présent règlement, à savoir l’octroi d’une flexibilité supplémentaire aux constructeurs pour se mettre en conformité, tout en maintenant le niveau d’ambition des objectifs en matière de réduction des émissions de CO2, ne peut pas être atteint de manière suffisante par les États membres mais peut, en raison de la portée et des effets de l’action, l’être mieux au niveau de l’Union, celle-ci peut prendre des mesures conformément au principe de subsidiarité consacré à l’article 5 du traité sur l’Union européenne. Conformément au principe de proportionnalité énoncé audit article, le présent règlement n’excède pas ce qui est nécessaire pour atteindre cet objectif.
+[FR-24] (7)
+[FR-25] Il y a donc lieu de modifier le règlement (UE) 2019/1242 en conséquence,
+[FR-26] ONT ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-27] (heading) Article premier
+[FR-28] Le règlement (UE) 2019/1242 est modifié comme suit:
+[FR-29] 1)
+[FR-30] À l’article 7, paragraphe 1, le point a) est remplacé par le texte suivant:
+[FR-31] «a)
+[FR-32] la différence entre la trajectoire de réduction des émissions de CO2 visée au paragraphe 2 pour la période de communication des rapports de l’année 2025 et les émissions spécifiques moyennes de CO2 dudit constructeur pour les périodes de communication des rapports des années 2025 à 2029 et la différence entre la trajectoire de réduction des émissions de CO2 pour les périodes de communication des rapports des années autres que 2025 à 2029 et les émissions spécifiques moyennes de CO2 dudit constructeur pour la même période de communication des rapports, si cette différence est positive (ci-après dénommés “crédits d’émission”); ou».
+[FR-33] 2)
+[FR-34] L’annexe I est modifiée conformément à l’annexe du présent règlement.
+[FR-35] (heading) Article 2
+[FR-36] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-37] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-38] Fait à Strasbourg, le 29 avril 2026.
+[FR-39] (heading) ANNEXE
+[FR-40] L’annexe I du règlement (UE) 2019/1242 est modifiée comme suit:
+[FR-41] 1)
+[FR-42] Le tableau figurant au point 5.2 est remplacé par le texte suivant:
+[FR-43] 2)
+[FR-44] Au point 5.2, le texte suivant est ajouté:
+[FR-45] «où ET2025(NO)Y et ET2025(M)Y sont définis comme suit:
+[FR-46] ».
+[FR-47] ELI: http://data.europa.eu/eli/reg/2026/1046/oj
+[FR-48] ISSN 1977-0693 (electronic edition)

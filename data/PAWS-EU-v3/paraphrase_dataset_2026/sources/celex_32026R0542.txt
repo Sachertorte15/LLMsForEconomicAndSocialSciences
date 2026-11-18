@@ -1,0 +1,130 @@
+# RELEASE celex_32026R0542
+
+## EN  http://publications.europa.eu/resource/celex/32026R0542
+TITLE: Commission Delegated Regulation (EU) 2026/542 of 12 March 2026 amending the Annex to Regulation (EU) 2019/287 of the European Parliament and of the Council
+[EN-00] (heading) COMMISSION DELEGATED REGULATION (EU) 2026/542
+[EN-01] (heading) of 12 March 2026
+[EN-02] (heading) amending the Annex to Regulation (EU) 2019/287 of the European Parliament and of the Council
+[EN-03] THE EUROPEAN COMMISSION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union,
+[EN-05] Having regard to Regulation (EU) 2019/287 of the European Parliament and of the Council of 13 February 2019 implementing bilateral safeguard clauses and other mechanisms allowing for the temporary withdrawal of preferences in certain trade agreements concluded between the European Union and third countries (1), and in particular Article 15 thereof,
+[EN-06] Whereas:
+[EN-07] (1)
+[EN-08] Regulation (EU) 2019/287 lays down provisions for the implementation of bilateral safeguard clauses and other mechanisms for the temporary withdrawal of tariff preferences or of other preferential treatment contained in certain trade agreements concluded between the Union and one or more third countries and referred to in the Annex to that Regulation. The provisions of Regulation (EU) 2019/287 apply without prejudice to any specific provisions contained in those trade agreements, where such provisions are not in accordance with that Regulation. Such specific provisions contained in certain trade agreements are listed in the Annex to Regulation (EU) 2019/287.
+[EN-09] (2)
+[EN-10] The Association Agreement between the European Union and the European Atomic Energy Community and their Member States, of the one part, and Ukraine, of the other part (2), as amended by the Decision No 3/2025 of the EU-Ukraine Association Committee in Trade configuration (3) (‘the Agreement’), is not listed in the Annex to Regulation (EU) 2019/287 and contains certain provisions on mechanisms allowing for the temporary withdrawal of tariff preferences or of other preferential treatment with respect to certain products, that are not in accordance with Regulation (EU) 2019/287. Consequently, a reference to the Agreement and to its specific provisions should be included in the Annex to Regulation (EU) 2019/287.
+[EN-11] (3)
+[EN-12] Pursuant to Article 29(4) of the Agreement, the EU and Ukraine have agreed to broaden the scope of customs duty elimination in their bilateral trade. In addition, they have agreed on specific mechanisms with respect to the agreed preferences:
+[EN-13] —
+[EN-14] pursuant to Article 2 of Annex I-E of the Agreement, Ukraine must align its legislation to specific Union legislation by 31 December 2028. In case Ukraine fails to meet that obligation, the Union may suspend all or part of the preferences granted pursuant to Article 1 of Annex I-E for relevant products, and
+[EN-15] —
+[EN-16] pursuant to Article 3 of Annex I-E of the Agreement, if serious economic, societal or environmental difficulties of a sectoral or regional nature, liable to persist have arisen or threaten to arise in the Union or Ukraine, including in the case of the Union in one or several Member States, as result of imports of a product covered by the additional liberalisation under Article 1 of Annex I-E, the party concerned may take appropriate safeguard measures with respect to the preferences granted under that Article 1.
+[EN-17] (4)
+[EN-18] Since these specific mechanisms provide for the temporary withdrawal of tariff preferences or other preferential treatment with respect to certain products, they fall within the scope of Article 14 of Regulation (EU) 2019/287, which governs the mechanisms and criteria for such temporary withdrawals.
+[EN-19] (5)
+[EN-20] Therefore, it is necessary to amend the Annex to Regulation (EU) 2019/287 by including references to the Agreement and to the provisions pertaining to those mechanisms,
+[EN-21] HAS ADOPTED THIS REGULATION:
+[EN-22] (heading) Article 1
+[EN-23] The text in the Annex to this Regulation is added to the text in the Annex to Regulation (EU) 2019/287.
+[EN-24] (heading) Article 2
+[EN-25] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-26] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-27] Done at Brussels, 12 March 2026.
+[EN-28] (heading) ANNEX
+[EN-29] (heading) ‘Association Agreement between the European Union and the European Atomic Energy Community, and their Member States of the one part, and Ukraine, of the other part
+[EN-30] (heading) Article 2 – Production standards
+[EN-31] “1. Ukraine shall align its legislation to the Union legal acts listed in Appendix C to this Annex by 31 December 2028.”
+[EN-32] “5. If, notwithstanding paragraph 4, the Commission cannot conclude that Ukraine has met its obligation under paragraph 1, the Union may suspend all or part of the preferences granted pursuant to Article 1 for relevant products. The Union shall, without delay, deliver to Ukraine a notification setting out its intention to suspend preferences. The suspension may not apply earlier than 30 days from the date of delivery of the notification to Ukraine.
+[EN-33] 6. At Ukraine’s request, and following the delivery of new information, the Commission shall review Ukraine’s compliance with paragraph 1 with respect to the relevant Union legal act. The review shall take no longer than four weeks and may involve consultations between the Parties. If the Commission concludes that Ukraine has complied with paragraph 1, the Union shall reintroduce the suspended part of the preferences under Article 1 within two months.”
+[EN-34] (heading) Article 3 – Safeguard measures
+[EN-35] “1. If serious economic, societal or environmental difficulties of a sectoral or regional nature liable to persist have arisen or threaten to arise in either Party, including, in the case of the Union, in one or several Member States, as a result of imports of a product covered by the additional reduction or elimination of customs duties under Article 1, the Party concerned may take appropriate safeguard measures with respect to the preferences granted under Article 1.
+[EN-36] 2. The Party concerned shall, without delay, notify the other Party of its intention to take safeguard measures and shall provide all relevant information. The Parties shall immediately enter into consultations with a view to finding a mutually acceptable solution.
+[EN-37] 3. The Party concerned may not take safeguard measures until one month has elapsed from the date of notification under paragraph 2, unless the consultation procedure under paragraph 2 has been concluded before the expiration of the stated time limit. When exceptional circumstances requiring immediate action exclude prior examination, the Party concerned may immediately apply the safeguard measures strictly necessary to remedy the situation.”’
+[EN-38] ELI: http://data.europa.eu/eli/reg_del/2026/542/oj
+[EN-39] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32026R0542
+TITLE: 
+[DE-00] (heading) DELEGIERTE VERORDNUNG (EU) 2026/542 DER KOMMISSION
+[DE-01] (heading) vom 12. März 2026
+[DE-02] (heading) zur Änderung des Anhangs der Verordnung (EU) 2019/287 des Europäischen Parlaments und des Rates
+[DE-03] DIE EUROPÄISCHE KOMMISSION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-05] gestützt auf die Verordnung (EU) 2019/287 des Europäischen Parlaments und des Rates vom 13. Februar 2019 über die Anwendung von bilateralen Schutzklauseln und anderen Mechanismen für die vorübergehende Rücknahme von im Rahmen bestimmter Handelsabkommen zwischen der Europäischen Union und Drittländern vereinbarten Präferenzen (1), insbesondere auf Artikel 15,
+[DE-06] in Erwägung nachstehender Gründe:
+[DE-07] (1)
+[DE-08] Mit der Verordnung (EU) 2019/287 werden Bestimmungen zur Durchführung der bilateralen Schutzklauseln und anderen Mechanismen für die vorübergehende Rücknahme von Zollpräferenzen oder anderen Präferenzregelungen festgelegt, die in bestimmten zwischen der Union und einem oder mehreren Drittländern geschlossenen und im Anhang jener Verordnung genannten Handelsabkommen enthalten sind. Die Bestimmungen der Verordnung (EU) 2019/287 gelten unbeschadet der besonderen Bestimmungen dieser Handelsabkommen, wenn diese Bestimmungen mit der genannten Verordnung nicht im Einklang stehen. Solche besonderen in bestimmten Handelsabkommen enthaltenen Bestimmungen werden im Anhang der Verordnung (EU) 2019/287 aufgeführt.
+[DE-09] (2)
+[DE-10] Das Assoziierungsabkommen zwischen der Europäischen Union und der Europäischen Atomgemeinschaft und ihren Mitgliedstaaten einerseits und der Ukraine andererseits (2), geändert durch den Beschluss Nr. 3/2025 des Assoziationsausschusses EU-Ukraine in der Zusammensetzung „Handel“ (3) (im Folgenden „Abkommen“), ist nicht im Anhang der Verordnung (EU) 2019/287 aufgeführt und enthält einige Bestimmungen über Mechanismen für die vorübergehende Rücknahme von Zollpräferenzen oder anderen Präferenzregelungen für bestimmte Erzeugnisse, die nicht mit der Verordnung (EU) 2019/287 im Einklang stehen. Daher sollte ein Verweis auf das Abkommen und seine besonderen Bestimmungen in den Anhang der Verordnung (EU) 2019/287 aufgenommen werden.
+[DE-11] (3)
+[DE-12] Gemäß Artikel 29 Absatz 4 des Abkommens sind die EU und die Ukraine übereingekommen, den Zollabbau in ihrem bilateralen Handel auszuweiten. Darüber hinaus haben sie sich auf spezifische Mechanismen für die vereinbarten Präferenzen geeinigt:
+[DE-13] —
+[DE-14] Gemäß Anhang I-E Artikel 2 des Abkommens muss die Ukraine ihre Rechtsvorschriften bis zum 31. Dezember 2028 an spezifische Rechtsvorschriften der Union angleichen. Kommt die Ukraine dieser Verpflichtung nicht nach, so kann die Union die nach Anhang I-E Artikel 1 für die betreffenden Erzeugnisse gewährten Präferenzen ganz oder teilweise aussetzen und
+[DE-15] —
+[DE-16] gemäß Anhang I-E Artikel 3 des Abkommens gilt: Treten infolge der Einfuhr von Waren, die unter die zusätzlichen Liberalisierungsmaßnahmen nach Anhang I-E Artikel 1 fallen, ernstliche wirtschaftliche, gesellschaftliche oder ökologische Schwierigkeiten in einer Branche oder Region in der Union oder Moldau, einschließlich im Falle der Union in einem oder mehreren Mitgliedstaaten, auf oder drohen solche aufzutreten und ist damit zu rechnen, dass sie anhalten, so kann die betroffene Vertragspartei geeignete Schutzmaßnahmen in Bezug auf die nach dem besagten Artikel 1 gewährten Präferenzen ergreifen.
+[DE-17] (4)
+[DE-18] Da in diesen spezifischen Mechanismen die vorübergehende Rücknahme von Zollpräferenzen oder anderen Präferenzregelungen für bestimmte Erzeugnisse vorgesehen ist, fallen sie unter Artikel 14 der Verordnung (EU) 2019/287, in dem die Mechanismen und Kriterien für solche vorübergehenden Rücknahmen geregelt sind.
+[DE-19] (5)
+[DE-20] Daher ist es erforderlich, den Anhang der Verordnung (EU) 2019/287 zu ändern und Verweise auf das Abkommen und die Bestimmungen über diese Mechanismen aufzunehmen —
+[DE-21] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-22] (heading) Artikel 1
+[DE-23] Der Wortlaut im Anhang der vorliegenden Verordnung wird dem Wortlaut des Anhangs der Verordnung (EU) 2019/287 angefügt.
+[DE-24] (heading) Artikel 2
+[DE-25] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-26] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-27] Brüssel, den 12. März 2026
+[DE-28] (heading) ANHANG
+[DE-29] (heading) „Assoziierungsabkommen zwischen der Europäischen Union, der Europäischen Atomgemeinschaft und ihren Mitgliedstaaten einerseits und der Ukraine andererseits
+[DE-30] (heading) Artikel 2 – Produktionsstandards
+[DE-31] ‚(1) Die Ukraine gleicht ihre Rechtsvorschriften bis zum 31. Dezember 2028 an die in Anlage C dieses Anhangs aufgeführten Rechtsakte der Union an.‘
+[DE-32] ‚(5) Kann die Kommission ungeachtet des Absatzes 4 nicht zu dem Schluss gelangen, dass die Ukraine ihrer Verpflichtung nach Absatz 1 nachgekommen ist, so kann die Union die nach Artikel 1 für die betreffenden Waren gewährten Präferenzen ganz oder teilweise aussetzen. Die Union notifiziert der Ukraine unverzüglich ihre Absicht, die Präferenzen auszusetzen. Die Aussetzung gilt frühestens 30 Tage nach dem Tag der Zustellung der Notifikation an die Ukraine.
+[DE-33] (6) Auf Ersuchen der Ukraine und nach Vorlage neuer Informationen überprüft die Kommission, ob die Ukraine Absatz 1 in Bezug auf die einschlägigen Rechtsakte der Union einhält. Die Überprüfung darf nicht länger als vier Wochen dauern und kann Konsultationen zwischen den Vertragsparteien umfassen. Kommt die Kommission zu dem Schluss, dass die Ukraine ihrer Verpflichtung nach Absatz 1 nachgekommen ist, so führt die Union die ausgesetzten Präferenzen nach Artikel 1 innerhalb von zwei Monaten wieder ein.‘
+[DE-34] (heading) Artikel 3 – Schutzmaßnahmen
+[DE-35] ‚(1) Treten infolge der Einfuhr von Waren, die unter die zusätzliche Senkung oder Beseitigung von Zöllen nach Artikel 1 fallen, ernstliche wirtschaftliche, gesellschaftliche oder ökologische Schwierigkeiten in einer Branche oder Region einer Vertragspartei, einschließlich im Falle der Union in einem oder mehreren Mitgliedstaaten, auf oder drohen solche aufzutreten und ist damit zu rechnen, dass sie anhalten, so kann die betroffene Vertragspartei geeignete Schutzmaßnahmen in Bezug auf die nach Artikel 1 gewährten Präferenzen ergreifen.
+[DE-36] (2) Die betroffene Vertragspartei notifiziert der anderen Vertragspartei unverzüglich ihre Absicht, Schutzmaßnahmen zu ergreifen, und stellt alle sachdienlichen Informationen zur Verfügung. Die Vertragsparteien nehmen unverzüglich Konsultationen auf, um eine für beide Seiten annehmbare Lösung zu finden.
+[DE-37] (3) Die betroffene Vertragspartei darf Schutzmaßnahmen erst einen Monat nach der in Absatz 2 vorgeschriebenen Notifikation ergreifen, es sei denn, das Konsultationsverfahren nach Absatz 2 wurde vor Ablauf der genannten Frist beendet. Schließen außergewöhnliche Umstände, die ein sofortiges Eingreifen erfordern, eine vorherige Prüfung des Sachverhalts aus, so darf die betroffene Vertragspartei die zur Behebung der Schwierigkeiten unbedingt erforderlichen Schutzmaßnahmen mit sofortiger Wirkung ergreifen.‘“
+[DE-38] ELI: http://data.europa.eu/eli/reg_del/2026/542/oj
+[DE-39] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32026R0542
+TITLE: 
+[FR-00] (heading) RÈGLEMENT DÉLÉGUÉ (UE) 2026/542 DE LA COMMISSION
+[FR-01] (heading) du 12 mars 2026
+[FR-02] (heading) modifiant l’annexe du règlement (UE) 2019/287 du Parlement européen et du Conseil
+[FR-03] LA COMMISSION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-05] vu le règlement (UE) 2019/287 du Parlement européen et du Conseil du 13 février 2019 portant mise en œuvre des clauses de sauvegarde bilatérales et autres mécanismes permettant le retrait temporaire des préférences dans certains accords commerciaux conclus entre l’Union européenne et des pays tiers (1), et notamment son article 15,
+[FR-06] considérant ce qui suit:
+[FR-07] (1)
+[FR-08] Le règlement (UE) 2019/287 établit les dispositions pour la mise en œuvre de clauses de sauvegarde bilatérales et autres mécanismes permettant le retrait temporaire des préférences tarifaires ou d’un autre traitement préférentiel figurant dans les accords commerciaux conclus entre l’Union et un ou plusieurs pays tiers et visés à l’annexe dudit règlement. Ses dispositions s’appliquent sans préjudice des dispositions spécifiques contenues dans ces accords commerciaux qui ne sont pas conformes au règlement. Les dispositions spécifiques en question contenues dans certains accords commerciaux sont énumérées dans l’annexe dudit règlement.
+[FR-09] (2)
+[FR-10] L’accord d’association entre l’Union européenne et la Communauté européenne de l’énergie atomique et leurs États membres, d’une part, et l’Ukraine, d’autre part (2), tel que modifié par la décision no 3/2025 du comité d’association UE-Ukraine (3) dans sa configuration «Commerce» (ci-après l’«accord»), ne figure pas dans l’annexe du règlement (UE) 2019/287 et contient certaines dispositions, non conformes au règlement (UE) 2019/287, relatives à des mécanismes permettant le retrait temporaire de préférences tarifaires ou d’autres traitements préférentiels applicables à certains produits. Par conséquent, il convient d’inclure une référence à l’accord et à ses dispositions spécifiques dans l’annexe du règlement (UE) 2019/287.
+[FR-11] (3)
+[FR-12] Conformément à l’article 29, paragraphe 4, de l’accord, l’UE et l’Ukraine sont convenues d’élargir le champ d’application de la suppression des droits de douane dans leurs échanges bilatéraux. En outre, elles se sont accordées sur des mécanismes spécifiques en ce qui concerne les préférences convenues:
+[FR-13] —
+[FR-14] conformément à l’article 2 de l’annexe I-E de l’accord, l’Ukraine doit aligner sa législation sur la législation spécifique de l’Union d’ici au 31 décembre 2028. Si l’Ukraine échoue à remplir cette obligation, l’Union peut suspendre tout ou partie des préférences accordées au titre de l’article 1er de l’annexe I-E pour les produits concernés, et
+[FR-15] —
+[FR-16] conformément à l’article 3 de l’annexe I-E de l’accord, si de graves difficultés économiques, sociétales ou environnementales de nature sectorielle ou régionale susceptibles de persister sont survenues ou menacent de survenir dans l’Union ou en Ukraine, y compris, dans le cas de l’Union, dans un ou plusieurs États membres, à la suite des importations d’un produit couvert par la libéralisation supplémentaire prévue à l’article 1er de l’annexe I-E, la partie concernée peut prendre les mesures de sauvegarde appropriées en ce qui concerne les préférences accordées en vertu dudit article.
+[FR-17] (4)
+[FR-18] Étant donné que ces mécanismes spécifiques prévoient le retrait temporaire des préférences tarifaires ou d’autres traitements préférentiels applicables à certains produits, ils relèvent du champ d’application de l’article 14 du règlement (UE) 2019/287, qui régit les mécanismes et critères relatifs à ces retraits temporaires.
+[FR-19] (5)
+[FR-20] Il y a donc lieu de modifier l’annexe du règlement (UE) 2019/287 en incluant des références à l’accord et à ses dispositions relatives à ces mécanismes,
+[FR-21] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-22] (heading) Article premier
+[FR-23] Le texte figurant à l’annexe du présent règlement est ajouté au texte figurant à l’annexe du règlement (UE) 2019/287.
+[FR-24] (heading) Article 2
+[FR-25] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-26] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-27] Fait à Bruxelles, le 12 mars 2026.
+[FR-28] (heading) ANNEXE
+[FR-29] (heading) «Accord d’association entre l’Union européenne et la Communauté européenne de l’énergie atomique et leurs États membres, d’une part, et l’Ukraine, d’autre part
+[FR-30] (heading) Article 2 — Normes de production
+[FR-31] “1. L’Ukraine aligne sa législation sur les actes juridiques de l’Union mentionnés à l’appendice C de la présente annexe d’ici au 31 décembre 2028.”
+[FR-32] “5. Si, nonobstant le paragraphe 4, la Commission ne peut conclure que l’Ukraine a satisfait à l’obligation lui incombant en vertu du paragraphe 1, l’Union peut suspendre tout ou partie des préférences accordées au titre de l’article 1er pour les produits concernés. L’Union adresse sans tarder à l’Ukraine une notification dans laquelle elle fait part de son intention de suspendre les préférences. La suspension ne peut s’appliquer avant un délai de trente jours à compter de la date de remise de la notification à l’Ukraine.
+[FR-33] 6. À la demande de l’Ukraine et à la suite de la communication de nouvelles informations, la Commission réexamine le respect par l’Ukraine du paragraphe 1 en ce qui concerne l’acte juridique pertinent de l’Union. Le réexamen ne dure pas plus de quatre semaines et peut inclure des consultations entre les parties. Si la Commission conclut que l’Ukraine s’est conformée au paragraphe 1, l’Union réintroduit la partie suspendue des préférences accordées au titre de l’article 1er dans un délai de deux mois.”
+[FR-34] (heading) Article 3 — Mesures de sauvegarde
+[FR-35] “1. Si de graves difficultés économiques, sociétales ou environnementales de nature sectorielle ou régionale susceptibles de persister sont survenues ou menacent de survenir dans l’une ou l’autre partie, y compris, dans le cas de l’Union, dans un ou plusieurs États membres, à la suite des importations d’un produit couvert par la réduction ou l’élimination supplémentaire des droits de douane au titre de l’article 1er, la partie concernée peut prendre les mesures de sauvegarde appropriées en ce qui concerne les préférences accordées en vertu de l’article 1er.
+[FR-36] 2. La partie concernée notifie sans tarder à l’autre partie son intention de prendre des mesures de sauvegarde et lui fournit toutes les informations utiles. Les parties se consultent immédiatement en vue de trouver une solution mutuellement acceptable.
+[FR-37] 3. La partie concernée ne peut prendre de mesures de sauvegarde avant l’expiration d’un délai d’un mois à compter de la date de la notification prévue au paragraphe 2, à moins que la procédure de consultation visée au paragraphe 2 n’ait été achevée avant l’expiration du délai précité. Lorsque des circonstances exceptionnelles nécessitant une intervention immédiate excluent un examen préalable, la partie concernée peut appliquer immédiatement les mesures de sauvegarde strictement nécessaires pour remédier à la situation.”»
+[FR-38] ELI: http://data.europa.eu/eli/reg_del/2026/542/oj
+[FR-39] ISSN 1977-0693 (electronic edition)

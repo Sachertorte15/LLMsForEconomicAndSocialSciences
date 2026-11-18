@@ -1,0 +1,574 @@
+# RELEASE celex_32025H1021
+
+## EN  http://publications.europa.eu/resource/cellar/fe58ebbc-39cb-11f0-8a44-01aa75ed71a1
+TITLE: Commission Recommendation (EU) 2025/1021 of 22 May 2025 on transport poverty: ensuring affordable, accessible and fair mobility
+[EN-00] (heading) COMMISSION RECOMMENDATION (EU) 2025/1021
+[EN-01] (heading) of 22 May 2025
+[EN-02] (heading) on transport poverty: ensuring affordable, accessible and fair mobility
+[EN-03] THE EUROPEAN COMMISSION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 292 thereof,
+[EN-05] Whereas:
+[EN-06] (1)
+[EN-07] Principle 20 of the European Pillar of Social Rights (1) establishes that everyone has the right to access essential services, including transport, and that support for access to such services should be available for those in need. Transport also allows access to other activities that are key for active participation in society and the labour market, such as employment, healthcare, and education. In this context, transport poverty is increasingly a concern, in particular for vulnerable groups, as it jeopardises access to these services and thereby contributes to social exclusion.
+[EN-08] (2)
+[EN-09] The Competitiveness Compass (2) outlines that adequate transport infrastructure is a precondition for EU competitiveness, supporting notably logistics, in-time-production and mobility of people, goods and services. Research also shows that transport plays a vital role in promoting economic development, wellbeing and social fairness by supporting access to quality jobs, including for people at risk of poverty and social exclusion and certain vulnerable groups of society (3). It can contribute to enhancing intergenerational fairness and solidarity.
+[EN-10] (3)
+[EN-11] The Social Climate Fund (SCF) was established to address and mitigate the potential negative distributional impacts of extending the coverage of EU carbon markets to buildings and road transport with a new emissions trading system (ETS2) in accordance with Directive 2003/87/EC of the European Parliament and of the Council (4). The SCF is expected to mobilise EUR 86,7 billion between 2026 and 2032 to support vulnerable households, transport users and micro-enterprises particularly affected by energy and transport poverty. To access this funding, Member States must submit their national social climate plans by 30 June 2025 and achieve the relevant milestones and targets in a satisfactory manner. This Recommendation intends to support Member States in their work.
+[EN-12] (4)
+[EN-13] Member States may use the SCF to support structural measures and investments to improve energy efficiency and decarbonise buildings, and promote clean mobility solutions, provided these initiatives principally target vulnerable households, micro-enterprises, or transport users. Eligible transport-related measures and investments include incentivising the use of affordable and accessible public transport, supporting private and public entities, including cooperatives, in developing and providing sustainable mobility on demand, shared mobility services and active mobility options, facilitating access to zero-emission vehicles and bicycles, developing infrastructure for recharging and refuelling, and supporting the development of a second hand zero-emission vehicles market.
+[EN-14] (5)
+[EN-15] Article 2(2) of the SCF Regulation (5) introduced the first and only Union-wide definition of transport poverty for the purposes of the Regulation. It refers to ‘individuals’ and households’ inability or difficulty to meet the costs of private or public transport, or their lack of or limited access to transport needed for their access to essential socioeconomic services and activities, taking into account the national and spatial context’.
+[EN-16] (6)
+[EN-17] With respect to the definition of transport poverty as included in the Social Climate Fund Regulation, one can identify the following three dimensions:
+[EN-18] (a)
+[EN-19] Affordability: individuals and households’ ability to afford private or public transport
+[EN-20] (b)
+[EN-21] Availability of transport: the existence and frequency of transport services
+[EN-22] (c)
+[EN-23] Accessibility: individuals’ and households’ ability to reach essential socioeconomic services and activities within a reasonable amount of time.
+[EN-24] A fourth dimension, ‘adequacy of the transport system’, is useful to describe the usability of the system, even if it is not part of the official definition. ‘Adequacy’ includes various additional elements such as the reliability, suitability for people who use it for work and/or care duties (such as travelling to and from workplaces and transporting children), safety and security of the transport system and its availability outside core transport hours, whether it is barrier-free and whether information about travel possibilities is widely available (6).
+[EN-25] (7)
+[EN-26] The causes of transport poverty stem from low income and other systemic barriers, such as lack of access to affordable housing in the proximity of the workplace, educational facilities and essential services, geographic isolation, absence or limited availability of public or private transport or specific socioeconomic, demographic and physical characteristics that limit individuals’ ability to benefit from adequate transport services.
+[EN-27] (8)
+[EN-28] According to a Commission study, total transport expenditure is highest in areas with a medium population density, possibly due to a larger share of commuting and more trips from these areas to cities (e.g. for work or shopping) (7). As outlined in the EU Strategy for the Outermost Regions (8), transport plays a crucial role for the outermost regions, the most remote parts of the EU. Islands and outermost regions are usually particularly affected by transport poverty, including regarding residents’ access to essential socioeconomic services, high dependence on air and maritime transport and lower substitutability of transport modes (9).
+[EN-29] (9)
+[EN-30] Data from Eurostat (10) show that the share of people who cannot afford a car and are at risk of poverty (below 60 % of the median equivalised income) ranged from around 6 % (5,5 % in Italy, 6 % in Cyprus and 6,2 % in Malta) to more than 30 % (34,3 % in Finland, 34 % in Romania and 32,4 % in Slovakia and Hungary) in 2023. The situation varies considerably depending on the household type. In 12 Member States, more than 30 % of people with dependent children and low income could not afford a car (44,4 % in Slovakia, 43,4 % in Hungary) in 2023.
+[EN-31] (10)
+[EN-32] More broadly, low-income and lower middle-income individuals or households who can afford public or private transport can be considered ‘at risk of transport poverty’ if transport represents a significant share of their private budget (for example more than twice the median of the country’s population).
+[EN-33] (11)
+[EN-34] Preventing and mitigating transport poverty is one of the priorities of the Trans-European Transport Network (TEN-T). TEN-T infrastructure must ensure seamless mobility and accessibility for all users, particularly those in situations of transport poverty or vulnerability.
+[EN-35] (12)
+[EN-36] The Commission’s long-term vision for Europe’s rural areas (11) calls on Member States and regions to develop sustainable rural mobility strategies, with the overall objective of creating ‘stronger, connected, resilient and prosperous rural areas by 2040’. This vision requires efforts to maintain and improve affordable public transport services, and infrastructure, such as railways, inland waterways, roads, charging and refuelling stations, to support zero-emission mobility solutions, cycling paths, multimodal connections including active transport, and short-sea shipping and air transport links.
+[EN-37] (13)
+[EN-38] As stated in the Commission’s Industrial Action Plan for the European automotive sector (12), social leasing schemes (13) can help provide affordable and clean mobility solutions for vulnerable transport users and could be financed with the funds which the Social Climate Fund will mobilise between 2026 and 2032. In addition, shared autonomous vehicles, autonomous shuttles and remotely operated vehicles may contribute to resolving first/last mile challenges for underserved communities (14).
+[EN-39] (14)
+[EN-40] The Commission has facilitated the exchange of good practices among Member States on cost-effective measures and investments to be included in the social climate plans (15), and on conducting public consultations (16). It has published guidance documents related to implementing the SCF (17), as well as a set of recommendations with good practices for the SCF as formulated by the Subgroup on Public Transport and Shared Mobility of the Expert Group on Urban Mobility (18).
+[EN-41] (15)
+[EN-42] Collecting data on policy-relevant indicators is crucial for defining policy priorities, identifying main beneficiaries and monitoring progress toward the policy targets. Several indicators developed by Eurostat can support this process and allow results to be compared across the EU, building on existing scoreboards and monitoring frameworks, such as the Social Scoreboard (19), as well as other evidence shared in the regular progress reviews of the implementation of the Council Recommendation on ensuring a fair transition for all (20).
+[EN-43] (16)
+[EN-44] The European Fair Transition Observatory, which will be launched in 2026, follows up on the Council Recommendation on ensuring a fair transition towards climate neutrality (21) and aims to strengthen the evidence base on fairness aspects of the green transition. The Observatory will develop and collate relevant data, develop standardised indicators, collect best practices and facilitate data sharing on relevant trends and policies, including transport poverty and vulnerable groups.
+[EN-45] (17)
+[EN-46] Given its interconnections with various policy areas, transport poverty cannot be tackled in isolation. Adopting a cross-sectoral approach is crucial when developing measures that address vulnerable groups, for example by linking social housing developments with the provision of adequate, affordable and sustainable transport infrastructure.
+[EN-47] HEREBY RECOMMENDS THAT MEMBER STATES:
+[EN-48] (heading) Section I – Developing a strategic approach for combating and preventing transport poverty
+[EN-49] 1.
+[EN-50] (a)
+[EN-51] Identifying vulnerable groups affected by transport poverty, based on available data and the root cause(s) of transport poverty in national territories, taking into account all dimensions of transport poverty;
+[EN-52] (b)
+[EN-53] Identifying and analysing problems and carrying out interdisciplinary planning involving stakeholders and the public, with a particular focus on regional and local authorities and representatives, using a comprehensive and transparent public consultation and stakeholder engagement process, actively involving the target groups at all stages;
+[EN-54] (c)
+[EN-55] Identifying suitable measures and investments linked to measurable milestones, targets and timelines for the progressive eradication of transport poverty, making use of distributional impact assessments for the measures and reforms (23);
+[EN-56] (d)
+[EN-57] Implementing measures and investments and publicly monitoring their implementation. Evaluating progress based on a range of performance indicators, and possibly adjust the policies, if necessary, using existing governance processes, scoreboards and indicators as relevant.
+[EN-58] 2.
+[EN-59] 3.
+[EN-60] 4.
+[EN-61] 5.
+[EN-62] (heading) Section II – Policy planning
+[EN-63] 6.
+[EN-64] 7.
+[EN-65] 8.
+[EN-66] 9.
+[EN-67] 10.
+[EN-68] 11.
+[EN-69] (heading) Section III – Policy design
+[EN-70] 12.
+[EN-71] 13.
+[EN-72] 14.
+[EN-73] 15.
+[EN-74] 16.
+[EN-75] 17.
+[EN-76] 18.
+[EN-77] 19.
+[EN-78] 20.
+[EN-79] 21.
+[EN-80] 22.
+[EN-81] 23.
+[EN-82] 24.
+[EN-83] Done at Brussels, 22 May 2025.
+[EN-84] (heading) ANNEX I
+[EN-85] (heading) EXAMPLES OF TRANSPORT POVERTY INDICATORS
+[EN-86] (heading) 1. EUROPEAN COMMISSION: DIRECTORATE-GENERAL FOR EMPLOYMENT, SOCIAL AFFAIRS AND INCLUSION, CLUDIUS, J., NOKA, V., UNGER, N., DELFOSSE, L. ET AL., FINAL REPORT, ‘TRANSPORT POVERTY: DEFINITIONS, INDICATORS, DETERMINANTS, AND MITIGATION STRATEGIES’, OCTOBER 2024 (1)
+[EN-87] (1)
+[EN-88] (a)
+[EN-89] Share of the population that faces an enforced lack of a car by income group and type of household per different population groups
+[EN-90] (b)
+[EN-91] Share of the population for which public transport tickets are ‘too expensive’ (also available by degree of urbanisation: cities, towns and suburbs, rural areas, and among different population groups)
+[EN-92] (c)
+[EN-93] Share of the household population identified by the 6 % and 2M indicators (2) of transport affordability (also available by degree of urbanisation: cities, towns and suburbs, rural areas, and per population group)
+[EN-94] (d)
+[EN-95] Percentage of disposable income spent on transport (operation of transport equipment and transport services) (also available per expenditure decile)
+[EN-96] (2)
+[EN-97] (a)
+[EN-98] Share of the population that is materially and socially deprived and owns a car,
+[EN-99] (b)
+[EN-100] Share of the population for which the nearest public transport stop is ‘too far away’ (also available by degree of urbanisation: cities, towns and suburbs, rural areas),
+[EN-101] (c)
+[EN-102] Share of the population with ‘very difficult’ access to public transport by total population and rural population
+[EN-103] (3)
+[EN-104] —
+[EN-105] Share of the active population who spend more than 30 minutes commuting to work (one way) by degree of urbanisation
+[EN-106] (4)
+[EN-107] —
+[EN-108] Share of the population who consider access to public transport too difficult (for people with reduced mobility)
+[EN-109] (heading) 2. NON-EXHAUSTIVE LIST OF EXAMPLES OF ADDITIONAL USEFUL INDICATORS WHICH COULD BE DEVELOPED OR EXIST ALREADY
+[EN-110] Dimension of affordability:
+[EN-111] (a)
+[EN-112] LIHC (low income, high cost) Indicator measuring the share of households with transport expenses above the national median and at risk of poverty (3)
+[EN-113] (b)
+[EN-114] 10 % indicator (the percentage of households where transport expenses account for more than 10 % of net income)
+[EN-115] (c)
+[EN-116] People who cannot afford the regular use of public transport by age, gender, employment status and income group (4)
+[EN-117] (d)
+[EN-118] Structure of consumption expenditure by degree of urbanisation and classification of individual consumption by purpose (data for 2020 also available) (5)
+[EN-119] Dimension of availability of transport and accessibility to essential services:
+[EN-120] (a)
+[EN-121] Number of passengers carried by public transport in the city and functional urban area per year
+[EN-122] (b)
+[EN-123] Passenger-kilometres on public transport in the city and functional urban area per year
+[EN-124] (c)
+[EN-125] Number of bicycle parking spaces adjacent to public transport stops and stations in the city and functional urban area
+[EN-126] (d)
+[EN-127] Average time to travel 3 km by public transport through the city and functional urban area during peak and off-peak hours
+[EN-128] (e)
+[EN-129] Population with a public transport stop within walking distance (bus and tram stop within 500 m and/or train or metro stop within 1 km) – exists already for urban areas (6)
+[EN-130] (f)
+[EN-131] People in employment by commuting time, educational attainment level and degree of urbanisation (7)
+[EN-132] (g)
+[EN-133] Population accessible by rail within 1,5 hours / population in a 120 km radius × 100 (8)
+[EN-134] For walking, cycling, public transport, driving free flow, driving under realistic / congested conditions:
+[EN-135] (h)
+[EN-136] Number of individuals/service facilities reached within a specific travel time threshold (at grid level, or aggregated at LAU/NUTS3)
+[EN-137] (i)
+[EN-138] Share of population with access to at least N service facilities within a travel time threshold (by LAU/NUTS3) (‘N’ being the number of relevant service facilities that should be considered according to the service)
+[EN-139] (j)
+[EN-140] Travel time to reach nearest N service facilities/individuals (at grid level, or aggregated at LAU/NUTS3)
+[EN-141] (k)
+[EN-142] Foster-Greer-Thorbecke (FGT2) accessibility indicator counting individuals below a pre-defined sufficiency threshold (9)weighted by the extent of their accessibility deficit within a given travel time (40-50min) (at grid level or aggregated at LAU/NUTS3)
+[EN-143] For the availability and accessibility dimensions, the following may be helpful:
+[EN-144] —
+[EN-145] European Commission, Passenger Rail Performance in Europe: Regional and territorial Accessibility Indicators for Passenger Rail, 2021 (10)
+[EN-146] —
+[EN-147] For road transport, see European Commission, Road Transport Performance in Europe, 2018 (11)
+[EN-148] —
+[EN-149] European Commission, Cohesion in Europe towards 2050, eighth report on economic, social and territorial cohesion, 2021, see Map 4.7 (12)
+[EN-150] —
+[EN-151] European Commission, Ninth report on economic, social and territorial cohesion, 2024 (13)
+[EN-152] —
+[EN-153] OECD Rural Studies, ‘Getting to Services in Towns and Villages’, Preparing Regions for Demographic Change, 2024, p. 13 (14)
+[EN-154] To assess the quality and sufficiency of the public transport network, the various modes of public transport could be divided into ‘quality categories’ based on the frequency level of the mode of transport (e.g. less than 5 minutes, 5-10 minutes, 10-20 minutes, etc.) and the distance to the next stop of each mode of transport (15).
+[EN-155] Dimension of adequacy of transport:
+[EN-156] (a)
+[EN-157] Share of metro stops with facilities for people with disabilities and reduced mobility
+[EN-158] (b)
+[EN-159] Number of public transport stops and stations in the city and functional urban area accessible to people with disabilities and people with reduced mobility
+[EN-160] (c)
+[EN-161] Number of public transport vehicles in the city and functional urban area accessible to people with disabilities and people with reduced mobility, broken down by type of vehicle
+[EN-162] (heading) ANNEX II (1)
+[EN-163] (heading) SUPPORT TO SUSTAINABLE MOBILITY: EXAMPLES OF TARGETED COST-EFFECTIVE MEASURES AND INVESTMENTS (2)
+[EN-164] —
+[EN-165] Improvement of public transport services and launch of bus/coach/rail lines in predominantly low-income sub-urban, peri-urban and rural areas
+[EN-166] —
+[EN-167] Construction of public transport infrastructure in predominantly low-income areas; mobility hubs for facilitating exchange and connections between public transport, shared mobility, cycling and walking in predominantly sub-urban, peri-urban and rural areas, connecting these to the city centres
+[EN-168] —
+[EN-169] Subsidised specific door-to-door transport on demand or demand-responsive zero-emission public transport services for vulnerable groups
+[EN-170] —
+[EN-171] Voucher programmes for local public transport and shared mobility subscriptions (including bicycles, e-bikes and scooters) for vulnerable groups
+[EN-172] —
+[EN-173] Improved accessibility of public transport for people with disabilities by installing ramps, elevators, and audio announcements
+[EN-174] —
+[EN-175] Building of secure bike lanes, secured bike parking spaces and bike-sharing stations and secure locking facilities near schools, youth centres and universities
+[EN-176] —
+[EN-177] Social leasing schemes for zero-emission vehicles, for households, micro-enterprises, and other vulnerable transport users, along with the corresponding charging infrastructure
+[EN-178] —
+[EN-179] Purchase of zero-emission buses or rail vehicles (3) in under-served urban, sub-urban and peri-urban neighbourhoods combined with vouchers/digital mobility wallets for vulnerable transport users
+[EN-180] —
+[EN-181] Setting up zero-emission on-demand transport services in areas lacking adequate public transport services or for the ‘last mile’ connection, possibly combined with vouchers/digital mobility wallets for vulnerable transport users
+[EN-182] —
+[EN-183] Investments in walking and cycling infrastructure, combined with bike-share systems and/or subsidies for purchase, long-term rental and/or leasing of bikes, e-bikes and cargo bikes for vulnerable groups
+[EN-184] —
+[EN-185] Subsidised zero-emission vehicle-sharing schemes or rental programs for low-income households combined with investing in public recharging infrastructure.
+[EN-186] ELI: http://data.europa.eu/eli/reco/2025/1021/oj
+[EN-187] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/cellar/fe58ebbc-39cb-11f0-8a44-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) EMPFEHLUNG (EU) 2025/1021 DER KOMMISSION
+[DE-01] (heading) vom 22. Mai 2025
+[DE-02] (heading) zu Mobilitätsarmut: Gewährleistung einer erschwinglichen, zugänglichen und fairen Mobilität
+[DE-03] DIE EUROPÄISCHE KOMMISSION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 292,
+[DE-05] in Erwägung nachstehender Gründe:
+[DE-06] (1)
+[DE-07] Grundsatz 20 der europäischen Säule sozialer Rechte (1) besagt, dass jede Person das Recht auf den Zugang zu essenziellen Dienstleistungen, darunter auch Verkehrsdiensten, hat und dass Hilfsbedürftigen Unterstützung für den Zugang zu diesen Dienstleistungen gewährt wird. Verkehrsmittel ermöglichen auch den Zugang zu anderen Tätigkeiten wie Beschäftigung, Gesundheitsversorgung und Bildung, die für die aktive Teilhabe an der Gesellschaft und am Arbeitsmarkt von entscheidender Bedeutung sind. Vor diesem Hintergrund gibt die Mobilitätsarmut, insbesondere von benachteiligten Gruppen, zunehmend Anlass zur Sorge, da sie den Zugang zu diesen Tätigkeiten gefährdet und somit zu sozialer Ausgrenzung beiträgt.
+[DE-08] (2)
+[DE-09] Im Kompass für Wettbewerbsfähigkeit (2) wird dargelegt, dass eine angemessene Verkehrsinfrastruktur eine Voraussetzung für die Wettbewerbsfähigkeit der EU ist, da sie insbesondere die Logistik, die bedarfsorientierte Fertigung und die Mobilität von Personen, Waren und Dienstleistungen unterstützt. Wie Forschungsergebnisse auch zeigen, spielt Mobilität eine entscheidende Rolle für die wirtschaftliche Entwicklung, das Wohlergehen und die soziale Gerechtigkeit, da sie den Zugang zu hochwertigen Arbeitsplätzen, auch für von Armut und sozialer Ausgrenzung bedrohte Menschen und bestimmte benachteiligte Gruppen der Gesellschaft, unterstützt (3). Mobilität kann zu mehr Generationengerechtigkeit und Solidarität beitragen.
+[DE-10] (3)
+[DE-11] Der Klima-Sozialfonds wurde eingerichtet, um im Einklang mit der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates (4) die potenziellen negativen Verteilungsfolgen anzugehen und abzumildern, die mit der Ausweitung des CO2-Emissionshandels in der EU auf Gebäude und Straßenverkehr, dem neuen Emissionshandelssystem (EHS 2), verbunden sind. Der Klima-Sozialfonds soll zwischen 2026 und 2032 die Summe von 86,7 Mrd. EUR mobilisieren, um benachteiligte Haushalte, Verkehrsteilnehmer und Kleinstunternehmen, die besonders von Energie- und Mobilitätsarmut betroffen sind, zu unterstützen. Um Zugang zu diesen Mitteln zu erhalten, müssen die Mitgliedstaaten ihre nationalen Klima-Sozialpläne bis zum 30. Juni 2025 vorlegen und die einschlägigen Etappenziele und Zielvorgaben in zufriedenstellender Weise erreichen. Mit dieser Empfehlung sollen die Mitgliedstaaten in ihren Bemühungen unterstützt werden.
+[DE-12] (4)
+[DE-13] Die Mitgliedstaaten können den Klima-Sozialfonds nutzen, um strukturelle Maßnahmen und Investitionen zur Verbesserung der Energieeffizienz und zur Dekarbonisierung von Gebäuden zu unterstützen und saubere Mobilitätslösungen zu fördern, sofern diese Initiativen hauptsächlich auf benachteiligte Haushalte, Kleinstunternehmen oder Verkehrsteilnehmer ausgerichtet sind. Zu den förderfähigen verkehrsbezogenen Maßnahmen und Investitionen gehören die Schaffung von Anreizen für die Nutzung erschwinglicher und zugänglicher öffentlicher Verkehrsmittel, die Unterstützung privater und öffentlicher Einrichtungen, einschließlich Genossenschaften, bei der Entwicklung und Bereitstellung von nachhaltiger Mobilität auf Abruf sowie von Diensten der geteilten Mobilität und Angeboten für aktive Mobilität, die Erleichterung des Zugangs zu emissionsfreien Fahrzeugen und Fahrrädern, der Ausbau der Auflade- und Betankungsinfrastruktur sowie die Unterstützung der Entwicklung eines Marktes für emissionsfreie Gebrauchtfahrzeuge.
+[DE-14] (5)
+[DE-15] In Artikel 2 Nummer 2 der Verordnung über den Klima-Sozialfonds (5) wurde die erste und einzige unionsweite Definition von Mobilitätsarmut für die Zwecke der Verordnung eingeführt. Der Begriff bezeichnet „den Umstand, dass Einzelpersonen und Haushalte nicht in der Lage sind oder Schwierigkeiten dabei haben, die Kosten für privaten oder öffentlichen Verkehr zu tragen, oder dass sie keinen oder nur beschränkten Zugang zu Verkehrsmitteln haben, die für ihren Zugang zu grundlegenden sozioökonomischen Dienstleistungen und Tätigkeiten erforderlich sind, unter Berücksichtigung des nationalen und des räumlichen Kontexts“.
+[DE-16] (6)
+[DE-17] In Bezug auf die Definition von Mobilitätsarmut in der Verordnung über den Klima-Sozialfonds lassen sich die folgenden drei Dimensionen unterscheiden:
+[DE-18] a)
+[DE-19] Erschwinglichkeit: die Fähigkeit von Einzelpersonen und Haushalten, sich private oder öffentliche Verkehrsmittel zu leisten;
+[DE-20] b)
+[DE-21] Verfügbarkeit von Mobilität: das Vorhandensein und die Häufigkeit von Verkehrsdiensten;
+[DE-22] c)
+[DE-23] Zugänglichkeit: die Fähigkeit von Einzelpersonen und Haushalten, grundlegende sozioökonomische Dienstleistungen und Tätigkeiten innerhalb eines angemessenen Zeitraums zu erreichen.
+[DE-24] Sinnvoll ist eine vierte Dimension, die „Angemessenheit des Verkehrssystems“, mit der die Nutzbarkeit des Systems beschrieben wird, auch wenn sie nicht Teil der offiziellen Definition ist. Der Begriff „Angemessenheit“ umfasst mehrere zusätzliche Elemente wie die Zuverlässigkeit des Verkehrssystems, dessen Eignung für Personen, die es für berufliche Zwecke und/oder Betreuungsleistungen nutzen (z. B. An- und Abreise am Arbeitsplatz und Beförderung von Kindern), dessen Sicherheit und Verfügbarkeit außerhalb der Hauptverkehrszeiten, die Barrierefreiheit sowie die weitreichende Verfügbarkeit von Informationen über Reisemöglichkeiten (6).
+[DE-25] (7)
+[DE-26] Die Ursachen für Mobilitätsarmut sind niedrige Einkommen und andere systemische Hindernisse wie fehlender Zugang zu arbeitsplatznahem bezahlbarem Wohnraum, Bildungseinrichtungen und essenziellen Dienstleistungen, geografische Isolation, die fehlende oder begrenzte Verfügbarkeit öffentlicher oder privater Verkehrsmittel oder spezifische sozioökonomische, demografische und physische Merkmale, die die Fähigkeit von Einzelpersonen, von angemessenen Verkehrsdiensten zu profitieren, einschränken.
+[DE-27] (8)
+[DE-28] Einer Studie der Kommission zufolge sind die Gesamtausgaben für den Verkehr in Gebieten mit mittlerer Bevölkerungsdichte am höchsten, was möglicherweise auf einen höheren Anteil des Pendlerverkehrs und mehr Fahrten von diesen Gebieten in die Städte (z. B. zur Arbeit oder zum Einkaufen) zurückzuführen ist (7). Wie in der EU-Strategie für die Gebiete in äußerster Randlage (8) dargelegt, spielt der Verkehr eine entscheidende Rolle in diesen Gebieten, d. h. in den am weitesten abgelegenen Gebieten der EU. Inseln und Gebiete in äußerster Randlage sind in der Regel besonders stark von Mobilitätsarmut betroffen, etwa im Hinblick auf den Zugang der Menschen zu grundlegenden sozioökonomischen Dienstleistungen, die hohe Abhängigkeit vom Luft- und Seeverkehr und die geringere Substituierbarkeit der Verkehrsträger (9).
+[DE-29] (9)
+[DE-30] Eurostat-Daten (10) zeigen, dass der Anteil der Menschen, die sich kein Auto leisten können und von Armut bedroht sind (d. h. weniger als 60 % des Medianäquivalenzeinkommens zur Verfügung haben), im Jahr 2023 von ca. 6 % (5,5 % in Italien, 6 % in Zypern und 6,2 % in Malta) bis zu über 30 % (34,3 % in Finnland, 34 % in Rumänien und 32,4 % in der Slowakei und Ungarn) reichte. Die Situation variiert erheblich je nach Art des Haushalts. In zwölf Mitgliedstaaten konnten sich im Jahr 2023 mehr als 30 % der Menschen mit unterhaltsberechtigten Kindern und geringem Einkommen kein Auto leisten (44,4 % in der Slowakei, 43,4 % in Ungarn).
+[DE-31] (10)
+[DE-32] Einzelpersonen oder Haushalte mit niedrigem Einkommen und mit niedrigerem mittlerem Einkommen, die sich öffentliche oder private Verkehrsmittel leisten können, können als „von Mobilitätsarmut bedroht“ angesehen werden, wenn sie für Mobilität einen erheblichen Teil ihrer privaten Haushaltsmittel ausgeben müssen (z. B. mehr als das Doppelte des Medianwerts der Bevölkerung des betreffenden Landes).
+[DE-33] (11)
+[DE-34] Die Verhinderung und Eindämmung der Mobilitätsarmut ist eine der Prioritäten des transeuropäischen Verkehrsnetzes (TEN-V). Die TEN-V-Infrastruktur muss eine nahtlose Mobilität und Zugänglichkeit für alle Nutzer, insbesondere für solche, die von Mobilitätsarmut betroffen oder schutzbedürftig sind, gewährleisten.
+[DE-35] (12)
+[DE-36] In der von der Kommission erarbeiteten langfristigen Vision für die ländlichen Gebiete der EU (11) werden die Mitgliedstaaten und Regionen aufgefordert, Strategien für eine nachhaltige Mobilität im ländlichen Raum mit dem übergeordneten Ziel zu entwickeln, bis 2040 „stärkere, vernetzte, resiliente und florierende ländliche Gebiete“ zu schaffen. Diese Vision erfordert Anstrengungen, damit ein erschwinglicher öffentlicher Verkehr und Infrastruktureinrichtungen wie Eisenbahnstrecken, Binnenwasserstraßen und Straßen, Lade- und Betankungsinfrastrukturen für emissionsfreie Mobilitätslösungen, Radwege, multimodale Verbindungen, auch für die aktive Mobilität, sowie Kurzstreckenseeverkehrs- und Luftverkehrsverbindungen aufrechterhalten und verbessert werden.
+[DE-37] (13)
+[DE-38] Wie im Aktionsplan der Kommission für die europäische Automobilindustrie (12) dargelegt, können Sozialleasing-Systeme (13), die mit den vom Klima-Sozialfonds zwischen 2026 und 2032 mobilisierten Mitteln finanziert werden könnten, dafür genutzt werden, erschwingliche und saubere Mobilitätslösungen für benachteiligte Verkehrsteilnehmer bereitzustellen. Darüber hinaus könnten gemeinsam genutzte autonome Fahrzeuge, autonome Shuttles und ferngesteuerte Fahrzeuge dazu beitragen, die Herausforderungen der ersten bzw. letzten Meile für unterversorgte Kommunen zu bewältigen (14).
+[DE-39] (14)
+[DE-40] Zu den kostenwirksamen Maßnahmen und Investitionen, die in die Klima-Sozialpläne aufgenommen werden sollen (15), sowie zur Durchführung öffentlicher Konsultationen (16) hat die Kommission den Austausch bewährter Verfahren zwischen den Mitgliedstaaten erleichtert. Sie hat Leitlinien zur Umsetzung des Klima-Sozialfonds (17) sowie eine Reihe von Empfehlungen mit bewährten Verfahren für den Klima-Sozialfonds veröffentlicht, die von der Untergruppe „Öffentlicher Verkehr und geteilte Mobilität“ der Expertengruppe für urbane Mobilität formuliert wurden (18).
+[DE-41] (15)
+[DE-42] Die Erhebung von Daten zu politikrelevanten Indikatoren ist von entscheidender Bedeutung für die Festlegung der politischen Prioritäten, die Ermittlung der wichtigsten Begünstigten und die Überwachung der Fortschritte bei der Verwirklichung der politischen Ziele. Mit mehreren von Eurostat entwickelten Indikatoren kann dieser Prozess unterstützt und ein EU-weiter Vergleich von Ergebnissen ermöglicht werden, aufbauend auf bestehenden Scoreboards und Überwachungsrahmen, etwa dem sozialpolitischen Scoreboard (19), sowie auf anderen Fakten, die im Rahmen der regelmäßigen Überprüfungen der Fortschritte bei der Umsetzung der Empfehlung des Rates zur Sicherstellung eines gerechten Übergangs für alle ausgetauscht werden (20).
+[DE-43] (16)
+[DE-44] Die Europäische Beobachtungsstelle für einen gerechten Übergang, die 2026 eingerichtet wird, knüpft an die Empfehlung des Rates zur Sicherstellung eines gerechten Übergangs zur Klimaneutralität an (21) und zielt darauf ab, die Faktenbasis für Aspekte der Gerechtigkeit des grünen Wandels zu stärken. Die Beobachtungsstelle soll einschlägige Daten erarbeiten und abgleichen, standardisierte Indikatoren entwickeln, bewährte Verfahren erfassen und den Austausch von Daten über relevante Trends und Strategien, einschließlich Mobilitätsarmut und benachteiligte Gruppen, erleichtern.
+[DE-45] (17)
+[DE-46] Aufgrund ihrer Verflechtungen mit verschiedenen Politikbereichen kann die Mobilitätsarmut nicht isoliert angegangen werden. Bei der Entwicklung von Maßnahmen für benachteiligte Gruppen bedarf es eines sektorübergreifenden Ansatzes, z. B. indem die Projektierung von sozialem Wohnungsbau mit der Bereitstellung einer angemessenen, erschwinglichen und nachhaltigen Verkehrsinfrastruktur verknüpft wird.
+[DE-47] EMPFIEHLT DEN MITGLIEDSTAATEN:
+[DE-48] (heading) Abschnitt I — Entwicklung eines strategischen Ansatzes zur Bekämpfung und Verhütung von Mobilitätsarmut
+[DE-49] 1.
+[DE-50] a)
+[DE-51] Identifizierung benachteiligter von Mobilitätsarmut betroffener Gruppen auf der Grundlage verfügbarer Daten und der Ursache(n) für Mobilitätsarmut in den nationalen Hoheitsgebieten unter Berücksichtigung aller Dimensionen der Mobilitätsarmut;
+[DE-52] b)
+[DE-53] Identifizierung und Analyse der Probleme sowie Durchführung einer interdisziplinären Planung unter Einbeziehung der Interessenträger und der Öffentlichkeit, mit besonderem Schwerpunkt auf den regionalen und lokalen Behörden und Vertretern, im Zuge eines umfassenden und transparenten Prozesses der öffentlichen Konsultation und Mitwirkung der Interessenträger, wobei die Zielgruppen in allen Phasen aktiv eingebunden werden;
+[DE-54] c)
+[DE-55] Identifizierung geeigneter Maßnahmen und Investitionen im Zusammenhang mit messbaren Etappenzielen, Zielwerten und Zeitplänen für die schrittweise Beseitigung der Mobilitätsarmut unter Nutzung von Verteilungsfolgenabschätzungen für die Maßnahmen und Reformen (23);
+[DE-56] d)
+[DE-57] Durchführung von Maßnahmen und Investitionen sowie öffentliches Monitoring ihrer Umsetzung. Evaluierung der Fortschritte auf der Grundlage bestimmter Leistungsindikatoren und gegebenenfalls Anpassung der Strategien unter Verwendung bestehender Governance-Prozesse, Scoreboards und Indikatoren.
+[DE-58] 2.
+[DE-59] 3.
+[DE-60] 4.
+[DE-61] 5.
+[DE-62] (heading) Abschnitt II — Politikplanung
+[DE-63] 6.
+[DE-64] 7.
+[DE-65] 8.
+[DE-66] 9.
+[DE-67] 10.
+[DE-68] 11.
+[DE-69] (heading) Abschnitt III — Politikgestaltung
+[DE-70] 12.
+[DE-71] 13.
+[DE-72] 14.
+[DE-73] 15.
+[DE-74] 16.
+[DE-75] 17.
+[DE-76] 18.
+[DE-77] 19.
+[DE-78] 20.
+[DE-79] 21.
+[DE-80] 22.
+[DE-81] 23.
+[DE-82] 24.
+[DE-83] Brüssel, den 22. Mai 2025
+[DE-84] (heading) ANHANG I
+[DE-85] (heading) BEISPIELE FÜR INDIKATOREN FÜR MOBILITÄTSARMUT
+[DE-86] (heading) 1. EUROPÄISCHE KOMMISSION: GENERALDIREKTION BESCHÄFTIGUNG, SOZIALES UND INTEGRATION, CLUDIUS, J., NOKA, V., UNGER, N., DELFOSSE, L., ET AL., ABSCHLUSSBERICHT, „TRANSPORT POVERTY: DEFINITIONS, INDICATORS, DETERMINANTS, AND MITIGATION STRATEGIES“, OKTOBER 2024 (1)
+[DE-87] 1.
+[DE-88] a)
+[DE-89] Anteil der Bevölkerung, der gezwungenermaßen ohne Auto auskommen muss, aufgeschlüsselt nach Einkommensgruppe und Haushaltsart und nach verschiedenen Bevölkerungsgruppen
+[DE-90] b)
+[DE-91] Anteil der Bevölkerung, für den Fahrkarten für öffentliche Verkehrsmittel „zu teuer“ sind (auch verfügbar nach Verstädterungsgrad — Städte, Kleinstädte und Vorstädte, ländliche Gebiete — und nach verschiedenen Bevölkerungsgruppen)
+[DE-92] c)
+[DE-93] Anteil der Haushalte, der anhand der 6 %- und 2M-Indikatoren (2) der Erschwinglichkeit von Mobilität ermittelt wurde (auch verfügbar nach Verstädterungsgrad — Städte, Kleinstädte und Vorstädte, ländliche Gebiete — und nach Bevölkerungsgruppe)
+[DE-94] d)
+[DE-95] Prozentsatz des verfügbaren Einkommens, der für Mobilität ausgegeben wird (Betrieb von Verkehrsausrüstungen und Verkehrsdienstleistungen) (auch verfügbar nach Ausgabendezil)
+[DE-96] 2.
+[DE-97] a)
+[DE-98] Anteil der Bevölkerung, der materiell und sozial benachteiligt ist und ein Auto besitzt
+[DE-99] b)
+[DE-100] Anteil der Bevölkerung, für den die nächstgelegene Haltestelle des öffentlichen Verkehrs „zu weit entfernt“ ist (auch verfügbar nach Verstädterungsgrad — Städte, Kleinstädte und Vorstädte, ländliche Gebiete)
+[DE-101] c)
+[DE-102] Anteil der Bevölkerung mit „sehr schwierigem“ Zugang zu öffentlichen Verkehrsmitteln nach Gesamtbevölkerung und ländlicher Bevölkerung
+[DE-103] 3.
+[DE-104] —
+[DE-105] Anteil der Erwerbsbevölkerung, der mehr als 30 Minuten für den Weg zur Arbeit benötigt (einfache Fahrt), nach Verstädterungsgrad
+[DE-106] 4.
+[DE-107] —
+[DE-108] Anteil der Bevölkerung, der den Zugang zu öffentlichen Verkehrsmitteln (für Personen mit eingeschränkter Mobilität) für zu schwierig hält
+[DE-109] (heading) 2. NICHT ERSCHÖPFENDE LISTE VON BEISPIELEN FÜR ZUSÄTZLICHE NÜTZLICHE INDIKATOREN, DIE ENTWICKELT WERDEN KÖNNTEN ODER BEREITS VORHANDEN SIND
+[DE-110] Dimension der Erschwinglichkeit:
+[DE-111] a)
+[DE-112] LIHC (Low Income, High Cost — niedriges Einkommen, hohe Kosten) — Indikator zur Messung des Anteils der Haushalte, deren Ausgaben für Mobilität über dem nationalen Median liegen und die von Armut bedroht sind (3)
+[DE-113] b)
+[DE-114] 10-%-Indikator (Prozentsatz der Haushalte, deren Mobilitätskosten mehr als 10 % des Nettoeinkommens ausmachen)
+[DE-115] c)
+[DE-116] Personen, die sich keine regelmäßige Nutzung öffentlicher Verkehrsmittel leisten können, nach Alter, Geschlecht, Beschäftigungsstatus und Einkommensgruppe (4)
+[DE-117] d)
+[DE-118] Struktur der Verbrauchsausgaben nach Verstädterungsgrad und Klassifikation des individuellen Verbrauchs nach Verwendungszweck (Daten für 2020 ebenfalls verfügbar) (5)
+[DE-119] Dimension der Verfügbarkeit von Mobilität und der Zugänglichkeit zu essenziellen Dienstleistungen:
+[DE-120] a)
+[DE-121] Anzahl der Fahrgäste, die mit öffentlichen Verkehrsmitteln in der Stadt und im funktionalen Stadtgebiet befördert werden, pro Jahr
+[DE-122] b)
+[DE-123] Personenkilometer im öffentlichen Verkehr in der Stadt und im funktionalen Stadtgebiet pro Jahr
+[DE-124] c)
+[DE-125] Anzahl der Fahrradparkplätze an Haltestellen und Bahnhöfen des öffentlichen Verkehrs in der Stadt und im funktionalen Stadtgebiet
+[DE-126] d)
+[DE-127] Durchschnittliche Fahrtzeit für 3 km mit öffentlichen Verkehrsmitteln durch die Stadt und das funktionale Stadtgebiet zu den Hauptverkehrszeiten und außerhalb der Hauptverkehrszeiten
+[DE-128] e)
+[DE-129] Bevölkerung mit einer Haltestelle des öffentlichen Verkehrs in fußläufiger Entfernung (maximal 500 m bis zu einer Bus- oder Straßenbahnhaltestelle und/oder maximal 1 km bis zu einer Bahn- oder U-Bahnstation) — für städtische Gebiete bereits vorhanden (6)
+[DE-130] f)
+[DE-131] Erwerbstätige nach Pendeldauer, Bildungsabschluss und Verstädterungsgrad (7)
+[DE-132] g)
+[DE-133] Bevölkerung, die innerhalb von 1,5 Stunden per Schiene erreicht werden kann/Bevölkerung in einem Umkreis von 120 km × 100 (8)
+[DE-134] Für Fußgänger, Fahrradfahrer, öffentliche Verkehrsmittel, Fahren bei freiem Verkehrsfluss, Fahren unter realistischen/überlasteten Bedingungen:
+[DE-135] h)
+[DE-136] Anzahl der Personen/Dienstleistungseinrichtungen, die innerhalb einer bestimmten Fahrtzeit erreicht werden (auf Netzebene oder aggregiert auf LAU/NUTS3)
+[DE-137] i)
+[DE-138] Anteil der Bevölkerung mit Zugang zu mindestens N Dienstleistungseinrichtungen innerhalb einer bestimmten Fahrtzeit (nach LAU/NUTS3) (wobei „N“ die Zahl der relevanten Dienstleistungseinrichtungen ist, die je nach Dienstleistung zu berücksichtigen sind)
+[DE-139] j)
+[DE-140] Fahrtzeit bis zur Erreichung der nächstgelegenen N Dienstleistungseinrichtungen/Einzelpersonen (auf Netzebene oder aggregiert auf LAU/NUTS3)
+[DE-141] k)
+[DE-142] Foster-Greer-Thorbecke-(FGT2)-Erreichbarkeitsindikator, für den Personen unterhalb einer vorab definierten Suffizienzschwelle (9) gezählt werden, gewichtet nach der Größenordnung ihres Erreichbarkeitsdefizits innerhalb einer bestimmten Fahrtzeit (40-50 Min.) (auf Netzebene oder aggregiert auf LAU/NUTS3)
+[DE-143] Weiterführende Literatur zu den Dimensionen der Verfügbarkeit und der Zugänglichkeit:
+[DE-144] —
+[DE-145] Europäische Kommission, Passenger Rail Performance in Europe: Regional and territorial Accessibility Indicators for Passenger Rail, 2021 (10)
+[DE-146] —
+[DE-147] Zum Straßenverkehr siehe Europäische Kommission, Road Transport Performance in Europe, 2018 (11)
+[DE-148] —
+[DE-149] Europäische Kommission, Kohäsion in Europa bis 2050 — Achter Bericht über den wirtschaftlichen, sozialen und territorialen Zusammenhalt, 2021, siehe Karte 4.7 (12)
+[DE-150] —
+[DE-151] Europäische Kommission, Neunter Bericht über den wirtschaftlichen, sozialen und territorialen Zusammenhalt, 2024 (13)
+[DE-152] —
+[DE-153] OECD Rural Studies, Getting to Services in Towns and Villages: Preparing Regions for Demographic Change, 2024, S. 13 (14)
+[DE-154] Um die Qualität und Suffizienz des öffentlichen Verkehrsnetzes zu bewerten, könnten die verschiedenen öffentlichen Verkehrsträger in „Güteklassen“ unterteilt werden, und zwar auf der Grundlage der Intervalle der Abfahrten (z. B. weniger als 5 Minuten, 5 bis 10 Minuten, 10 bis 20 Minuten usw.) und der Entfernung zur nächsten Haltestelle des jeweiligen Verkehrsträgers (15).
+[DE-155] Dimension der Angemessenheit des Verkehrs:
+[DE-156] a)
+[DE-157] Anteil der U-Bahnstationen mit Einrichtungen für Menschen mit Behinderungen und eingeschränkter Mobilität
+[DE-158] b)
+[DE-159] Anzahl der Haltestellen und Bahnhöfe des öffentlichen Verkehrs in der Stadt und im funktionalen Stadtgebiet, die für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität zugänglich sind
+[DE-160] c)
+[DE-161] Anzahl der öffentlichen Verkehrsmittel in der Stadt und im funktionalen Stadtgebiet, die für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität zugänglich sind, aufgeschlüsselt nach Fahrzeugtypen
+[DE-162] (heading) ANHANG II (1)
+[DE-163] (heading) FÖRDERUNG NACHHALTIGER MOBILITÄT: BEISPIELE FÜR GEZIELTE KOSTENWIRKSAME MAẞNAHMEN UND INVESTITIONEN (2)
+[DE-164] —
+[DE-165] Verbesserung der öffentlichen Verkehrsdienste und Einführung von Bus-/Fernbus-/Bahnstrecken in überwiegend einkommensschwachen vorstädtischen, stadtnahen und ländlichen Gebieten
+[DE-166] —
+[DE-167] Bau einer öffentlichen Verkehrsinfrastruktur in überwiegend einkommensschwachen Gebieten; Mobilitätszentren zur Erleichterung des Umstiegs und der Verbindungen zwischen öffentlichen Verkehrsmitteln, geteilter Mobilität, Fahrradfahren und Zufußgehen in überwiegend vorstädtischen, stadtnahen und ländlichen Gebieten, um diese an die Stadtzentren anzubinden
+[DE-168] —
+[DE-169] Subventionierte spezifische Beförderung von Haustür zu Haustür auf Abruf oder bedarfsorientierte emissionsfreie öffentliche Verkehrsdienste für benachteiligte Gruppen
+[DE-170] —
+[DE-171] Gutscheinprogramme für lokale öffentliche Verkehrsmittel und Abonnements für geteilte Mobilität (einschließlich Fahrrädern, E-Bikes und Scootern) für benachteiligte Gruppen
+[DE-172] —
+[DE-173] Verbesserte Zugänglichkeit öffentlicher Verkehrsmittel für Menschen mit Behinderungen durch die Installation von Rampen, Aufzügen und akustischen Ankündigungen
+[DE-174] —
+[DE-175] Bau sicherer Radwege, gesicherter Fahrradparkplätze und Bike-Sharing-Stationen sowie sicherer Verriegelungsvorrichtungen neben Schulen, Jugendzentren und Universitäten
+[DE-176] —
+[DE-177] Sozialleasing-Systeme für emissionsfreie Fahrzeuge für Haushalte, Kleinstunternehmen und andere benachteiligte Verkehrsteilnehmer, sowie für die entsprechende Ladeinfrastruktur
+[DE-178] —
+[DE-179] Erwerb von emissionsfreien Bussen oder Schienenfahrzeugen (3) in unterversorgten städtischen, vorstädtischen und stadtnahen Wohngebieten in Kombination mit Gutscheinen/digitalen Mobilitätsbrieftaschen für benachteiligte Verkehrsteilnehmer
+[DE-180] —
+[DE-181] Einrichtung emissionsfreier Verkehrsdienste auf Abruf in Gebieten, in denen es keine angemessenen öffentlichen Verkehrsdienste gibt, oder für die „letzte Meile“, eventuell kombiniert mit Gutscheinen/digitalen Mobilitäts-Wallets für benachteiligte Verkehrsteilnehmer
+[DE-182] —
+[DE-183] Investitionen in die Infrastruktur für Fußgänger und Fahrradfahrer in Kombination mit Bike-Sharing-Systemen und/oder Subventionen für den Kauf, die Langzeitvermietung und/oder das Leasing von Fahrrädern, E-Bikes und Lastenrädern für benachteiligte Gruppen
+[DE-184] —
+[DE-185] Subventionierte Carsharing-Systeme mit emissionsfreien Fahrzeugen oder entsprechende Mietprogramme für einkommensschwache Haushalte in Kombination mit Investitionen in die öffentliche Ladeinfrastruktur
+[DE-186] ELI: http://data.europa.eu/eli/reco/2025/1021/oj
+[DE-187] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/cellar/fe58ebbc-39cb-11f0-8a44-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) RECOMMANDATION (UE) 2025/1021 DE LA COMMISSION
+[FR-01] (heading) du 22 mai 2025
+[FR-02] (heading) concernant la précarité en matière de transport: garantir une mobilité abordable, accessible et équitable
+[FR-03] LA COMMISSION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 292,
+[FR-05] considérant ce qui suit:
+[FR-06] (1)
+[FR-07] Le principe 20 du socle européen des droits sociaux (1) établit que toute personne a le droit d’accéder aux services essentiels, y compris les transports, et que les personnes dans le besoin doivent bénéficier d’un soutien leur permettant d’accéder à ces services. Les transports permettent également d’accéder à d’autres activités qui favorisent une participation active à la société et au marché du travail, tels que l’emploi, les soins de santé et l’éducation. Dans ce contexte, la précarité en matière de transport est de plus en plus préoccupante, en particulier pour les groupes vulnérables, car elle compromet l’accès à ces services et contribue ainsi à l’exclusion sociale.
+[FR-08] (2)
+[FR-09] La boussole pour la compétitivité (2) souligne que des infrastructures de transport adéquates sont une condition préalable à la compétitivité de l’Union européenne (UE), en soutenant notamment la logistique, la production à temps et la mobilité des personnes, des biens et des services. Les recherches montrent également que les transports jouent un rôle essentiel dans la promotion du développement économique, du bien-être et de l’équité sociale en soutenant l’accès à des emplois de qualité, notamment les personnes exposées au risque de pauvreté et d’exclusion sociale et certains groupes vulnérables de la société (3). Ils peuvent contribuer à renforcer l’équité et la solidarité intergénérationnelles.
+[FR-10] (3)
+[FR-11] Le Fonds social pour le climat a été créé pour s’attaquer aux éventuels effets distributifs négatifs de l’extension de la couverture des marchés du carbone de l’UE aux bâtiments et au transport routier et les atténuer au moyen d’un nouveau système d’échange de quotas d’émission (SEQE2) conformément à la directive 2003/87/CE du Parlement européen et du Conseil (4). Le Fonds social pour le climat devrait mobiliser 86,7 milliards d’euros entre 2026 et 2032 afin de soutenir les ménages vulnérables, les usagers des transports et les microentreprises particulièrement touchées par la précarité en matière d’énergie et de transport. Pour accéder à ce financement, les États membres doivent présenter leurs plans sociaux et climatiques nationaux au plus tard le 30 juin 2025 et atteindre les jalons et cibles pertinents de manière satisfaisante. La présente recommandation vise à soutenir les États membres dans leurs travaux.
+[FR-12] (4)
+[FR-13] Les États membres peuvent utiliser le Fonds social pour le climat pour soutenir des mesures structurelles et des investissements visant à améliorer l’efficacité énergétique et à décarboner les bâtiments, et pour favoriser des solutions de mobilité propre, à condition que ces initiatives ciblent principalement les ménages vulnérables, les microentreprises ou les usagers des transports. Parmi les mesures et investissements éligibles liés aux transports figurent l’incitation à utiliser des transports publics abordables et accessibles, le soutien aux entités privées et publiques, y compris les coopératives, dans le développement et la fourniture d’une mobilité durable à la demande, de services de mobilité partagée et d’une offre de mobilité active, la facilitation de l’accès aux véhicules à émission nulle et aux vélos, le développement d’infrastructures de recharge et de ravitaillement ainsi que le soutien au développement d’un marché des véhicules d’occasion à émissions nulles.
+[FR-14] (5)
+[FR-15] L’article 2, paragraphe 2, du règlement instituant le Fonds social pour le climat (5) a introduit, aux fins du règlement, la première et unique définition de la précarité en matière de transport à l’échelle de l’Union. Cette notion renvoie à «l’incapacité ou la difficulté pour les individus et les ménages de faire face aux coûts des transports privés ou publics, ou leur manque d’accès ou leur accès limité aux transports nécessaires pour accéder aux services et activités socio-économiques essentiels, compte tenu du contexte national et spatial».
+[FR-16] (6)
+[FR-17] Sur la base de la définition de la précarité en matière de transport qui figure dans le règlement instituant le Fonds social pour le climat, les trois dimensions suivantes peuvent être dégagées:
+[FR-18] a)
+[FR-19] caractère abordable: capacité des individus et des ménages à faire face aux coûts des transports privés ou publics;
+[FR-20] b)
+[FR-21] disponibilité des transports: existence de services de transport et fréquence de ceux-ci;
+[FR-22] c)
+[FR-23] accessibilité: capacité des individus et des ménages à accéder à des services et activités socio-économiques essentiels dans un délai raisonnable.
+[FR-24] Une quatrième dimension, à savoir l’«adéquation du système de transport», est utile pour décrire la facilité d’utilisation du système, même si elle n’est pas incluse dans la définition officielle. L’«adéquation» comprend divers éléments supplémentaires tels que la fiabilité, l’adéquation pour les personnes qui l’utilisent pour des tâches de travail et/ou de soins (telles que les déplacements à destination et en provenance des lieux de travail et le transport d’enfants), la sûreté et la sécurité du système de transport et sa disponibilité en dehors des principales plages horaires, la question de savoir s’il est exempt d’obstacles et si les informations sur les possibilités de déplacement sont largement disponibles (6).
+[FR-25] (7)
+[FR-26] La précarité en matière de transport trouve ses causes dans les faibles revenus et dans d’autres obstacles systémiques, tels que le manque d’accès à des logements abordables à proximité du lieu de travail, des installations éducatives et des services essentiels, l’isolement géographique, l’absence ou la disponibilité limitée de transports publics ou privés ou des caractéristiques socio-économiques, démographiques et physiques spécifiques qui limitent la capacité des individus à bénéficier de services de transport adéquats.
+[FR-27] (8)
+[FR-28] Selon une étude de la Commission, les dépenses totales de transport sont les plus élevées dans les zones à densité de population moyenne, peut-être en raison d’une part plus importante des déplacements domicile-travail et d’un plus grand nombre de déplacements entre ces zones et les villes (par exemple pour aller travailler ou faire des achats) (7). Comme indiqué dans la stratégie de l’UE pour les régions ultrapériphériques (8), les transports jouent un rôle crucial pour les régions ultrapériphériques, à savoir les régions les plus reculées de l’UE. Les îles et les régions ultrapériphériques sont en général particulièrement touchées par la précarité en matière de transport, notamment en ce qui concerne l’accès des habitants aux services socio-économiques essentiels, la forte dépendance à l’égard des transports aériens et maritimes et la moindre substituabilité des modes de transport (9).
+[FR-29] (9)
+[FR-30] Les données d’Eurostat (10) montrent que la proportion de personnes qui ne peuvent pas se permettre d’avoir une voiture et sont exposées au risque de pauvreté (moins de 60 % du revenu équivalent médian) allait d’environ 6 % (5,5 % en Italie, 6 % à Chypre et 6,2 % à Malte) à plus de 30 % (34,3 % en Finlande, 34 % en Roumanie et 32,4 % en Slovaquie et en Hongrie) en 2023. La situation varie considérablement selon le type de ménage. Dans 12 États membres, plus de 30 % des personnes à faibles revenus ayant des enfants à charge n’avaient pas les moyens de posséder une voiture (44,4 % en Slovaquie, 43,4 % en Hongrie) en 2023.
+[FR-31] (10)
+[FR-32] Plus généralement, les personnes ou ménages à faible revenu et à revenu intermédiaire de la tranche inférieure qui peuvent se permettre des transports publics ou privés peuvent être considérés comme exposés à un risque de précarité en matière de transport si les transports représentent une part importante de leur budget privé (par exemple plus de deux fois la médiane de la population du pays).
+[FR-33] (11)
+[FR-34] La prévention et l’atténuation de la précarité en matière de transport sont l’une des priorités du réseau transeuropéen de transport (RTE-T). Les infrastructures du RTE-T doivent garantir une mobilité et une accessibilité sans discontinuité pour tous les utilisateurs, en particulier ceux qui se trouvent dans des situations de précarité ou de vulnérabilité en matière de transport.
+[FR-35] (12)
+[FR-36] Dans sa vision à long terme pour les zones rurales d’Europe (11), la Commission invite les États membres et les régions à élaborer des stratégies de mobilité rurale durables, l’objectif général étant de créer «des zones rurales plus fortes, connectées, résilientes et prospères d’ici à 2040». Cette vision nécessite des efforts pour maintenir et améliorer des services de transport public et des infrastructures abordables, tels que les chemins de fer, les voies navigables intérieures, les routes, les stations de recharge et de ravitaillement, afin de soutenir les solutions de mobilité à émissions nulles, les pistes cyclables, les connexions multimodales, y compris les transports actifs, ainsi que les liaisons maritimes à courte distance et aériennes.
+[FR-37] (13)
+[FR-38] Comme indiqué dans le plan d’action industriel en faveur du secteur automobile adopté par la Commission (12), les régimes de crédit-bail social (13) peuvent contribuer à fournir des solutions de mobilité abordables et propres aux usagers vulnérables des transports, et pourraient être financés par les fonds que le Fonds social pour le climat mobilisera entre 2026 et 2032. En outre, les véhicules autonomes partagés, les navettes autonomes et les véhicules télécommandés peuvent contribuer à résoudre les problèmes du premier/dernier kilomètre pour les communautés mal desservies (14).
+[FR-39] (14)
+[FR-40] La Commission a facilité l’échange de bonnes pratiques entre les États membres sur les mesures et les investissements efficaces au regard du coût à inclure dans les plans sociaux pour le climat (15), ainsi que sur la conduite de consultations publiques (16). Elle a publié des documents d’orientation relatifs à la mise en œuvre du Fonds social pour le climat (17), ainsi qu’un ensemble de recommandations contenant des bonnes pratiques pour le Fonds social pour le climat, telles qu’elles ont été formulées par le sous-groupe sur les transports publics et la mobilité partagée du groupe d’experts sur la mobilité urbaine (18).
+[FR-41] (15)
+[FR-42] La collecte de données sur les indicateurs pertinents pour les politiques est essentielle pour définir les priorités d’action, recenser les principaux bénéficiaires et suivre les progrès accomplis dans la réalisation des objectifs stratégiques. Plusieurs indicateurs élaborés par Eurostat peuvent soutenir ce processus et permettre de comparer les résultats dans l’ensemble de l’UE, en s’appuyant sur les tableaux de bord et les cadres de suivi existants, tels que le tableau de bord social (19), ainsi que sur d’autres éléments probants partagés dans le cadre des examens réguliers de l’état d’avancement de la mise en œuvre de la recommandation du Conseil visant à assurer une transition équitable pour tous (20).
+[FR-43] (16)
+[FR-44] L’observatoire européen de la transition équitable, qui sera lancé en 2026, fait suite à la recommandation du Conseil visant à assurer une transition équitable vers la neutralité climatique (21) et a pour but de renforcer la base factuelle sur les aspects de la transition écologique liés à l’équité. L’observatoire élaborera et rassemblera des données pertinentes, mettra au point des indicateurs normalisés, recueillera les bonnes pratiques et facilitera le partage de données sur les tendances et les politiques pertinentes, y compris la précarité en matière de transport et les groupes vulnérables.
+[FR-45] (17)
+[FR-46] Compte tenu de ses interconnexions avec différents domaines d’action, la précarité en matière de transport ne peut être combattue isolément. Il est essentiel d’adopter une approche intersectorielle lors de l’élaboration de mesures qui s’adressent aux groupes vulnérables, par exemple en liant les projets de logements sociaux à la fourniture d’infrastructures de transport adéquates, abordables et durables,
+[FR-47] RECOMMANDE AUX ÉTATS MEMBRES:
+[FR-48] (heading) Section I — Élaboration d’une approche stratégique pour combattre et prévenir la précarité en matière de transport
+[FR-49] 1.
+[FR-50] a)
+[FR-51] déterminer les groupes vulnérables touchés par la précarité en matière de transport, sur la base des données disponibles et de la ou des causes profondes de la précarité en matière de transport sur les territoires nationaux, en tenant compte de toutes les dimensions de la précarité en matière de transport;
+[FR-52] b)
+[FR-53] recenser et analyser les problèmes et procéder à une planification interdisciplinaire associant les parties prenantes et le public, en mettant particulièrement l’accent sur les autorités et les représentants régionaux et locaux, en recourant à une consultation publique complète et transparente et à un processus d’engagement des parties prenantes, et en faisant participer activement les groupes cibles à toutes les étapes;
+[FR-54] c)
+[FR-55] recenser les mesures et les investissements appropriés liés à des jalons, des cibles et des calendriers mesurables pour l’éradication progressive de la précarité en matière de transport, en s’appuyant sur les évaluations de l’impact distributif des mesures et des réformes (23);
+[FR-56] d)
+[FR-57] mettre en œuvre les mesures et les investissements et assurer le suivi public de leur mise en œuvre. Évaluer les progrès réalisés sur la base d’une série d’indicateurs de performance et éventuellement adapter les politiques, si nécessaire, en utilisant les processus de gouvernance, les tableaux de bord et les indicateurs existants, le cas échéant.
+[FR-58] 2.
+[FR-59] 3.
+[FR-60] 4.
+[FR-61] 5.
+[FR-62] (heading) Section II — Planification des politiques
+[FR-63] 6.
+[FR-64] 7.
+[FR-65] 8.
+[FR-66] 9.
+[FR-67] 10.
+[FR-68] 11.
+[FR-69] (heading) Section III — Conception des politiques
+[FR-70] 12.
+[FR-71] 13.
+[FR-72] 14.
+[FR-73] 15.
+[FR-74] 16.
+[FR-75] 17.
+[FR-76] 18.
+[FR-77] 19.
+[FR-78] 20.
+[FR-79] 21.
+[FR-80] 22.
+[FR-81] 23.
+[FR-82] 24.
+[FR-83] Fait à Bruxelles, le 22 mai 2025.
+[FR-84] (heading) ANNEXE I
+[FR-85] (heading) EXEMPLES D’INDICATEURS DE PRÉCARITÉ EN MATIÈRE DE TRANSPORT
+[FR-86] (heading) 1. COMMISSION EUROPÉENNE: DIRECTION GÉNÉRALE DE L’EMPLOI, DES AFFAIRES SOCIALES ET DE L’INCLUSION, CLUDIUS, J., NOKA, V., UNGER, N., DELFOSSE, L., E.A., RAPPORT FINAL, TRANSPORT POVERTY: DEFINITIONS, INDICATORS, DETERMINANTS, AND MITIGATION STRATEGIES, OCTOBRE 2024 (1)
+[FR-87] 1)
+[FR-88] a)
+[FR-89] Part de la population confrontée à une absence forcée de voiture par groupe de revenus et par type de ménage, pour différents groupes de population
+[FR-90] b)
+[FR-91] Part de la population pour laquelle les billets de transport public sont «trop chers» (également disponible en fonction du degré d’urbanisation: agglomérations, villes et banlieues, zones rurales, et pour différents groupes de population)
+[FR-92] c)
+[FR-93] Part de la population des ménages identifiée par les indicateurs 6 % et 2M (2) relatifs au caractère abordable des transports (également disponible en fonction du degré d’urbanisation: agglomérations, villes et banlieues, zones rurales, et pour différents groupes de population)
+[FR-94] d)
+[FR-95] Pourcentage du revenu disponible consacré aux transports (utilisation des équipements de transport et services de transport) (également disponible par décile de dépenses)
+[FR-96] 2)
+[FR-97] a)
+[FR-98] Part de la population qui est en situation de privation matérielle et sociale et qui possède une voiture
+[FR-99] b)
+[FR-100] Part de la population pour laquelle l’arrêt des transports publics le plus proche est «trop éloigné» (également disponible en fonction du degré d’urbanisation: agglomérations, villes et banlieues, zones rurales)
+[FR-101] c)
+[FR-102] Part de la population ayant un accès «très difficile» aux transports publics, par rapport à la population totale et à la population rurale
+[FR-103] 3)
+[FR-104] —
+[FR-105] Part de la population active qui met plus de 30 minutes pour se rendre au travail (aller simple) par degré d’urbanisation
+[FR-106] 4)
+[FR-107] —
+[FR-108] Part de la population qui estime que l’accès aux transports publics est trop difficile pour les personnes à mobilité réduite
+[FR-109] (heading) 2. LISTE NON EXHAUSTIVE D’EXEMPLES D’INDICATEURS UTILES SUPPLÉMENTAIRES QUI POURRAIENT ÊTRE ÉLABORÉS OU EXISTENT DÉJÀ
+[FR-110] Dimension du caractère abordable:
+[FR-111] a)
+[FR-112] BRDE (bas revenus, dépenses élevées): indicateur mesurant la part des ménages dont les dépenses de transport sont supérieures à la médiane nationale et qui sont exposés au risque de pauvreté (3)
+[FR-113] b)
+[FR-114] Indicateur de 10 % (pourcentage des ménages dont les dépenses de transport représentent plus de 10 % du revenu net)
+[FR-115] c)
+[FR-116] Personnes n’ayant pas les moyens d’utiliser régulièrement les transports publics par âge, sexe, statut professionnel et niveau de revenus (4)
+[FR-117] d)
+[FR-118] Structure des dépenses de consommation par degré d’urbanisation et selon la classification des fonctions de la consommation individuelle (données pour 2020 également disponibles) (5)
+[FR-119] Dimension de la disponibilité des transports et de l’accessibilité des services essentiels:
+[FR-120] a)
+[FR-121] Nombre de passagers transportés par les transports publics dans la ville et la zone urbaine fonctionnelle par an
+[FR-122] b)
+[FR-123] Voyageurs-kilomètres des transports publics dans la ville et la zone urbaine fonctionnelle par an
+[FR-124] c)
+[FR-125] Nombre d’emplacements de vélo adjacents aux arrêts et stations de transports publics dans la ville et la zone urbaine fonctionnelle
+[FR-126] d)
+[FR-127] Temps moyen de trajet pour 3 km en transports publics à travers la ville et la zone urbaine fonctionnelle pendant les heures de pointe et les heures creuses
+[FR-128] e)
+[FR-129] Population disposant d’un arrêt de transport public accessible à pied (arrêt de bus et de tram à moins de 500 m et/ou point d’arrêt ferroviaire ou station de métro dans un rayon de 1 km) — existe déjà pour les zones urbaines (6)
+[FR-130] f)
+[FR-131] Personnes occupant un emploi par temps de trajet, niveau d’éducation atteint et degré d’urbanisation (7)
+[FR-132] g)
+[FR-133] Population accessible par chemin de fer en 1,5 heure/population dans un rayon de 120 km × 100 (8)
+[FR-134] Pour la marche, le vélo, les transports publics, la libre circulation, la conduite dans des conditions réalistes/encombrées:
+[FR-135] h)
+[FR-136] Nombre de personnes/d’installations de service atteintes dans un seuil de temps de trajet spécifique (au niveau de la grille ou agrégé au niveau UAL/NUTS 3)
+[FR-137] i)
+[FR-138] Part de la population ayant accès à au moins N installations de service dans un seuil de temps de trajet (par UAL/NUTS 3) («N» étant le nombre d’installations de service pertinentes à prendre en considération en fonction du service)
+[FR-139] j)
+[FR-140] Temps de trajet nécessaire pour atteindre les N installations/personnes les plus proches (au niveau de la grille, ou agrégé au niveau UAL/NUTS 3)
+[FR-141] k)
+[FR-142] Indicateur d’accessibilité Foster-Greer-Thorbecke (FGT2) comptant les individus en dessous d’un seuil de suffisance prédéfini (9), pondéré par l’ampleur de leur déficit d’accessibilité pendant une durée de trajet donnée (40-50 min.) (au niveau de la grille ou agrégé au niveau UAL/NUTS 3)
+[FR-143] S’agissant des dimensions de disponibilité et d’accessibilité, les éléments suivants peuvent être utiles:
+[FR-144] —
+[FR-145] Commission européenne, Passenger Rail Performance in Europe: Regional and territorial Accessibility Indicators for Passenger Rail, 2021 (10)
+[FR-146] —
+[FR-147] Pour le transport routier, voir Commission européenne, Road Transport Performance in Europe, 2018 (11)
+[FR-148] —
+[FR-149] Commission européenne, Cohesion in Europe towards 2050, eighth report on economic, social and territorial cohesion, 2021 (en anglais), voir carte 4.7 (12)
+[FR-150] —
+[FR-151] Commission européenne, Ninth report on economic, social and territorial cohesion, 2024 (13)
+[FR-152] —
+[FR-153] OECD Rural Studies, «Getting to Services in Towns and Villages», Preparing Regions for Demographic Change, 2024, p. 13 (14)
+[FR-154] Pour évaluer la qualité et la suffisance du réseau de transport public, les différents modes de transport public pourraient être divisés en «catégories de qualité» en fonction de la fréquence du mode de transport (par exemple moins de 5 minutes, 5 à 10 minutes, 10 à 20 minutes, etc.) et de la distance jusqu’à l’arrêt suivant de chaque mode de transport (15).
+[FR-155] Dimension de l’adéquation des transports:
+[FR-156] a)
+[FR-157] Part des stations de métro comportant des installations pour les personnes handicapées et à mobilité réduite
+[FR-158] b)
+[FR-159] Nombre d’arrêts et de stations de transports publics dans la ville et la zone urbaine fonctionnelle accessibles aux personnes handicapées et aux personnes à mobilité réduite
+[FR-160] c)
+[FR-161] Nombre de véhicules de transport public dans la ville et la zone urbaine fonctionnelle accessibles aux personnes handicapées et aux personnes à mobilité réduite, ventilé par type de véhicule
+[FR-162] (heading) ANNEXE II (1)
+[FR-163] (heading) SOUTIEN À LA MOBILITÉ DURABLE: EXEMPLES DE MESURES ET D’INVESTISSEMENTS CIBLÉS EFFICACES AU REGARD DES COÛTS (2)
+[FR-164] —
+[FR-165] Amélioration des services de transport public et ouverture de lignes d’autobus/autocar/chemin de fer dans les zones suburbaines, périurbaines et rurales principalement à faible revenu
+[FR-166] —
+[FR-167] Construction d’infrastructures de transport public dans des zones principalement à faible revenu; pôles de mobilité pour faciliter les échanges et connexions entre les transports publics, mobilité partagée, vélo et marche dans les zones essentiellement suburbaines, périurbaines et rurales, afin de les relier aux centres urbains
+[FR-168] —
+[FR-169] Subvention de transports spécifiques porte à porte à la demande ou de services à la demande de transport public à émissions nulles pour les groupes vulnérables
+[FR-170] —
+[FR-171] Programmes de bons à valoir pour les abonnements aux transports publics locaux et aux systèmes de mobilité partagée (y compris les vélos, les vélos électriques et les trottinettes) destinés aux groupes vulnérables
+[FR-172] —
+[FR-173] Amélioration de l’accessibilité des transports publics pour les personnes handicapées grâce à l’installation de rampes d’accès, d’ascenseurs et d’annonces audio
+[FR-174] —
+[FR-175] Construction de pistes cyclables sécurisées, de parkings à vélos sécurisés et de stations de partage de vélos et de points d’attache sécurisés à proximité des écoles, des centres pour la jeunesse et des universités
+[FR-176] —
+[FR-177] Systèmes de crédit-bail social pour les véhicules à émissions nulles, destinés aux ménages, aux microentreprises et aux autres usagers vulnérables des transports, et infrastructures de recharge correspondantes
+[FR-178] —
+[FR-179] Achat de bus ou de véhicules sur rails à émissions nulles (3) dans les quartiers urbains, suburbains et périurbains mal desservis, combiné à des bons à valoir/portefeuilles de mobilité numérique pour les usagers vulnérables des transports
+[FR-180] —
+[FR-181] Mise en place de services de transport à la demande à émissions nulles dans les zones dépourvues de services de transport public adéquats ou pour la connexion du dernier kilomètre, éventuellement combinés à des bons à valoir/portefeuilles de mobilité numérique pour les usagers vulnérables des transports
+[FR-182] —
+[FR-183] Investissements dans des infrastructures destinées à la marche et au vélo, combinés à des systèmes de vélos partagés et/ou à des subventions pour l’achat, la location à long terme et/ou le crédit-bail de vélos, de vélos électriques et de vélos-cargos pour les groupes vulnérables
+[FR-184] —
+[FR-185] Programmes subventionnés de partage de véhicules à émissions nulles ou programmes de location pour les ménages à faibles revenus, combinés à des investissements dans des infrastructures publiques de recharge
+[FR-186] ELI: http://data.europa.eu/eli/reco/2025/1021/oj
+[FR-187] ISSN 1977-0693 (electronic edition)

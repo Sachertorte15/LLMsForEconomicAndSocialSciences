@@ -1,0 +1,1609 @@
+# RELEASE celex_52025DC0098
+
+## EN  http://publications.europa.eu/resource/cellar/01536cf8-f9c6-11ef-b7db-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on solidarity and certain aspects concerning gas storage based on Regulation (EU) 2017/1938 of the European Parliament and of the Council
+[EN-00] (heading) on solidarity and certain aspects concerning gas storage based on Regulation (EU) 2017/1938 of the European Parliament and of the Council
+[EN-01] Underground gas storages (UGS) are instrumental to the security of energy supply of the EU. With a total capacity of 1147 TWh (ca. 105 bcm, corresponding to about one third of EU’s aggregated demand), it provides essential seasonal flexibility to the gas system, typically providing 25-35% of the actual gas consumption in the EU, during winter often as the main supply source. Gas storage enables a more efficient use of the EU gas system by reducing the need for high import flows during peak consumption periods when gas prices are higher thereby helping to avoid overinvestment in transmission infrastructure contributing to price stability and absorbing supply shocks.
+[EN-02] In 2021, the EU experienced a prolonged period of volatile and high energy prices due to lower-than-usual storage filling levels, among other factors. The increased geopolitical tension after Russia’s full-scale invasion of Ukraine in the beginning of 2022 amplified uncertainties and highlighted the need for adequately filled gas storage for future winters.
+[EN-03] In June 2022, the co-legislators therefore adopted the Commission’s proposal for the amendment of the Regulation (EU) 2017/1938 on Security of Gas Supply (hereinafter Gas SoS Regulation). The amendment sets, among other things, mandatory annual filling targets by 1 November each year: 80% in 2022 and 90% from 2023 onwards, as well as filling trajectories to meet those targets. Member States without gas storage are required to store at least 15% of their annual gas consumption in another Member State. Moreover, Regulation (EU) 2022/1032, or the Gas Storage Regulation, also introduced the obligation to certify storage system operators in each Member State.
+[EN-04] Collectively, these measures have proven instrumental in weathering the gas supply shortages and have contributed significantly towards the reduction of market uncertainties and price volatility. The 2022 dramatic gas price spikes scenario was not repeated in 2023 or 2024 and the obligation to certify storage system operators eliminated the practice from 2021 where some of the third-party owned gas storage facilities were intentionally filled below capacity or late ahead of the winter months.
+[EN-05] However, the EU’s security of supply remains exposed to risks due to the geopolitical instability notably possible further weaponisation of supply by Russia in the context of its military aggression against Ukraine. These risks are likely to prolong the period of gas market tightness and uncertainty and underline the pivotal role storage facilities will continue to play for the EU’s security of supply. This conclusion was recently confirmed by an extensive Court of Auditors’ report on the EU’s energy security measures.
+[EN-06] The current report takes stock of the implementation of the Gas Storage Regulation in 2024. It largely follows the structure established by the previous two annual reports but introduces some new elements, reflecting the legislative changes brought by the adoption of the Regulation (EU) 2024/1789 on the internal markets for renewable gas, natural gas and hydrogen (Gas Market Regulation), amending the Gas SoS Regulation. The new elements relate mainly to the risk assessment and solidarity provisions. Updates on gas storage measures, progress on certification procedures, as well as measures related to risk assessment and solidarity presented in this report are mainly based on information provided by Member States, complemented by data from Eurostat, the Joint Research Centre, ACER and ENTSOG.
+[EN-07] Article 17a of Gas SoS Regulation, states that the Commission must submit annual reports to the European Parliament and the Council. These reports must include:
+[EN-08] Amendments to Article 17a of the Gas SoS Regulation introduced by the Gas Market Regulation further requires the Commission to provide a general assessment of the application of Articles 6a to 6d, Article 7(1) and (4), point (g), Article 13, Article 13a, Article 16(3), Article 17a, Article 18a, Article 20(4), and Annexes Ia and Ib.
+[EN-09] The amendments introduced by the Gas Storage Regulation provide that Member States must take all necessary measures to meet the filling targets. They should aim to use market-based measures where possible to avoid unnecessary market disruption. The measures may include regulatory measures, financial incentives or compensation to market participants.
+[EN-10] The Storage Regulation provides an illustrative and non-exhaustive list of potential measures and tools. The Commission sent a survey to Member State authorities in autumn 2024 to collect the measures and tools they have used to ensure that their storage sites were filled. This included agreements, Memoranda of Understanding (MoUs), or burden-sharing mechanisms signed by Member States without UGS that include arrangements for utilisation of underground storage facilities.
+[EN-11] The Member States with underground storage facilities confirmed that most measures used in 2022 and 2023 were continued in 2024. Last year, Austria, Latvia, the Netherlands and Spain adopted new measures and/or prolonged or cancelled the existing measures. Austria’s state controlled strategic reserve was prolonged, Latvia introduced a new bundled product to incentivise long -term usage of the storages and the Netherlands re-assigned the designated party with the task of filling the storage facility. In Spain, the discount on storage tariff for capacities of more than 20 days of firm consumption was discontinued. The favourable market conditions during the 2024 injection season eased the effective filling of the storage sites in time with no need to enforce measures of last resort. Among the most common measures implemented by Member States were:
+[EN-12] Further details on the implementation measures are provided by the Table 1.
+[EN-13] Table 1 - Measures of article 6b implemented per Member State with UGS
+[EN-14] AT
+[EN-15] BE
+[EN-16] BG
+[EN-17] CZ
+[EN-18] DE
+[EN-19] DK
+[EN-20] ES
+[EN-21] FR
+[EN-22] HR
+[EN-23] HU
+[EN-24] IT
+[EN-25] LV
+[EN-26] NL
+[EN-27] PL
+[EN-28] PT
+[EN-29] RO
+[EN-30] SE
+[EN-31] SK
+[EN-32] Minimum volume in gas storage
+[EN-33] x
+[EN-34] x
+[EN-35] X
+[EN-36] X
+[EN-37] T
+[EN-38] x
+[EN-39] x
+[EN-40] x
+[EN-41] x
+[EN-42] Tender of capacities
+[EN-43] x
+[EN-44] x
+[EN-45] X
+[EN-46] x
+[EN-47] x
+[EN-48] x
+[EN-49] Balancing stock managed by TSO
+[EN-50] x
+[EN-51] T
+[EN-52] Obligations imposed on designated entities
+[EN-53] X
+[EN-54] x
+[EN-55] x
+[EN-56] x
+[EN-57] T
+[EN-58] x
+[EN-59] Coordinated instruments
+[EN-60] Voluntary joint procurement mechanisms
+[EN-61] Financial incentives for market participants
+[EN-62] x
+[EN-63] T
+[EN-64] x
+[EN-65] X
+[EN-66] T
+[EN-67] T
+[EN-68] Unused booked capacities
+[EN-69] x
+[EN-70] x
+[EN-71] X
+[EN-72] x
+[EN-73] X
+[EN-74] x
+[EN-75] x
+[EN-76] Strategic storage
+[EN-77] x
+[EN-78] x
+[EN-79] X
+[EN-80] x
+[EN-81] x
+[EN-82] X
+[EN-83] x
+[EN-84] x
+[EN-85] x
+[EN-86] Appointment of dedicated entity
+[EN-87] x
+[EN-88] X
+[EN-89] x
+[EN-90] T
+[EN-91] T
+[EN-92] T
+[EN-93] x
+[EN-94] Discount on storage tariffs
+[EN-95] x
+[EN-96] T
+[EN-97] Capital and operational expenditures
+[EN-98] x
+[EN-99] x
+[EN-100] Other
+[EN-101] T means temporary measure
+[EN-102] Source: Member States' responses to EC survey and ACER and VIS gas storage report 2023
+[EN-103] The provisions of the Gas Storage Regulation,introduced into the Gas Regulation, established the obligation to certify Storage System Operators by the competent national authorities aimed at reducing any risk for security of gas supply at regional, national, or Union-wide level resulting, inter alia, from:
+[EN-104] (a) ownership, supply or other commercial relationships that could negatively affect the incentives and the ability of the SSO to fill the underground gas storage facility;
+[EN-105] (b) the rights and obligations of the Union with respect to a third country arising under international law, including any agreement concluded with one or more third countries to which the Union is a party, and which addresses the issue of the security of energy supply;
+[EN-106] (c) the rights and obligations of the Member States concerned with respect to a third country arising under agreements concluded by the Member States concerned with one or more third countries, in so far as those agreements comply with Union law; or
+[EN-107] (d) any other specific facts and circumstances of the case.
+[EN-108] The legislation requires the Member States to issue draft certification decisions by 2 January 2024 and notify them to the Commission. Some Member States submitted their storage certification decisions already in 2023 and the Commission issued six opinions. In 2024, the certification process continued and so far, five opinions have been issued, whereas 17 opinions for four Member States are in various stages of the adoption procedure. Submission of draft decisions from some Member States is still pending. In limited number of cases, drafting of the opinion depends on the amendments of the national legislative or regulatory framework and therefore they take longer to be issued. The perspective of having completed the certification procedure by the end of 2025 for the majority of the Member States seems realistic. Through the successful completion of the certification process Member States regained full control over their strategic assets, preventing repetition of the 2021 scenario when certain SSOs intentionally kept storages at very low level.
+[EN-109] MS
+[EN-110] Submissions
+[EN-111] Pending submissions Number of operators (Number of storage sites) [1]
+[EN-112] Total number of operators (Number of storage sites) [2]
+[EN-113] AT
+[EN-114] 4
+[EN-115] 4 (8)
+[EN-116] BE
+[EN-117] 1
+[EN-118] 1 (1)
+[EN-119] BG
+[EN-120] 1 (1)
+[EN-121] 1 (1)
+[EN-122] CZ
+[EN-123] 4 (9)
+[EN-124] 4 (9)
+[EN-125] DE
+[EN-126] 5
+[EN-127] 20 (24)
+[EN-128] 25 (50)
+[EN-129] DK
+[EN-130] 1
+[EN-131] 1 (2)
+[EN-132] ES
+[EN-133] 2
+[EN-134] 2 (4)
+[EN-135] FR
+[EN-136] 3
+[EN-137] 3 (16)
+[EN-138] HR
+[EN-139] 1
+[EN-140] 1 (1)
+[EN-141] HU
+[EN-142] 2
+[EN-143] 2 (5)
+[EN-144] IT
+[EN-145] 3 (13)
+[EN-146] 3 (13)
+[EN-147] LV
+[EN-148] 1
+[EN-149] 1 (1)
+[EN-150] NL
+[EN-151] 4
+[EN-152] 1 (3)
+[EN-153] 4 (7)
+[EN-154] PL
+[EN-155] 1
+[EN-156] 1 (7)
+[EN-157] PT
+[EN-158] 1
+[EN-159] 1 (1)
+[EN-160] RO
+[EN-161] 2
+[EN-162] 2 (6)
+[EN-163] SE
+[EN-164] 1
+[EN-165] 1 (1)
+[EN-166] SK
+[EN-167] 2
+[EN-168] 2 (2)
+[EN-169] TOTAL
+[EN-170] 31
+[EN-171] 29 (50)
+[EN-172] 58 (122)
+[EN-173] `[1] The certifications are issued by operator and/or by storage site.
+[EN-174] [2] Based on exchange with MSs, GIE AGSI+ and ACER and VIS Gas Storage report 2023
+[EN-175] In November 2023, the Implementing Regulation (EU2023/2633) setting the 2024 intermediary filling targets was adopted. The intermediary filling targets provide the necessary flexibility for the Member States, allowing them to reach the ultimate 90% filling target by the start of the heating season in November. During 2024, the filling trajectory proceeded according to the established goals.
+[EN-176] At the end of March 2024, the EU’s UGS stock level was reaching 60% (670 TWh), reflecting continued above-average filling rates compared to historic levels. Gas storage levels in the second and third quarter of 2024 were closely aligned with those of 2023, with the EU reaching an overall 90% level on 19 August, almost on the same day as in 2023 (16 August). Since stocks were already high after the withdrawal season of 2023/2024, the filling was slower than usual during the last months of the injection period. Around 60% of the gas stored during the summer was injected in the months of May-July (see Figure 1). By 1 November 2024, EU’s gas storage reached 95%, with all Member States exceeding the filling target, with the exception of Denmark (see Figure 2).
+[EN-177] Figure 1 – Daily historical net injections
+[EN-178] Source: JRC Security of Supply Dashboard
+[EN-179] Figure 2 - Gas in EU underground storages in the year 2024 and year 2023 (until December) in comparison with the previous 6-year average and range.
+[EN-180] Source: JRC Security of Supply Dashboard
+[EN-181] By 1 November, almost all Member States filled their storages by more than 90%, thereby meeting the target set by the Implementing Regulation. The sole exception was Denmark, where storage levels were at 75% on 1 November. The below target storage filling in Denmark was due to a combination of technical infrastructure issues linked to the commissioning of the Tyra production platform, and unplanned maintenance on the Nybro gas terminal. In addition, Germany had applied a so-called gas storage levy until 31 December 2024, a tax duty on gas transported created to cover the costs of filling storage sites. Importing gas from the German direction therefore had appeared less attractive and encouraged market players to rather withdraw gas from gas storages, including Danish storages, instead. Despite not meeting the 1 November target, the overall energy security situation in Denmark remained stable, mainly thanks to the recent commissioning of the Baltic Pipe and continuously rising share of biomethane production covering nearly 40% of domestic gas consumption. However, the situation draws attention to the detrimental effects a measure adopted in one Member State can have on the energy security situation in another Member State and the need to avoid unilateral national measures. The European Commission has been in active dialogue with Denmark and the national competent authority that adopted measures allowing Denmark to meet the 1 February 2025 intermediary target.
+[EN-182] It should be noted that the storage capacities of Latvia and the Netherlands are substantially larger than the domestic consumption volumes and for this reason, in line with Article 6a of the Gas Storage Regulation, the ultimate annual target for these two Member States is set differently and therefore, both countries did comply with the 90% filling target, even if the nominal value was slightly lower (see also footnote 11 for additional explanation of the reduction methodology).
+[EN-183] As regards the Energy Community, there have been some progress on the implementation of the gas storage provisions of the Gas SoS Regulation. Serbia and Ukraine, the two Contracting Parties with storage facilities were fulfilling their storage targets (situation as of May 2024). For further details, please refer to the Energy Community Secretariat's 2024 annual report.
+[EN-184] Table 3 - Compliance with the filling targets of storage Regulation for 2024
+[EN-185] Member State
+[EN-186] 1 February intermediate target
+[EN-187] Filling Level 1 February
+[EN-188] 1 May intermediate target
+[EN-189] Filling level 1 May
+[EN-190] 1 July intermediate target
+[EN-191] Filling level 1 July
+[EN-192] 1 September intermediate target
+[EN-193] Filling level 1 September
+[EN-194] 1 November filling target
+[EN-195] Filling level 1 November
+[EN-196] AT
+[EN-197] 50%
+[EN-198] 81%
+[EN-199] 40%
+[EN-200] 75%
+[EN-201] 58%
+[EN-202] 83%
+[EN-203] 72%
+[EN-204] 92%
+[EN-205] 90%
+[EN-206] 94%
+[EN-207] BE
+[EN-208] 30%
+[EN-209] 60%
+[EN-210] 5%
+[EN-211] 52%
+[EN-212] 40%
+[EN-213] 73%
+[EN-214] 78%
+[EN-215] 94%
+[EN-216] 90%
+[EN-217] 98%
+[EN-218] BG
+[EN-219] 52%
+[EN-220] 67%
+[EN-221] 33%
+[EN-222] 44%
+[EN-223] 55%
+[EN-224] 72%
+[EN-225] 77%
+[EN-226] 88%
+[EN-227] 90%
+[EN-228] 100%
+[EN-229] CZ
+[EN-230] 40%
+[EN-231] 75%
+[EN-232] 25%
+[EN-233] 62%
+[EN-234] 30%
+[EN-235] 82%
+[EN-236] 60%
+[EN-237] 93%
+[EN-238] 90%
+[EN-239] 92%
+[EN-240] DE
+[EN-241] 45%
+[EN-242] 74%
+[EN-243] 10%
+[EN-244] 68%
+[EN-245] 30%
+[EN-246] 82%
+[EN-247] 65%
+[EN-248] 95%
+[EN-249] 90%
+[EN-250] 98%
+[EN-251] DK
+[EN-252] 45%
+[EN-253] 75%
+[EN-254] 40%
+[EN-255] 55%
+[EN-256] 60%
+[EN-257] 64%
+[EN-258] 80%
+[EN-259] 75%
+[EN-260] 90%
+[EN-261] 75%
+[EN-262] ES
+[EN-263] 59%
+[EN-264] 81%
+[EN-265] 60%
+[EN-266] 83%
+[EN-267] 66%
+[EN-268] 95%
+[EN-269] 80%
+[EN-270] 100%
+[EN-271] 90%
+[EN-272] 100%
+[EN-273] FR
+[EN-274] 41%
+[EN-275] 59%
+[EN-276] 11%
+[EN-277] 50%
+[EN-278] 39%
+[EN-279] 68%
+[EN-280] 81%
+[EN-281] 90%
+[EN-282] 90%
+[EN-283] 95%
+[EN-284] HR
+[EN-285] 46%
+[EN-286] 51%
+[EN-287] 29%
+[EN-288] 33%
+[EN-289] 51%
+[EN-290] 59%
+[EN-291] 83%
+[EN-292] 88%
+[EN-293] 90%
+[EN-294] 91%
+[EN-295] HU
+[EN-296] 51%
+[EN-297] 76%
+[EN-298] 37%
+[EN-299] 71%
+[EN-300] 65%
+[EN-301] 78%
+[EN-302] 86%
+[EN-303] 90%
+[EN-304] 90%
+[EN-305] 91%
+[EN-306] IT
+[EN-307] 45%
+[EN-308] 64%
+[EN-309] 36%
+[EN-310] 65%
+[EN-311] 54%
+[EN-312] 82%
+[EN-313] 72%
+[EN-314] 93%
+[EN-315] 90%
+[EN-316] 99%
+[EN-317] LV
+[EN-318] 45%
+[EN-319] 57%
+[EN-320] 41%
+[EN-321] 46%
+[EN-322] 63%
+[EN-323] 58%
+[EN-324] 90%
+[EN-325] 71%
+[EN-326] 90%
+[EN-327] 80%
+[EN-328] NL
+[EN-329] 43%
+[EN-330] 65%
+[EN-331] 30%
+[EN-332] 55%
+[EN-333] 50%
+[EN-334] 69%
+[EN-335] 68%
+[EN-336] 91%
+[EN-337] 90%
+[EN-338] 89%
+[EN-339] PL
+[EN-340] 50%
+[EN-341] 75%
+[EN-342] 35%
+[EN-343] 43%
+[EN-344] 60%
+[EN-345] 73%
+[EN-346] 80%
+[EN-347] 98%
+[EN-348] 90%
+[EN-349] 98%
+[EN-350] PT
+[EN-351] 70%
+[EN-352] 103%
+[EN-353] 70%
+[EN-354] 92%
+[EN-355] 80%
+[EN-356] 102%
+[EN-357] 80%
+[EN-358] 102%
+[EN-359] 90%
+[EN-360] 103%
+[EN-361] RO
+[EN-362] 40%
+[EN-363] 63%
+[EN-364] 41%
+[EN-365] 58%
+[EN-366] 65%
+[EN-367] 77%
+[EN-368] 85%
+[EN-369] 94%
+[EN-370] 90%
+[EN-371] 103%
+[EN-372] SE
+[EN-373] 59%
+[EN-374] 77%
+[EN-375] 30%
+[EN-376] 63%
+[EN-377] 61%
+[EN-378] 63%
+[EN-379] 79%
+[EN-380] 91%
+[EN-381] 90%
+[EN-382] 91%
+[EN-383] SK
+[EN-384] 45%
+[EN-385] 73%
+[EN-386] 20%
+[EN-387] 70%
+[EN-388] 27%
+[EN-389] 79%
+[EN-390] 67%
+[EN-391] 95%
+[EN-392] 90%
+[EN-393] 95%
+[EN-394] Source: filling levels based on GIE AGSI+
+[EN-395] Demand reduction
+[EN-396] Gas demand was reduced by 18% between August 2022 and September 2024, exceeding the 15% voluntary reduction target set out in the Regulation (EU) 2022/1369 and Council Recommendation C/2024/2476.
+[EN-397] Figure 3 - Monthly gas demand
+[EN-398] Source: JRC Security of Supply Dashboard
+[EN-399] Risk assessment
+[EN-400] The EU-wide Security of Supply Simulation performed by ENTSOG in November 2024 takes into account scenarios of prolonged disruption of a single supply source. In particular, the complete disruption of Russian supply is considered as a baseline in all scenarios. All scenarios also assume exceptionally low storage levels at the beginning of the winter season and explore additional infrastructure disruptions that reflect risks relating to the control of infrastructure relevant for security of gas supply, such as misuse of existing infrastructure including capacity hoarding or infringement of Union law. The conclusions confirm the resilience of the EU gas system and also highlight the key role of gas demand reduction by means of energy savings or energy efficiency measures.
+[EN-401] The solidarity mechanisms introduced by Gas SoS Regulation play a crucial role in ensuring that protected customers, such as households and hospitals, maintain access to gas during extreme crises. Solidarity was initially implemented through voluntary bilateral solidarity agreements between directly connected EU Member States, with the exception of Malta, Cyprus and Ireland benefiting from a derogation (as they are not directly connected to any other Member State). There are nine solidarity agreements signed to date, out of the forty expected, including agreements between Germany, Italy, and Switzerland that were signed in 2024. In 2022, at the peak of the gas crisis, the low number of agreements ratified was exposing the EU to a security of supply risk and the concept of voluntary agreements was reassessed. Consequently, the concept of solidarity was strengthened through the Gas Market Regulation, establishing default solidarity provisions to operationalise the solidarity principle in case of a crisis and in a situation where bilateral solidarity agreements are not in place.
+[EN-402] In addition, the Gas Market Regulation also extends the solidarity obligation to indirectly connected Member States, allowing them to access a larger market-based solidarity, inter alia, via LNG supplies. A November 2024 table-top crisis exercise ("dry run") organized by the Commission demonstrated the effectiveness of the new solidarity provisions, highlighting the role of market-based measures that reduce the overall cost of solidarity for the EU. Moreover, LNG can play a key role in solidarity requests, as Member States can play a facilitating role in the discussion between market actors, while having no legal obligation to require LNG shippers to divert their deliveries. The exercise also identified areas for improvement of the implementation of solidarity in case of crises, including the need for clearer procedures, guidelines on monitoring actions, and contractual arrangements between concerned parties to facilitate the implementation of the solidarity mechanisms.
+[EN-403] The intermediary filling trajectories targets for 2025 are based on the information provided by the Member States and the Commission’s assessment of the general security of supply situation, taking into account the filling rates of the previous five years and ENTSOG’s Winter Supply Outlook. The 2025 targets were formally set in November 2024 by the Commission Implementing Regulation (EU) 2024/2995, assisted by the Gas Storage Committee. These intermediary targets are deemed as minimum targets offering maximum market flexibility to reach the 90%, as long as demand reduction efforts continue and supplies are maintained on the level similar to the previous year.
+[EN-404] Table 4 - Intermediate targets for 2025 for Member States with underground gas storage facilities, as adopted by Commission Implementing Regulation (EU) 2024/2995 . from 29.11.2024 (https://energy.ec.europa.eu/publications/implementing-regulation-setting-filling-trajectory-intermediary-targets-2025-member-states_en)
+[EN-405] Member State
+[EN-406] 1 February intermediate target
+[EN-407] 1 May intermediate target
+[EN-408] 1 July intermediate target
+[EN-409] 1 September intermediate target
+[EN-410] 1 November filling target
+[EN-411] AT
+[EN-412] 64%
+[EN-413] 52%
+[EN-414] 66%
+[EN-415] 77%
+[EN-416] 90%
+[EN-417] BE
+[EN-418] 30%
+[EN-419] 5%
+[EN-420] 40%
+[EN-421] 78%
+[EN-422] 90%
+[EN-423] BG
+[EN-424] 55%
+[EN-425] 36%
+[EN-426] 57%
+[EN-427] 77%
+[EN-428] 90%
+[EN-429] CZ
+[EN-430] 40%
+[EN-431] 25%
+[EN-432] 30%
+[EN-433] 60%
+[EN-434] 90%
+[EN-435] DE
+[EN-436] 45%
+[EN-437] 10%
+[EN-438] 30%
+[EN-439] 65%
+[EN-440] 90%
+[EN-441] DK
+[EN-442] 45%
+[EN-443] 40%
+[EN-444] 60%
+[EN-445] 75%
+[EN-446] 90%
+[EN-447] ES
+[EN-448] 58%
+[EN-449] 53%
+[EN-450] 64%
+[EN-451] 80%
+[EN-452] 90%
+[EN-453] FR
+[EN-454] 41%
+[EN-455] 11%
+[EN-456] 39%
+[EN-457] 81%
+[EN-458] 90%
+[EN-459] HR
+[EN-460] 46%
+[EN-461] 29%
+[EN-462] 51%
+[EN-463] 83%
+[EN-464] 90%
+[EN-465] HU
+[EN-466] 59%
+[EN-467] 38%
+[EN-468] 61%
+[EN-469] 84%
+[EN-470] 90%
+[EN-471] IT
+[EN-472] 55%
+[EN-473] 45%
+[EN-474] 54%
+[EN-475] 72%
+[EN-476] 90%
+[EN-477] LV
+[EN-478] 45%
+[EN-479] 41%
+[EN-480] 63%
+[EN-481] 90%
+[EN-482] 90%
+[EN-483] NL
+[EN-484] 47%
+[EN-485] 39%
+[EN-486] 57%
+[EN-487] 72%
+[EN-488] 90%
+[EN-489] PL
+[EN-490] 50%
+[EN-491] 35%
+[EN-492] 60%
+[EN-493] 80%
+[EN-494] 90%
+[EN-495] PT
+[EN-496] 70%
+[EN-497] 70%
+[EN-498] 80%
+[EN-499] 80%
+[EN-500] 90%
+[EN-501] RO
+[EN-502] 41%
+[EN-503] 42%
+[EN-504] 63%
+[EN-505] 84%
+[EN-506] 90%
+[EN-507] SE
+[EN-508] 53%
+[EN-509] 5%
+[EN-510] 5%
+[EN-511] 5%
+[EN-512] 90%
+[EN-513] SK
+[EN-514] 45%
+[EN-515] 20%
+[EN-516] 29%
+[EN-517] 74%
+[EN-518] 90%
+[EN-519] The ENTSOG’s Winter Supply Outlook 2024/2025 suggests that under a reference winter scenario (no protracted cold spell periods), Europe could still reach 40% stock level of gas at the end of this winter season, even without Russian pipeline gas.
+[EN-520] Gas storages continue to be instrumental in easing tension on gas markets as they can provide significant gas volumes when supply is tight and therefore, mitigate price fluctuations and spikes. It has been observed that the gas spot prices tend to be higher when the filling levels are below the average. In this context, the International Energy Agency noted in the Medium-Term Gas Report 2023 that high storage level, together with subdued demand, ‘weighed on spot gas prices in Europe’ in the third quarter of 2023. Similarly, in its report of June 2023 ACER indicated that ‘storage filling levels are significantly above last years’ average and have contributed to driving prices down.’
+[EN-521] As shown in the graph below, wholesale gas prices have been fluctuating between 30 and 50 EUR/MWh in recent months. Prices have fallen considerably since the peak of the crisis in summer 2022 when prices reached unprecedented levels above 300 EUR/MWh but they are still significantly higher than pre-crisis and experiencing a number of episodes of pronounced volatility.
+[EN-522] Member States and the Commission put in place a comprehensive package of measures that together contributed to improve the market situation and helped alleviate the pressure on price. The commitment to store minimum volumes of gas prior to the winter, as set out in Gas Security of Supply Regulation played an important role in this set of initiatives and the very high level of storage filling observed since late Autumn 2022 has been a key (while not the unique) determinant in easing the market tension and driving gas prices down.
+[EN-523] However, during late autumn 2024 / early 2025, in a context of a tight market and higher demand due to colder weather, the European gas market, started to experience the trend of negative summer-winter spread. This price configuration is not favourable for storage injections during the summer, the usual time period for storage filling. The trend is relatively recent and in January 2025, the time of drafting of this report, there was still no unanimity around the exact causes for this development. The phenomenon could be observed also on other markets (e.g. South-East Asia) and can therefore not be explained solely by the demand-supply situation in Europe. Some recent European-specific factors, such as the cold weather, low renewables production, may contribute to the recent increase in gas prices and higher withdrawals from storage. It is likely that the upcoming wave of additional LNG capacity that is to come online in the coming years will have a downward effect on future global prices. In the meantime, to reduce system stress and avoid market distortions linked to gas storage refilling, the Commission will make use of the margin of manoeuvre provided within the regulation towards Member States and is issuing a Commission Recommendation, to support Member States to better coordinate and provide an even higher degree of flexibility on filling trajectories to fulfil filling targets for gas storage at their own pace.
+[EN-524] Figure 4 - TTF day-ahead and month-ahead prices – June 2021 - September 2025
+[EN-525] Source: ENER based on S&P Global data
+[EN-526] In 2024, the objectives set by the Gas Storage Regulation have been largely met or surpassed. By 1 November, nearly all Member States complied with the regulatory target, Denmark being the only exception to the rule. However, the lower filling levels did not endanger Denmark’s overall energy security situation and Denmark was able to meet the 1 February 2025 intermediary target.
+[EN-527] The ENTSOG Winter Supply Outlook 2024/2025 as well the Commission’s 2024 quarterly gas market reports indicate relatively smooth filling trajectories throughout 2024. This is confirmed by the fact that during 2024 no Member State has adopted any new filling measures compared to the last year. There was no resort to non-market-based measures and there are reasons to believe that the mechanism of minimum intermediary targets continues to enable sufficient level of flexibility for Member States to set their own measures and schedules. At the same time, achieving the objectives set by the Gas Storage Regulation helped in reducing the risk premium in the gas market at the end of the year.
+[EN-528] The certification process of gas storage facilities continued during 2024. National authorities made progress on adopting certification decisions and the Commission has issued several opinions in the course of the year. Even though some Members States have yet failed to submit their decisions, the EU’s control over the strategic assets have improved and the room for market manipulation has diminished considerably compared to 2021.
+[EN-529] During 2024, no Member State has declared new crisis levels referred to in Article 11 of the Gas SoS Regulation. Finland went back from alert level to early warning and Denmark, Sweden and Estonia deactivated the early warning. Declaring a crisis is a precondition for a Member State to request application of solidary measures and accordingly, no solidarity requests were made during 2024. Based on the survey to Member States, the Commission was informed that no bilaterial burden sharing agreements were signed during 2024.
+[EN-530] The test of the solidarity provisions introduced by the Gas Market Regulation 2024/1789, also confirms that the Member States, the Commission and ENTSOG are prepared for a gas emergency and the application of the existing and newly agreed EU provisions on solidarity generally provide an adequate framework to activate a rapid and effective crisis response. The new solidarity provisions extending the mechanisms to indirectly connected Member States, allow access to larger and supposedly cheaper market-based solidarity when the directly connected neighbours are in emergency. Moreover, LNG can play a key role in case of a solidarity request, but the effectiveness eventually depends on contractual arrangements between concerned parties.
+[EN-531] Europe’s energy security situation in 2024 is undoubtedly better than in 2022 and stable gas storage filling trajectories have contributed positively. However, the relatively cold start of the winter 2024-25 is depleting gas storages at a faster pace than in 2023, and the overall EU storage level, that was historically high during the previous years, decreased to a level equivalent to the pre-crisis average in just four weeks. In addition, the overall geopolitical context, the stagnating global LNG supply and steady global LNG demand may lead to a tighter global gas balance in 2025. Current market indicators do not foresee that gas prices in the EU will reach the record levels observed in 2022 but the risks associated with a continuously strained geopolitical situation, including the potential weaponisation of supply of Russian gas, remain high and may put some pressure on prices.
+[EN-532] This combination of factors is confirming the relevance of the Gas Storage Regulation and the importance of ensuring high storage levels before the next winter season.
+
+## DE  http://publications.europa.eu/resource/cellar/01536cf8-f9c6-11ef-b7db-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) über Solidarität und bestimmte Aspekte hinsichtlich der Gasspeicherung auf der Grundlage der Verordnung (EU) 2017/1938 des Europäischen Parlaments und des Rates
+[DE-01] Unterirdische Gasspeicheranlagen sind für die Energieversorgungssicherheit der EU von entscheidender Bedeutung. Mit einer Gesamtkapazität von 1 147 TWh (ca. 105 Mrd. m³, etwa ein Drittel der Gesamtnachfrage der EU) sorgen sie für eine erhebliche saisonale Flexibilität des Gasnetzes und decken – im Winter häufig als Hauptversorgungsquelle – in der Regel 25-35 % des tatsächlichen Gasverbrauchs in der EU. Die Gasspeicherung ermöglicht eine effizientere Nutzung des EU-Gassystems, da sie den Bedarf an hohen Einfuhrströmen bei Verbrauchsspitzen mit höheren Gaspreisen verringert. So können überhöhte Investitionen in die Fernleitungsinfrastruktur vermieden werden, wodurch ein Beitrag zur Preisstabilität geleistet wird und Lieferstörungen abgefedert werden.
+[DE-02] Im Jahr 2021 verzeichnete die EU über einen längeren Zeitraum hinweg volatile und hohe Energiepreise, was unter anderem daran lag, dass die Speicherfüllstände niedriger waren als gewöhnlich. Aufgrund der zunehmenden geopolitischen Spannungen nach der umfassenden Invasion Russlands in die Ukraine Anfang 2022 verstärkten sich diese Unsicherheiten, und es wurde deutlich, dass in künftigen Wintern gut gefüllte Gasspeicheranlagen benötigt werden.
+[DE-03] Im Juni 2022 nahmen die beiden gesetzgebenden Organe daher den Vorschlag der Kommission zur Änderung der Verordnung (EU) 2017/1938 zur Gewährleistung einer sicheren Gasversorgung (im Folgenden „Verordnung über die sichere Gasversorgung“) an. Mit der Änderung werden unter anderem verbindliche jährliche Befüllungsziele für den 1. November jedes Jahres festgelegt, nämlich 80 % im Jahr 2022 und 90 % ab 2023, sowie Befüllungspfade zur Erreichung dieser Ziele. Mitgliedstaaten ohne Gasspeicher müssen mindestens 15 % ihres jährlichen Gasverbrauchs in einem anderen Mitgliedstaat speichern. Darüber hinaus wurde mit der Verordnung (EU) 2022/1032 (im Folgenden „Verordnung über die Gasspeicherung“) auch die Pflicht eingeführt, die Betreiber von Speicheranlagen in jedem Mitgliedstaat zu zertifizieren.
+[DE-04] Insgesamt haben sich diese Maßnahmen als entscheidend erwiesen, um Gasversorgungsengpässe zu überbrücken, und erheblich zur Verringerung von Marktunsicherheiten und Preisschwankungen beigetragen. Das Szenario dramatischer Gaspreisspitzen im Jahr 2022 hat sich in den Jahren 2023 und 2024 nicht wiederholt, und durch die Pflicht zur Zertifizierung der Betreiber von Speicheranlagen wurde die 2021 zu beobachtende Praxis beendet, dass einige der Gasspeicheranlagen Dritter absichtlich nicht bis zur vollen Kapazität oder erst kurz vor den Wintermonaten befüllt wurden.
+[DE-05] Die Versorgungssicherheit der EU ist jedoch aufgrund der geopolitischen Instabilität weiterhin gefährdet, insbesondere weil Russland seine Lieferungen im Zusammenhang mit seiner militärischen Aggression gegen die Ukraine weiterhin als Waffe einsetzen könnte. Diese Risiken dürften die Phase der Anspannung und der Unsicherheit auf dem Gasmarkt verlängern und verdeutlichen die zentrale Rolle, die Speicheranlagen für die Versorgungssicherheit der EU weiterhin zukommt. Diese Schlussfolgerung wurde kürzlich durch einen ausführlichen Bericht des Rechnungshofs über die Maßnahmen der EU zur Energieversorgungssicherheit bestätigt.
+[DE-06] In dem vorliegenden Bericht wird eine Bestandsaufnahme der Umsetzung der Verordnung über die Gasspeicherung im Jahr 2024 vorgenommen. Seine Gliederung entspricht weitgehend derjenigen der vorangegangenen beiden Jahresberichte, es werden jedoch einige neue Elemente eingeführt, mit denen den Änderungen der Rechtsvorschriften Rechnung getragen wird, die durch die Annahme der Verordnung (EU) 2024/1789 über die Binnenmärkte für erneuerbares Gas, Erdgas sowie Wasserstoff (im Folgenden „Verordnung über den Gasmarkt“), mit der die Verordnung über die sichere Gasversorgung geändert wurde, vorgenommen wurden. Die neuen Elemente beziehen sich hauptsächlich auf die Bestimmungen zur Risikobewertung und zur Solidarität. Die in diesem Bericht vorgestellten Aktualisierungen zu Gasspeichermaßnahmen, Fortschritten bei den Zertifizierungsverfahren sowie Maßnahmen im Zusammenhang mit der Risikobewertung und Solidarität beruhen hauptsächlich auf Informationen der Mitgliedstaaten, ergänzt durch Daten von Eurostat, der Gemeinsamen Forschungsstelle, von ACER und von ENTSOG.
+[DE-07] Gemäß Artikel 17a der Verordnung über die sichere Gasversorgung legt die Kommission dem Europäischen Parlament und dem Rat Jahresberichte vor. Diese Berichte müssen folgende Angaben enthalten:
+[DE-08] Nach den mit der Verordnung über den Gasmarkt vorgenommenen Änderungen an Artikel 17a der Verordnung über die sichere Gasversorgung muss die Kommission zudem eine allgemeine Bewertung der Anwendung von Artikel 6a bis 6d, Artikel 7 Absatz 1 und Absatz 4 Buchstabe g, Artikel 13, Artikel 13a, Artikel 16 Absatz 3, Artikel 17a, Artikel 18a, Artikel 20 Absatz 4 und den Anhängen Ia und Ib vorlegen.
+[DE-09] Nach den mit der Verordnung über die Gasspeicherung vorgenommenen Änderungen müssen die Mitgliedstaaten alle erforderlichen Maßnahmen treffen, um die Befüllungsziele zu erreichen. Sie sollten sich darum bemühen, nach Möglichkeit marktbasierte Maßnahmen zu nutzen, um unnötige Marktstörungen zu vermeiden. Die Maßnahmen können regulatorische Maßnahmen, finanzielle Anreize oder einen Ausgleich für Marktteilnehmer umfassen.
+[DE-10] Die Verordnung über die Gasspeicherung enthält eine als Beispiel gedachte und nicht erschöpfende Liste möglicher Maßnahmen und Instrumente. Im Herbst 2024 sandte die Kommission den Behörden der Mitgliedstaaten einen Fragebogen zu, um Angaben zu den Maßnahmen und Instrumenten zu erfassen, die diese angewandt hatten, um die Befüllung ihrer Speicher sicherzustellen. Diese Maßnahmen und Instrumente umfassten unter anderem die von Mitgliedstaaten ohne unterirdische Gasspeicheranlagen unterzeichneten Abkommen, Absichtserklärungen (MoU) oder Lastenteilungsmechanismen, die Regelungen zur Nutzung unterirdischer Speicheranlagen enthalten.
+[DE-11] Die Mitgliedstaaten mit unterirdischen Gasspeicheranlagen bestätigten, dass die meisten der 2022 und 2023 angewandten Maßnahmen 2024 fortgesetzt wurden. Im vergangenen Jahr haben Österreich, Lettland, die Niederlande und Spanien neue Maßnahmen getroffen und/oder die bestehenden Maßnahmen verlängert bzw. aufgehoben. Die staatlich kontrollierte strategische Reserve Österreichs wurde verlängert, Lettland führte ein neues gebündeltes Produkt ein, um Anreize für die langfristige Nutzung der Speicher zu schaffen, und die Niederlande haben die Aufgabe der Befüllung der Speicheranlage erneut an eine benannte Partei vergeben. In Spanien wurde der Preisnachlass auf Speichertarife für Kapazitäten mit einem festgelegten Verbrauch von mehr als 20 Tagen abgeschafft. Die günstigen Marktbedingungen in der Einspeichersaison 2024 vereinfachten die effiziente Befüllung der Speicherstätten rechtzeitig, ohne dass Notfall-Maßnahmen ergriffen werden mussten. Zu den Maßnahmen, die am häufigsten von den Mitgliedstaaten umgesetzt wurden, zählten:
+[DE-12] Nähere Angaben zu den getroffenen Maßnahmen sind in Tabelle 1 aufgeführt.
+[DE-13] Tabelle 1 – Maßnahmen nach Artikel 6b, die je Mitgliedstaat mit UGS durchgeführt werden
+[DE-14] AT
+[DE-15] BE
+[DE-16] BG
+[DE-17] CZ
+[DE-18] DE
+[DE-19] DK
+[DE-20] ES
+[DE-21] FR
+[DE-22] HR
+[DE-23] HU
+[DE-24] IT
+[DE-25] LV
+[DE-26] NL
+[DE-27] PL
+[DE-28] PT
+[DE-29] RO
+[DE-30] SE
+[DE-31] SK
+[DE-32] Mindestmenge in Gasspeicheranlagen
+[DE-33] x
+[DE-34] x
+[DE-35] X
+[DE-36] X
+[DE-37] T
+[DE-38] x
+[DE-39] x
+[DE-40] x
+[DE-41] x
+[DE-42] Kapazitätsausschreibung
+[DE-43] x
+[DE-44] x
+[DE-45] X
+[DE-46] x
+[DE-47] x
+[DE-48] x
+[DE-49] Von Fernleitungsnetzbetreibern verwaltete Ausgleichsgasvorräte
+[DE-50] x
+[DE-51] T
+[DE-52] anderen benannten Stellen auferlegte Verpflichtungen
+[DE-53] X
+[DE-54] x
+[DE-55] x
+[DE-56] x
+[DE-57] T
+[DE-58] x
+[DE-59] Koordinierte Instrumente
+[DE-60] Freiwillige Mechanismen für die gemeinsame Beschaffung
+[DE-61] Finanzielle Anreize für Marktteilnehmer
+[DE-62] x
+[DE-63] T
+[DE-64] x
+[DE-65] X
+[DE-66] T
+[DE-67] T
+[DE-68] Ungenutzte gebuchte Kapazitäten
+[DE-69] x
+[DE-70] x
+[DE-71] X
+[DE-72] x
+[DE-73] X
+[DE-74] x
+[DE-75] x
+[DE-76] Strategische Speicherung
+[DE-77] x
+[DE-78] x
+[DE-79] X
+[DE-80] x
+[DE-81] x
+[DE-82] X
+[DE-83] x
+[DE-84] x
+[DE-85] x
+[DE-86] Benennung einer speziellen Stelle
+[DE-87] x
+[DE-88] X
+[DE-89] x
+[DE-90] T
+[DE-91] T
+[DE-92] T
+[DE-93] x
+[DE-94] Preisnachlass auf Speichertarife
+[DE-95] x
+[DE-96] T
+[DE-97] Kapital- und Betriebsausgaben
+[DE-98] x
+[DE-99] x
+[DE-100] Sonstiges
+[DE-101] T: vorübergehende Maßnahme
+[DE-102] Quelle: Antworten der Mitgliedstaaten auf die Befragung durch die Kommission sowie der im Auftrag der ACER von VIS erstellte Bericht über die Gasspeicherung 2023 (Gas Storage Report 2023)
+[DE-103] Mit den Bestimmungen der Verordnung über die Gasspeicherung, die in die Gasverordnung aufgenommen wurden, wurden die Betreiber von Speicheranlagen verpflichtet, sich von den zuständigen nationalen Behörden zertifizieren zu lassen, um Risiken für die Gasversorgungssicherheit auf regionaler, nationaler oder unionsweiter Ebene zu verringern, die sich unter anderem aus folgenden Faktoren ergeben könnten:
+[DE-104] a) Eigentums-, Liefer- oder sonstige Geschäftsbeziehungen, die negative Auswirkungen auf die Anreize und die Fähigkeit des Betreibers einer Speicheranlage, die unterirdische Gasspeicheranlage zu befüllen, haben könnten;
+[DE-105] b) Rechte und Pflichten der Union gegenüber einem Drittland, die aus dem Völkerrecht erwachsen, einschließlich Vereinbarungen mit einem oder mehreren Drittländern, denen die Union als Vertragspartei angehört und durch die die Fragen der Energieversorgungssicherheit geregelt werden;
+[DE-106] c) Rechte und Pflichten betroffener Mitgliedstaaten gegenüber einem Drittland, die sich aus von den betroffenen Mitgliedstaaten mit einem oder mehreren Drittländern geschlossenen Abkommen oder Übereinkommen ergeben, soweit diese Abkommen oder Übereinkommen mit dem Unionsrecht im Einklang stehen; oder
+[DE-107] d) anderen besonderen Gegebenheiten und Umstände im Einzelfall.
+[DE-108] Gemäß den Rechtsvorschriften müssen die Mitgliedstaaten bis zum 2. Januar 2024 Entwürfe für Zertifizierungsbeschlüsse vorlegen und der Kommission mitteilen. Einige Mitgliedstaaten haben ihre Beschlüsse über die Speicherzertifizierung bereits 2023 vorgelegt, und die Kommission gab sechs Stellungnahmen ab. Im Jahr 2024 wurde das Zertifizierungsverfahren fortgesetzt, und bislang wurden fünf Stellungnahmen abgegeben, während sich 17 Stellungnahmen zu vier Mitgliedstaaten in verschiedenen Phasen des Annahmeverfahrens befinden. Die Vorlage der Beschlussentwürfe einiger Mitgliedstaaten steht noch aus. In einer begrenzten Zahl von Fällen hängt die Ausarbeitung der Stellungnahme von den Änderungen des nationalen Rechts- oder Regelungsrahmens ab, sodass ihre Veröffentlichung länger dauert. Die Aussicht, dass das Zertifizierungsverfahren für die meisten Mitgliedstaaten bis Ende 2025 abgeschlossen ist, erscheint realistisch. Durch den erfolgreichen Abschluss des Zertifizierungsverfahrens erlangten die Mitgliedstaaten die vollständige Kontrolle über ihre strategischen Vermögenswerte zurück, und eine Wiederholung des Szenarios von 2021 wird verhindert, als bestimmte Betreiber von Speicheranlagen diese absichtlich auf sehr niedrigem Niveau hielten.
+[DE-109] MS
+[DE-110] Anträge
+[DE-111] Anhängige Anträge Anzahl der Betreiber (Anzahl der Speicherstätten) [1]
+[DE-112] Gesamtzahl der Betreiber (Anzahl der Speicherstätten) [2]
+[DE-113] AT
+[DE-114] 4
+[DE-115] 4 (8)
+[DE-116] BE
+[DE-117] 1
+[DE-118] 1 (1)
+[DE-119] BG
+[DE-120] 1 (1)
+[DE-121] 1 (1)
+[DE-122] CZ
+[DE-123] 4 (9)
+[DE-124] 4 (9)
+[DE-125] DE
+[DE-126] 5
+[DE-127] 20 (24)
+[DE-128] 25 (50)
+[DE-129] DK
+[DE-130] 1
+[DE-131] 1 (2)
+[DE-132] ES
+[DE-133] 2
+[DE-134] 2 (4)
+[DE-135] FR
+[DE-136] 3
+[DE-137] 3 (16)
+[DE-138] HR
+[DE-139] 1
+[DE-140] 1 (1)
+[DE-141] HU
+[DE-142] 2
+[DE-143] 2 (5)
+[DE-144] IT
+[DE-145] 3 (13)
+[DE-146] 3 (13)
+[DE-147] LV
+[DE-148] 1
+[DE-149] 1 (1)
+[DE-150] NL
+[DE-151] 4
+[DE-152] 1 (3)
+[DE-153] 4 (7)
+[DE-154] PL
+[DE-155] 1
+[DE-156] 1 (7)
+[DE-157] PT
+[DE-158] 1
+[DE-159] 1 (1)
+[DE-160] RO
+[DE-161] 2
+[DE-162] 2 (6)
+[DE-163] SE
+[DE-164] 1
+[DE-165] 1 (1)
+[DE-166] SK
+[DE-167] 2
+[DE-168] 2 (2)
+[DE-169] INSGESAMT
+[DE-170] 31
+[DE-171] 29 (50)
+[DE-172] 58 (122)
+[DE-173] `[1] Die Zertifizierungen werden je Betreiber und/oder Speicherstätte ausgestellt.
+[DE-174] [2] Auf der Grundlage des Austauschs mit den Mitgliedstaaten, der GIE AGSI+ sowie des im Auftrag der ACER von VIS erstellten Berichts über die Gasspeicherung 2023 (Gas Storage Report 2023) .
+[DE-175] Im November 2023 wurde die Durchführungsverordnung (EU) 2023/2633 mit den Zwischenzielen für 2024 angenommen. Der Befüllungspfad mit Zwischenzielen bietet den Mitgliedstaaten die nötige Flexibilität, die es ihnen ermöglicht, das endgültige Befüllungsziel von 90 % bis zum Beginn der Heizperiode im November zu erreichen. Im Laufe des Jahres 2024 wurde der Befüllungspfad entsprechend den festgelegten Zielen eingehalten.
+[DE-176] Ende März 2024 lag der Füllstand der unterirdischen Gasspeicheranlagen in der EU bei 60 % (670 TWh), worin eine im Vergleich zu historischen Werten anhaltend überdurchschnittliche Befüllungsrate Niederschlag findet. Die Gasspeicherfüllstände im zweiten und dritten Quartal 2024 entsprachen weitgehend denen des Jahres 2023, sodass die EU am 19. August und damit fast am selben Tag wie 2023 (16. August) einen Gesamtstand von 90 % erreichte. Da die Füllstände bereits nach der Entnahmesaison 2023/2024 hoch waren, erfolgte die Befüllung in den letzten Monaten der Einspeichersaison langsamer als üblich. Etwa 60 % des im Sommer eingelagerten Gases wurden in den Monaten Mai bis Juli eingespeichert (siehe Abbildung 1). Bis zum 1. November 2024 erreichte der Gasspeicher der EU 95 %, wobei alle Mitgliedstaaten mit Ausnahme Dänemarks das Befüllungsziel übertrafen (siehe Abbildung 2).
+[DE-177] Abbildung 1 – Historische tägliche Nettoeinspeicherungen
+[DE-178] Quelle: JRC-Dashboard zur Versorgungssicherheit.
+[DE-179] Abbildung 2 – Gas in unterirdischen Speicheranlagen in der EU in den Jahren 2024 und 2023 (bis Dezember) im Vergleich zum Durchschnitt und zur Spanne der vorangegangenen sechs Jahre.
+[DE-180] Quelle: JRC-Dashboard zur Versorgungssicherheit.
+[DE-181] Bis zum 1. November füllten fast alle Mitgliedstaaten ihre Speicher zu mehr als 90 % auf und erfüllten damit das in der Durchführungsverordnung festgelegte Ziel. Die einzige Ausnahme war Dänemark, wo der Speicherfüllstand am 1. November bei 75 % lag. Der Füllstand unterhalb des Zielwerts in Dänemark war auf eine Kombination von Problemen mit der technischen Infrastruktur im Zusammenhang mit der Inbetriebnahme der Tyra-Produktionsplattform und von ungeplanten Wartungsarbeiten am Gasterminal Nybro zurückzuführen. Darüber hinaus hatte Deutschland bis zum 31. Dezember 2024 eine sogenannte Gasspeicherumlage erhoben, eine Steuer auf transportiertes Gas, die zur Deckung der Kosten für die Befüllung der Speicheranlagen eingeführt worden war. Die Einfuhr von Gas aus Richtung Deutschland erschien daher weniger attraktiv und veranlasste die Marktteilnehmer, stattdessen Gas aus Gasspeicheranlagen, auch in Dänemark, zu entnehmen. Zwar wurde das Ziel für den 1. November nicht erreicht, jedoch blieb die Energieversorgungssicherheit in Dänemark insgesamt stabil, was vor allem auf die kurz zuvor erfolgte Inbetriebnahme der Baltic Pipe und den kontinuierlich steigenden Anteil der Biomethanerzeugung zurückzuführen war, die fast 40 % des inländischen Gasverbrauchs deckt. Dies verdeutlicht, dass eine in einem Mitgliedstaat erlassene Maßnahme nachteilige Auswirkungen auf die Energieversorgungssicherheit in einem anderen Mitgliedstaat haben kann und dass einseitige nationale Maßnahmen zu vermeiden sind. Die Europäische Kommission steht in einem aktiven Austausch mit Dänemark und der zuständigen nationalen Behörde, die die erforderlichen Maßnahmen getroffen hat, um das Zwischenziel vom 1. Februar 2025 zu erreichen.
+[DE-182] Es sei darauf hingewiesen, dass die Speicherkapazitäten Lettlands und der Niederlande wesentlich größer sind als die inländischen Verbrauchsmengen, weshalb gemäß Artikel 6a der Verordnung über die Gasspeicherung das endgültige jährliche Ziel für diese beiden Mitgliedstaaten anders festgelegt wird und beide Länder daher das Befüllungsziel von 90 % erreicht haben, auch wenn der Nominalwert etwas niedriger war (siehe auch Fußnote 11 für eine zusätzliche Erläuterung der Methode der Senkung).
+[DE-183] Was die Energiegemeinschaft betrifft, so wurden bei der Umsetzung der Bestimmungen zur Gasspeicherung nach der Verordnung über die sichere Gasversorgung einige Fortschritte erzielt. Serbien und die Ukraine, die beiden Vertragsparteien mit Speicheranlagen, erreichten ihre Speicherziele (Stand Mai 2024). Weitere Einzelheiten sind dem Jahresbericht 2024 des Sekretariats der Energiegemeinschaft zu entnehmen.
+[DE-184] Tabelle 3 – Einhaltung der Befüllungsziele nach der Verordnung über die Gasspeicherung für 2024
+[DE-185] Mitgliedstaat
+[DE-186] Zwischenziel 1. Februar
+[DE-187] Füllstand 1. Februar
+[DE-188] Zwischenziel 1. Mai
+[DE-189] Füllstand 1. Mai
+[DE-190] Zwischenziel 1. Juli
+[DE-191] Füllstand 1. Juli
+[DE-192] Zwischenziel 1. September
+[DE-193] Füllstand 1. September
+[DE-194] Befüllungsziel 1. November
+[DE-195] Füllstand 1. November
+[DE-196] AT
+[DE-197] 50 %
+[DE-198] 81 %
+[DE-199] 40 %
+[DE-200] 75 %
+[DE-201] 58 %
+[DE-202] 83 %
+[DE-203] 72 %
+[DE-204] 92 %
+[DE-205] 90 %
+[DE-206] 94 %
+[DE-207] BE
+[DE-208] 30 %
+[DE-209] 60 %
+[DE-210] 5 %
+[DE-211] 52 %
+[DE-212] 40 %
+[DE-213] 73 %
+[DE-214] 78 %
+[DE-215] 94 %
+[DE-216] 90 %
+[DE-217] 98 %
+[DE-218] BG
+[DE-219] 52 %
+[DE-220] 67 %
+[DE-221] 33 %
+[DE-222] 44 %
+[DE-223] 55 %
+[DE-224] 72 %
+[DE-225] 77 %
+[DE-226] 88 %
+[DE-227] 90 %
+[DE-228] 100 %
+[DE-229] CZ
+[DE-230] 40 %
+[DE-231] 75 %
+[DE-232] 25 %
+[DE-233] 62 %
+[DE-234] 30 %
+[DE-235] 82 %
+[DE-236] 60 %
+[DE-237] 93 %
+[DE-238] 90 %
+[DE-239] 92 %
+[DE-240] DE
+[DE-241] 45 %
+[DE-242] 74 %
+[DE-243] 10 %
+[DE-244] 68 %
+[DE-245] 30 %
+[DE-246] 82 %
+[DE-247] 65 %
+[DE-248] 95 %
+[DE-249] 90 %
+[DE-250] 98 %
+[DE-251] DK
+[DE-252] 45 %
+[DE-253] 75 %
+[DE-254] 40 %
+[DE-255] 55 %
+[DE-256] 60 %
+[DE-257] 64 %
+[DE-258] 80 %
+[DE-259] 75 %
+[DE-260] 90 %
+[DE-261] 75 %
+[DE-262] ES
+[DE-263] 59 %
+[DE-264] 81 %
+[DE-265] 60 %
+[DE-266] 83 %
+[DE-267] 66 %
+[DE-268] 95 %
+[DE-269] 80 %
+[DE-270] 100 %
+[DE-271] 90 %
+[DE-272] 100 %
+[DE-273] FR
+[DE-274] 41 %
+[DE-275] 59 %
+[DE-276] 11 %
+[DE-277] 50 %
+[DE-278] 39 %
+[DE-279] 68 %
+[DE-280] 81 %
+[DE-281] 90 %
+[DE-282] 90 %
+[DE-283] 95 %
+[DE-284] HR
+[DE-285] 46 %
+[DE-286] 51 %
+[DE-287] 29 %
+[DE-288] 33 %
+[DE-289] 51 %
+[DE-290] 59 %
+[DE-291] 83 %
+[DE-292] 88 %
+[DE-293] 90 %
+[DE-294] 91 %
+[DE-295] HU
+[DE-296] 51 %
+[DE-297] 76 %
+[DE-298] 37 %
+[DE-299] 71 %
+[DE-300] 65 %
+[DE-301] 78 %
+[DE-302] 86 %
+[DE-303] 90 %
+[DE-304] 90 %
+[DE-305] 91 %
+[DE-306] IT
+[DE-307] 45 %
+[DE-308] 64 %
+[DE-309] 36 %
+[DE-310] 65 %
+[DE-311] 54 %
+[DE-312] 82 %
+[DE-313] 72 %
+[DE-314] 93 %
+[DE-315] 90 %
+[DE-316] 99 %
+[DE-317] LV
+[DE-318] 45 %
+[DE-319] 57 %
+[DE-320] 41 %
+[DE-321] 46 %
+[DE-322] 63 %
+[DE-323] 58 %
+[DE-324] 90 %
+[DE-325] 71 %
+[DE-326] 90 %
+[DE-327] 80 %
+[DE-328] NL
+[DE-329] 43 %
+[DE-330] 65 %
+[DE-331] 30 %
+[DE-332] 55 %
+[DE-333] 50 %
+[DE-334] 69 %
+[DE-335] 68 %
+[DE-336] 91 %
+[DE-337] 90 %
+[DE-338] 89 %
+[DE-339] PL
+[DE-340] 50 %
+[DE-341] 75 %
+[DE-342] 35 %
+[DE-343] 43 %
+[DE-344] 60 %
+[DE-345] 73 %
+[DE-346] 80 %
+[DE-347] 98 %
+[DE-348] 90 %
+[DE-349] 98 %
+[DE-350] PT
+[DE-351] 70 %
+[DE-352] 103 %
+[DE-353] 70 %
+[DE-354] 92 %
+[DE-355] 80 %
+[DE-356] 102 %
+[DE-357] 80 %
+[DE-358] 102 %
+[DE-359] 90 %
+[DE-360] 103 %
+[DE-361] RO
+[DE-362] 40 %
+[DE-363] 63 %
+[DE-364] 41 %
+[DE-365] 58 %
+[DE-366] 65 %
+[DE-367] 77 %
+[DE-368] 85 %
+[DE-369] 94 %
+[DE-370] 90 %
+[DE-371] 103 %
+[DE-372] SE
+[DE-373] 59 %
+[DE-374] 77 %
+[DE-375] 30 %
+[DE-376] 63 %
+[DE-377] 61 %
+[DE-378] 63 %
+[DE-379] 79 %
+[DE-380] 91 %
+[DE-381] 90 %
+[DE-382] 91 %
+[DE-383] SK
+[DE-384] 45 %
+[DE-385] 73 %
+[DE-386] 20 %
+[DE-387] 70 %
+[DE-388] 27 %
+[DE-389] 79 %
+[DE-390] 67 %
+[DE-391] 95 %
+[DE-392] 90 %
+[DE-393] 95 %
+[DE-394] Quelle: Füllstände auf der Grundlage von GIE AGSI+.
+[DE-395] Senkung der Nachfrage
+[DE-396] Die Gasnachfrage wurde zwischen August 2022 und September 2024 um 18 % gesenkt, womit das freiwillige Ziel einer Senkung um 15 % gemäß der Verordnung (EU) 2022/1369 und der Empfehlung C/2024/2476 des Rates übertroffen wurde.
+[DE-397] Abbildung 3 – Monatliche Gasnachfrage
+[DE-398] Quelle: JRC-Dashboard zur Versorgungssicherheit .
+[DE-399] Risikobewertung
+[DE-400] Bei der vom ENTSOG im November 2024 durchgeführten EU-weiten Simulation zur Versorgungssicherheit werden Szenarien einer längeren Unterbrechung einer einzelnen Versorgungsquelle berücksichtigt. Insbesondere wird in allen Szenarien die vollständige Unterbrechung der russischen Versorgung als Ausgangslage betrachtet. Außerdem wird in allen Szenarien von außergewöhnlich niedrigen Füllständen zu Beginn der Wintersaison ausgegangen, und es werden zusätzliche Infrastrukturunterbrechungen untersucht, um Risiken im Zusammenhang mit der Kontrolle der für die Gasversorgungssicherheit maßgeblichen Infrastruktur Rechnung zu tragen, etwa dem Missbrauch vorhandener Infrastruktur, einschließlich des Hortens von Speicherkapazitäten oder Verstößen gegen das Unionsrecht. In den Schlussfolgerungen wird die Widerstandsfähigkeit des EU-Gassystems bestätigt und die Schlüsselrolle einer Senkung der Gasnachfrage durch Energieeinsparungen oder Energieeffizienzmaßnahmen hervorgehoben.
+[DE-401] Die mit der Verordnung über die sichere Gasversorgung eingeführten Solidaritätsmechanismen spielen eine entscheidende Rolle, wenn es darum geht, sicherzustellen, dass geschützte Kunden wie Haushalte und Krankenhäuser in extremen Krisen weiterhin Zugang zu Gas haben. Solidarität wurde ursprünglich durch freiwillige bilaterale Solidaritätsvereinbarungen zwischen direkt verbundenen EU-Mitgliedstaaten umgesetzt, mit Ausnahme von Malta, Zypern und Irland, denen eine Ausnahmeregelung zugutekommt (da sie nicht direkt mit einem anderen Mitgliedstaat verbunden sind). Bislang wurden neun der erwarteten vierzig Solidaritätsvereinbarungen unterzeichnet, darunter Vereinbarungen zwischen Deutschland, Italien und der Schweiz, die 2024 unterzeichnet wurden. Auf dem Höhepunkt der Gaskrise im Jahr 2022 war die EU aufgrund der geringen Zahl der ratifizierten Vereinbarungen einem Risiko der Versorgungssicherheit ausgesetzt, weshalb das Konzept freiwilliger Vereinbarungen neu bewertet wurde. Daraus folgend wurde das Konzept der Solidarität durch die Verordnung über den Gasmarkt gestärkt, mit der Standard-Solidaritätsbestimmungen eingeführt wurden, um den Solidaritätsgrundsatz im Krisenfall und in Fällen, in denen keine bilateralen Solidaritätsvereinbarungen bestehen, umzusetzen.
+[DE-402] Darüber hinaus wird mit der Verordnung über den Gasmarkt die Solidaritätspflicht auf indirekt verbundene Mitgliedstaaten ausgeweitet, sodass sie unter anderem über LNG-Lieferungen Zugang zu einer größeren marktbasierten Solidarität erhalten. Eine von der Kommission im November 2024 organisierte Planübung zum Krisenfall („Probelauf“) zeigte die Wirksamkeit der neuen Solidaritätsbestimmungen und hob die Rolle marktbasierter Maßnahmen hervor, mit denen die Gesamtkosten der Solidarität für die EU gesenkt werden. Darüber hinaus kann LNG eine Schlüsselrolle bei Solidaritätsersuchen zukommen, da die Mitgliedstaaten in der Diskussion zwischen den Marktakteuren eine unterstützende Rolle spielen können, ohne rechtlich verpflichtet zu sein, LNG-Lieferanten zur Umleitung ihrer Lieferungen zu aufzufordern. Bei der Übung wurden auch Bereiche ermittelt, in denen die Umsetzung der Solidarität im Krisenfall verbessert werden könnte; dazu gehören klarere Verfahren, Leitlinien für Überwachungsmaßnahmen und vertragliche Vereinbarungen zwischen den betroffenen Parteien zur Erleichterung der Umsetzung der Solidaritätsmechanismen.
+[DE-403] Die Zwischenziele für die Befüllungspfade für 2025 beruhen auf den von den Mitgliedstaaten bereitgestellten Informationen und der Bewertung der allgemeinen Versorgungssicherheitslage durch die Kommission unter Berücksichtigung der Befüllungsraten der vorangegangenen fünf Jahre und der Winterversorgungsprognose des ENTSOG. Die Ziele für 2025 wurden im November 2024 mit der Durchführungsverordnung (EU) 2024/2995 der Kommission mit Unterstützung des Ausschusses für die Gasspeicherung formell festgelegt. Diese Zwischenziele gelten als Mindestziele, die ein Höchstmaß an Marktflexibilität bieten, um 90 % zu erreichen, solange die Anstrengungen zur Nachfragesenkung fortgesetzt werden und die Versorgung auf einem ähnlichen Niveau wie im Vorjahr gehalten wird.
+[DE-404] Tabelle 4 – Mit der Durchführungsverordnung (EU) 2024/2995 der Kommission vom 29.11.2024 angenommene Zwischenziele für Mitgliedstaaten mit unterirdischen Gasspeicheranlagen für 2025 (https://energy.ec.europa.eu/publications/implementing-regulation-setting-filling-trajectory-intermediary-targets-2025-member-states_en)
+[DE-405] Mitgliedstaat
+[DE-406] Zwischenziel 1. Februar
+[DE-407] Zwischenziel 1. Mai
+[DE-408] Zwischenziel 1. Juli
+[DE-409] Zwischenziel 1. September
+[DE-410] Befüllungsziel 1. November
+[DE-411] AT
+[DE-412] 64 %
+[DE-413] 52 %
+[DE-414] 66 %
+[DE-415] 77 %
+[DE-416] 90 %
+[DE-417] BE
+[DE-418] 30 %
+[DE-419] 5 %
+[DE-420] 40 %
+[DE-421] 78 %
+[DE-422] 90 %
+[DE-423] BG
+[DE-424] 55 %
+[DE-425] 36 %
+[DE-426] 57 %
+[DE-427] 77 %
+[DE-428] 90 %
+[DE-429] CZ
+[DE-430] 40 %
+[DE-431] 25 %
+[DE-432] 30 %
+[DE-433] 60 %
+[DE-434] 90 %
+[DE-435] DE
+[DE-436] 45 %
+[DE-437] 10 %
+[DE-438] 30 %
+[DE-439] 65 %
+[DE-440] 90 %
+[DE-441] DK
+[DE-442] 45 %
+[DE-443] 40 %
+[DE-444] 60 %
+[DE-445] 75 %
+[DE-446] 90 %
+[DE-447] ES
+[DE-448] 58 %
+[DE-449] 53 %
+[DE-450] 64 %
+[DE-451] 80 %
+[DE-452] 90 %
+[DE-453] FR
+[DE-454] 41 %
+[DE-455] 11 %
+[DE-456] 39 %
+[DE-457] 81 %
+[DE-458] 90 %
+[DE-459] HR
+[DE-460] 46 %
+[DE-461] 29 %
+[DE-462] 51 %
+[DE-463] 83 %
+[DE-464] 90 %
+[DE-465] HU
+[DE-466] 59 %
+[DE-467] 38 %
+[DE-468] 61 %
+[DE-469] 84 %
+[DE-470] 90 %
+[DE-471] IT
+[DE-472] 55 %
+[DE-473] 45 %
+[DE-474] 54 %
+[DE-475] 72 %
+[DE-476] 90 %
+[DE-477] LV
+[DE-478] 45 %
+[DE-479] 41 %
+[DE-480] 63 %
+[DE-481] 90 %
+[DE-482] 90 %
+[DE-483] NL
+[DE-484] 47 %
+[DE-485] 39 %
+[DE-486] 57 %
+[DE-487] 72 %
+[DE-488] 90 %
+[DE-489] PL
+[DE-490] 50 %
+[DE-491] 35 %
+[DE-492] 60 %
+[DE-493] 80 %
+[DE-494] 90 %
+[DE-495] PT
+[DE-496] 70 %
+[DE-497] 70 %
+[DE-498] 80 %
+[DE-499] 80 %
+[DE-500] 90 %
+[DE-501] RO
+[DE-502] 41 %
+[DE-503] 42 %
+[DE-504] 63 %
+[DE-505] 84 %
+[DE-506] 90 %
+[DE-507] SE
+[DE-508] 53 %
+[DE-509] 5 %
+[DE-510] 5 %
+[DE-511] 5 %
+[DE-512] 90 %
+[DE-513] SK
+[DE-514] 45 %
+[DE-515] 20 %
+[DE-516] 29 %
+[DE-517] 74 %
+[DE-518] 90 %
+[DE-519] Aus der Winterversorgungsprognose 2024/2025 des ENTSOG geht hervor, dass Europa in einem Referenzwinterszenario (ohne längere Kälteperioden) am Ende dieses Winters immer noch über 40 % der Gasvorräte verfügen könnte, auch ohne russisches Pipeline-Gas.
+[DE-520] Die Gasspeicher sind nach wie vor von entscheidender Bedeutung für eine Entspannung der Gasmärkte, da sie bei knapper Versorgung erhebliche Gasmengen liefern und somit Preisschwankungen und -spitzen abmildern können. Es wurde festgestellt, dass die Spotmarktpreise für Gas tendenziell höher sind, wenn die Füllstände unter dem Durchschnitt liegen. In diesem Zusammenhang hat die Internationale Energieagentur im Medium-Term Gas Report 2023 festgestellt, dass im dritten Quartal 2023 der hohe Füllstand im Zusammenspiel mit der verhaltenen Nachfrage „die europäischen Spotmarktpreise für Gas drückte“. Zu ähnlichen Feststellungen gelangte im Juni 2023 ACER in ihrem Bericht , in dem es hieß, dass „die Speicherfüllstände deutlich über dem Durchschnitt der Vorjahre liegen, was dazu beigetragen hat, die Preise zu drücken.“
+[DE-521] Wie aus der nachstehenden Grafik ersichtlich, bewegten sich die Großhandelspreise für Gas in den letzten Monaten zwischen 30 und 50 EUR/MWh. Seit dem Höhepunkt der Krise im Sommer 2022, als die Preise ein beispielloses Niveau von über 300 EUR/MWh erreichten, sind sie erheblich gesunken, liegen aber immer noch deutlich über dem Vorkrisenniveau und weisen immer wieder von Phasen ausgeprägter Volatilität auf.
+[DE-522] Das umfassende Maßnahmenpaket der Mitgliedstaaten und der Kommission trug dazu bei, die Marktlage zu verbessern und den Preisdruck zu mildern. Eine wichtige Rolle spielte bei diesen Initiativen die in der Verordnung über die Sicherheit der Gasversorgung vorgesehene Verpflichtung, vor dem Winter bestimmte Mindestgasmengen zu speichern. Der seit dem Spätherbst 2022 verzeichnete sehr hohe Füllstand der Speicher war ein sehr wichtiger (wenn auch nicht der einzige) Faktor, der dazu beitrug, die Marktlage zu entspannen und die Gaspreise nach unten zu treiben.
+[DE-523] Im Spätherbst 2024/Anfang 2025 setzte jedoch vor dem Hintergrund eines angespannten Marktes und einer höheren Nachfrage aufgrund kälterer Witterung auf dem europäischen Gasmarkt die Entwicklung hin zu einem negativen Sommer-Winter-Spread ein. Diese Preiskonstellation ist für Einspeicherungen im Sommer, dem üblichen Zeitraum für die Befüllung der Speicher, nicht günstig. Es handelt sich um eine relativ neue Entwicklung, und im Januar 2025, dem Zeitraum der Ausarbeitung dieses Berichts, gab es immer noch keine Einigkeit hinsichtlich der genauen Ursachen. Das Phänomen war auch auf anderen Märkten (z. B. Südostasien) zu beobachten und lässt sich daher nicht allein durch die Angebots- und Nachfragesituation in Europa erklären. Einige der aktuellen für Europa spezifischen Faktoren wie das kalte Wetter und die geringe Erzeugung erneuerbarer Energie tragen möglicherweise zum aktuellen Anstieg der Gaspreise und zu einer höheren Entnahme aus Speicheranlagen bei. Es ist davon auszugehen, dass die bevorstehende Welle zusätzlicher LNG-Kapazitäten, die in den kommenden Jahren zur Verfügung gestellt werden, zu einer Verringerung der künftigen Weltmarktpreise führen wird. Um den Druck auf das System zu verringern und Marktverzerrungen bei der Befüllung der Gasspeicher zu vermeiden, wird die Kommission in der Zwischenzeit den Spielraum, der den Mitgliedstaaten in der Verordnung eingeräumt wird, nutzen und eine Empfehlung herausgeben, um die Mitgliedstaaten bei einer besseren Abstimmung zu unterstützen und die Befüllungspfade noch flexibler zu gestalten, damit die Mitgliedstaaten die Befüllungsziele für die Gasspeicherung in ihrer eigenen Geschwindigkeit umsetzen können.
+[DE-524] Abbildung 4 – TTF-Day-Ahead- und -Month-Ahead-Preise – Juni 2021 bis September 2025
+[DE-525] Quelle: ENER auf Grundlage von S&P Global Data.
+[DE-526] Im Jahr 2024 wurden alle mit der Verordnung über die Gasspeicherung gesetzten Zielvorgaben erreicht oder übertroffen. Bis zum 1. November erfüllten fast alle Mitgliedstaaten das regulatorische Ziel, die einzige Ausnahme von der Regel war Dänemark. Die niedrigeren Füllstände stellten jedoch insgesamt keine Gefahr für die Energieversorgungssicherheit Dänemarks dar, und Dänemark war in der Lage, das Zwischenziel für den 1. Februar 2025 zu erreichen.
+[DE-527] Die Winterversorgungsprognose 2024/2025 des ENTSOG sowie die vierteljährlichen Gasmarktberichte 2024 der Kommission deuten auf relativ reibungslose Befüllungspfade während des gesamten Jahres 2024 hin. Dies wird dadurch bestätigt, dass kein Mitgliedstaat im Jahr 2024 gegenüber dem Vorjahr neue Befüllungsmaßnahmen getroffen hat. Es erfolgte kein Rückgriff auf nicht marktbasierte Maßnahmen, und es gibt Grund zu der Annahme, dass der Mechanismus der Mindestzwischenziele den Mitgliedstaaten weiterhin ein ausreichendes Maß an Flexibilität bei der Festlegung eigener Maßnahmen und Zeitpläne bietet. Gleichzeitig trug die Erreichung der in der Verordnung über die Gasspeicherung festgelegten Ziele dazu bei, am Ende des Jahres die Risikoprämie auf dem Gasmarkt zu senken.
+[DE-528] Das Zertifizierungsverfahren für Gasspeicheranlagen wurde 2024 fortgesetzt. Die nationalen Behörden haben Fortschritte bei der Annahme von Zertifizierungsbeschlüssen erzielt, und die Kommission gab im Laufe des Jahres mehrere Stellungnahmen ab. Einige Mitgliedstaaten haben ihre Beschlüsse zwar noch nicht vorgelegt, jedoch hat sich die Kontrolle der EU über die strategischen Vermögenswerte verbessert, und der Spielraum für Marktmanipulation hat sich im Vergleich zu 2021 erheblich verringert.
+[DE-529] Im Jahr 2024 hat kein Mitgliedstaat neue Krisenstufen gemäß Artikel 11 der Verordnung über die sichere Gasversorgung ausgerufen. Finnland ist von der Alarmstufe zur Frühwarnung zurückgekehrt, und Dänemark, Schweden und Estland haben die Frühwarnung außer Kraft gesetzt. Die Ausrufung einer Krise ist eine Voraussetzung dafür, dass ein Mitgliedstaat die Anwendung von Solidaritätsmaßnahmen beantragen kann, und dementsprechend wurden im Jahr 2024 keine Solidaritätsersuchen gestellt. Durch die Befragung der Mitgliedstaaten erfuhr die Kommission, dass 2024 keine bilateralen Lastenteilungsvereinbarungen unterzeichnet wurden.
+[DE-530] Die Prüfung der Solidaritätsbestimmungen, die mit der Verordnung (EU) 2024/1789 über den Gasmarkt eingeführt wurden, bestätigt auch, dass die Mitgliedstaaten, die Kommission und der ENTSOG auf einen Gasnotstand vorbereitet sind und dass die Anwendung der bestehenden und neu vereinbarten EU-Bestimmungen zur Solidarität im Allgemeinen einen angemessenen Rahmen für die Aktivierung einer raschen und wirksamen Krisenreaktion bietet. Die neuen Solidaritätsbestimmungen, mit denen die Mechanismen auf indirekt verbundene Mitgliedstaaten ausgeweitet werden, ermöglichen den Zugang zu größerer und voraussichtlich kostengünstigerer marktbasierter Solidarität, wenn sich die direkt verbundenen Nachbarn in einer Notlage befinden. Darüber hinaus kann im Falle eines Solidaritätsersuchens LNG eine Schlüsselrolle spielen, jedoch hängt die Wirksamkeit letztlich von vertraglichen Regelungen zwischen den betroffenen Parteien ab.
+[DE-531] Die Energieversorgungssicherheit Europas ist im Jahr 2024 zweifellos besser als 2022, wozu stabile Befüllungspfade für die Gasspeicherung positiv beigetragen haben. Durch den relativ kalten Beginn des Winters 2024/2025 werden sich die Gasspeicheranlagen jedoch schneller leeren als im Jahr 2023, und die Gesamtspeichermenge in der EU, die in den Vorjahren historisch hoch war, ging in nur vier Wochen auf ein Niveau zurück, das dem Durchschnitt in den Jahren vor der Krise entsprach. Darüber hinaus könnten der allgemeine geopolitische Kontext, das stagnierende weltweite LNG-Angebot und die stetige weltweite Nachfrage nach LNG im Jahr 2025 zu einer Verschlechterung der weltweiten Gasbilanz führen. Den aktuellen Marktindikatoren zufolge ist es unwahrscheinlich, dass die Gaspreise in der EU das Rekordniveau von 2022 erreichen werden, aber die Risiken im Zusammenhang mit einer anhaltend angespannten geopolitischen Lage sind nach wie vor hoch und können einen gewissen Preisdruck ausüben, auch da Russland seine Gaslieferungen weiterhin als Waffe einsetzen könnte.
+[DE-532] Diese Kombination von Faktoren bestätigt die Relevanz der Verordnung über die Gasspeicherung und die Bedeutung der Sicherstellung hoher Füllstände vor der nächsten Wintersaison.
+
+## FR  http://publications.europa.eu/resource/cellar/01536cf8-f9c6-11ef-b7db-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) sur la solidarité et certains aspects concernant le stockage de gaz conformément au règlement (UE) 2017/1938 du Parlement européen et du Conseil
+[FR-01] Le stockage souterrain de gaz est essentiel à la sécurité de l’approvisionnement en énergie de l’UE. Avec une capacité totale de 1 147 TWh (environ 105 milliards de m³, ce qui correspond à environ un tiers de la demande agrégée de l’UE), il offre une flexibilité saisonnière fondamentale au système gazier, en fournissant généralement 25 à 35 % de la consommation réelle de gaz dans l’UE, en hiver, souvent en tant que principale source d’approvisionnement. Le stockage de gaz permet une utilisation plus efficace du système gazier de l’UE en réduisant la nécessité de flux d’importation élevés pendant les périodes de pointe de consommation où les prix du gaz sont plus élevés, ce qui permet d’éviter des investissements excessifs dans les infrastructures de transport, de contribuer à la stabilité des prix et d’absorber les chocs d’approvisionnement.
+[FR-02] En 2021, l’Union a connu une période prolongée d’instabilité et d’envolée des prix de l’énergie en raison, notamment, de niveaux de remplissage des installations de stockage inférieurs à la normale. L’escalade des tensions géopolitiques à la suite de l’invasion à grande échelle de l’Ukraine par la Russie au début de l’année 2022 a amplifié les incertitudes et mis en évidence la nécessité de disposer d’installations de stockage de gaz correctement remplies pour les hivers prochains.
+[FR-03] En juin 2022, les colégislateurs ont donc adopté la proposition de modification du règlement (UE) 2017/1938 concernant la sécurité de l’approvisionnement en gaz présentée par la Commission. Cette modification fixe, entre autres, des objectifs de remplissage annuels obligatoires au plus tard le 1er novembre de chaque année: 80 % en 2022 et 90 % à partir de 2023, ainsi que des trajectoires de remplissage pour atteindre ces objectifs. Les États membres ne disposant pas d’installations de stockage de gaz sont tenus de stocker au moins 15 % de leur consommation annuelle de gaz dans un autre État membre. En outre, le règlement (UE) 2022/1032, ou le règlement sur le stockage de gaz, a également introduit l’obligation de certifier les gestionnaires d’installation de stockage dans chaque État membre.
+[FR-04] Collectivement, ces mesures se sont révélées essentielles pour remédier aux pénuries d’approvisionnement en gaz et ont contribué de manière significative à la réduction des incertitudes du marché et de la volatilité des prix. Le scénario de flambées spectaculaires des prix du gaz de 2022 n’a pas été répété en 2023 ou 2024 et, depuis 2021, l’obligation de certifier les gestionnaires d’installation de stockage a éliminé la pratique selon laquelle certaines des installations de stockage de gaz détenues par des tiers étaient délibérément remplies en dessous de la capacité ou tardivement avant les mois d’hiver.
+[FR-05] Toutefois, la sécurité de l’approvisionnement de l’UE reste exposée à des risques en raison de l’instabilité géopolitique, notamment la possibilité d’une instrumentalisation supplémentaire de l’approvisionnement par la Russie dans le contexte de son agression militaire contre l’Ukraine. Ces risques sont susceptibles de prolonger la période de tensions et d’incertitude sur le marché du gaz et de souligner le rôle essentiel que les installations de stockage continueront de jouer pour la sécurité de l’approvisionnement de l’UE. Cette conclusion a récemment été confirmée par un rapport détaillé de la Cour des comptes sur les mesures de sécurité énergétique de l’UE.
+[FR-06] Le présent rapport fait le point sur la mise en œuvre du règlement sur le stockage de gaz en 2024. Il suit dans une large mesure la structure établie par les deux rapports annuels précédents, mais introduit quelques éléments nouveaux, reflétant les modifications législatives apportées par l’adoption du règlement (UE) 2024/1789 sur les marchés intérieurs du gaz renouvelable, du gaz naturel et de l’hydrogène (règlement sur le marché du gaz), modifiant le règlement sur la sécurité de l’approvisionnement en gaz naturel. Les nouveaux éléments concernent principalement les dispositions relatives à l’évaluation des risques et à la solidarité. Les mises à jour concernant les mesures de stockage de gaz, les progrès réalisés en matière de procédures de certification, ainsi que les mesures liées à l’évaluation des risques et à la solidarité présentées dans le présent rapport reposent principalement sur des informations fournies par les États membres, complétées par des données d’Eurostat, du Centre commun de recherche, de l’Agence de l’Union européenne pour la coopération des régulateurs de l’énergie (ACER) et du réseau européen des gestionnaires de réseau de transport pour le gaz (REGRT pour le gaz).
+[FR-07] L’article 17 bis du règlement relatif à la sécurité de l’approvisionnement en gaz naturel dispose que la Commission doit présenter des rapports annuels au Parlement européen et au Conseil. Ces rapports doivent contenir:
+[FR-08] Les modifications apportées à l’article 17 bis du règlement relatif à la sécurité de l’approvisionnement en gaz naturel par le règlement sur le marché du gaz imposent en outre à la Commission de fournir une évaluation générale de l’application des articles 6 bis à 6 quinquies, de l’article 7, paragraphes 1 et 4, point g), de l’article 13, de l’article 13 bis, de l’article 16, paragraphe 3, de l’article 17 bis, de l’article 18 bis, de l’article 20, paragraphe 4, et des annexes I bis et I ter.
+[FR-09] Les modifications apportées par le règlement sur le stockage de gaz prévoient que les États membres prennent toutes les mesures nécessaires pour atteindre les objectifs de remplissage. Ils devraient chercher à utiliser des mesures fondées sur le marché, lorsque cela est possible, afin d’éviter une perturbation inutile du marché. Les mesures peuvent comprendre des mesures réglementaires, des incitations financières ou une compensation pour les acteurs du marché.
+[FR-10] Le règlement sur le stockage de gaz fournit une liste indicative et non exhaustive des mesures et outils potentiels. À l’automne 2024, la Commission a envoyé aux autorités des États membres un questionnaire visant à recenser les mesures et les outils auxquels celles-ci ont eu recours pour garantir le remplissage de leurs installations de stockage. Il s’agissait notamment d’accords, de protocoles d’accord ou de mécanismes de partage de la charge signés par des États membres n’ayant pas d’installations de stockage souterrain de gaz et comprenant des dispositions sur l’utilisation de telles installations.
+[FR-11] Les États membres disposant d’installations de stockage souterrain de gaz ont confirmé que la plupart des mesures utilisées en 2022 et en 2023 avaient été maintenues en 2024. L’année dernière, l’Autriche, la Lettonie, les Pays-Bas et l’Espagne ont adopté de nouvelles mesures et/ou ont prolongé ou annulé les mesures existantes. La réserve stratégique contrôlée par l’État autrichien a été prolongée, la Lettonie a introduit un nouveau produit combiné pour encourager l’utilisation à long terme des installations de stockage et les Pays-Bas ont réattribué à la partie désignée la tâche de remplissage de l’installation de stockage. En Espagne, la remise sur les tarifs de stockage pour les capacités de plus de 20 jours de consommation ferme a été supprimée. Les conditions favorables du marché au cours de la saison d’injection de 2024 ont facilité le remplissage effectif des sites de stockage à temps, sans qu’il soit nécessaire d’appliquer des mesures de dernier recours. Les mesures les plus courantes mises en œuvre par les États membres étaient les suivantes:
+[FR-12] De plus amples détails sur les mesures de mise en œuvre sont fournis dans le tableau 1.
+[FR-13] Tableau 1 – Mesures appliquées en vertu de l’article 6 ter, par État membre disposant d’installations de stockage souterrain de gaz
+[FR-14] AT
+[FR-15] BE
+[FR-16] BG
+[FR-17] CZ
+[FR-18] DE
+[FR-19] DK
+[FR-20] ES
+[FR-21] FR
+[FR-22] HR
+[FR-23] HU
+[FR-24] IT
+[FR-25] LV
+[FR-26] NL
+[FR-27] PL
+[FR-28] PT
+[FR-29] RO
+[FR-30] SE
+[FR-31] SK
+[FR-32] Volume minimal de stockage de gaz
+[FR-33] x
+[FR-34] x
+[FR-35] X
+[FR-36] X
+[FR-37] T
+[FR-38] x
+[FR-39] x
+[FR-40] x
+[FR-41] x
+[FR-42] Adjudication des capacités de stockage
+[FR-43] x
+[FR-44] x
+[FR-45] X
+[FR-46] x
+[FR-47] x
+[FR-48] x
+[FR-49] Stock d’équilibrage géré par les gestionnaires de réseau de transport
+[FR-50] x
+[FR-51] T
+[FR-52] Obligations imposées aux entités désignées
+[FR-53] X
+[FR-54] x
+[FR-55] x
+[FR-56] x
+[FR-57] T
+[FR-58] x
+[FR-59] Instruments coordonnés
+[FR-60] Mécanismes volontaires d’achat conjoint
+[FR-61] Incitations financières pour les acteurs du marché
+[FR-62] x
+[FR-63] T
+[FR-64] x
+[FR-65] X
+[FR-66] T
+[FR-67] T
+[FR-68] Capacités réservées non utilisées
+[FR-69] x
+[FR-70] x
+[FR-71] X
+[FR-72] x
+[FR-73] X
+[FR-74] x
+[FR-75] x
+[FR-76] Stockage stratégique
+[FR-77] x
+[FR-78] x
+[FR-79] X
+[FR-80] x
+[FR-81] x
+[FR-82] X
+[FR-83] x
+[FR-84] x
+[FR-85] x
+[FR-86] Désignation d’une entité spécialisée
+[FR-87] x
+[FR-88] X
+[FR-89] x
+[FR-90] T
+[FR-91] T
+[FR-92] T
+[FR-93] x
+[FR-94] Rabais sur les tarifs de stockage
+[FR-95] x
+[FR-96] T
+[FR-97] Dépenses en capital et opérationnelles
+[FR-98] x
+[FR-99] x
+[FR-100] Autres
+[FR-101] «T» signifie que la mesure est temporaire
+[FR-102] Source: réponses des États membres au questionnaire de la CE et rapport de l’ACER et de VIS sur le stockage de gaz en 2023.
+[FR-103] Les dispositions du règlement sur le stockage du gaz, introduites dans le règlement sur le gaz, ont établi l’obligation de certifier les gestionnaires d’installation de stockage par les autorités nationales compétentes afin de réduire tout risque pour la sécurité de l’approvisionnement en gaz au niveau régional, national ou de l’Union résultant, entre autres:
+[FR-104] a) d’une relation de propriété, d’approvisionnement ou de toute autre relation commerciale susceptible d’avoir une incidence négative sur les incitations et la capacité du gestionnaire d’installation de stockage à remplir l’installation de stockage souterrain de gaz;
+[FR-105] b) des droits et obligations de l’Union découlant du droit international à l’égard d’un pays tiers, y compris un accord conclu avec un ou plusieurs pays tiers auquel l’Union est partie et qui traite de la question de la sécurité de l’approvisionnement en énergie;
+[FR-106] c) des droits et obligations des États membres concernés à l'égard d'un pays tiers découlant d'accords conclus par les États membres concernés avec un ou plusieurs pays tiers, dans la mesure où ces accords sont conformes au droit de l'Union; ou
+[FR-107] d) de tout autre fait ou circonstance spécifique.
+[FR-108] La législation impose aux États membres d’émettre des projets de décisions de certification au plus tard le 2 janvier 2024 et de les notifier à la Commission. Certains États membres ont soumis leurs décisions de certification en matière de stockage dès 2023 et la Commission a émis six avis. En 2024, le processus de certification s’est poursuivi et, jusqu’à présent, cinq avis ont été émis, tandis que 17 avis pour quatre États membres se trouvent à différents stades de la procédure d’adoption. La présentation des projets de décision de certains États membres est toujours en attente. Dans un nombre limité de cas, l’élaboration de l’avis dépend des modifications apportées au cadre législatif ou réglementaire national et leur émission prend donc plus de temps. La perspective d’avoir achevé la procédure de certification d’ici la fin de 2025 pour la majorité des États membres semble réaliste. Grâce à l’achèvement réussi du processus de certification, les États membres ont repris le contrôle total de leurs actifs stratégiques, empêchant ainsi que le scénario de 2021 ne se reproduise lorsque certains gestionnaires d’installation de stockage ont intentionnellement maintenu des installations de stockage à un niveau très bas.
+[FR-109] EM
+[FR-110] Décisions soumises
+[FR-111] Décisions attendues Nombre d’opérateurs (Nombre de sites de stockage) [1]
+[FR-112] Nombre total d’opérateurs (nombre de sites de stockage) [2]
+[FR-113] AT
+[FR-114] 4
+[FR-115] 4 (8)
+[FR-116] BE
+[FR-117] 1
+[FR-118] 1 (1)
+[FR-119] BG
+[FR-120] 1 (1)
+[FR-121] 1 (1)
+[FR-122] CZ
+[FR-123] 4 (9)
+[FR-124] 4 (9)
+[FR-125] DE
+[FR-126] 5
+[FR-127] 20 (24)
+[FR-128] 25 (50)
+[FR-129] DK
+[FR-130] 1
+[FR-131] 1 (2)
+[FR-132] ES
+[FR-133] 2
+[FR-134] 2 (4)
+[FR-135] FR
+[FR-136] 3
+[FR-137] 3 (16)
+[FR-138] HR
+[FR-139] 1
+[FR-140] 1 (1)
+[FR-141] HU
+[FR-142] 2
+[FR-143] 2 (5)
+[FR-144] IT
+[FR-145] 3 (13)
+[FR-146] 3 (13)
+[FR-147] LV
+[FR-148] 1
+[FR-149] 1 (1)
+[FR-150] NL
+[FR-151] 4
+[FR-152] 1 (3)
+[FR-153] 4 (7)
+[FR-154] PL
+[FR-155] 1
+[FR-156] 1 (7)
+[FR-157] PT
+[FR-158] 1
+[FR-159] 1 (1)
+[FR-160] RO
+[FR-161] 2
+[FR-162] 2 (6)
+[FR-163] SE
+[FR-164] 1
+[FR-165] 1 (1)
+[FR-166] SK
+[FR-167] 2
+[FR-168] 2 (2)
+[FR-169] TOTAL
+[FR-170] 31
+[FR-171] 29 (50)
+[FR-172] 58 (122)
+[FR-173] `[1] Les certifications sont octroyées par gestionnaire et/ou par site de stockage.
+[FR-174] [2] D’après les échanges avec les États membres, la plateforme AGSI+ de GIE et le rapport sur le stockage de gaz 2023 de l’ACER et de VIS .
+[FR-175] En novembre 2023, le règlement d’exécution (UE) 2023/2633 fixant les objectifs de remplissage intermédiaires pour 2024 a été adopté. Les objectifs de remplissage intermédiaires offrent la souplesse nécessaire permettant aux États membres d’atteindre l’objectif ultime de remplissage de 90 % d’ici le début de la saison de chauffage en novembre. En 2024, la trajectoire de remplissage s’est déroulée conformément aux objectifs fixés.
+[FR-176] À la fin du mois de mars 2024, le niveau des stocks des installations de stockage souterrain de gaz de l’UE atteignait 60 % (670 TWh), ce qui reflète des taux de remplissage toujours supérieurs à la moyenne par rapport aux niveaux historiques. Les niveaux de stockage de gaz au cours des deuxième et troisième trimestres de 2024 ont été étroitement alignés sur ceux de 2023, l’UE atteignant un niveau global de 90 % le 19 août, presque le même jour qu’en 2023 (16 août). Étant donné que les stocks étaient déjà élevés après la saison de soutirage de 2023/2024, le remplissage a été plus lent que d’habitude au cours des derniers mois de la saison d'injection. Environ 60 % du gaz stocké au cours de l’été a été injecté entre mai et juillet (voir figure 1). Au 1er novembre 2024, les installations de stockage de gaz de l’Union étaient remplies à 95 %, tous les États membres ayant dépassé l’objectif de remplissage, à l’exception du Danemark (voir figure 2).
+[FR-177] Figure 1 – Injections nettes historiques journalières
+[FR-178] Source: tableau de bord de la sécurité de l’approvisionnement du Centre commun de recherche.
+[FR-179] Figure 2 – Volumes de gaz dans les installations de stockage souterrain de l’UE en 2024 et 2023 (jusque décembre), par rapport à la moyenne et à la fourchette des six dernières années.
+[FR-180] Source: tableau de bord de la sécurité de l’approvisionnement du Centre commun de recherche.
+[FR-181] Au 1er novembre, presque tous les États membres avaient déjà rempli leurs installations de stockage de plus de 90 %, atteignant ainsi l’objectif fixé par le règlement d’exécution. La seule exception est le Danemark, dont les niveaux de stockage étaient de 75 % le 1er novembre. Ce niveau inférieur à l’objectif au Danemark était dû à une combinaison de problèmes d’infrastructure technique liés à la mise en service de la plateforme de production de Tyra et à une opération de maintenance non planifiée sur le terminal gazier de Nybro. En outre, l’Allemagne avait appliqué une taxe dite de stockage du gaz jusqu’au 31 décembre 2024, une taxe sur le gaz transporté créée pour couvrir les coûts de remplissage des sites de stockage. Les importations de gaz en provenance de l’Allemagne sont donc apparues moins attrayantes et ont incité les acteurs du marché à plutôt retirer du gaz des installations de stockage de gaz, y compris les installations danoises. Bien que l’objectif du 1er novembre n’ait pas été atteint, la situation globale en matière de sécurité énergétique au Danemark est restée stable, principalement grâce à la mise en service récente du gazoduc de la Baltique et à l’augmentation constante de la part de la production de biométhane couvrant près de 40 % de la consommation intérieure de gaz. Toutefois, la situation attire l’attention sur les effets préjudiciables qu’une mesure adoptée dans un État membre peut avoir sur la situation en matière de sécurité énergétique dans un autre État membre et sur la nécessité d’éviter des mesures nationales unilatérales. La Commission européenne a engagé un dialogue actif avec le Danemark et l’autorité nationale compétente qui a adopté des mesures permettant au Danemark d’atteindre l’objectif intermédiaire du 1 février 2025.
+[FR-182] Il convient de noter que les capacités de stockage de la Lettonie et des Pays-Bas sont nettement supérieures aux volumes de consommation intérieure et que, pour cette raison, conformément à l’article 6 bis du règlement sur le stockage du gaz, l’objectif annuel ultime pour ces deux États membres est fixé différemment et, par conséquent, les deux pays ont respecté l’objectif de remplissage de 90 %, même si la valeur nominale était légèrement inférieure (voir également la note de bas de page 11 pour une explication supplémentaire de la méthode de réduction).
+[FR-183] En ce qui concerne la Communauté de l’énergie, des progrès ont été accomplis dans la mise en œuvre des dispositions du règlement relatif à la sécurité de l’approvisionnement en gaz naturel relatives au stockage de gaz. La Serbie et l’Ukraine, les deux parties contractantes disposant d’installations de stockage, remplissaient leurs objectifs de stockage (situation en mai 2024). Pour de plus amples informations, veuillez consulter le rapport annuel 2024 du secrétariat de la Communauté de l’énergie.
+[FR-184] Tableau 3 - Respect des objectifs de remplissage fixés par le règlement sur le stockage pour 2024
+[FR-185] État membre
+[FR-186] Objectif intermédiaire pour le 1er février
+[FR-187] Niveau de remplissage au 1er février
+[FR-188] Objectif intermédiaire pour le 1er mai
+[FR-189] Niveau de remplissage au 1er mai
+[FR-190] Objectif intermédiaire pour le 1er juillet
+[FR-191] Niveau de remplissage au 1er juillet
+[FR-192] Objectif intermédiaire pour le 1er septembre
+[FR-193] Niveau de remplissage au 1er septembre
+[FR-194] Objectif de remplissage pour le 1er novembre
+[FR-195] Niveau de remplissage au 1er novembre
+[FR-196] AT
+[FR-197] 50 %
+[FR-198] 81 %
+[FR-199] 40 %
+[FR-200] 75 %
+[FR-201] 58 %
+[FR-202] 83 %
+[FR-203] 72 %
+[FR-204] 92 %
+[FR-205] 90 %
+[FR-206] 94 %
+[FR-207] BE
+[FR-208] 30 %
+[FR-209] 60 %
+[FR-210] 5 %
+[FR-211] 52 %
+[FR-212] 40 %
+[FR-213] 73 %
+[FR-214] 78 %
+[FR-215] 94 %
+[FR-216] 90 %
+[FR-217] 98 %
+[FR-218] BG
+[FR-219] 52 %
+[FR-220] 67 %
+[FR-221] 33 %
+[FR-222] 44 %
+[FR-223] 55 %
+[FR-224] 72 %
+[FR-225] 77 %
+[FR-226] 88 %
+[FR-227] 90 %
+[FR-228] 100 %
+[FR-229] CZ
+[FR-230] 40 %
+[FR-231] 75 %
+[FR-232] 25 %
+[FR-233] 62 %
+[FR-234] 30 %
+[FR-235] 82 %
+[FR-236] 60 %
+[FR-237] 93 %
+[FR-238] 90 %
+[FR-239] 92 %
+[FR-240] DE
+[FR-241] 45 %
+[FR-242] 74 %
+[FR-243] 10 %
+[FR-244] 68 %
+[FR-245] 30 %
+[FR-246] 82 %
+[FR-247] 65 %
+[FR-248] 95 %
+[FR-249] 90 %
+[FR-250] 98 %
+[FR-251] DK
+[FR-252] 45 %
+[FR-253] 75 %
+[FR-254] 40 %
+[FR-255] 55 %
+[FR-256] 60 %
+[FR-257] 64 %
+[FR-258] 80 %
+[FR-259] 75 %
+[FR-260] 90 %
+[FR-261] 75 %
+[FR-262] ES
+[FR-263] 59 %
+[FR-264] 81 %
+[FR-265] 60 %
+[FR-266] 83 %
+[FR-267] 66 %
+[FR-268] 95 %
+[FR-269] 80 %
+[FR-270] 100 %
+[FR-271] 90 %
+[FR-272] 100 %
+[FR-273] FR
+[FR-274] 41 %
+[FR-275] 59 %
+[FR-276] 11 %
+[FR-277] 50 %
+[FR-278] 39 %
+[FR-279] 68 %
+[FR-280] 81 %
+[FR-281] 90 %
+[FR-282] 90 %
+[FR-283] 95 %
+[FR-284] HR
+[FR-285] 46 %
+[FR-286] 51 %
+[FR-287] 29 %
+[FR-288] 33 %
+[FR-289] 51 %
+[FR-290] 59 %
+[FR-291] 83 %
+[FR-292] 88 %
+[FR-293] 90 %
+[FR-294] 91 %
+[FR-295] HU
+[FR-296] 51 %
+[FR-297] 76 %
+[FR-298] 37 %
+[FR-299] 71 %
+[FR-300] 65 %
+[FR-301] 78 %
+[FR-302] 86 %
+[FR-303] 90 %
+[FR-304] 90 %
+[FR-305] 91 %
+[FR-306] IT
+[FR-307] 45 %
+[FR-308] 64 %
+[FR-309] 36 %
+[FR-310] 65 %
+[FR-311] 54 %
+[FR-312] 82 %
+[FR-313] 72 %
+[FR-314] 93 %
+[FR-315] 90 %
+[FR-316] 99 %
+[FR-317] LV
+[FR-318] 45 %
+[FR-319] 57 %
+[FR-320] 41 %
+[FR-321] 46 %
+[FR-322] 63 %
+[FR-323] 58 %
+[FR-324] 90 %
+[FR-325] 71 %
+[FR-326] 90 %
+[FR-327] 80 %
+[FR-328] NL
+[FR-329] 43 %
+[FR-330] 65 %
+[FR-331] 30 %
+[FR-332] 55 %
+[FR-333] 50 %
+[FR-334] 69 %
+[FR-335] 68 %
+[FR-336] 91 %
+[FR-337] 90 %
+[FR-338] 89 %
+[FR-339] PL
+[FR-340] 50 %
+[FR-341] 75 %
+[FR-342] 35 %
+[FR-343] 43 %
+[FR-344] 60 %
+[FR-345] 73 %
+[FR-346] 80 %
+[FR-347] 98 %
+[FR-348] 90 %
+[FR-349] 98 %
+[FR-350] PT
+[FR-351] 70 %
+[FR-352] 103 %
+[FR-353] 70 %
+[FR-354] 92 %
+[FR-355] 80 %
+[FR-356] 102 %
+[FR-357] 80 %
+[FR-358] 102 %
+[FR-359] 90 %
+[FR-360] 103 %
+[FR-361] RO
+[FR-362] 40 %
+[FR-363] 63 %
+[FR-364] 41 %
+[FR-365] 58 %
+[FR-366] 65 %
+[FR-367] 77 %
+[FR-368] 85 %
+[FR-369] 94 %
+[FR-370] 90 %
+[FR-371] 103 %
+[FR-372] SE
+[FR-373] 59 %
+[FR-374] 77 %
+[FR-375] 30 %
+[FR-376] 63 %
+[FR-377] 61 %
+[FR-378] 63 %
+[FR-379] 79 %
+[FR-380] 91 %
+[FR-381] 90 %
+[FR-382] 91 %
+[FR-383] SK
+[FR-384] 45 %
+[FR-385] 73 %
+[FR-386] 20 %
+[FR-387] 70 %
+[FR-388] 27 %
+[FR-389] 79 %
+[FR-390] 67 %
+[FR-391] 95 %
+[FR-392] 90 %
+[FR-393] 95 %
+[FR-394] Source: niveaux de remplissage d’après la plateforme AGSI+ de GIE.
+[FR-395] Réduction de la demande
+[FR-396] La demande de gaz a diminué de 18 % entre août 2022 et septembre 2024, dépassant ainsi l’objectif de réduction volontaire de 15 % fixé par le règlement (UE) 2022/1369 et la recommandation C/2024/2476 du Conseil.
+[FR-397] Figure 3 – Demande mensuelle de gaz
+[FR-398] Source: tableau de bord de la sécurité de l’approvisionnement du Centre commun de recherche .
+[FR-399] Évaluation des risques
+[FR-400] La simulation de la sécurité d’approvisionnement réalisée à l’échelle de l’UE par le REGRT pour le gaz en novembre 2024 tient compte des scénarios de rupture prolongée d’une seule source d’approvisionnement. En particulier, la rupture totale de l’approvisionnement russe est considérée comme une condition de référence dans tous les scénarios. Tous les scénarios supposent également des niveaux de stockage exceptionnellement bas au début de la saison hivernale et envisagent d’autres perturbations des infrastructures qui tiennent compte des risques liés au contrôle des infrastructures pertinentes pour la sécurité de l’approvisionnement en gaz, telles que le détournement des infrastructures existantes, y compris la rétention de capacités ou le non-respect du droit de l’Union. Les conclusions confirment la résilience du système gazier de l’UE et soulignent également le rôle décisif de la réduction de la demande de gaz au moyen d’économies d’énergie ou de mesures d’efficacité énergétique.
+[FR-401] Les mécanismes de solidarité introduits par le règlement relatif à la sécurité de l’approvisionnement en gaz naturel jouent un rôle crucial pour garantir que les clients protégés, tels que les ménages et les hôpitaux, conservent l’accès au gaz lors de crises extrêmes. La solidarité a initialement été mise en œuvre au moyen d’arrangements bilatéraux volontaires en matière de solidarité entre des États membres de l’UE directement connectés, à l’exception de Malte, de Chypre et de l’Irlande bénéficiant d’une dérogation (étant donné qu’ils ne sont directement liés à aucun autre État membre). Neuf accords de solidarité ont été signés à ce jour, sur les quarante attendus, dont des accords entre l’Allemagne, l’Italie et la Suisse qui ont été signés en 2024. En 2022, au plus fort de la crise gazière, le faible nombre d’accords ratifiés exposait l’UE à un risque pour la sécurité de l’approvisionnement et le concept d’accords volontaires a été réévalué. Par conséquent, le concept de solidarité a été renforcé par le règlement sur le marché du gaz, établissant des dispositions de solidarité par défaut pour rendre opérationnel le principe de solidarité en cas de crise et dans une situation où des accords de solidarité bilatéraux ne sont pas en place.
+[FR-402] En outre, le règlement sur le marché du gaz étend également l’obligation de solidarité aux États membres indirectement connectés, en leur permettant d’accéder à une plus grande solidarité fondée sur le marché, notamment par des approvisionnements en GNL. Un exercice de simulation de crise organisé en novembre 2024 par la Commission a démontré l’efficacité des nouvelles dispositions en matière de solidarité, en soulignant le rôle des mesures fondées sur le marché qui réduisent le coût global de la solidarité pour l’UE. En outre, le GNL peut jouer un rôle clé dans les demandes de solidarité, étant donné que les États membres peuvent jouer un rôle de facilitation dans le débat entre les acteurs du marché, tout en n’ayant aucune obligation juridique d’exiger des expéditeurs de GNL qu’ils détournent leurs livraisons. L’exercice a également permis de recenser les domaines dans lesquels il convient d’améliorer la mise en œuvre de la solidarité en cas de crise, y compris la nécessité de procédures plus claires, de lignes directrices sur les actions de suivi et d’accords contractuels entre les parties concernées afin de faciliter la mise en œuvre des mécanismes de solidarité.
+[FR-403] Les objectifs intermédiaires en matière de trajectoires de remplissage pour 2025 sont fondés sur les informations fournies par les États membres et sur l’évaluation, par la Commission, de la situation générale en matière de sécurité d’approvisionnement, en tenant compte des taux de remplissage des cinq années précédentes et des perspectives d’approvisionnement pour l’hiver du REGRT pour le gaz. Les objectifs pour 2025 ont été officiellement fixés en novembre 2024 par le règlement d’exécution (UE) 2024/2995 de la Commission, assistée par le comité du stockage de gaz. Ces objectifs intermédiaires sont considérés comme des objectifs minimaux offrant une flexibilité maximale du marché pour atteindre les 90 %, tant que les efforts de réduction de la demande se poursuivent et que les approvisionnements sont maintenus à un niveau similaire à celui de l’année précédente.
+[FR-404] Tableau 4 – Objectifs intermédiaires pour 2025 pour les États membres disposant d’installations de stockage souterrain de gaz, adoptés par le règlement d’exécution (UE) 2024/2995 de la Commission le 29.11.2024 (https://energy.ec.europa.eu/publications/implementing-regulation-setting-filling-trajectory-intermediary-targets-2025-member-states_en)
+[FR-405] État membre
+[FR-406] Objectif intermédiaire pour le 1er février
+[FR-407] Objectif intermédiaire pour 1er mai
+[FR-408] Objectif intermédiaire pour le 1er juillet
+[FR-409] Objectif intermédiaire pour le 1er septembre
+[FR-410] Objectif de remplissage pour le 1er novembre
+[FR-411] AT
+[FR-412] 64 %
+[FR-413] 52 %
+[FR-414] 66 %
+[FR-415] 77 %
+[FR-416] 90 %
+[FR-417] BE
+[FR-418] 30 %
+[FR-419] 5 %
+[FR-420] 40 %
+[FR-421] 78 %
+[FR-422] 90 %
+[FR-423] BG
+[FR-424] 55 %
+[FR-425] 36 %
+[FR-426] 57 %
+[FR-427] 77 %
+[FR-428] 90 %
+[FR-429] CZ
+[FR-430] 40 %
+[FR-431] 25 %
+[FR-432] 30 %
+[FR-433] 60 %
+[FR-434] 90 %
+[FR-435] DE
+[FR-436] 45 %
+[FR-437] 10 %
+[FR-438] 30 %
+[FR-439] 65 %
+[FR-440] 90 %
+[FR-441] DK
+[FR-442] 45 %
+[FR-443] 40 %
+[FR-444] 60 %
+[FR-445] 75 %
+[FR-446] 90 %
+[FR-447] ES
+[FR-448] 58 %
+[FR-449] 53 %
+[FR-450] 64 %
+[FR-451] 80 %
+[FR-452] 90 %
+[FR-453] FR
+[FR-454] 41 %
+[FR-455] 11 %
+[FR-456] 39 %
+[FR-457] 81 %
+[FR-458] 90 %
+[FR-459] HR
+[FR-460] 46 %
+[FR-461] 29 %
+[FR-462] 51 %
+[FR-463] 83 %
+[FR-464] 90 %
+[FR-465] HU
+[FR-466] 59 %
+[FR-467] 38 %
+[FR-468] 61 %
+[FR-469] 84 %
+[FR-470] 90 %
+[FR-471] IT
+[FR-472] 55 %
+[FR-473] 45 %
+[FR-474] 54 %
+[FR-475] 72 %
+[FR-476] 90 %
+[FR-477] LV
+[FR-478] 45 %
+[FR-479] 41 %
+[FR-480] 63 %
+[FR-481] 90 %
+[FR-482] 90 %
+[FR-483] NL
+[FR-484] 47 %
+[FR-485] 39 %
+[FR-486] 57 %
+[FR-487] 72 %
+[FR-488] 90 %
+[FR-489] PL
+[FR-490] 50 %
+[FR-491] 35 %
+[FR-492] 60 %
+[FR-493] 80 %
+[FR-494] 90 %
+[FR-495] PT
+[FR-496] 70 %
+[FR-497] 70 %
+[FR-498] 80 %
+[FR-499] 80 %
+[FR-500] 90 %
+[FR-501] RO
+[FR-502] 41 %
+[FR-503] 42 %
+[FR-504] 63 %
+[FR-505] 84 %
+[FR-506] 90 %
+[FR-507] SE
+[FR-508] 53 %
+[FR-509] 5 %
+[FR-510] 5 %
+[FR-511] 5 %
+[FR-512] 90 %
+[FR-513] SK
+[FR-514] 45 %
+[FR-515] 20 %
+[FR-516] 29 %
+[FR-517] 74 %
+[FR-518] 90 %
+[FR-519] Les perspectives d’approvisionnement pour l’hiver 2024/2025 du REGRT pour le gaz suggèrent que, dans un scénario hivernal de référence (pas de périodes de froid prolongées), l’Europe pourrait encore atteindre un niveau de stocks de gaz de 40 % à la fin de cette saison hivernale, même sans gaz russe acheminé par gazoduc.
+[FR-520] Les installations de stockage de gaz continuent à contribuer à atténuer les tensions sur les marchés du gaz, car elles peuvent fournir des volumes importants de gaz lorsque l’offre est restreinte, et donc atténuer les fluctuations et les hausses de prix. Il a été observé que les prix du gaz au comptant ont tendance à être plus élevés lorsque les niveaux de remplissage sont inférieurs à la moyenne. Dans ce contexte, l’Agence internationale de l’énergie (AIE) a fait observer dans son rapport sur le gaz à moyen terme 2023 que le niveau élevé de stockage, associé à une demande modérée, a pesé sur les prix du gaz au comptant en Europe au cours du troisième trimestre de l’année 2023. De même, dans son rapport de juin 2023, l’ACER indique que les niveaux de remplissage des installations de stockage sont nettement supérieurs à la moyenne des dernières années et ont contribué à faire baisser les prix.
+[FR-521] Comme le montre le graphique ci-dessous, les prix de gros du gaz ont fluctué entre 30 et 50 EUR/MWh au cours des derniers mois. Les prix ont considérablement diminué depuis le pic de la crise de l’été 2022, lorsque les prix ont atteint des niveaux sans précédent supérieurs à 300 EUR/MWh, mais ils restent nettement plus élevés qu’avant la crise et connaissent un certain nombre d’épisodes de forte volatilité.
+[FR-522] Les États membres et la Commission ont élaboré un ensemble complet de mesures qui, conjointement, ont contribué à améliorer la situation du marché et à alléger la pression sur les prix. L’engagement de stocker des volumes minimaux de gaz avant l’hiver, tel que défini dans le règlement sur la sécurité de l’approvisionnement en gaz naturel, a joué un rôle de premier plan dans cet ensemble de mesures et le niveau très élevé de remplissage des installations de stockage observé depuis la fin de l’automne 2022 a été un facteur déterminant (sans être le seul) pour atténuer les tensions sur le marché et faire baisser les prix du gaz.
+[FR-523] Toutefois, de la fin de l’automne 2024 au début de l’année 2025, dans un contexte de tensions sur le marché et d’augmentation de la demande due à des conditions météorologiques plus froides, le marché européen du gaz a commencé à connaître une tendance d’écart été-hiver négatif. Cette configuration de prix n’est pas favorable aux injections dans les installations de stockage pendant l’été, saison de remplissage habituelle. La tendance est relativement récente et, en janvier 2025, au moment de la rédaction du présent rapport, il n’y avait toujours pas d’unanimité sur les causes exactes de cette évolution. Ce phénomène pourrait également être observé sur d’autres marchés (par exemple, l’Asie du Sud-Est) et ne peut donc s’expliquer uniquement par la situation de l’offre et de la demande en Europe. Certains facteurs européens récents, tels que le froid et la faible production d’énergies renouvelables, peuvent contribuer à la hausse récente des prix du gaz et à l’augmentation des soutirages des installations de stockage. Il est probable que la prochaine vague de capacités supplémentaires de GNL qui sera mise en service dans les années à venir aura un effet à la baisse sur les futurs prix mondiaux. Dans l’intervalle, afin de réduire au minimum les tensions dans le réseau et d’éviter les distorsions du marché, la Commission fera usage de la marge de manœuvre prévue dans le règlement à l’égard des États membres, et publie une recommandation de la Commission visant à aider les États membres à mieux se coordonner et à leur offrir un degré encore plus élevé de flexibilité en ce qui concerne les trajectoires de remplissage, afin qu’ils atteignent les objectifs de remplissage pour le stockage de gaz à leur propre rythme.
+[FR-524] Figure 4 – Prix à un jour et à un mois du TTF – juin 2021 – septembre 2025
+[FR-525] Source: ENER, sur la base des données de S&P Global.
+[FR-526] En 2024, les objectifs fixés par le règlement sur le stockage de gaz ont été largement atteints ou dépassés. Au 1er novembre, presque tous les États membres avaient respecté l’objectif réglementaire, le Danemark étant la seule exception à la règle. Toutefois, la baisse des niveaux de remplissage n’a pas mis en péril la situation générale du Danemark en matière de sécurité énergétique et le Danemark a été en mesure d’atteindre l’objectif intermédiaire du 1erfévrier 2025.
+[FR-527] Les perspectives d’approvisionnement pour l’hiver 2024/2025 du REGRT pour le gaz ainsi que les rapports trimestriels de la Commission sur le marché du gaz pour 2024 indiquent des trajectoires de remplissage relativement fluides tout au long de l’année 2024. Cela est confirmé par le fait qu’en 2024, aucun État membre n’a adopté de nouvelles mesures de remplissage par rapport à l’année dernière. Il n’y a pas eu de recours à des mesures non fondées sur le marché et il existe des raisons de croire que le mécanisme d’objectifs intermédiaires minimaux continue de permettre aux États membres de disposer d’une marge de manœuvre suffisante pour fixer leurs propres mesures et calendriers. Dans le même temps, la réalisation des objectifs fixés par le règlement sur le stockage du gaz a contribué à réduire la prime de risque sur le marché du gaz à la fin de l’année.
+[FR-528] Le processus de certification des installations de stockage de gaz s’est poursuivi en 2024. Les autorités nationales ont progressé dans l’adoption des décisions de certification et la Commission a émis plusieurs avis au cours de l’année. Même si certains États membres n’ont pas encore soumis leurs décisions, le contrôle de l’UE sur les actifs stratégiques s’est amélioré et la marge de manœuvre pour les manipulations de marché a considérablement diminué par rapport à 2021.
+[FR-529] En 2024, aucun État membre n’a déclaré de nouveaux niveaux de crise visés à l’article 11 du règlement sur la sécurité de l’approvisionnement en gaz. La Finlande est passée d’une situation d’alerte à un niveau d’alerte précoce, et le Danemark, la Suède et l’Estonie ont désactivé l’alerte précoce. La déclaration d’une crise est une condition préalable pour qu’un État membre demande l’application de mesures de solidarité et, par conséquent, aucune demande de solidarité n’a été formulée au cours de l’année 2024. Sur la base de l’enquête auprès des États membres, la Commission a été informée qu’aucun accord bilatéral de partage de la charge n’avait été signé en 2024.
+[FR-530] La mise à l’épreuve des dispositions en matière de solidarité introduites par le règlement (UE) 2024/1789 sur le marché du gaz confirme également que les États membres, la Commission et le REGRT pour le gaz sont prêts à faire face à une urgence gazière et que l’application des dispositions de l’UE existantes et récemment convenues en matière de solidarité fournit généralement un cadre adéquat pour activer une réaction rapide et efficace aux crises. Les nouvelles dispositions en matière de solidarité qui étendent les mécanismes aux États membres indirectement connectés permettent l’accès à une solidarité fondée sur le marché plus large et censément moins coûteuse lorsque les voisins directement connectés sont en situation d’urgence. En outre, le GNL peut jouer un rôle clé en cas de demande de solidarité, mais l’efficacité dépend, à terme, des accords contractuels entre les parties concernées.
+[FR-531] La situation de l’Europe en matière de sécurité énergétique en 2024 est incontestablement meilleure qu’en 2022 et des trajectoires stables de remplissage des installations de stockage de gaz ont apporté une contribution positive. Toutefois, le début relativement froid de l’hiver 2024-2025 appauvrit les stocks de gaz à un rythme plus rapide qu’en 2023, et le niveau global de stockage de l’UE, qui était historiquement élevé au cours des années précédentes, a diminué pour atteindre un niveau équivalent à la moyenne d’avant la crise en seulement quatre semaines. En outre, le contexte géopolitique général, la stagnation de l’offre mondiale de GNL et la stabilité de la demande mondiale de GNL pourraient conduire à un resserrement de l’équilibre mondial du gaz en 2025. Les indicateurs de marché actuels ne pointent pas vers une augmentation des prix du gaz dans l’UE jusqu’aux niveaux record observés en 2022, mais les risques associés à une situation géopolitique toujours tendue, y compris la possibilité de l’instrumentalisation de l’approvisionnement en gaz russe, restent élevés et pourraient exercer une certaine pression sur les prix.
+[FR-532] Cette combinaison de facteurs confirme la pertinence du règlement sur le stockage du gaz et l’importance de garantir des niveaux de stockage élevés avant la prochaine saison hivernale.

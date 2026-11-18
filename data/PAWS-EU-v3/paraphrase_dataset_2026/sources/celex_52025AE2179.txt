@@ -1,0 +1,430 @@
+# RELEASE celex_52025AE2179
+
+## EN  http://publications.europa.eu/resource/cellar/9e8730ec-f284-11f0-8d3c-01aa75ed71a1
+TITLE: Opinion of the European Economic and Social Committee – Proposal for a Regulation of the European Parliament and of the Council on phasing out Russian natural gas imports, improving monitoring of potential energy dependencies and amending Regulation (EU) 2017/1938 (COM(2025) 828)
+[EN-00] (heading) Opinion of the European Economic and Social Committee
+[EN-01] (heading) Proposal for a Regulation of the European Parliament and of the Council on phasing out Russian natural gas imports, improving monitoring of potential energy dependencies and amending Regulation (EU) 2017/1938
+[EN-02] (heading) (COM(2025) 828)
+[EN-03] Rapporteur:
+[EN-04] (heading) PREAMBLE
+[EN-05] Russia’s full-scale invasion of Ukraine shook the whole world, as the sovereignty and territorial integrity of countries is enshrined in the basic principles of international law. In its Resolution of March 2022, the European Economic and Social Committee (EESC) strongly condemned the unilateral aggression against Ukraine ordered by the President of the Russian Federation (1). Russia is the main threat to European security for the foreseeable future.
+[EN-06] (heading) 1. RECOMMENDATIONS
+[EN-07] The European Economic and Social Committee (EESC):
+[EN-08] 1.1.
+[EN-09] 1.2.
+[EN-10] 1.3.
+[EN-11] 1.4.
+[EN-12] 1.5.
+[EN-13] 1.6.
+[EN-14] 1.7.
+[EN-15] 1.8.
+[EN-16] 1.9.
+[EN-17] 1.10.
+[EN-18] 1.11.
+[EN-19] 1.12.
+[EN-20] 1.13.
+[EN-21] (heading) 2. EXPLANATORY NOTES
+[EN-22] (heading) Arguments in support of the preamble
+[EN-23] 2.1.
+[EN-24] 2.2.
+[EN-25] (heading) Arguments in support of recommendations 1.1, 1.2 and 1.3
+[EN-26] 2.3.
+[EN-27] 2.4.
+[EN-28] 2.5.
+[EN-29] (heading) Arguments in support of recommendations 1.4 and 1.8
+[EN-30] 2.6.
+[EN-31] The transparency framework introduced by the Proposal will be the cornerstone for monitoring the EU’s exposure to gas and oil of direct or indirect Russian origin. Only then will the EU be able to close the current loopholes allowing EU Member States to import Russian oil, pipeline gas or liquefied natural gas (LNG) via intermediaries and rebrand it, so that the EU stops paying billions of euros that end up in Russia’s war budget.
+[EN-32] (heading) Arguments in support of recommendation 1.5
+[EN-33] 2.7.
+[EN-34] 2.7.1.
+[EN-35] 2.8.
+[EN-36] 2.8.1.
+[EN-37] 2.8.2.
+[EN-38] 2.9.
+[EN-39] 2.9.1.
+[EN-40] 2.9.2.
+[EN-41] 2.9.3.
+[EN-42] (heading) Arguments in support of recommendation 1.6
+[EN-43] 2.10.
+[EN-44] —
+[EN-45] available information on the volume of imports of Russian natural gas/oil;
+[EN-46] —
+[EN-47] a description of measures in place and planned at national level to replace natural gas/oil imports from Russia; and
+[EN-48] —
+[EN-49] the identification of any potential technical, contractual or regulatory barriers to replacing natural gas/oil imports from Russia.
+[EN-50] 2.11.
+[EN-51] 2.12.
+[EN-52] (heading) Arguments in support of recommendation 1.7
+[EN-53] 2.13.
+[EN-54] (heading) Arguments in support of recommendation 1.9
+[EN-55] 2.14.
+[EN-56] 2.14.1.
+[EN-57] 2.14.2.
+[EN-58] 2.14.3.
+[EN-59] 2.15.
+[EN-60] 2.16.
+[EN-61] (heading) Arguments in support of recommendation 1.10
+[EN-62] 2.17.
+[EN-63] (heading) Arguments in support of recommendation 1.11
+[EN-64] 2.18.
+[EN-65] (heading) Arguments in support of recommendation 1.13
+[EN-66] 2.19.
+[EN-67] (heading) Arguments in support of recommendation 1.12
+[EN-68] 2.20.
+[EN-69] (heading) 3. PROPOSED AMENDMENTS TO THE LEGISLATIVE PROPOSAL OF THE EUROPEAN COMMISSION
+[EN-70] (heading) Amendment 1
+[EN-71] (heading) linked to recommendations 1.3 and 1.5
+[EN-72] (heading) Article 1
+[EN-73] (heading) Article 1
+[EN-74] This Regulation provides a framework for effectively removing the Union’s exposure to the significant risks for trade and security, resulting from gas trade with the Russian Federation by laying down:
+[EN-75] This Regulation provides a framework for effectively removing the Union’s exposure to the significant risks for trade and security, resulting from gas and oil trade with the Russian Federation by laying down:
+[EN-76] (a)
+[EN-77] a stepwise prohibition of imports of natural gas from the Russian Federation and of the provision of LNG terminal services;
+[EN-78] (a)
+[EN-79] a stepwise prohibition of imports of natural gas from the Russian Federation and of the provision of LNG terminal services;
+[EN-80] (b)
+[EN-81] rules to effectively implement and monitor that prohibition as well as the phase out of oil imports from Russia;
+[EN-82] (b)
+[EN-83] rules to effectively implement and monitor that prohibition as well as the phase out of oil imports from Russia;
+[EN-84] (c)
+[EN-85] (c) provisions to better assess the security of energy supplies in the Union.
+[EN-86] (c)
+[EN-87] (c) provisions to better assess the security of energy supplies in the Union.
+[EN-88] (heading) Reason
+[EN-89] The EU needs to prioritise the phase-out of Russian gas and oil in 2026 ensuring full and definitive completion by the end of 2027 at the latest, recognising the urgent need to cease funding Russia’s war effort and placing the EU’s security above the perceived short-term financial gains of a handful of Member States.
+[EN-90] (heading) Amendment 2
+[EN-91] (heading) linked to recommendation 1.5
+[EN-92] (heading) Reason
+[EN-93] Refineries in countries such as India, Turkey and China process Russian crude oil and export refined products to the EU. Russia has employed a ‘shadow fleet’ – an unregulated, opaque network of ageing tankers to circumvent sanctions and transport sanctioned oil. Phasing out direct and indirect Russian oil exports to the EU – although challenging – is a must. The EU must not leave any space for Russia to discreetly rebuild energy supplies to Europe in the future.
+[EN-94] (heading) Amendment 3
+[EN-95] (heading) linked to recommendation 1.5
+[EN-96] (heading) Article 7 (new)
+[EN-97] The import of oil, which originates in or is exported directly or indirectly from the Russian Federation, shall be prohibited as of 1 January 2027.
+[EN-98] (heading) Reason
+[EN-99] Refineries in countries such as India, Turkey and China process Russian crude oil and export refined products to the EU. Russia has employed a ‘shadow fleet’ – an unregulated, opaque network of ageing tankers to circumvent sanctions and transport sanctioned oil. Phasing out direct and indirect Russian oil exports to the EU – although challenging – is a must.
+[EN-100] (heading) Amendment 4
+[EN-101] (heading) linked to recommendation 1.8
+[EN-102] (heading) Article 10
+[EN-103] (heading) Article 10
+[EN-104] Customs authorities shall exchange the information received from natural gas importers with regulatory authorities, competent authorities, ACER and the Commission to the extent necessary to ensure effective assessment whether the conditions set out in Articles 3 to 6 of this Regulation are fulfilled. Customs authorities from different Member States shall exchange information received from natural gas importers to the extent necessary, and cooperate with each other in order to avoid circumvention. They shall make use of existing tools and databases allowing that relevant information can be effectively exchanged between national authorities in their Member State and authorities in other Member States, or put such tools in place where necessary.
+[EN-105] Customs authorities shall exchange the information received from natural gas importers with regulatory authorities, competent authorities, ACER and the Commission to the extent necessary to ensure effective assessment whether the conditions set out in Articles 3 to 6 of this Regulation are fulfilled. Customs authorities from different Member States shall exchange information received from natural gas importers to the extent necessary, and cooperate with each other in order to avoid circumvention. They shall make use of existing tools and databases allowing that relevant information can be effectively exchanged between national authorities in their Member State and authorities in other Member States, or put such tools in place where necessary.
+[EN-106] By 31 August 2026 and 31 August 2027, ACER shall, based on the data received under this Regulation and own information, publish a report providing an overview of contracts on the supply of gas originating in or directly or indirectly exported from Russia, and assessing the impact of diversification on energy markets.
+[EN-107] By 31 August 2026 and 31 August 2027, ACER shall, based on the data received under this Regulation and own information, publish a report providing an overview of contracts on the supply of gas originating in or directly or indirectly exported from Russia, and assessing the impact of diversification on energy markets.
+[EN-108] The Commission and ACER shall share relevant information on contracts on the import of Russian gas in their possession with customs authorities where appropriate to facilitate the enforcement of this Regulation.
+[EN-109] The Commission and ACER shall share relevant information on contracts on the import of Russian gas in their possession with customs authorities where appropriate to facilitate the enforcement of this Regulation.
+[EN-110] (heading) Reason
+[EN-111] The EESC is concerned about a lack of parliamentary oversight at EU level. The deadlines proposed must not be exceeded; thus political engagement in monitoring the regulation’s implementation is also needed.
+[EN-112] The full implementation of the Proposal faces serious risks – legal, economic, political, and logistical. Thus a full review of the implementation of the proposed regulation should be carried out by the Commission on the basis of the results achieved by mid-2029.
+[EN-113] (heading) Amendment 5
+[EN-114] (heading) linked to recommendations 1.6 and 1.8
+[EN-115] (heading) Article 12
+[EN-116] (heading) Article 12
+[EN-117] 1. Where Member States receive imports of oil originating in or exported directly or indirectly from the Russian federation, they shall establish a diversification plan describing measures, milestones and potential barriers to diversify their oil supplies, to discontinue, by 1 January 2028 , imports of oil which originates in or is exported directly or indirectly from the Russian Federation.
+[EN-118] 1. Where Member States receive imports of oil originating in or exported directly or indirectly from the Russian federation, they shall establish a diversification plan describing measures, milestones and potential barriers to diversify their oil supplies, to discontinue, by 1 January 2027 , imports of oil which originates in or is exported directly or indirectly from the Russian Federation.
+[EN-119] (heading) Reason
+[EN-120] The Commission, in cooperation with ACER, will review the national diversification plans and issue recommendations if a Member State is likely to miss the deadline established by the proposal. The Member States concerned must update their national diversification plans, taking into consideration the Commission’s recommendations. There is no reason why the rules concerning the diversification plans for gas should be different from those concerning oil imports.
+[EN-121] (heading) Amendment 6
+[EN-122] linked to recommendations 1.6 and 1.8
+[EN-123] (heading) Article 12
+[EN-124] (heading) Article 12
+[EN-125] 5. Where the national diversification plan for oil identifies a risk that the objective of phasing out Russian oil by 1 January 2028 may not be achieved, the Commission may issue a recommendation, after assessing the plan, to the respective Member State on how to achieve the phase out in a timely manner. Following that recommendation, the Member State shall update its diversification plan within three months, taking into consideration the Commission’s recommendation.
+[EN-126] 5. Where the national diversification plan for oil identifies a risk that the objective of phasing out Russian oil by 1 January 2027 may not be achieved, the Commission shall issue a recommendation, after assessing the plan, to the respective Member State on how to achieve the phase out in a timely manner. Following that recommendation, the Member State shall update its diversification plan within three months, taking into consideration the Commission’s recommendation.
+[EN-127] (heading) Reason
+[EN-128] The Commission, in cooperation with ACER will review the national diversification plans and issue recommendations if a Member State is likely to miss the deadline established by the proposal. The Member States concerned must update their national diversification plans within three months, taking into consideration the Commission’s recommendations. There is no reason why the rules concerning the diversification plans for gas should be different from those concerning oil imports.
+[EN-129] (heading) Amendment 7
+[EN-130] (heading) linked to recommendation 1.7
+[EN-131] (heading) Article 15
+[EN-132] (heading) Article 15
+[EN-133] The Commission shall continuously monitor the development of the Union’s energy market, notably with respect to potential gas supply dependencies or other security of supply risks in relation to energy imports from the Russian Federation. In the case of sudden and significant developments, seriously threatening the security of supply of one or more Member States, the Commission may authorise one or more Member States to temporarily suspend the application of Chapter Two of this Regulation, in whole or in part. The Commission decision may contain certain conditions, in particular, to ensure that any suspension is strictly limited to addressing the threat.
+[EN-134] The Commission shall continuously monitor the development of the Union’s energy market, notably with respect to potential gas supply dependencies or other security of supply risks in relation to energy imports from the Russian Federation.
+[EN-135] (heading) Reason
+[EN-136] A derogation clause as originally proposed in Article 15 would weaken the collective European resilience and signal that some Member States could delay the necessary actions, leading to internal disputes and reducing pressure on Russia by undermining EU unity. The EU must not leave any space for Russia to discreetly rebuild energy supplies to Europe in the future.
+[EN-137] Brussels, 18 September 2025.
+[EN-138] ELI: http://data.europa.eu/eli/C/2026/40/oj
+[EN-139] ISSN 1977-091X (electronic edition)
+
+## DE  http://publications.europa.eu/resource/cellar/9e8730ec-f284-11f0-8d3c-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses
+[DE-01] (heading) Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates zur Einstellung der Einfuhren von russischem Erdgas, zur Verbesserung der Überwachung potenzieller Energieabhängigkeiten und zur Änderung der Verordnung (EU) 2017/1938
+[DE-02] (heading) (COM(2025) 828 final)
+[DE-03] Berichterstatter:
+[DE-04] (heading) PRÄAMBEL
+[DE-05] Der groß angelegte Angriff Russlands auf die Ukraine hat Europa und die ganze Welt zutiefst erschüttert, da die Souveränität und territoriale Integrität von Staaten in den Grundprinzipien des Völkerrechts verankert sind. In seiner Entschließung vom März 2022 verurteilte der Europäische Wirtschafts- und Sozialausschuss (EWSA) die vom Präsidenten der Russischen Föderation angeordnete einseitige Aggression gegen die Ukraine aufs Schärfste (1). Auf absehbare Zeit ist Russland die größte Bedrohung für die Sicherheit Europas.
+[DE-06] (heading) 1. EMPFEHLUNGEN
+[DE-07] Der Europäische Wirtschafts- und Sozialausschuss (EWSA)
+[DE-08] 1.1.
+[DE-09] 1.2.
+[DE-10] 1.3.
+[DE-11] 1.4.
+[DE-12] 1.5.
+[DE-13] 1.6.
+[DE-14] 1.7.
+[DE-15] 1.8.
+[DE-16] 1.9.
+[DE-17] 1.10.
+[DE-18] 1.11.
+[DE-19] 1.12.
+[DE-20] 1.13.
+[DE-21] (heading) 2. ERLÄUTERUNGEN
+[DE-22] (heading) Begründung für die Präambel
+[DE-23] 2.1.
+[DE-24] 2.2.
+[DE-25] (heading) Begründung für die Empfehlungen 1.1, 1.2 und 1.3
+[DE-26] 2.3.
+[DE-27] 2.4.
+[DE-28] 2.5.
+[DE-29] (heading) Begründung für die Empfehlungen 1.4 und 1.8
+[DE-30] 2.6.
+[DE-31] Der mit dem Vorschlag eingeführte Transparenzrahmen wird der zentrale Punkt für die Überwachung der Abhängigkeit der EU von direkt oder indirekt aus Russland stammenden Gas- und Öllieferungen sein. Nur so kann die EU die aktuellen Schlupflöcher schließen, die es Mitgliedstaaten der EU ermöglichen, russisches Öl, Pipeline-Gas oder verflüssigtes Erdgas (LNG) unter anderem Namen über Zwischenhändler einzuführen. Und nur so werden aus der EU nicht länger Milliarden Euro in die russischen Kriegskassen fließen.
+[DE-32] (heading) Begründung für die Empfehlung 1.5
+[DE-33] 2.7.
+[DE-34] 2.7.1.
+[DE-35] 2.8.
+[DE-36] 2.8.1.
+[DE-37] 2.8.2.
+[DE-38] 2.9.
+[DE-39] 2.9.1.
+[DE-40] 2.9.2.
+[DE-41] 2.9.3.
+[DE-42] (heading) Begründung für die Empfehlung 1.6
+[DE-43] 2.10.
+[DE-44] —
+[DE-45] Volumen der Einfuhren von russischem Erdgas/Erdöl,
+[DE-46] —
+[DE-47] auf nationaler Ebene bestehende und geplante Maßnahmen, mit denen Erdgas-/Erdöleinfuhren aus Russland ersetzt werden sollen, und
+[DE-48] —
+[DE-49] potenzielle technische, vertragliche oder rechtliche Hindernisse für die Ersetzung von Erdgas-/Erdöleinfuhren aus Russland.
+[DE-50] 2.11.
+[DE-51] 2.12.
+[DE-52] (heading) Begründung für die Empfehlung 1.7
+[DE-53] 2.13.
+[DE-54] (heading) Begründung für die Empfehlung 1.9
+[DE-55] 2.14.
+[DE-56] 2.14.1.
+[DE-57] 2.14.2.
+[DE-58] 2.14.3.
+[DE-59] 2.15.
+[DE-60] 2.16.
+[DE-61] (heading) Begründung für die Empfehlung 1.10
+[DE-62] 2.17.
+[DE-63] (heading) Begründung für die Empfehlung 1.11
+[DE-64] 2.18.
+[DE-65] (heading) Begründung für die Empfehlung 1.13
+[DE-66] 2.19.
+[DE-67] (heading) Begründung für die Empfehlung 1.12
+[DE-68] 2.20.
+[DE-69] (heading) 3. VORSCHLÄGE FÜR ÄNDERUNGEN AM LEGISLATIVVORSCHLAG DER EUROPÄISCHEN KOMMISSION
+[DE-70] (heading) Änderung 1
+[DE-71] (heading) Diese Änderung bezieht sich auf die Empfehlungen 1.3 und 1.5
+[DE-72] (heading) Artikel 1
+[DE-73] (heading) Artikel 1
+[DE-74] Mit dieser Verordnung wird ein Rahmen geschaffen, um die erheblichen Risiken für Handel und Sicherheit, die sich für die Union aus dem Gashandel mit der Russischen Föderation ergeben, wirksam zu beseitigen, indem Folgendes festgelegt wird:
+[DE-75] Mit dieser Verordnung wird ein Rahmen geschaffen, um die erheblichen Risiken für Handel und Sicherheit, die sich für die Union aus dem Gas- und Ölhandel mit der Russischen Föderation ergeben, wirksam zu beseitigen, indem Folgendes festgelegt wird:
+[DE-76] a)
+[DE-77] ein schrittweises Verbot der Einfuhr von Erdgas aus der Russischen Föderation und der Erbringung von LNG-Terminal-Dienstleistungen;
+[DE-78] a)
+[DE-79] ein schrittweises Verbot der Einfuhr von Erdgas aus der Russischen Föderation und der Erbringung von LNG-Terminal-Dienstleistungen;
+[DE-80] b)
+[DE-81] Vorschriften zur wirksamen Umsetzung und Überwachung dieses Verbots sowie zur Einstellung der Einfuhr von Öl aus Russland;
+[DE-82] b)
+[DE-83] Vorschriften zur wirksamen Umsetzung und Überwachung dieses Verbots sowie zur Einstellung der Einfuhr von Öl aus Russland;
+[DE-84] c)
+[DE-85] Bestimmungen zur besseren Bewertung der Energieversorgungssicherheit in der Union.
+[DE-86] c)
+[DE-87] Bestimmungen zur besseren Bewertung der Energieversorgungssicherheit in der Union.
+[DE-88] (heading) Begründung
+[DE-89] Die EU muss die Einstellung der Einfuhren von russischem Gas und Öl im Jahr 2026 als Priorität behandeln und dafür sorgen, dass alle Einfuhren bis spätestens Ende 2027 vollständig und endgültig eingestellt werden. Der Finanzierung der Kriegshandlungen Russlands muss dringend ein Riegel vorgeschoben werden, wobei die Sicherheit der EU über die vermeintlichen kurzfristigen finanziellen Vorteile einiger weniger Mitgliedstaaten zu stellen ist.
+[DE-90] (heading) Änderung 2
+[DE-91] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.5
+[DE-92] (heading) Begründung
+[DE-93] Raffinerien in Ländern wie Indien, der Türkei und China verarbeiten russisches Rohöl und führen raffinierte Erzeugnisse in die EU aus. Zur Umgehung von Sanktionen und zum Transport von mit Sanktionen belegtem Öl hat Russland eine „Schattenflotte“ aufgebaut — ein unreguliertes, undurchsichtiges Netzwerk maroder Tanker. Auch wenn die Einstellung der direkten und indirekten russischen Öleinfuhren in die EU eine Herausforderung ist, so bleibt sie doch ein Muss. Die EU darf keinen Spielraum lassen, der es Russland ermöglicht, wieder verdeckt auf eine künftige Energieversorgung Europas hinzuarbeiten.
+[DE-94] (heading) Änderung 3
+[DE-95] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.5
+[DE-96] (heading) Artikel 7 (neu)
+[DE-97] Ab dem 1. Januar 2027 darf kein Öl, das seinen Ursprung in der Russischen Föderation hat oder direkt oder indirekt aus der Russischen Föderation ausgeführt wird, mehr eingeführt werden.
+[DE-98] (heading) Begründung
+[DE-99] Raffinerien in Ländern wie Indien, der Türkei und China verarbeiten russisches Rohöl und führen raffinierte Erzeugnisse in die EU aus. Zur Umgehung von Sanktionen und zum Transport von mit Sanktionen belegtem Öl hat Russland eine „Schattenflotte“ aufgebaut — ein unreguliertes, undurchsichtiges Netzwerk maroder Tanker. Auch wenn die Einstellung der direkten und indirekten russischen Öleinfuhren in die EU eine Herausforderung ist, so bleibt sie doch ein Muss.
+[DE-100] (heading) Änderung 4
+[DE-101] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.8
+[DE-102] (heading) Artikel 10
+[DE-103] (heading) Artikel 10
+[DE-104] Die Zollbehörden tauschen die von den Erdgaseinführern übermittelten Informationen mit den Regulierungsbehörden, den zuständigen Behörden, der ACER und der Kommission aus, soweit dies erforderlich ist, um wirksam zu bewerten, ob die in den Artikeln 3 bis 6 dieser Verordnung festgelegten Bedingungen erfüllt sind. Die Zollbehörden verschiedener Mitgliedstaaten tauschen erforderlichenfalls die von den Erdgaseinführern übermittelten Informationen aus und arbeiten zusammen, um eine Umgehung der Vorschriften zu verhindern. Sie nutzen bestehende Instrumente und Datenbanken, die einen wirksamen Austausch einschlägiger Informationen zwischen nationalen Behörden in ihrem Mitgliedstaat und Behörden in anderen Mitgliedstaaten ermöglichen, oder sie richten diese Instrumente erforderlichenfalls ein.
+[DE-105] Die Zollbehörden tauschen die von den Erdgaseinführern übermittelten Informationen mit den Regulierungsbehörden, den zuständigen Behörden, der ACER und der Kommission aus, soweit dies erforderlich ist, um wirksam zu bewerten, ob die in den Artikeln 3 bis 6 dieser Verordnung festgelegten Bedingungen erfüllt sind. Die Zollbehörden verschiedener Mitgliedstaaten tauschen erforderlichenfalls die von den Erdgaseinführern übermittelten Informationen aus und arbeiten zusammen, um eine Umgehung der Vorschriften zu verhindern. Sie nutzen bestehende Instrumente und Datenbanken, die einen wirksamen Austausch einschlägiger Informationen zwischen nationalen Behörden in ihrem Mitgliedstaat und Behörden in anderen Mitgliedstaaten ermöglichen, oder sie richten diese Instrumente erforderlichenfalls ein.
+[DE-106] Bis zum 31. August 2026 und bis zum 31. August 2027 veröffentlicht die ACER auf der Grundlage der im Rahmen dieser Verordnung eingegangenen Daten und eigener Informationen einen Bericht, der einen Überblick über die Verträge zur Lieferung von Gas, das seinen Ursprung in Russland hat oder direkt oder indirekt aus Russland ausgeführt wird, sowie eine Bewertung der Auswirkungen der Diversifizierung auf die Energiemärkte enthält.
+[DE-107] Bis zum 31. August 2026 und bis zum 31. August 2027 veröffentlicht die ACER auf der Grundlage der im Rahmen dieser Verordnung eingegangenen Daten und eigener Informationen einen Bericht, der einen Überblick über die Verträge zur Lieferung von Gas, das seinen Ursprung in Russland hat oder direkt oder indirekt aus Russland ausgeführt wird, sowie eine Bewertung der Auswirkungen der Diversifizierung auf die Energiemärkte enthält.
+[DE-108] Soweit angezeigt, tauschen die Kommission und die ACER mit den Zollbehörden ihnen vorliegende einschlägige Informationen über Verträge zur Einfuhr von russischem Gas aus, um die Durchsetzung dieser Verordnung zu erleichtern.
+[DE-109] Soweit angezeigt, tauschen die Kommission und die ACER mit den Zollbehörden ihnen vorliegende einschlägige Informationen über Verträge zur Einfuhr von russischem Gas aus, um die Durchsetzung dieser Verordnung zu erleichtern.
+[DE-110] (heading) Begründung
+[DE-111] Der EWSA ist angesichts der mangelnden parlamentarischen Kontrolle auf EU-Ebene besorgt. Die vorgeschlagenen Fristen dürfen nicht überschritten werden; daher ist auch eine politische Verpflichtung zur Überwachung der Umsetzung der Verordnung erforderlich.
+[DE-112] Die vollständige Umsetzung des Vorschlags ist mit erheblichen — rechtlichen, wirtschaftlichen, politischen und logistischen — Risiken verbunden. Daher sollte die Kommission die Umsetzung der vorgeschlagenen Verordnung auf der Grundlage der bis Mitte 2029 erzielten Ergebnisse umfassend überprüfen.
+[DE-113] (heading) Änderung 5
+[DE-114] (heading) Diese Änderung bezieht sich auf die Empfehlungen 1.6 und 1.8
+[DE-115] (heading) Artikel 12
+[DE-116] (heading) Artikel 12
+[DE-117] (1) Mitgliedstaaten, die Einfuhren von Öl erhalten, das seinen Ursprung in der Russischen Föderation hat oder direkt oder indirekt aus der Russischen Föderation ausgeführt wird, erstellen einen Diversifizierungsplan, in dem sie Maßnahmen, Meilensteine und potenzielle Hindernisse für die Diversifizierung ihrer Ölversorgung beschreiben, um die Einfuhren von Öl, das seinen Ursprung in der Russischen Föderation hat oder direkt oder indirekt aus der Russischen Föderation ausgeführt wird, bis zum 1. Januar 2028 einzustellen.
+[DE-118] (1) Mitgliedstaaten, die Einfuhren von Öl erhalten, das seinen Ursprung in der Russischen Föderation hat oder direkt oder indirekt aus der Russischen Föderation ausgeführt wird, erstellen einen Diversifizierungsplan, in dem sie Maßnahmen, Meilensteine und potenzielle Hindernisse für die Diversifizierung ihrer Ölversorgung beschreiben, um die Einfuhren von Öl, das seinen Ursprung in der Russischen Föderation hat oder direkt oder indirekt aus der Russischen Föderation ausgeführt wird, bis zum 1. Januar 2027 einzustellen.
+[DE-119] (heading) Begründung
+[DE-120] Die Kommission wird die nationalen Diversifizierungspläne in Zusammenarbeit mit der ACER überprüfen und Empfehlungen aussprechen, wenn ein Mitgliedstaat die in dem Vorschlag festgelegte Frist voraussichtlich nicht einhalten wird. Die betreffenden Mitgliedstaaten müssen ihre nationalen Diversifizierungspläne unter Berücksichtigung der Empfehlungen der Kommission aktualisieren. Es gibt keinen Grund, warum sich die Vorschriften für die Diversifizierungspläne für Gas von denen für Öleinfuhren unterscheiden sollten.
+[DE-121] (heading) Änderung 6
+[DE-122] Diese Änderung bezieht sich auf die Empfehlungen 1.6 und 1.8
+[DE-123] (heading) Artikel 12
+[DE-124] (heading) Artikel 12
+[DE-125] (5) Wird im nationalen Diversifizierungsplan für Öl festgestellt, dass das Ziel, die Einfuhr von russischem Öl bis zum 1. Januar 2028 zu beenden, möglicherweise nicht erreicht wird, kann die Kommission nach Prüfung des Plans eine Empfehlung an den jeweiligen Mitgliedstaat darüber abgeben , wie die Beendigung rechtzeitig erreicht werden kann. Im Anschluss an diese Empfehlung aktualisiert der Mitgliedstaat seinen Diversifizierungsplan innerhalb von drei Monaten unter Berücksichtigung der Empfehlung der Kommission.
+[DE-126] (5) Wird im nationalen Diversifizierungsplan für Öl festgestellt, dass das Ziel, die Einfuhr von russischem Öl bis zum 1. Januar 2027 zu beenden, möglicherweise nicht erreicht wird, gibt die Kommission nach Prüfung des Plans eine Empfehlung an den jeweiligen Mitgliedstaat darüber ab , wie die Beendigung rechtzeitig erreicht werden kann. Im Anschluss an diese Empfehlung aktualisiert der Mitgliedstaat seinen Diversifizierungsplan innerhalb von drei Monaten unter Berücksichtigung der Empfehlung der Kommission.
+[DE-127] (heading) Begründung
+[DE-128] Die Kommission wird die nationalen Diversifizierungspläne in Zusammenarbeit mit der ACER überprüfen und Empfehlungen aussprechen, wenn ein Mitgliedstaat die in dem Vorschlag festgelegte Frist voraussichtlich nicht einhalten wird. Die betreffenden Mitgliedstaaten müssen ihre nationalen Diversifizierungspläne innerhalb von drei Monaten unter Berücksichtigung der Empfehlungen der Kommission aktualisieren. Es gibt keinen Grund, warum sich die Vorschriften für die Diversifizierungspläne für Gas von denen für Öleinfuhren unterscheiden sollten.
+[DE-129] (heading) Änderung 7
+[DE-130] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.7
+[DE-131] (heading) Artikel 15
+[DE-132] Die Kommission überwacht fortlaufend die Entwicklung des Energiemarkts der Union, insbesondere im Hinblick auf potenzielle Abhängigkeiten bei der Gasversorgung oder andere Risiken für die Versorgungssicherheit im Zusammenhang mit Energieeinfuhren aus der Russischen Föderation. Im Falle plötzlicher und bedeutender Entwicklungen, die die Versorgungssicherheit eines oder mehrerer Mitgliedstaaten ernsthaft gefährden, kann die Kommission einen oder mehrere Mitgliedstaaten ermächtigen, die Anwendung des Kapitels 2 dieser Verordnung vorübergehend ganz oder teilweise auszusetzen. Der Beschluss der Kommission kann bestimmte Bedingungen enthalten, insbesondere um sicherzustellen, dass eine Aussetzung strikt auf die Abwehr der Bedrohung beschränkt ist.
+[DE-133] (heading) Artikel 15
+[DE-134] Die Kommission überwacht fortlaufend die Entwicklung des Energiemarkts der Union, insbesondere im Hinblick auf potenzielle Abhängigkeiten bei der Gasversorgung oder andere Risiken für die Versorgungssicherheit im Zusammenhang mit Energieeinfuhren aus der Russischen Föderation.
+[DE-135] (heading) Begründung
+[DE-136] Eine Ausnahmeregelung, wie sie der Artikel 15 vorschlägt, würde die kollektive Widerstandsfähigkeit Europas schwächen und wäre ein Zeichen, dass einzelne Mitgliedstaaten die notwendigen Maßnahmen hinauszögern könnten, was zu internen Streitigkeiten führen und den Druck auf Russland durch eine Schwächung der Einheit der EU verringern würde. Die EU darf keinen Spielraum lassen, der es Russland ermöglicht, wieder verdeckt auf eine künftige Energieversorgung Europas hinzuarbeiten.
+[DE-137] Brüssel, den 18. September 2025
+[DE-138] ELI: http://data.europa.eu/eli/C/2026/40/oj
+[DE-139] ISSN 1977-088X (electronic edition)
+
+## FR  http://publications.europa.eu/resource/cellar/9e8730ec-f284-11f0-8d3c-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Avis du Comité économique et social européen
+[FR-01] (heading) Proposition de règlement du parlement européen et du conseil relatif à la suppression progressive des importations de gaz naturel russe et à l’amélioration de la surveillance des dépendances énergétiques potentielles, et modifiant le règlement (UE) 2017/1938
+[FR-02] (heading) [COM(2025) 828 final]
+[FR-03] Rapporteur:
+[FR-04] (heading) PRÉAMBULE
+[FR-05] L’invasion à grande échelle de l’Ukraine par la Russie a ébranlé le monde entier, la souveraineté et l’intégrité territoriale des pays étant inscrites dans les principes fondamentaux du droit international. Dans sa résolution de mars 2022, le Comité économique et social européen (CESE) a fermement condamné l’agression unilatérale contre l’Ukraine ordonnée par le président de la Fédération de Russie (1). La Russie représente la principale menace pour la sécurité européenne dans un avenir proche.
+[FR-06] (heading) 1. RECOMMANDATIONS
+[FR-07] Le Comité économique et social européen (CESE):
+[FR-08] 1.1.
+[FR-09] 1.2.
+[FR-10] 1.3.
+[FR-11] 1.4.
+[FR-12] 1.5.
+[FR-13] 1.6.
+[FR-14] 1.7.
+[FR-15] 1.8.
+[FR-16] 1.9.
+[FR-17] 1.10.
+[FR-18] 1.11.
+[FR-19] 1.12.
+[FR-20] 1.13.
+[FR-21] (heading) 2. NOTES EXPLICATIVES
+[FR-22] (heading) Arguments à l’appui du préambule
+[FR-23] 2.1.
+[FR-24] 2.2.
+[FR-25] (heading) Arguments à l’appui des recommandations 1.1, 1.2 et 1.3
+[FR-26] 2.3.
+[FR-27] 2.4.
+[FR-28] 2.5.
+[FR-29] (heading) Arguments à l’appui des recommandations 1.4 et 1.8
+[FR-30] 2.6.
+[FR-31] Le cadre de transparence introduit par la proposition constituera la pierre angulaire du suivi de l’exposition de l’UE au gaz et au pétrole directement ou indirectement originaires de Russie. Ce n’est qu’après son instauration que l’Union sera en mesure de combler les lacunes réglementaires actuelles qui permettent encore aux États membres d’importer du pétrole, du gaz par gazoduc ou du gaz naturel liquéfié (GNL) russe par le truchement d’intermédiaires qui en dissimulent l’origine, et qu’elle pourra ainsi cesser de verser des milliards d’euros qui viennent alimenter le budget de la Russie consacré à la guerre.
+[FR-32] (heading) Arguments à l’appui de la recommandation 1.5
+[FR-33] 2.7.
+[FR-34] 2.7.1.
+[FR-35] 2.8.
+[FR-36] 2.8.1.
+[FR-37] 2.8.2.
+[FR-38] 2.9.
+[FR-39] 2.9.1.
+[FR-40] 2.9.2.
+[FR-41] 2.9.3.
+[FR-42] (heading) Arguments à l’appui de la recommandation 1.6
+[FR-43] 2.10.
+[FR-44] —
+[FR-45] les informations disponibles sur les volumes de gaz naturel/pétrole importés de Russie;
+[FR-46] —
+[FR-47] une description des mesures en place ou prévues au niveau national pour remplacer les importations de gaz naturel/pétrole en provenance de Russie; et
+[FR-48] —
+[FR-49] le repérage de tout obstacle technique, contractuel ou réglementaire potentiel s’opposant au remplacement des importations de gaz naturel/pétrole en provenance de Russie.
+[FR-50] 2.11.
+[FR-51] 2.12.
+[FR-52] (heading) Arguments à l’appui de la recommandation 1.7
+[FR-53] 2.13.
+[FR-54] (heading) Arguments à l’appui de la recommandation 1.9
+[FR-55] 2.14.
+[FR-56] 2.14.1.
+[FR-57] 2.14.2.
+[FR-58] 2.14.3.
+[FR-59] 2.15.
+[FR-60] 2.16.
+[FR-61] (heading) Arguments à l’appui de la recommandation 1.10
+[FR-62] 2.17.
+[FR-63] (heading) Arguments à l’appui de la recommandation 1.11
+[FR-64] 2.18.
+[FR-65] (heading) Arguments à l’appui de la recommandation 1.13
+[FR-66] 2.19.
+[FR-67] (heading) Arguments à l’appui de la recommandation 1.12
+[FR-68] 2.20.
+[FR-69] (heading) 3. AMENDEMENTS PROPOSÉS À LA PROPOSITION LÉGISLATIVE DE LA COMMISSION
+[FR-70] (heading) Amendement 1
+[FR-71] (heading) lié aux recommandations 1.3 et 1.5
+[FR-72] (heading) Article 1er
+[FR-73] (heading) Article 1er
+[FR-74] Le présent règlement établit, en vue de l’élimination effective de l’exposition de l’Union à des risques importants pour le commerce et la sécurité résultant de la fourniture de gaz par la Fédération de Russie, un cadre qui comporte:
+[FR-75] Le présent règlement établit, en vue de l’élimination effective de l’exposition de l’Union à des risques importants pour le commerce et la sécurité résultant de la fourniture de gaz et de pétrole par la Fédération de Russie, un cadre qui comporte:
+[FR-76] a)
+[FR-77] une interdiction par étapes des importations de gaz naturel en provenance de la Fédération de Russie et de la fourniture de services de terminaux GNL;
+[FR-78] a)
+[FR-79] une interdiction par étapes des importations de gaz naturel en provenance de la Fédération de Russie et de la fourniture de services de terminaux GNL;
+[FR-80] b)
+[FR-81] des règles pour la mise en œuvre et la surveillance de l’application de cette interdiction ainsi que pour l’élimination progressive des importations de pétrole en provenance de Russie;
+[FR-82] b)
+[FR-83] des règles pour la mise en œuvre et la surveillance de l’application de cette interdiction ainsi que pour l’élimination progressive des importations de pétrole en provenance de Russie;
+[FR-84] c)
+[FR-85] des dispositions pour une meilleure évaluation de la sécurité des approvisionnements énergétiques de l’Union.
+[FR-86] c)
+[FR-87] des dispositions pour une meilleure évaluation de la sécurité des approvisionnements énergétiques de l’Union.
+[FR-88] (heading) Exposé des motifs
+[FR-89] L’UE doit accorder la priorité à l’abandon progressif du gaz et du pétrole russes en 2026, en veillant à ce qu’il soit pleinement et définitivement achevé d’ici la fin de l’année 2027 au plus tard, en reconnaissant qu’il est urgent de cesser de financer l’effort de guerre de la Russie et en plaçant la sécurité de l’UE au-dessus des gains financiers à court terme supposés de quelques États membres.
+[FR-90] (heading) Amendement 2
+[FR-91] (heading) lié à la recommandation 1.5
+[FR-92] (heading) Exposé des motifs
+[FR-93] Les raffineries de pays comme l’Inde, la Turquie ou la Chine transforment le brut russe et exportent des produits raffinés vers l’UE. La Russie a eu recours à une «flotte fantôme», à savoir un réseau opaque et non réglementé de pétroliers vieillissants, pour contourner les sanctions et transporter du pétrole sanctionné. La suppression progressive des exportations directes et indirectes de pétrole russe vers l’UE — bien que difficile à mettre en œuvre — est indispensable. L’Union ne doit laisser aucune marge de manœuvre à la Russie pour reconstruire discrètement son approvisionnement énergétique vers l’Europe à l’avenir.
+[FR-94] (heading) Amendement 3
+[FR-95] (heading) lié à la recommandation 1.5
+[FR-96] (heading) Article 7 (nouvel article)
+[FR-97] L’importation de pétrole originaire ou exporté directement ou indirectement de la Fédération de Russie est interdite à partir du 1er janvier 2027.
+[FR-98] (heading) Exposé des motifs
+[FR-99] Les raffineries de pays comme l’Inde, la Turquie ou la Chine transforment le brut russe et exportent des produits raffinés vers l’UE. La Russie a recours à une «flotte fantôme», à savoir un réseau opaque et non réglementé de pétroliers vieillissants, pour contourner les sanctions et transporter du pétrole sanctionné. La suppression progressive des exportations directes et indirectes de pétrole russe vers l’UE — bien que difficile à mettre en œuvre — est indispensable.
+[FR-100] (heading) Amendement 4
+[FR-101] (heading) Lié à la recommandation 1.8
+[FR-102] (heading) Article 10
+[FR-103] (heading) Article 10
+[FR-104] Les autorités douanières échangent les informations reçues des importateurs de gaz naturel avec les autorités de régulation, les autorités compétentes, l’ACER et la Commission dans la mesure nécessaire pour assurer une évaluation efficace du respect des conditions énoncées aux articles 3 à 6 du présent règlement. Les autorités douanières d’États membres différents échangent les informations reçues des importateurs de gaz naturel dans la mesure nécessaire et coopèrent entre elles afin d’éviter tout contournement. Elles utilisent les outils et bases de données existants permettant d’échanger efficacement les informations pertinentes entre les autorités nationales de leur État membre et les autorités d’autres États membres, ou mettent en place de tels outils si nécessaire.
+[FR-105] Les autorités douanières échangent les informations reçues des importateurs de gaz naturel avec les autorités de régulation, les autorités compétentes, l’ACER et la Commission dans la mesure nécessaire pour assurer une évaluation efficace du respect des conditions énoncées aux articles 3 à 6 du présent règlement. Les autorités douanières d’États membres différents échangent les informations reçues des importateurs de gaz naturel dans la mesure nécessaire et coopèrent entre elles afin d’éviter tout contournement. Elles utilisent les outils et bases de données existants permettant d’échanger efficacement les informations pertinentes entre les autorités nationales de leur État membre et les autorités d’autres États membres, ou mettent en place de tels outils si nécessaire.
+[FR-106] Au plus tard le 31 août 2026 et le 31 août 2027, l’ACER publie, sur la base des données reçues au titre du présent règlement et de ses propres informations, un rapport fournissant une vue d’ensemble des contrats de fourniture de gaz originaire ou exporté directement ou indirectement de Russie, et évaluant l’incidence de la diversification sur les marchés de l’énergie.
+[FR-107] Au plus tard le 31 août 2026 et le 31 août 2027, l’ACER publie, sur la base des données reçues au titre du présent règlement et de ses propres informations, un rapport fournissant une vue d’ensemble des contrats de fourniture de gaz originaire ou exporté directement ou indirectement de Russie, et évaluant l’incidence de la diversification sur les marchés de l’énergie.
+[FR-108] La Commission et l’ACER partagent avec les autorités douanières, le cas échéant, les informations pertinentes sur les contrats d’importation de gaz russe en leur possession afin de faciliter le contrôle de l’application du présent règlement.
+[FR-109] La Commission et l’ACER partagent avec les autorités douanières, le cas échéant, les informations pertinentes sur les contrats d’importation de gaz russe en leur possession afin de faciliter le contrôle de l’application du présent règlement.
+[FR-110] (heading) Exposé des motifs
+[FR-111] Le CESE est préoccupé par l’absence de contrôle parlementaire au niveau de l’UE. Les délais proposés ne peuvent en aucun cas être dépassés; un engagement politique en faveur du suivi de la mise en œuvre du règlement est donc également nécessaire.
+[FR-112] La mise en œuvre intégrale de la proposition est confrontée à des risques graves, de nature juridique, économique, politique et logistique. La Commission devrait donc procéder à un examen complet de la mise en œuvre du règlement proposé sur la base des résultats obtenus à la mi-2029.
+[FR-113] (heading) Amendement 5
+[FR-114] (heading) lié aux recommandations 1.6 et 1.8
+[FR-115] (heading) Article 12
+[FR-116] (heading) Article 12
+[FR-117] 1. Lorsque les États membres reçoivent des importations de pétrole originaire ou exporté directement ou indirectement de la Fédération de Russie, ils établissent un plan de diversification décrivant les mesures, les étapes et les obstacles potentiels à la diversification de leurs approvisionnements en pétrole, afin de mettre un terme, au plus tard le 1er janvier 2028 , aux importations de pétrole originaire ou exporté directement ou indirectement de la Fédération de Russie.
+[FR-118] 1. Lorsque les États membres reçoivent des importations de pétrole originaire ou exporté directement ou indirectement de la Fédération de Russie, ils établissent un plan de diversification décrivant les mesures, les étapes et les obstacles potentiels à la diversification de leurs approvisionnements en pétrole, afin de mettre un terme, au plus tard le 1er janvier 2027 , aux importations de pétrole originaire ou exporté directement ou indirectement de la Fédération de Russie.
+[FR-119] (heading) Exposé des motifs
+[FR-120] La Commission, en coopération avec l’ACER, examinera les plans nationaux de diversification et émettra des recommandations lorsqu’un État membre risque de ne pas respecter le délai fixé par la proposition. L’État membre concerné devra mettre à jour son plan de diversification, en tenant compte des recommandations de la Commission. Il n’y a aucune raison que les règles relatives aux plans de diversification pour le gaz soient différentes de celles concernant les importations de pétrole.
+[FR-121] (heading) Amendement 6
+[FR-122] lié aux recommandations 1.6 et 1.8
+[FR-123] (heading) Article 12
+[FR-124] (heading) Article 12
+[FR-125] 5. Lorsque le plan national de diversification du pétrole fait apparaître un risque que l’objectif d’élimination progressive du pétrole russe d’ici au 1er janvier 2028 ne soit pas atteint, la Commission peut , après évaluation du plan, adresser une recommandation à l’État membre concerné sur la manière de parvenir à cette élimination en temps utile. À la suite de cette recommandation, l’État membre met à jour son plan de diversification dans un délai de trois mois, en tenant compte de la recommandation de la Commission.
+[FR-126] 5. Lorsque le plan national de diversification du pétrole fait apparaître un risque que l’objectif d’élimination progressive du pétrole russe d’ici au 1er janvier 2027 ne soit pas atteint, la Commission, après évaluation du plan, adresse une recommandation à l’État membre concerné sur la manière de parvenir à cette élimination en temps utile. À la suite de cette recommandation, l’État membre met à jour son plan de diversification dans un délai de trois mois, en tenant compte de la recommandation de la Commission.
+[FR-127] (heading) Exposé des motifs
+[FR-128] La Commission, en coopération avec l’ACER, examinera les plans nationaux de diversification et émettra des recommandations lorsqu’un État membre risque de ne pas respecter le délai fixé par la proposition. L’État membre concerné devra mettre à jour son plan de diversification dans un délai de trois mois, en tenant compte des recommandations de la Commission. Il n’y a aucune raison que les règles relatives aux plans de diversification pour le gaz soient différentes de celles concernant les importations de pétrole.
+[FR-129] (heading) Amendement 7
+[FR-130] (heading) Lié à la recommandation 1.7
+[FR-131] (heading) Article 15
+[FR-132] La Commission suit en permanence l’évolution du marché de l’énergie de l’Union, notamment en ce qui concerne les dépendances potentielles en matière d’approvisionnement en gaz ou d’autres risques en matière de sécurité de l’approvisionnement en relation avec les importations d’énergie en provenance de la Fédération de Russie. En cas d’événements soudains et importants menaçant gravement la sécurité de l’approvisionnement d’un ou de plusieurs États membres, la Commission peut autoriser un ou plusieurs États membres à suspendre temporairement, en tout ou en partie, l’application du chapitre II du présent règlement. La décision de la Commission peut contenir certaines conditions, notamment pour faire en sorte que toute suspension soit limitée au strict nécessaire pour faire face à la menace.
+[FR-133] (heading) Article 15
+[FR-134] La Commission suit en permanence l’évolution du marché de l’énergie de l’Union, notamment en ce qui concerne les dépendances potentielles en matière d’approvisionnement en gaz ou d’autres risques en matière de sécurité de l’approvisionnement en relation avec les importations d’énergie en provenance de la Fédération de Russie.
+[FR-135] (heading) Exposé des motifs
+[FR-136] Une clause dérogatoire telle qu’initialement proposée à l’article 15 affaiblirait la résilience collective de l’Europe et laisserait entendre que certains États membres auraient la possibilité de retarder les mesures qui s’imposent, ce qui entraînerait des différends internes et réduirait la pression exercée sur la Russie en sapant l’unité européenne. L’Union ne doit laisser aucune marge de manœuvre à la Russie pour reconstruire discrètement son approvisionnement énergétique vers l’Europe à l’avenir.
+[FR-137] Bruxelles, le 18 septembre 2025.
+[FR-138] ELI: http://data.europa.eu/eli/C/2026/40/oj
+[FR-139] ISSN 1977-0936 (electronic edition)

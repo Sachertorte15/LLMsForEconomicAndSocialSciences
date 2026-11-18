@@ -1,0 +1,1090 @@
+# RELEASE celex_32025R1156
+
+## EN  http://publications.europa.eu/resource/celex/32025R1156
+TITLE: Commission Delegated Regulation (EU) 2025/1156 of 12 June 2025 supplementing Regulation (EU) No 600/2014 of the European Parliament and of the Council with regard to regulatory technical standards on the obligation to make market data available to the public on a reasonable commercial basis
+[EN-00] (heading) COMMISSION DELEGATED REGULATION (EU) 2025/1156
+[EN-01] (heading) of 12 June 2025
+[EN-02] (heading) supplementing Regulation (EU) No 600/2014 of the European Parliament and of the Council with regard to regulatory technical standards on the obligation to make market data available to the public on a reasonable commercial basis
+[EN-03] (heading) (Text with EEA relevance)
+[EN-04] THE EUROPEAN COMMISSION,
+[EN-05] Having regard to the Treaty on the Functioning of the European Union,
+[EN-06] Having regard to Regulation (EU) No 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Regulation (EU) No 648/2012 (1), and in particular Article 13(5), fourth subparagraph, thereof,
+[EN-07] Whereas:
+[EN-08] (1)
+[EN-09] To ensure that market data is provided on a reasonable commercial basis (‘RCB’), with unbiased and fair contractual terms and in a uniform manner across the Union, it is necessary to specify the conditions that market operators and investment firms operating a trading venue, approved publication arrangements (‘APAs’), consolidated tape providers (‘CTPs’) and systematic internalisers should fulfil. Those conditions should ensure that the obligation to provide market data on a RCB is sufficiently clear and applied in an effective and uniform manner whilst taking into account different operating models and costs structures of market operators and investment firms operating a trading venue, APAs, CTPs and systematic internalisers.
+[EN-10] (2)
+[EN-11] To ensure that market data is provided on a RCB, it is necessary to specify how the costs attributable to market data should be calculated. The calculation of the costs attributable to market data should only include the costs that are directly associated with the production and dissemination of market data. To perform such calculation, costs should be categorised differentiating between costs related to the infrastructure which is used for the purpose of producing and disseminating market data, the physical assets and software which are used for the purpose of enabling the connectivity necessary for the production and dissemination of market data, the cost of personnel, financial costs and other costs, including administrative costs dedicated to producing and disseminating market data. To ensure no double counting of costs takes place, costs pertaining to market data production and dissemination should be allocated, on the basis of the nature of each cost factor, exclusively to one cost category. Audits costs should not be included in the allocation of costs of production and dissemination of market data.
+[EN-12] (3)
+[EN-13] Market data providers, in particular trading venues, often offer a variety of services beyond the provision of market data. Those entities hence incur diverse costs covering categories such as technology and infrastructure, software development, sales and marketing, analytics, quantitative research, operations, or compliance. To establish fees for market data on a RCB, it is important to differentiate, for instance, the costs which are attributable to the primary business of bringing together buyers and sellers from the costs directly attributable to the production and dissemination of market data.
+[EN-14] (4)
+[EN-15] In some instances, physical assets, software, personnel, and administrative services might be partly deployed to the production of other services not directly related to the production and dissemination of market data. In that respect, it is necessary to apportion the costs attributable to shared resources based on a clear methodology, specifying how much each resource contributes towards the production and dissemination of market data. Financial costs stemming from shared resources should also be apportioned, on the basis of the allocation of such resources to the production and dissemination of market data. The methodology used for apportioning costs should be reviewed annually to ensure its correctness. Market data providers should provide supporting evidence for the chosen methodology and changes thereof to the relevant competent authority.
+[EN-16] (5)
+[EN-17] The margin included in the fees for market data should be set to strike a balance between the need to ensure that the production and dissemination of market data remains commercially viable for market data providers and the need to ensure an as wide as possible access to market data. For CTPs, which will be established over the coming years, the margin should be sufficient to support the set-up investment and the commercial viability over the period needed to mature their business.
+[EN-18] (6)
+[EN-19] To ensure that market data is provided on a RCB, it is necessary to specify how the margin included in the fees for market data should be determined. In particular, the margin should be the operating profit achieved by the market data provider after subtracting from its revenues all the expenses related to the production and dissemination of market data. Such expenses should include operational costs such as infrastructure, assets used for the purpose of connectivity, personnel dedicated to the production and dissemination of market data and financial expenses. To increase transparency, the margin should be expressed as a percentage of costs.
+[EN-20] (7)
+[EN-21] To ensure that the margin included in the fees for market data is reasonable, it is necessary to specify that the margin should not be disproportionate, when compared to the costs sustained in the production and dissemination of market data, and that the margin should be aligned to margins applicable to the overall business that the market data provider undertakes.
+[EN-22] (8)
+[EN-23] To ensure non-discrimination among clients, market data providers should have scalable capacities to grant timely access to market data to all clients.
+[EN-24] (9)
+[EN-25] In the past years, the possibility to apply differentials in fees proportionate to the value which the market data represent to the client led to the creation of multiple customer categories which were applied simultaneously to the same client with consequent duplication of fees.
+[EN-26] (10)
+[EN-27] To ensure market data is provided on a RCB, market data providers should be able to set up categories of clients based on factual elements, including usage or size of the client. The categorisation of clients should allow market data providers to treat differently clients that present different factual characteristics. Clients within a category should be clearly distinguishable from clients in other categories by one or more elements which set them apart from clients in other categories. A client should only belong to one category. For instance, market data providers could create a separate client category for data redistributors, professional, or non-professional clients. The criteria used to set up categories of clients should be sufficiently general to be applicable to a group of clients. Therefore, categorisation should result in a limited number of categories.
+[EN-28] (11)
+[EN-29] To ensure that market data is provided on a RCB, the fees charged to clients belonging to a certain category should be set on the basis of the costs sustained to provide data to those clients and a reasonable margin, expressed as a percentage of costs, which should be homogenous amongst clients belonging to the same category. Market data providers should be able to charge different fees for different types of data (e.g. display and non-display data) on the basis of differences in the costs of production and dissemination of such types of data.
+[EN-30] (12)
+[EN-31] In the last years, a series of issues have been identified in relation to terms and conditions inserted in market data agreements to the disadvantage of clients. Some of those issues concern the practice of market data providers to impose onerous administrative obligations on market data clients, including through frequent and detailed requests on the use of market data. Other practices include the use of ambiguous language in the market data agreements, or their frequent amendments which force the client to deploy resources to interpret or review the agreement. Sometimes, market data clients have been obliged to delete historical data from their systems at contract termination, pay per-location fees or unnecessarily restricted in the way they could use market data. Such practices risk entailing an unjustified cost to access market data. Therefore, for terms and conditions to be fair and unbiased, such practices should be prohibited. The requirements on fair and unbiased contractual terms in this Regulation should complement the other applicable provisions of Union law, in particular Regulation (EU) 2023/2854 of the European Parliament and of the Council (2) (Data Act) as well as other regulation dealing with consumer protection, including Council Directive 93/13/EEC (3) (Unfair Contract Terms Directive).
+[EN-32] (13)
+[EN-33] To enhance transparency, market data providers should ensure that terms and conditions for the provision of market data are specified in a clear and concise manner. This entails terms and conditions to be understandable by clients autonomously without referring to other documents, unless those documents are clearly identified and easy to retrieve by the clients.
+[EN-34] (14)
+[EN-35] To allow the client sufficient time to understand a change made to the market data agreement and compare and reflect on other offers available on the market, in case market data agreements allow for unilateral amendments, market data providers should notify the client of any such amendments 90 days in advance. To avoid unilateral amendments that create onerous or burdensome outcomes for the market data client, including amendments resulting in an increase of fees, the agreement should provide the client with the right to terminate the contract when such unilateral changes occur without incurring any penalties. The possibility to terminate and renew the market data agreement should not be used by market data providers to circumvent the application of the safeguards relevant in case of unilateral amendments to the contract.
+[EN-36] (15)
+[EN-37] To avoid charging clients multiple times for the same provision of market data when buying them from different providers and vendors, when requested by the client, market data should be offered on a per client basis. The CTPs collect data from trading venues and APAs and consolidate those data into a continuous electronic live data stream providing core market data and regulatory data. Therefore, the provision of those data by CTPs should be considered as distinct from the provision of market data by trading venues and APAs. Consequently, CTPs should be able to charge a fee to their client even if that client is charged for market data by a trading venue or an APA.
+[EN-38] (16)
+[EN-39] To allow market data clients to obtain market data without having to buy other services, market data should be offered unbundled from other services.
+[EN-40] (17)
+[EN-41] Terms and conditions relating to penalties and audits have been recognised as being excessively burdensome for market data clients and contributing to the increase of cost of market data beyond the cost of production and dissemination and a reasonable margin. To avoid unjustified penalties, penalties should be imposed only on the basis of evidence of infringement of the market data agreement. Furthermore, penalties should not be overly onerous, and their size should be based on the amount the client would have paid in case of compliance with the market data agreement. In addition, to enable the client to make timely arrangements to avoid the repetition of infringements of the market data agreement, the market data provider should impose the penalty within a reasonable time from the infringement occurrence. The reasonable time should not exceed five years from the date an audit is notified. That timeframe is in line with investment firms’ record keeping obligations laid down in Article 16 of Directive 2014/65/EU of the European Parliament and of the Council (4).
+[EN-42] (18)
+[EN-43] Currently, market data agreements foresee audits which are cumbersome for market data clients because of their frequency, length, and required burden of proof on the market data client. Therefore, to ensure market data agreements are fair and unbiased, where the market data agreement provides that audits may be requested by the market data provider, the terms of the market data agreement should require that the audit be based on specific and credible indications of a potential infringement that occurred no more than five years prior to the date the audit is notified. Additionally, to mitigate the risks of partiality and enhance fairness, market data providers conducting an audit should only be able to require information that is necessary to collect evidence in respect of the alleged infringement.
+[EN-44] (19)
+[EN-45] To allow clients and competent authorities to effectively assess whether market data is provided on a RCB, market data providers should disclose all information relevant to the offering of market data in clear and unambiguous terms. That information should enable clients and competent authorities to understand market data policies, including how the level of fees for market data is determined, and should be provided with a uniform content and using a uniform format and terminology. Market data providers should provide the competent authority, upon request, with the information on the total costs of production and dissemination of market data, including a reasonable margin, by using a harmonised format.
+[EN-46] (20)
+[EN-47] To enable clients and competent authorities to understand how fees are calculated, the marked data policy should indicate the unit of count used to invoice the fee to clients. The unit of count may distinguish between types of market data (e.g. display and non-display data) and should be unique for the same type of market data. The unit of count should be related to the costs sustained to provide market data.
+[EN-48] (21)
+[EN-49] To ensure a smooth and efficient implementation process, it is necessary to set out a deferred date of application to allow market participants authorised before the date of the entry into force of this Regulation adequate time to redraft, negotiate, and conclude revised agreements, thereby minimising possible disruptions. As there are currently no authorised and operational CTPs, a deferred date of application is not needed for CTPs.
+[EN-50] (22)
+[EN-51] The processing of personal data for the purposes of this Regulation should be carried out in accordance with Union law on the protection of personal data. In that regard, any processing of personal data performed by national competent authorities in application of this Regulation should be carried out in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council (5) and national requirements on the protection of natural persons with regard to the processing of personal data. Any processing of personal data performed by the European Securities and Markets Authority (ESMA) in application of this Regulation should be carried out in accordance with Regulation (EU) 2018/1725 of the European Parliament and of the Council (6).
+[EN-52] (23)
+[EN-53] This Regulation is based on the draft regulatory technical standards submitted to the Commission by ESMA.
+[EN-54] (24)
+[EN-55] ESMA has conducted open public consultations on the draft regulatory technical standards on which this Regulation is based, analysed the potential related costs and benefits and requested the advice of the Securities and Markets Stakeholder Group established in accordance with Article 37 of Regulation (EU) No 1095/2010 of the European Parliament and of the Council (7).
+[EN-56] (25)
+[EN-57] The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered formal comments on 17 March 2025,
+[EN-58] HAS ADOPTED THIS REGULATION:
+[EN-59] (heading) CHAPTER I
+[EN-60] (heading) DEFINITIONS
+[EN-61] (heading) Article 1
+[EN-62] For the purposes of this Regulation, the following definitions shall apply:
+[EN-63] (a)
+[EN-64] ‘market data client’ means the natural or legal person who signs the market data agreement and is invoiced for the market data fees;
+[EN-65] (b)
+[EN-66] ‘market data’ means the information market operators and investment firms operating a trading venue, approved publication arrangements (‘APAs’), consolidated tape providers (‘CTPs’) and systematic internalisers publish in accordance with Articles 3 and 4, Articles 6 to 11a, and Articles 14, 20, 21, 27g and 27h of Regulation (EU) No 600/2014;
+[EN-67] (c)
+[EN-68] ‘delayed market data’ means market data made available 15 minutes after publication, pursuant to Article 13(2) of Regulation (EU) No 600/2014;
+[EN-69] (d)
+[EN-70] ‘market data provider’ means a market operator or an investment firm operating a trading venue, an APA, a CTP or a systematic internaliser that is engaged in a commercial activity of market data dissemination to clients;
+[EN-71] (e)
+[EN-72] ‘total costs’ means all the costs sustained by the market data provider directly related to the production and dissemination of market data;
+[EN-73] (f)
+[EN-74] ‘operating profit’ means the income earned by the market data provider, subtracting the total costs from the revenues generated by the production and dissemination of market data;
+[EN-75] (g)
+[EN-76] ‘market data agreement’ means any agreement between the market data provider and the market data client for the provision of market data and reflecting the information and fees disclosed in the market data policy;
+[EN-77] (h)
+[EN-78] ‘market data policy’ means one or more documents from the market data provider, containing information on the provision of market data, in accordance with Chapter V of this Regulation;
+[EN-79] (i)
+[EN-80] ‘per client fee’ means a model of charging fees for market data which enables clients to avoid multiple billing in case market data has been sourced through multiple market data providers or redistributors.
+[EN-81] (heading) CHAPTER II
+[EN-82] (heading) CALCULATION OF TOTAL COSTS AND MARGINS OF MARKET DATA
+[EN-83] (heading) Article 2
+[EN-84] 1. Market data providers shall calculate the total costs sustained over an accounting year. The calculation of the total costs shall include the following cost categories:
+[EN-85] (a)
+[EN-86] infrastructure costs attributable to physical assets, software licenses and leased services, or any other infrastructure necessary for the production and dissemination of market data;
+[EN-87] (b)
+[EN-88] connectivity costs attributable to any physical assets, software licenses and leased services which ensure the connectivity necessary for the production and dissemination of market data;
+[EN-89] (c)
+[EN-90] costs attributable to personnel dedicated to the production and dissemination of market data;
+[EN-91] (d)
+[EN-92] financial costs, including depreciation, amortization, and cost of capital financing market data services;
+[EN-93] (e)
+[EN-94] other costs, including administrative costs necessary for the production and dissemination of market data.
+[EN-95] 2. Infrastructure costs which are shared with other services not directly related to the production and dissemination of market data shall be apportioned considering the usage of the relevant infrastructure by each service.
+[EN-96] 3. Connectivity costs which are shared with other services not directly related to the production and dissemination of market data shall be apportioned considering the usage of the relevant connectivity framework by each service.
+[EN-97] 4. Costs attributable to personnel partially dedicated to the production and dissemination of market data shall be allocated considering how much of that personnel’s working activity is related to the production and dissemination of market data.
+[EN-98] 5. Financial costs resulting from infrastructure, connectivity and personnel which are shared with other services not directly related to the production and dissemination of market data shall be apportioned considering the usage of the relevant assets and services.
+[EN-99] 6. Market data providers shall be able to specify any other costs which they attribute to the production and dissemination of market data and provide a reasoning for the inclusion of such costs.
+[EN-100] 7. Market data providers shall review on a yearly basis the methodology used for the apportioning of costs referred to in paragraphs 2 to 6.
+[EN-101] (heading) Article 3
+[EN-102] 1. The reasonable margin for market data shall be the operating profit.
+[EN-103] 2. The reasonable margin for market data shall:
+[EN-104] (a)
+[EN-105] be set as a percentage of the total costs;
+[EN-106] (b)
+[EN-107] not exceed disproportionately the total costs;
+[EN-108] (c)
+[EN-109] for market data providers who offer services other than the production and dissemination of market data, be reasonably comparable to the operating profit attributable to the overall business conducted by the market data provider.
+[EN-110] 3. The reasonable margin shall be achieved by setting fees for market data which enable data access to the maximum number of market data clients.
+[EN-111] (heading) CHAPTER III
+[EN-112] (heading) NON-DISCRIMINATORY ACCESS
+[EN-113] (heading) Article 4
+[EN-114] 1. Market data providers shall grant access to market data on a non-discriminatory basis, as regards fees, terms and conditions related to access, technical arrangements, and distribution channels.
+[EN-115] 2. Market data providers shall apply the same schedule of fees and the same terms and conditions to access market data to all clients requesting access to market data.
+[EN-116] 3. Market data providers shall have scalable capacities in place to ensure that market data clients obtain timely access to market data at all times on a non-discriminatory basis.
+[EN-117] 4. Market data providers shall offer clients the same set of options with respect to technical arrangements and ensure that technical arrangements neither discriminate nor create any unfair advantage or disadvantage.
+[EN-118] 5. Market data providers shall be able to justify any divergences in the provided solutions for access to market data adopted on the basis of valid technical constraints.
+[EN-119] (heading) Article 5
+[EN-120] 1. Market data providers may only apply differentials in fees if those are determined on the basis of a categorisation of clients and provided that all of the following conditions are met:
+[EN-121] (a)
+[EN-122] the criteria used to set forth categories are based on elements that are factual, easily verifiable and sufficiently general to be applicable to a group of clients;
+[EN-123] (b)
+[EN-124] the margin for market data, established in accordance with Article 3, is the same for all clients within the same category;
+[EN-125] (c)
+[EN-126] differences among categories are clear and clients are able to understand the category to which they belong;
+[EN-127] (d)
+[EN-128] only one category is applicable per client.
+[EN-129] 2. Where there are multiple and significant different extra costs for the provision of the market data to the same client, market data providers may add an increment to the applicable fee determined by the extra costs incurred.
+[EN-130] 3. Market data providers may only grant discounts or other temporary reductions of fees provided that those discounts or reductions are based on elements which are factual, easily verifiable and sufficiently general to pertain to more than one client.
+[EN-131] (heading) Article 6
+[EN-132] Market data providers shall ensure that market data, including delayed market data, is sent through all distribution channels at the same time.
+[EN-133] (heading) CHAPTER IV
+[EN-134] (heading) UNBIASED AND FAIR CONTRACTUAL TERMS
+[EN-135] (heading) Article 7
+[EN-136] 1. Before the conclusion of the market data agreement, upon request of the market data client, market data providers shall provide clients with all the information on the actual fees and provisions applicable to those clients needed to compare the market data offers available on the market and make an informed decision on whether to conclude the market data agreement.
+[EN-137] 2. The information referred to in paragraph 1 shall be consistent with the fees displayed in the market data policy.
+[EN-138] (heading) Article 8
+[EN-139] 1. The market data agreement shall achieve a balance between the rights and obligations of the parties arising from the contract and shall comply with the requirements of good faith.
+[EN-140] 2. Parties to the market data agreement shall refrain from enacting extensive or frequent requests or provisions of information not necessary for the correct execution of the contract or other practices which result in unjustified additional costs for one of the parties.
+[EN-141] (heading) Article 9
+[EN-142] 1. The market data agreement shall specify in a clear and concise manner the terms and conditions for the provision of market data and allow the client to easily understand the obligations and rights in that agreement.
+[EN-143] 2. The market data agreement shall use clear and comprehensible definitions and terms and shall use the terminology of the market data policy as set out in Article 18.
+[EN-144] (heading) Article 10
+[EN-145] Market data providers shall ensure that the terms in the market data agreement are conform with the information provided in the published market data policy.
+[EN-146] (heading) Article 11
+[EN-147] Terms and conditions in market data agreements which may result in additional fees or fee increases, including inflation-linked adjustments, shall be clearly disclosed in the market data agreement.
+[EN-148] (heading) Article 12
+[EN-149] 1. Market data providers shall put arrangements in place to ensure that a single provision of market data is charged only once.
+[EN-150] 2. To this aim, where market data has been sourced through multiple market data providers or redistributors, market data providers shall offer the possibility to charge fees only once per client for the same provision of market data.
+[EN-151] (heading) Article 13
+[EN-152] Market data providers shall not bundle the provision of market data with other services.
+[EN-153] (heading) Article 14
+[EN-154] 1. Market data providers shall clearly indicate in the market data agreement the infringements of the rights and obligations arising under that agreement to which penalties are applicable.
+[EN-155] 2. The amount of penalties shall not unreasonably exceed the fees the client would have paid in case of compliance with the market data agreement.
+[EN-156] 3. A request for payment of a penalty may only be made within a reasonable time from the occurrence of the infringement, which shall not exceed five years from the date an audit is notified, and shall be based on clear evidence of the infringement.
+[EN-157] (heading) Article 15
+[EN-158] Where the market data agreement provides that audits may be requested by the market data provider to ascertain whether an infringement of the market data agreement occurred, the terms of the market data agreement shall ensure that:
+[EN-159] (a)
+[EN-160] the audit request is based on specific and credible indications of a potential infringement that occurred no more than five years prior to the date the audit is notified;
+[EN-161] (b)
+[EN-162] the documents and the information that the market data client is requested to provide are limited to what is necessary to collect evidence in respect of the alleged infringement.
+[EN-163] (heading) Article 16
+[EN-164] 1. Where the terms and conditions of the market data agreement allow the market data provider to unilaterally change the fees or conditions for the provision of market data, such change shall be notified to the market data client at least 90 days in advance of that change entering into force.
+[EN-165] 2. Where the changes referred to in paragraph 1 result in less favourable fees and conditions for the market data client, the market data client shall have the right to withdraw from the market data agreement without incurring additional fees or penalties. That right shall be specified in the market data agreement.
+[EN-166] (heading) CHAPTER V
+[EN-167] (heading) CONTENT, FORMAT AND TERMINOLOGY OF THE MARKET DATA POLICIES
+[EN-168] (heading) Article 17
+[EN-169] 1. Market data providers shall make available to the public a market data policy which discloses all information relevant to the offering of market data in clear and unambiguous terms. Such information shall include:
+[EN-170] (a)
+[EN-171] the fee schedule for market data provision;
+[EN-172] (b)
+[EN-173] the terms and conditions of the market data provision, including any indirect service necessary for accessing the market data;
+[EN-174] (c)
+[EN-175] the terms and conditions of the audit referred to in Article 15.
+[EN-176] 2. The information on the offering of market data disclosed in the market data policy shall enable market data clients to understand the fees and the terms and conditions applicable to them, prior to the conclusion of a market data agreement.
+[EN-177] (heading) Article 18
+[EN-178] In addition to the relevant definitions set out in Article 1, market data providers shall adopt the following terminology in their market data policy and fee schedules:
+[EN-179] (a)
+[EN-180] ‘unit of count’ to indicate the unit that is used to measure the level of provision of market data to be invoiced to the market data client and that is applied for fee purposes. Where relevant, the unit of count may distinguish between display and non-display data or other types of data;
+[EN-181] (b)
+[EN-182] ‘professional client’ to indicate a client operating a regulated financial service or regulated financial activity or providing a service for third parties;
+[EN-183] (c)
+[EN-184] ‘non-professional client’ to indicate a client who does not meet the definition of professional client referred to in point (b);
+[EN-185] (d)
+[EN-186] ‘display data’ to indicate the market data provided through the support of a monitor or a screen and that is human readable;
+[EN-187] (e)
+[EN-188] ‘non-display data’ to indicate all the market data which does not meet the definition of display data referred to in point (d);
+[EN-189] (f)
+[EN-190] ‘historical data’ to indicate market data which relates to a period prior to the previous business day which is archived and stored by the market data provider.
+[EN-191] (heading) Article 19
+[EN-192] 1. Market data providers shall make the market data policy available on their websites on a free, non-discriminatory and easily accessible basis. Where the market data policy consists of more than one document, market data providers shall clearly indicate that and make all documents of the market data policy accessible via a single location on their website.
+[EN-193] 2. Market data providers shall make market data policies of the previous five years available on their websites on a free, non-discriminatory and easily accessible basis and shall ensure that the date and time of publication and application of those market data policies are clearly indicated.
+[EN-194] (heading) Article 20
+[EN-195] 1. Market data providers shall display the fee of market data by unit of count to measure the provision of market data in their market data policy and in the template set out in Annex I.
+[EN-196] 2. The unit of count used by a market data provider for market data shall be unique per type of market data including, where relevant, display and non-display data and based on the costs of producing and distributing the type of market data.
+[EN-197] (heading) Article 21
+[EN-198] 1. Market data providers shall publish the market data policy by using the template set out in Annex I. That template shall not be used for any other information.
+[EN-199] 2. In the market data policy market data providers shall provide information in a consistent manner and with the same level of granularity and ensure that offers to market data clients can be easily compared. Information on pre- and post-trade data shall be provided separately.
+[EN-200] (heading) Article 22
+[EN-201] 1. Market data providers shall include in the market data policy a summary of how the level of fees for market data was set and a more detailed explanation of the cost accounting methodology used.
+[EN-202] 2. The explanation of the cost accounting methodology shall provide, at the minimum, the list of all the cost types included in the fees of market data with examples of such costs and the allocation principles and allocation keys for costs that are shared with other services not directly related to the production and dissemination of market data.
+[EN-203] 3. Market data providers shall disclose whether they include a margin in the fees of market data and explain how they ensure that the margins are reasonable.
+[EN-204] 4. Market data providers shall update the information referred to in paragraphs 1, 2 and 3 of this Article immediately after having finalised the review referred to in Article 2(7).
+[EN-205] (heading) CHAPTER VI
+[EN-206] (heading) DATA ACCESS, CONTENT AND FORMAT OF DELAYED MARKET DATA
+[EN-207] (heading) Article 23
+[EN-208] Market operators and investment firms operating a trading venue, APAs and systematic internalisers shall provide access to delayed market data to any client on a non-discriminatory basis without requiring any type of registration.
+[EN-209] (heading) Article 24
+[EN-210] Market operators and investment firms operating a trading venue, APAs and systematic internalisers shall make available to the public the delayed market data from all the systems operated, in accordance with the following criteria:
+[EN-211] (a)
+[EN-212] the delayed pre-trade market data shall contain the current best bid and offer prices available and the depth of trading interest at those best bid and offer prices;
+[EN-213] (b)
+[EN-214] the delayed post-trade market data shall contain all the relevant fields for the purpose of post-trade transparency, as specified in Commission Delegated Regulations (EU) 2017/587 (8) and (EU) 2017/583 (9), and no other field.
+[EN-215] (heading) Article 25
+[EN-216] Market operators and investment firms operating a trading venue, APAs and systematic internalisers shall make available to the public the delayed market data in a format adapted to the clients’ needs for a sufficient period of time, as follows:
+[EN-217] (a)
+[EN-218] the delayed pre-trade market data shall be made available in a machine-readable and human readable format, until and including the following business day;
+[EN-219] (b)
+[EN-220] the delayed post-trade market data shall be provided in a machine-readable and human-readable format and be made available in commonly used programs which allow clients to automate data extraction.
+[EN-221] For the purposes of point (b), that delayed post-trade market data shall be made available for all traded instruments or for a category of instruments in the same file, which shall include only the delayed market data. The data for each trading day shall be made available in the same file.
+[EN-222] The daily file referred to in the second subparagraph shall be updated every minute. If the time period between reported data exceeds one minute, that file shall be updated as soon as the market data becomes eligible for delayed market data publication. The daily file shall be made available at least until and including the next business day to allow for data extraction by market data clients.
+[EN-223] (heading) CHAPTER VII
+[EN-224] (heading) CONTENT, FORMAT AND TERMINOLOGY OF THE INFORMATION TO BE PROVIDED TO THE COMPETENT AUTHORITIES
+[EN-225] (heading) Article 26
+[EN-226] 1. Market data providers shall provide the competent authorities, upon request, with the information on the total costs, and reasonable margins, as referred to in Chapter II, by means of the template set out in Annex II.
+[EN-227] 2. The information to be provided to the competent authorities shall specify:
+[EN-228] (a)
+[EN-229] details for the purpose of identification of the market data provider and, where applicable, the group to which that market data provider belongs;
+[EN-230] (b)
+[EN-231] details on the type of market data offered;
+[EN-232] (c)
+[EN-233] details on the total costs, including the following elements:
+[EN-234] (i)
+[EN-235] a description of the key infrastructures used by the market data provider;
+[EN-236] (ii)
+[EN-237] the components of that infrastructure which are relevant to determine the total costs;
+[EN-238] (iii)
+[EN-239] a specification of cost figures attributable to market data production and dissemination;
+[EN-240] (d)
+[EN-241] the reasonable margin applied;
+[EN-242] (e)
+[EN-243] explanations on how the level of fees is determined;
+[EN-244] (f)
+[EN-245] where differentials in fees are applied, an explanation on how costs and margins are allocated among the distinct categories of market data clients, if applicable;
+[EN-246] (g)
+[EN-247] any other information or supporting documents or both, which may be deemed relevant for the competent authority when considering the total costs and reasonable margins.
+[EN-248] (heading) CHAPTER VIII
+[EN-249] (heading) FINAL PROVISIONS
+[EN-250] (heading) Article 27
+[EN-251] For market operators and investment firms operating a trading venue, APAs and systematic internalisers which are authorised before 23 November 2025, this Regulation shall apply from 23 August 2026.
+[EN-252] (heading) Article 28
+[EN-253] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-254] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-255] Done at Brussels, 12 June 2025.
+[EN-256] (heading) ANNEX I
+[EN-257] (heading) Template for publication for market data policy
+[EN-258] (i)
+[EN-259] the fee schedule for market data provision;
+[EN-260] (ii)
+[EN-261] the terms and conditions of the market data provision, including any indirect service necessary for accessing the market data;
+[EN-262] (iii)
+[EN-263] the terms and conditions of the audit referred to in Article 15.]
+[EN-264] (i)
+[EN-265] fees per unit of count of pre-trade and post-trade market data;
+[EN-266] (ii)
+[EN-267] categories of clients and the criteria used to set forth the categories;
+[EN-268] (iii)
+[EN-269] discount policies;
+[EN-270] (iv)
+[EN-271] fees for other subsets of information, including those required in accordance with the level of disaggregation of data pursuant to Commission Delegated Regulation (EU) 2017/572;
+[EN-272] (v)
+[EN-273] other contractual terms and conditions.
+[EN-274] (1)
+[EN-275] Number of instruments covered
+[EN-276] (2)
+[EN-277] Total turnover of instruments covered
+[EN-278] (3)
+[EN-279] Pre-trade/post-trade market data ratio
+[EN-280] (1)
+[EN-281] List of types of costs, according to Article 2 of this Regulation
+[EN-282] (2)
+[EN-283] Allocation keys (%)
+[EN-284] (3)
+[EN-285] Allocation principles
+[EN-286] (4)
+[EN-287] Please explain whether a margin is included and how it is ensured to be reasonable
+[EN-288] (heading) ANNEX II
+[EN-289] (heading) Template for the information to be provided to the competent authority pursuant to Article 13(4) of Regulation (EU) No 600/2014
+[EN-290] (heading) SECTION 1
+[EN-291] (heading) Market data provider submitting the information
+[EN-292] (heading) Table 1.A
+[EN-293] (heading) General information
+[EN-294] —
+[EN-295] the legal form as provided for in the register of the country pursuant to the law of which it is incorporated, where applicable, and
+[EN-296] —
+[EN-297] the Legal Entity Identifier (LEI) code in accordance with ISO 17442 LEI code, where applicable.]
+[EN-298] —
+[EN-299] first name(s) and surname(s),
+[EN-300] —
+[EN-301] position of the contact person within the market data provider,
+[EN-302] —
+[EN-303] professional email address.]
+[EN-304] (heading) Table 2.B
+[EN-305] (heading) Information on the group
+[EN-306] ☐
+[EN-307] yes
+[EN-308] ☐
+[EN-309] no
+[EN-310] ☐
+[EN-311] yes
+[EN-312] ☐
+[EN-313] no
+[EN-314] —
+[EN-315] the legal form as provided for in the register of the country pursuant to the law of which it is incorporated, where applicable, and
+[EN-316] —
+[EN-317] the Legal Entity Identifier (LEI) code in accordance with ISO 17442 LEI code, where applicable.
+[EN-318] —
+[EN-319] Full address (e.g. street, street number, postal code, city, state/province) and country.]
+[EN-320] (heading) SECTION 2
+[EN-321] (heading) Information on data provided
+[EN-322] ☐
+[EN-323] full book
+[EN-324] ☐
+[EN-325] top of book
+[EN-326] ☐
+[EN-327] last sale
+[EN-328] ☐
+[EN-329] auction imbalance
+[EN-330] ☐
+[EN-331] other, please specify:
+[EN-332] (heading) SECTION 3
+[EN-333] (heading) Costs
+[EN-334] (heading) 3.A General description of the system
+[EN-335] (heading) 3.B Components taken into account to determine the cost of market data
+[EN-336] (heading) 3.C Costs of market data
+[EN-337] (heading) Table on resulting overall cost of data calculated over the accounting year of the data provider
+[EN-338] (heading) SECTION 4
+[EN-339] (heading) Client categories
+[EN-340] ☐
+[EN-341] yes
+[EN-342] ☐
+[EN-343] no
+[EN-344] (heading) SECTION 5
+[EN-345] (heading) Reasonable margin
+[EN-346] (heading) Margin per client category
+[EN-347] (heading) SECTION 6
+[EN-348] (heading) Annual cost, margin and penalties
+[EN-349] (heading) 6.A Margin of market data
+[EN-350] (heading) 6.B Market data compared to overall margin
+[EN-351] Only for the market data providers referred to in Article 3(2), point (c)
+[EN-352] (heading) SECTION 7
+[EN-353] (heading) Additional information
+[EN-354] ☐
+[EN-355] yes
+[EN-356] ☐
+[EN-357] no
+[EN-358] ELI: http://data.europa.eu/eli/reg_del/2025/1156/oj
+[EN-359] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R1156
+TITLE: 
+[DE-00] (heading) DELEGIERTE VERORDNUNG (EU) 2025/1156 DER KOMMISSION
+[DE-01] (heading) vom 12. Juni 2025
+[DE-02] (heading) zur Ergänzung der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates durch technische Regulierungsstandards über die Verpflichtung zur Offenlegung von Marktdaten zu angemessenen kaufmännischen Bedingungen
+[DE-03] (heading) (Text von Bedeutung für den EWR)
+[DE-04] DIE EUROPÄISCHE KOMMISSION —
+[DE-05] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-06] gestützt auf die Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012 (1), insbesondere auf Artikel 13 Absatz 5 Unterabsatz 4,
+[DE-07] in Erwägung nachstehender Gründe:
+[DE-08] (1)
+[DE-09] Um zu gewährleisten, dass Marktdaten unionsweit zu angemessenen kaufmännischen Bedingungen, mit neutralen und fairen Vertragsklauseln und in einheitlicher Weise bereitgestellt werden, sollte festgelegt werden, welche Bedingungen Marktbetreiber und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme, Bereitsteller konsolidierter Datenticker und systematische Internalisierer erfüllen sollten. Diese Bedingungen sollten sicherstellen, dass die Pflicht zur Offenlegung von Marktdaten zu angemessenen kaufmännischen Bedingungen hinreichend klar ist und effektiv und einheitlich eingehalten wird, wobei den unterschiedlichen Betriebsmodellen und Kostenstrukturen von Marktbetreibern und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigten Veröffentlichungssystemen, Bereitstellern konsolidierter Datenticker und systematischen Internalisierern Rechnung zu tragen ist.
+[DE-10] (2)
+[DE-11] Um zu gewährleisten, dass Marktdaten zu angemessenen kaufmännischen Bedingungen zur Verfügung gestellt werden, sollte festgelegt werden, wie die den Marktdaten zuzuordnenden Kosten berechnet werden sollten. Bei der Berechnung dieser Kosten sollten nur die unmittelbar mit der Erstellung und Verbreitung von Marktdaten verbunden Kosten berücksichtigt werden. Für diese Berechnung sollten die Kosten in verschiedene Kategorien unterteilt werden, wobei zwischen den Kosten der für Erstellung und Verbreitung von Marktdaten genutzten Infrastruktur, den Kosten der Sachanlagen und der Software, die die für die Erstellung und Verbreitung von Marktdaten notwendige Netzanbindung ermöglichen, den Personalkosten, den finanziellen Kosten sowie den sonstigen Kosten, einschließlich der bei Erstellung und Verbreitung von Marktdaten anfallenden Verwaltungskosten unterschieden wird. Um jede Doppelerfassung von Kosten zu vermeiden, sollten die zu Erstellung und Verbreitung von Marktdaten gehörigen Kosten nach Art des jeweiligen Kostenfaktors ausschließlich einer Kostenkategorie zugeordnet werden. Abschlussprüfungskosten sollten nicht in die Zuordnung der Kosten von Marktdatenerstellung und -verbreitung einbezogen werden.
+[DE-12] (3)
+[DE-13] Marktdatenanbieter, insbesondere Handelsplätze, bieten oft eine Vielzahl von Dienstleistungen an, die über die Bereitstellung von Marktdaten hinausgehen. Somit entstehen diesen Unternehmen die unterschiedlichsten Kosten, die Kategorien wie Technologie und Infrastruktur, Softwareentwicklung, Verkauf und Marketing, Analyse, quantitative Forschung, Betrieb oder Compliance betreffen. Damit die für die Bereitstellung von Marktdaten erhobenen Gebühren zu angemessenen kaufmännischen Bedingungen festgelegt werden, sollten beispielsweise die Kosten, die dem Primärgeschäft, d. h. der Zusammenführung von Käufern und Verkäufern, zuzuordnen sind, von den Kosten, die unmittelbar der Erstellung und Verbreitung von Marktdaten zuzuordnen sind, getrennt werden.
+[DE-14] (4)
+[DE-15] In einigen Fällen könnten Sachanlagen, Software, Personal und administrative Dienste zu einem Teil auch für andere Dienste eingesetzt werden, die nicht unmittelbar mit der Erstellung und Verbreitung von Marktdaten zusammenhängen. Aus diesem Grund sollten die Kosten, die gemeinsam genutzten Ressourcen zuzuordnen sind, nach einer klaren Methodik umgelegt werden, wobei anzugeben ist, wie viel jede Ressource zur Erstellung und Verbreitung von Marktdaten beiträgt. Auch die finanziellen Kosten, die durch gemeinsam genutzte Ressourcen verursacht werden, sollten nach Maßgabe der Allokation dieser Ressourcen auf die Erstellung und Verbreitung von Marktdaten umgelegt werden. Die Methodik, nach der die Kosten umgelegt werden, sollte jährlich überprüft werden, um ihre Richtigkeit sicherzustellen. Marktdatenanbieter sollten der jeweils zuständigen Behörde Nachweise für die gewählte Methodik und die daran vorgenommenen Änderungen vorlegen.
+[DE-16] (5)
+[DE-17] Bei der Festlegung der in den Marktdatengebühren enthaltenen Marge sollte sowohl der Notwendigkeit, für die Marktdatenanbieter die wirtschaftliche Tragfähigkeit von Erstellung und Verbreitung von Marktdaten zu gewährleisten, als auch der Notwendigkeit, den weitestmöglichen Zugang zu Marktdaten zu garantieren, gleichermaßen Rechnung getragen werden. Für die Bereitsteller konsolidierter Datenticker, die in den kommenden Jahren noch gegründet werden, sollte die Marge ausreichen, um die Gründungsinvestition und die wirtschaftliche Tragfähigkeit im Zeitraum bis zur Marktreife des Unternehmens zu ermöglichen.
+[DE-18] (6)
+[DE-19] Um zu gewährleisten, dass Marktdaten zu angemessenen kaufmännischen Bedingungen bereitgestellt werden, sollte festgelegt werden, wie die in den Marktdatengebühren enthaltene Marge zu bestimmen ist. Die Marge sollte insbesondere der Geschäftsgewinn sein, der sich für den Marktdatenanbieter ergibt, wenn sämtliche Aufwendungen im Zusammenhang mit der Erstellung und Verbreitung von Marktdaten von seinen Erlösen abgezogen werden. Solche Aufwendungen sollten Betriebskosten wie Kosten für Infrastruktur, für Anlagen, die für Netzanbindungszwecke genutzt werden, für Mitarbeiter, die für die Erstellung und Verbreitung von Marktdaten abgestellt sind, sowie finanzielle Aufwendungen umfassen. Zur Erhöhung der Transparenz sollte die Marge als Prozentsatz der Kosten ausgedrückt werden.
+[DE-20] (7)
+[DE-21] Um zu gewährleisten, dass die in den Marktdatengebühren enthaltene Marge angemessen ist, sollte präzisiert werden, dass sie gemessen an den bei der Erstellung und Verbreitung von Marktdaten anfallenden Kosten nicht unverhältnismäßig sein sollte und an die im Gesamtgeschäft des Marktdatenanbieters üblichen Margen angepasst werden sollte.
+[DE-22] (8)
+[DE-23] Um zu gewährleisten, dass es zu keinerlei Diskriminierung unter den Kunden kommt, sollten Marktdatenanbieter über skalierbare Kapazitäten verfügen, um allen Abnehmern rechtzeitig Zugang zu den Marktdaten gewähren zu können.
+[DE-24] (9)
+[DE-25] Die Möglichkeit, die Gebührenhöhe entsprechend dem Wert festzulegen, den die Marktdaten für den Kunden darstellen, hat in den vergangenen Jahren zur Schaffung einer Vielzahl von Kundenkategorien geführt, die gleichzeitig auf denselben Kunden angewandt wurden, sodass Gebühren doppelt erhoben wurden.
+[DE-26] (10)
+[DE-27] Um zu gewährleisten, dass Marktdaten zu angemessenen kaufmännischen Bedingungen bereitgestellt werden, sollten Marktdatenanbieter Kundenkategorien anhand faktischer Elemente wie der Nutzung oder der Größe des Kunden festlegen können. Die Kategorisierung ihrer Kunden sollte es den Marktdatenanbietern ermöglichen, Kunden mit unterschiedlichen faktischen Merkmalen auch unterschiedlich zu behandeln. Die Kunden einer Kategorie sollten durch ein oder mehrere Elemente, die sie von den Kunden anderer Kategorien abheben, klar von diesen unterscheidbar sein. Ein Kunde sollte nur einer einzigen Kategorie angehören. So könnten die Marktdatenanbieter beispielsweise eine separate Kundenkategorie für Datenredistributoren, professionelle oder nichtprofessionelle Kunden schaffen. Die Kriterien, anhand deren Kundenkategorien eingerichtet werden, sollten so allgemein sein, dass sie auf eine Gruppe von Kunden anwendbar sind. Somit sollte die Kategorisierung nur eine begrenzte Anzahl von Kategorien ergeben.
+[DE-28] (11)
+[DE-29] Um zu gewährleisten, dass Marktdaten zu angemessenen kaufmännischen Bedingungen bereitgestellt werden, sollten die Gebühren, die Kunden einer bestimmten Kategorie in Rechnung gestellt werden, auf Basis der Kosten festgelegt werden, die durch die Bereitstellung der Daten für diese Kunden entstehen, zuzüglich einer angemessenen, als Prozentsatz der Kosten ausgedrückten Marge, die bei den Kunden ein- und derselben Kategorie gleich sein sollte. Für unterschiedliche Arten von Daten (z. B. Display- und Non-Display-Daten) sollten die Marktdatenanbieter ausgehend von Unterschieden bei den Kosten von Erstellung und Verbreitung solcher Datenarten unterschiedlich hohe Gebühren erheben können.
+[DE-30] (12)
+[DE-31] In den vergangenen Jahren wurde bei den Vertragsbedingungen von Marktdatenvereinbarungen eine Reihe von Problemen festgestellt, die für die Kunden mit Nachteilen verbunden waren. Einige dieser Probleme betreffen die Praxis von Marktdatenanbietern, den Marktdatenkunden aufwendige administrative Verpflichtungen aufzuerlegen und ihnen häufig detaillierte Nachfragen zur Nutzung der Marktdaten zu senden. Eine weitere Praxis besteht darin, in den Marktdatenvereinbarungen mehrdeutige Formulierungen zu verwenden oder diese Vereinbarungen häufig zu ändern und den Kunden so dazu zu zwingen, Ressourcen für die Auslegung oder Überprüfung der Vereinbarung abzustellen. In einigen Fällen wurden die Marktdatenkunden dazu verpflichtet, bei Vertragsende historische Daten aus ihren Systemen zu löschen oder Gebühren pro Standort zu zahlen, oder unnötig in ihrer Nutzung der Marktdaten eingeschränkt. Derartige Praktiken könnten dazu führen, dass der Zugang zu Marktdaten mit ungerechtfertigten Kosten verbunden ist. Damit die Vertragsbedingungen fair und neutral sind, sollten derartige Praktiken folglich untersagt werden. Die in dieser Verordnung enthaltene Anforderung fairer und neutraler Vertragsklauseln sollte die übrigen geltenden Bestimmungen des Unionsrechts ergänzen, insbesondere die Verordnung (EU) 2023/2854 des Europäischen Parlaments und des Rates (2) (Datenverordnung) sowie andere Rechtsvorschriften zum Verbraucherschutz, einschließlich der Richtlinie 93/13/EWG des Rates (3) (Richtlinie über missbräuchliche Vertragsklauseln).
+[DE-32] (13)
+[DE-33] Zur Erhöhung der Transparenz sollten Marktdatenanbieter sicherstellen, dass die Vertragsbedingungen für die Bereitstellung von Marktdaten klar und knapp formuliert sind. Dazu gehört, dass die Vertragsbedingungen für die Kunden ohne Hinzuziehung weiterer Dokumente verständlich sind, es sei denn, diese Dokumente werden unmissverständlich genannt und sind für die Kunden leicht abrufbar.
+[DE-34] (14)
+[DE-35] Um in Fällen, in denen Marktdatenvereinbarungen einseitige Änderungen zulassen, dem Kunden ausreichend Zeit zu geben, sich mit einer solchen Änderung vertraut zu machen und andere auf dem Markt verfügbare Angebote zu vergleichen und zu prüfen, sollten Marktdatenanbieter dem Kunden solche Änderungen 90 Tage im Voraus mitteilen. Um einseitige, für den Marktdatenkunden mit belastenden oder aufwendigen Verpflichtungen verbundene Änderungen zu vermeiden, einschließlich solcher, die eine Erhöhung der Gebühren nach sich ziehen, sollte die Vereinbarung dem Kunden das Recht einräumen, den Vertrag bei einseitigen Änderungen zu kündigen, ohne dass dies für ihn eine Vertragsstrafe nach sich zieht. Die Möglichkeit, eine Marktdatenvereinbarung zu beenden und neu abzuschließen sollte von Marktdatenanbietern nicht dazu genutzt werden, die für den Fall einseitiger Vertragsänderungen vorgesehenen Schutzvorkehrungen zu umgehen.
+[DE-36] (15)
+[DE-37] Um zu vermeiden, dass Kunden, die Marktdaten bei verschiedenen Anbietern und Verkäufern abnehmen, für dieselbe Bereitstellung von Marktdaten mehrfach Gebühren in Rechnung gestellt werden, sollten die Marktdaten auf Wunsch des Kunden pro Kunde angeboten werden. Die Bereitsteller konsolidierter Datenticker holen ihre Daten bei Handelsplätzen und genehmigten Veröffentlichungssystemen ein und konsolidieren diese in einem kontinuierlichen elektronischen Live-Datenstrom, über den zentrale Marktdaten und aufsichtsrechtliche Daten abrufbar sind. Aus diesem Grund sollte die Bereitstellung dieser Daten durch Bereitsteller konsolidierter Datenticker von der Bereitstellung von Marktdaten durch Handelsplätze und genehmigte Veröffentlichungssysteme unterschieden werden. Bereitsteller konsolidierter Datenticker sollten einem Kunden deshalb selbst dann eine Gebühr in Rechnung stellen können, wenn diesem von einem Handelsplatz oder einem genehmigten Veröffentlichungssystem Gebühren für Marktdaten in Rechnung gestellt werden.
+[DE-38] (16)
+[DE-39] Damit die Marktdatenkunden über die Marktdaten hinaus keine anderen Dienste abnehmen müssen, sollten Marktdaten getrennt von anderen Dienstleistungen (in ungebündelter Form) angeboten werden.
+[DE-40] (17)
+[DE-41] Es herrscht allgemein Einigkeit darüber, dass die Vertragsbedingungen in Sachen Vertragsstrafen und Prüfungen für die Marktdatenkunden eine zu große Belastung darstellen und dazu beitragen, dass die Kosten von Marktdaten in einem Maße ansteigen, das über die Kosten von deren Erstellung und Verbreitung und eine angemessene Marge hinausgeht. Um ungerechtfertigte Vertragsstrafen zu vermeiden, sollten diese nur verhängt werden, wenn Nachweise für eine Verletzung der Marktdatenvereinbarung vorliegen. Auch sollten Vertragsstrafen nicht übermäßig belastend sein und sich in ihrer Höhe nach dem Betrag richten, den der Kunde bei Erfüllung der Marktdatenvereinbarung gezahlt hätte. Damit der Kunde rechtzeitig Vorkehrungen treffen kann, um wiederholte Verstöße gegen die Marktdatenvereinbarung zu vermeiden, sollte der Marktdatenanbieter die Vertragsstrafe darüber hinaus innerhalb eines angemessenen Zeitraums nach dem Verstoß verhängen. Als angemessen betrachtet werden sollte ein Zeitraum von maximal fünf Jahren, gerechnet ab dem Tag, an dem eine Prüfung angekündigt wird. Dieser Zeitrahmen steht mit den in Artikel 16 der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates (4) festgelegten Aufzeichnungspflichten der Wertpapierfirmen in Einklang.
+[DE-42] (18)
+[DE-43] Die Prüfungen, die zurzeit in Marktdatenvereinbarungen vorgesehen sind, stellen aufgrund ihrer Häufigkeit, ihrer Länge und der Tatsache, dass die Beweislast bei den Marktdatenkunden liegt, für Letztere eine große Belastung dar. Damit Marktdatenvereinbarungen fair und neutral sind, sollten in Fällen, in denen der Marktdatenanbieter laut Marktdatenvereinbarung Prüfungen verlangen kann, diese Vereinbarung Vertragsklauseln enthalten, wonach die Prüfung auf konkreten und glaubwürdigen Hinweisen auf einen potenziellen Verstoß beruhen muss, der sich maximal fünf Jahre vor Ankündigung der Prüfung ereignet hat. Um die aus Befangenheit resultierenden Risiken zu verringern und größere Fairness zu gewährleisten, sollten Marktdatenanbieter, die eine Prüfung durchführen, zusätzlich dazu nur Informationen anfordern können, die für die Einholung von Beweismitteln für den mutmaßlichen Verstoß erforderlich sind.
+[DE-44] (19)
+[DE-45] Damit Kunden und zuständige Behörden effektiv beurteilen können, ob Marktdaten unter angemessenen kaufmännischen Bedingungen bereitgestellt werden, sollten Marktdatenanbieter alle für das Angebot von Marktdaten relevanten Angaben klar und unmissverständlich offenlegen. Diese Informationen sollten es Kunden und zuständigen Behörden ermöglichen, sich ein klares Bild von der Marktdatenpolitik, u. a. dem Verfahren zur Festlegung der Marktdatengebühren zu machen; auch sollten diese Informationen den gleichen Inhalt und das gleiche Format haben und dieselbe Terminologie verwenden. Marktdatenanbieter sollten der zuständigen Behörde auf Anfrage in einem harmonisierten Format Informationen über die Gesamtkosten von Erstellung und Verbreitung von Marktdaten zur Verfügung stellen, einschließlich einer angemessenen Marge.
+[DE-46] (20)
+[DE-47] Damit Kunden und zuständige Behörden nachvollziehen können, wie die Gebühren berechnet werden, sollte aus der Marktdatenpolitik hervorgehen, welche Zähleinheit in den Gebührenabrechnungen für die Kunden verwendet wurde. Bei der Zähleinheit kann zwischen Arten von Marktdaten (wie Display- und Non-Display-Daten) unterschieden werden; für dieselbe Art von Marktdaten sollte sie aber einheitlich sein. Die Zähleinheit sollte in Relation zu den bei der Bereitstellung von Marktdaten anfallenden Kosten stehen.
+[DE-48] (21)
+[DE-49] Um eine reibungslose und effiziente Umsetzung zu gewährleisten, sollte ein späterer Geltungsbeginn festgelegt werden, damit die vor Inkrafttreten dieser Verordnung zugelassenen Marktteilnehmer genügend Zeit haben, um Vereinbarungen umzuformulieren, überarbeitete Vereinbarungen auszuhandeln und abzuschließen und dadurch mögliche Unterbrechungen so gering wie möglich zu halten. Da zurzeit keine Bereitsteller konsolidierter Datenticker zugelassen und in Betrieb sind, ist in ihrem Fall kein späterer Geltungsbeginn erforderlich.
+[DE-50] (22)
+[DE-51] Die Verarbeitung personenbezogener Daten für die Zwecke dieser Verordnung sollte im Einklang mit den Rechtsvorschriften der Union über den Schutz personenbezogener Daten erfolgen. In dieser Hinsicht sollte jede Verarbeitung personenbezogener Daten durch zuständige nationale Behörden, zu der es in Anwendung dieser Verordnung kommt, im Einklang mit der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates (5) und den nationalen Anforderungen zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten erfolgen. Jede Verarbeitung personenbezogener Daten durch die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA), zu der es in Anwendung dieser Verordnung kommt, sollte im Einklang mit der Verordnung (EU) 2018/1725 des Europäischen Parlaments und des Rates (6) erfolgen.
+[DE-52] (23)
+[DE-53] Diese Verordnung beruht auf dem Entwurf technischer Regulierungsstandards, der der Kommission von der ESMA vorgelegt wurde.
+[DE-54] (24)
+[DE-55] Die ESMA hat zu diesem Entwurf öffentliche Konsultationen durchgeführt, die damit verbundenen potenziellen Kosten- und Nutzeffekte analysiert und die Stellungnahme der nach Artikel 37 der Verordnung (EU) Nr. 1095/2010 des Europäischen Parlaments und des Rates (7) eingesetzten Interessengruppe Wertpapiere und Wertpapiermärkte eingeholt.
+[DE-56] (25)
+[DE-57] Der Europäische Datenschutzbeauftragte wurde gemäß Artikel 42 Absatz 1 der Verordnung (EU) 2018/1725 angehört und hat am 17. März 2025 eine förmliche Stellungnahme abgegeben —
+[DE-58] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-59] (heading) KAPITEL I
+[DE-60] (heading) BEGRIFFSBESTIMMUNGEN
+[DE-61] (heading) Artikel 1
+[DE-62] Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+[DE-63] a)
+[DE-64] „Marktdatenkunde“ die natürliche oder juristische Person, die die Marktdatenvereinbarung unterzeichnet und der die Marktdatengebühren in Rechnung gestellt werden;
+[DE-65] b)
+[DE-66] „Marktdaten“ die Angaben, die Marktbetreiber und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme, Bereitsteller konsolidierter Datenticker und systematische Internalisierer gemäß den Artikeln 3 und 4, den Artikeln 6 bis 11a und den Artikeln 14, 20, 21, 27 g und 27h der Verordnung (EU) Nr. 600/2014 veröffentlichen;
+[DE-67] c)
+[DE-68] „verzögert bereitgestellte Marktdaten“ Marktdaten, die gemäß Artikel 13 Absatz 2 der Verordnung (EU) Nr. 600/2014 15 Minuten nach ihrer Veröffentlichung zur Verfügung gestellt werden;
+[DE-69] d)
+[DE-70] „Marktdatenanbieter“ Marktbetreiber oder Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme, Bereitsteller konsolidierter Datenticker oder systematische Internalisierer, die gewerblich Marktdaten an Kunden verbreiten;
+[DE-71] e)
+[DE-72] „Gesamtkosten“ alle Kosten, die einem Marktdatenanbieter unmittelbar im Zusammenhang mit der Erstellung und Verbreitung von Marktdaten entstehen;
+[DE-73] f)
+[DE-74] „Geschäftsgewinn“ den vom Marktdatenanbieter erzielten Ertrag, der sich ergibt, wenn die Gesamtkosten von den Erlösen aus der Erstellung und Verbreitung von Marktdaten abgezogen werden;
+[DE-75] g)
+[DE-76] „Marktdatenvereinbarung“ jede zwischen einem Marktdatenanbieter und einem Marktdatenkunden geschlossene Vereinbarung über die Bereitstellung von Marktdaten, der die in der Marktdatenpolitik enthaltenen Informationen und Gebühren zu entnehmen sind;
+[DE-77] h)
+[DE-78] „Marktdatenpolitik“ ein oder mehrere Dokumente des Marktdatenanbieters, die Informationen zur Bereitstellung von Marktdaten gemäß Kapitel V enthalten;
+[DE-79] i)
+[DE-80] „Gebühr pro Kunde“ ein Modell für die Erhebung von Marktdatengebühren, das es den Kunden ermöglicht, in Fällen, in denen die Marktdaten über mehrere Marktdatenanbieter oder -redistributoren bezogen wurden, Mehrfachabrechnungen zu vermeiden.
+[DE-81] (heading) KAPITEL II
+[DE-82] (heading) BERECHNUNG DER GESAMTKOSTEN UND MARGEN VON MARKTDATEN
+[DE-83] (heading) Artikel 2
+[DE-84] (1) Die Marktdatenanbieter berechnen die Kosten, die ihnen im Laufe eines Geschäftsjahres insgesamt entstanden sind. Die Berechnung der Gesamtkosten erstreckt sich auf folgende Kostenkategorien:
+[DE-85] a)
+[DE-86] Infrastrukturkosten, die Sachanlagen, Softwarelizenzen und gemieteten Dienstleistungen oder jeder anderen Infrastruktur zuzuordnen sind, die für die Erstellung und Verbreitung von Marktdaten benötigt wird,
+[DE-87] b)
+[DE-88] Netzanbindungskosten, die allen Sachanlagen, Softwarelizenzen und gemieteten Dienstleistungen zuzuordnen sind, die die für die Erstellung und Verbreitung von Marktdaten erforderliche Netzanbindung gewährleisten,
+[DE-89] c)
+[DE-90] Kosten, die den für die Erstellung und Verbreitung von Marktdaten abgestellten Mitarbeitern zuzuordnen sind,
+[DE-91] d)
+[DE-92] finanzielle Kosten, einschließlich Abschreibungen und der Kosten des Kapitals, das zur Finanzierung der Marktdatendienste eingesetzt wird,
+[DE-93] e)
+[DE-94] sonstige Kosten, einschließlich Verwaltungskosten, die bei der Erstellung und Verbreitung von Marktdaten unvermeidbar sind.
+[DE-95] (2) Infrastrukturkosten, die mit anderen, nicht unmittelbar mit der Erstellung und Verbreitung von Marktdaten zusammenhängenden Diensten geteilt werden, sind nach Maßgabe der Nutzung der betreffenden Infrastruktur durch die einzelnen Dienste umzulegen.
+[DE-96] (3) Netzanbindungskosten, die mit anderen, nicht unmittelbar mit Erstellung und Verbreitung von Marktdaten zusammenhängenden Diensten geteilt werden, werden nach Maßgabe der Nutzung des betreffenden Netzanbindungsrahmens durch die einzelnen Dienste umgelegt.
+[DE-97] (4) Die Kosten, die den nur zu einem Teil für die Erstellung und Verbreitung von Marktdaten abgestellten Mitarbeitern zuzuordnen sind, werden unter Berücksichtigung des Umfangs zugewiesen, in dem die Tätigkeit dieser Mitarbeiter mit der Erstellung und Verbreitung von Marktdaten zusammenhängt.
+[DE-98] (5) Durch Infrastruktur, Netzanbindung und Mitarbeiter verursachte finanzielle Kosten, die mit anderen, nicht unmittelbar mit der Erstellung und Verbreitung von Marktdaten zusammenhängenden Diensten geteilt werden, sind nach Maßgabe der Nutzung der betreffenden Anlagen und Dienste umzulegen.
+[DE-99] (6) Marktdatenanbieter müssen alle sonstigen Kosten, die sie der Erstellung und Verbreitung von Marktdaten zuordnen, angeben können und begründen deren Einbeziehung.
+[DE-100] (7) Die in den Absätzen 2 bis 6 genannte Methodik zur Umlegung der Kosten wird von den Marktdatenanbietern einmal jährlich überprüft.
+[DE-101] (heading) Artikel 3
+[DE-102] (1) Die angemessene Marge für Marktdaten ist der Geschäftsgewinn.
+[DE-103] (2) Die angemessene Marge für Marktdaten
+[DE-104] a)
+[DE-105] wird als Prozentsatz der Gesamtkosten festgesetzt,
+[DE-106] b)
+[DE-107] darf nicht in unverhältnismäßiger Weise über die Gesamtkosten hinausgehen,
+[DE-108] c)
+[DE-109] muss bei Marktdatenanbietern, die andere Dienste als die Erstellung und Verbreitung von Marktdaten anbieten, in angemessener Weise mit dem Geschäftsgewinn vergleichbar sein, der dem Gesamtgeschäft des Marktdatenanbieters zuzuordnen ist.
+[DE-110] (3) Die angemessene Marge wird erreicht, indem für Marktdaten Gebühren festgelegt werden, die einer größtmöglichen Anzahl von Marktdatenkunden den Zugang zu diesen Daten ermöglichen.
+[DE-111] (heading) KAPITEL III
+[DE-112] (heading) DISKRIMINIERUNGSFREIER ZUGANG
+[DE-113] (heading) Artikel 4
+[DE-114] (1) Marktdatenanbieter gewähren in Bezug auf Gebühren, Bedingungen für den Zugang, technische Vorkehrungen und Vertriebskanäle diskriminierungsfrei Zugang zu ihren Marktdaten.
+[DE-115] (2) Marktdatenanbieter wenden auf alle Kunden, die Zugang zu ihren Marktdaten beantragen, das gleiche Gebührenraster und die gleichen Bedingungen für den Marktdatenzugang an.
+[DE-116] (3) Marktdatenanbieter verfügen über skalierbare Kapazitäten, um sicherzustellen, dass Marktdatenkunden zu jeder Zeit diskriminierungsfrei und rechtzeitig Zugang zu den Marktdaten erhalten.
+[DE-117] (4) Marktdatenanbieter bieten ihren Kunden in Bezug auf technische Vorkehrungen dieselben Optionen an und gewährleisten, dass diese technischen Vorkehrungen weder Diskriminierungen noch unfaire Vor- oder Nachteile bewirken.
+[DE-118] (5) Wenn begründete technische Zwänge zu Unterschieden bei den angebotenen Lösungen für den Marktdatenzugang führen, müssen die Marktdatenanbieter diese Unterschiede begründen können.
+[DE-119] (heading) Artikel 5
+[DE-120] (1) Gebühren unterschiedlicher Höhe dürfen die Marktdatenanbieter nur festsetzen, wenn diese ausgehend von einer Einstufung der Kunden in Kategorien festgelegt werden und wenn alle folgenden Bedingungen erfüllt sind:
+[DE-121] a)
+[DE-122] die Kriterien, anhand deren die Kategorien festgelegt werden, beruhen auf faktischen und leicht überprüfbaren Elementen, die so allgemein sind, dass sie auf eine Kundengruppe angewandt werden können,
+[DE-123] b)
+[DE-124] die gemäß Artikel 3 festgelegte Marge für Marktdaten ist für alle Kunden derselben Kategorie gleich,
+[DE-125] c)
+[DE-126] die Unterschiede zwischen den Kategorien sind klar, und die Kunden können nachvollziehen, warum sie welcher Kategorie angehören,
+[DE-127] d)
+[DE-128] jeder Kunde darf nur einer Kategorie zugeordnet werden.
+[DE-129] (2) Fallen bei der Bereitstellung von Marktdaten an denselben Kunden mehrfach Extrakosten an, die erheblich von der geltenden Gebühr abweichen, können die Marktdatenanbieter auf diese einen Betrag aufschlagen, der anhand der angefallenen Extrakosten bestimmt wird.
+[DE-130] (3) Marktdatenanbieter dürfen Preis- oder sonstige vorübergehende Gebührennachlässe nur dann gewähren, wenn diese auf faktischen und leicht überprüfbaren Elementen beruhen, die so allgemein sind, dass sie auf mehr als einen Kunden zutreffen.
+[DE-131] (heading) Artikel 6
+[DE-132] Die Marktdatenanbieter sorgen dafür, dass die Marktdaten, einschließlich verzögert bereitgestellter Marktdaten, über alle Vertriebskanäle gleichzeitig übermittelt werden.
+[DE-133] (heading) KAPITEL IV
+[DE-134] (heading) NEUTRALE UND FAIRE VERTRAGSKLAUSELN
+[DE-135] (heading) Artikel 7
+[DE-136] (1) Vor Abschluss der Marktdatenvereinbarung stellen die Marktdatenanbieter ihrem Marktdatenkunden auf Anfrage alle Informationen über die für ihn geltenden tatsächlichen Gebühren und Bestimmungen zur Verfügung, die erforderlich sind, um die am Markt verfügbaren Marktdatenangebote zu vergleichen und eine fundierte Entscheidung im Hinblick darauf zu treffen, ob die Marktdatenvereinbarung geschlossen werden sollte.
+[DE-137] (2) Die in Absatz 1 genannten Informationen müssen mit den laut Marktdatenpolitik geltenden Gebühren in Einklang stehen.
+[DE-138] (heading) Artikel 8
+[DE-139] (1) Die Marktdatenvereinbarung muss ein ausgewogenes Verhältnis zwischen den vertraglichen Rechten und Pflichten der Parteien gewährleisten und den Erfordernissen von Treu und Glauben entsprechen.
+[DE-140] (2) Die Parteien der Marktdatenvereinbarung sehen davon ab, in großem Umfang oder häufig Informationen anzufordern oder zu liefern, die für die ordnungsgemäße Vertragserfüllung unnötig sind, oder zu anderen Praktiken zu greifen, die für eine der Parteien mit ungerechtfertigten zusätzlichen Kosten verbunden sind.
+[DE-141] (heading) Artikel 9
+[DE-142] (1) Die Marktdatenvereinbarung enthält in klarer und knapper Form die Bedingungen für die Bereitstellung der Marktdaten und ermöglicht es dem Kunden, seine Rechte und Pflichten aus dieser Vereinbarung problemlos zu verstehen.
+[DE-143] (2) Die Marktdatenvereinbarung enthält klare und verständliche Definitionen und Begriffe und verwendet die in Artikel 18 festgelegte Terminologie der Marktdatenpolitik.
+[DE-144] (heading) Artikel 10
+[DE-145] Die Marktdatenanbieter sorgen dafür, dass die Klauseln der Marktdatenvereinbarung mit den in der veröffentlichten Marktdatenpolitik enthaltenen Informationen vereinbar sind.
+[DE-146] (heading) Artikel 11
+[DE-147] Enthalten Marktdatenvereinbarungen Vertragsbedingungen wie inflationsindexierte Anpassungen, die zusätzliche Gebühren oder Gebührenerhöhungen nach sich ziehen können, ist auf diese in der Marktdatenvereinbarung unmissverständlich hinzuweisen.
+[DE-148] (heading) Artikel 12
+[DE-149] (1) Marktdatenanbieter treffen Vorkehrungen, um zu gewährleisten, dass eine einzige Bereitstellung von Marktdaten nur einmal in Rechnung gestellt wird.
+[DE-150] (2) Zu diesem Zweck bieten Marktdatenanbieter in Fällen, in denen die Marktdaten über mehrere Marktdatenanbieter oder -redistributoren bezogen wurden, die Möglichkeit, für ein- und dieselbe Bereitstellung nur einmal pro Kunde Gebühren zu erheben.
+[DE-151] (heading) Artikel 13
+[DE-152] Marktdatenanbieter dürfen die Bereitstellung von Marktdaten nicht mit anderen Diensten bündeln.
+[DE-153] (heading) Artikel 14
+[DE-154] (1) Die Marktdatenanbieter geben in der Marktdatenvereinbarung klar an, bei welchen Verstößen gegen die Rechte und Pflichten aus dieser Vereinbarung Vertragsstrafen fällig werden.
+[DE-155] (2) Der Betrag von Vertragsstrafen darf nicht in unangemesser Weise über die Gebühren hinausgehen, die der Kunde bei Einhaltung der Marktdatenvereinbarung gezahlt hätte.
+[DE-156] (3) Eine Aufforderung zur Zahlung einer Vertragsstrafe darf nur innerhalb einer angemessenen Frist nach dem Verstoß ergehen, die ab dem Zeitpunkt der Ankündigung einer Prüfung fünf Jahre nicht übersteigen darf, und muss auf klaren Nachweisen für den Verstoß beruhen.
+[DE-157] (heading) Artikel 15
+[DE-158] Sieht die Marktdatenvereinbarung vor, dass der Marktdatenanbieter zur Feststellung eines etwaigen Verstoßes gegen die Vereinbarung Prüfungen verlangen kann, müssen die Bestimmungen der Marktdatenvereinbarung gewährleisten, dass
+[DE-159] a)
+[DE-160] das Prüfungsverlangen auf konkreten und glaubwürdigen Hinweisen auf einen potenziellen Verstoß beruht, der — gerechnet ab dem Zeitpunkt der Prüfungsankündigung — nicht länger als fünf Jahre zurückliegen darf,
+[DE-161] b)
+[DE-162] die Unterlagen und Informationen, die der Marktdatenkunde vorlegen muss, auf das zur Sammlung von Beweisen für den mutmaßlichen Verstoß erforderliche Maß beschränkt sind.
+[DE-163] (heading) Artikel 16
+[DE-164] (1) Wenn die Marktdatenvereinbarung es dem Marktdatenanbieter gestattet, die Gebühren oder Bedingungen für die Bereitstellung von Marktdaten einseitig zu ändern, wird diese Änderung dem Marktdatenkunden mindestens 90 Tage vor ihrem Inkrafttreten mitgeteilt.
+[DE-165] (2) Haben die in Absatz 1 genannten Änderungen für den Marktdatenkunden ungünstigere Gebühren und Bedingungen zur Folge, hat er das Recht, ohne zusätzliche Gebühren oder Vertragsstrafen von der Marktdatenvereinbarung zurückzutreten. Auf dieses Recht ist in der Marktdatenvereinbarung hinzuweisen.
+[DE-166] (heading) KAPITEL V
+[DE-167] (heading) INHALT, FORMAT UND TERMINOLOGIE DER MARKTDATENPOLITIK
+[DE-168] (heading) Artikel 17
+[DE-169] (1) Die Marktdatenanbieter stellen ihre Marktdatenpolitik, die in klarer und unmissverständlicher Weise sämtliche für das Angebot von Marktdaten relevanten Informationen liefert, öffentlich zur Verfügung. Diese Informationen müssen Folgendes umfassen:
+[DE-170] a)
+[DE-171] das Gebührenraster für die Bereitstellung der Marktdaten,
+[DE-172] b)
+[DE-173] die Bedingungen für die Bereitstellung der Marktdaten, einschließlich etwaiger indirekter Dienste, die erforderlich sind, um auf die Marktdaten zugreifen zu können,
+[DE-174] c)
+[DE-175] die Bedingungen der in Artikel 15 genannten Prüfung.
+[DE-176] (2) Die in der Marktdatenpolitik enthaltenen Informationen zur Bereitstellung der Marktdaten ermöglichen es den Marktdatenkunden, sich vor dem Abschluss einer Marktdatenvereinbarung ein klares Bild von den für sie geltenden Gebühren und Bedingungen zu machen.
+[DE-177] (heading) Artikel 18
+[DE-178] Zusätzlich zu den in Artikel 1 festgelegten einschlägigen Begriffsbestimmungen halten sich die Marktdatenanbieter in ihrer Marktdatenpolitik und in ihrem Gebührenraster an folgende Terminologie:
+[DE-179] a)
+[DE-180] „Zähleinheit“ um anzugeben, mit welcher Einheit der Umfang der Marktdatenbereitstellung gemessen wird, der dem Marktdatenkunden in Rechnung zu stellen ist und der für Gebührenzwecke verwendet wird. Soweit relevant, darf bei der Zähleinheit zwischen Display- und Non-Display- oder anderen Arten von Daten unterschieden werden;
+[DE-181] b)
+[DE-182] „professioneller Kunde“ zur Bezeichnung eines Kunden, der eine regulierte Finanzdienstleistung anbietet, eine regulierte Finanztätigkeit betreibt oder eine Dienstleistung für Dritte erbringt;
+[DE-183] c)
+[DE-184] „nicht professioneller Kunde“ zur Bezeichnung eines Kunden, der nicht der Definition eines professionellen Kunden in Buchstabe b entspricht;
+[DE-185] d)
+[DE-186] „Display-Daten“ zur Bezeichnung der Marktdaten, die über einen Monitor oder eine Anzeigetafel bereitgestellt werden und vom Menschen lesbar sind;
+[DE-187] e)
+[DE-188] „Nicht-Display-Daten“ zur Bezeichnung aller Marktdaten, die nicht der Definition von Display-Daten in Buchstabe d entsprechen;
+[DE-189] f)
+[DE-190] „historische Daten“ zur Bezeichnung von Marktdaten, die sich auf einen Zeitraum vor dem vorangegangenen Geschäftstag beziehen und vom Marktdatenanbieter archiviert und gespeichert werden.
+[DE-191] (heading) Artikel 19
+[DE-192] (1) Die Marktdatenanbieter stellen die Marktdatenpolitik auf ihren Websites kostenlos, diskriminierungsfrei und leicht zugänglich zur Verfügung. Besteht die Marktdatenpolitik aus mehr als einem Dokument, weisen die Marktdatenanbieter hierauf klar hin und stellen alle Dokumente der Marktdatenpolitik an einer einzigen Stelle auf ihrer Website bereit.
+[DE-193] (2) Die Marktdatenanbieter stellen die Marktdatenpolitik der vorangegangenen fünf Jahre auf ihren Websites kostenlos, diskriminierungsfrei und leicht zugänglich zur Verfügung und stellen sicher, dass Datum und Uhrzeit der Veröffentlichung und Anwendung dieser Marktdatenpolitik klar angegeben sind.
+[DE-194] (heading) Artikel 20
+[DE-195] (1) Die Marktdatenanbieter geben die Marktdatengebühr in ihrer Marktdatenpolitik und in dem Muster in Anhang I nach den Zähleinheiten an, in denen die Bereitstellung der Marktdaten gemessen wird.
+[DE-196] (2) Ein Marktdatenanbieter verwendet für jede Art von Marktdaten — soweit relevant auch für Display- und Non-Display-Daten — nur eine einzige Zähleinheit, die auf den Kosten für die Erstellung und Verbreitung der betreffenden Art von Marktdaten beruht.
+[DE-197] (heading) Artikel 21
+[DE-198] (1) Die Marktdatenanbieter veröffentlichen die Marktdatenpolitik unter Verwendung des Musters in Anhang I. Dieses Muster darf nicht für andere Angaben verwendet werden.
+[DE-199] (2) In ihrer Marktdatenpolitik stellen die Marktdatenanbieter Informationen in kohärenter Weise und mit dem gleichen Grad an Detailliertheit bereit und gewährleisten, dass Angebote an Marktdatenkunden problemlos verglichen werden können. Angaben zu Vor- und Nachhandelsdaten sind getrennt bereitzustellen.
+[DE-200] (heading) Artikel 22
+[DE-201] (1) Die Marktdatenanbieter nehmen in ihre Marktdatenpolitik eine zusammenfassende Darstellung, wie die Höhe der Gebühren für Marktdaten festgesetzt wurde, und eine ausführlichere Erläuterung der verwendeten Kostenrechnungsmethode auf.
+[DE-202] (2) Die Erläuterung der Kostenrechnungsmethode enthält zumindest eine Liste aller in den Marktdatengebühren enthaltenen Kostenarten samt Beispielen für solche Kosten und die Zuordnungsgrundsätze und -schlüssel für Kosten, die mit anderen, nicht unmittelbar mit der Erstellung und Verbreitung von Marktdaten zusammenhängenden Diensten geteilt werden.
+[DE-203] (3) Die Marktdatenanbieter geben an, ob in den Marktdatengebühren eine Marge enthalten ist, und legen dar, wie sie die Angemessenheit ihrer Margen sicherstellen.
+[DE-204] (4) Die Marktdatenanbieter aktualisieren die in den Absätzen 1, 2 und 3 genannten Angaben unmittelbar nach Abschluss der in Artikel 2 Absatz 7 genannten Prüfung.
+[DE-205] (heading) KAPITEL VI
+[DE-206] (heading) DATENZUGANG, INHALT UND FORMAT VERZÖGERT BEREITGESTLLTER MARKTDATEN
+[DE-207] (heading) Artikel 23
+[DE-208] Marktbetreiber und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme und systematische Internalisierer gewähren jedem Kunden ohne Registrierungsanforderung diskriminierungsfrei Zugang zu verzögert bereitgestellten Marktdaten.
+[DE-209] (heading) Artikel 24
+[DE-210] Marktbetreiber und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme und systematische Internalisierer machen verzögert bereitgestellte Marktdaten aus allen betriebenen Systemen nach folgenden Kriterien öffentlich zugänglich:
+[DE-211] a)
+[DE-212] die verzögert bereitgestellten Vorhandelsmarktdaten müssen die aktuell besten verfügbaren Geld- und Briefkurse sowie die Tiefe des Handelsinteresses zu diesen Kursen beinhalten,
+[DE-213] b)
+[DE-214] die verzögert bereitgestellten Nachhandelsmarktdaten müssen alle in den Delegierten Verordnungen (EU) 2017/587 (8) und (EU) 2017/583 (9) der Kommission genannten, für die Zwecke der Nachhandelstransparenz relevanten Felder beinhalten, dürfen darüber hinaus aber keine weiteren Felder enthalten.
+[DE-215] (heading) Artikel 25
+[DE-216] Marktbetreiber und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme und systematische Internalisierer machen verzögert bereitgestellte Marktdaten ausreichend lang in einem den Erfordernissen der Kunden angepassten Format wie folgt öffentlich zugänglich:
+[DE-217] a)
+[DE-218] die verzögert bereitgestellten Vorhandelsmarktdaten sind bis zum Ende des darauffolgenden Geschäftstag in einem maschinenlesbaren und einem vom Menschen lesbaren Format zur Verfügung zu stellen,
+[DE-219] b)
+[DE-220] die verzögert bereitgestellten Nachhandelsmarktdaten sind in einem maschinenlesbaren und einem vom Menschen lesbaren Format sowie in gängigen Programmen zur Verfügung zu stellen, die den Kunden eine automatisierte Datenextraktion ermöglichen.
+[DE-221] Für die Zwecke des Buchstaben b werden diese verzögert bereitgestellten Nachhandelsdaten für alle gehandelten Instrumente oder für eine Kategorie von Instrumenten in derselben Datei zur Verfügung gestellt, die nur die verzögert bereitgestellten Marktdaten enthält. Die Daten für jeden einzelnen Handelstag werden in derselben Datei zur Verfügung gestellt.
+[DE-222] Die in Unterabsatz 2 genannte Tagesdatei wird minütlich aktualisiert. Beträgt der Zeitraum zwischen den gemeldeten Daten mehr als eine Minute, wird diese Datei aktualisiert, sobald die Marktdaten im Rahmen der verzögerten Bereitstellung von Marktdaten veröffentlicht werden können. Die Tagesdatei ist mindestens bis zum Ende des nächsten Geschäftstages zur Verfügung zu stellen, um den Marktdatenkunden die Extraktion der Daten zu ermöglichen.
+[DE-223] (heading) KAPITEL VII
+[DE-224] (heading) INHALT, FORMAT UND TERMINOLOGIE DER DEN ZUSTÄNDIGEN BEHÖRDEN ZU ÜBERMITTELNDEN INFORMATIONEN
+[DE-225] (heading) Artikel 26
+[DE-226] (1) Die Marktdatenanbieter übermitteln den zuständigen Behörden auf Anfrage Informationen über die in Kapitel II genannten Gesamtkosten und die als angemessen zu betrachtende Marge und verwenden hierzu das Muster in Anhang II.
+[DE-227] (2) Die Informationen, die den zuständigen Behörden zu übermitteln sind, müssen Folgendes enthalten:
+[DE-228] a)
+[DE-229] Einzelheiten zur Identifizierung des Marktdatenanbieters sowie gegebenenfalls der Gruppe, der er angehört,
+[DE-230] b)
+[DE-231] Einzelheiten zur Art der angebotenen Marktdaten,
+[DE-232] c)
+[DE-233] Einzelheiten zu den Gesamtkosten, einschließlich folgender Elemente:
+[DE-234] i)
+[DE-235] einer Beschreibung der vom Marktdatenanbieter genutzten zentralen Infrastrukturen,
+[DE-236] ii)
+[DE-237] der zur Bestimmung der Gesamtkosten relevanten Komponenten dieser Infrastruktur,
+[DE-238] iii)
+[DE-239] einer Auflistung der Kosten, die der Erstellung und Verbreitung von Marktdaten zuzuordnen sind,
+[DE-240] d)
+[DE-241] die angewandte angemessene Marge,
+[DE-242] e)
+[DE-243] Erläuterungen, wie die Höhe der Gebühren bestimmt wird,
+[DE-244] f)
+[DE-245] falls unterschiedlich hohe Gebühren in Rechnung gestellt werden, eine Erläuterung, wie Kosten und Margen — falls zutreffend — auf die verschiedenen Kategorien von Marktdatenkunden umgelegt werden,
+[DE-246] g)
+[DE-247] alle etwaigen sonstigen Informationen und/oder Belege, die für die Beurteilung der Gesamtkosten und angemessenen Margen durch die zuständige Behörde als relevant angesehen werden könnten.
+[DE-248] (heading) KAPITEL VIII
+[DE-249] (heading) SCHLUSSBESTIMMUNGEN
+[DE-250] (heading) Artikel 27
+[DE-251] Für Marktbetreiber und Wertpapierfirmen, die einen Handelsplatz betreiben, genehmigte Veröffentlichungssysteme und systematische Internalisierer, die vor dem 23. November 2025 zugelassen werden, gilt diese Verordnung ab dem 23. August 2026.
+[DE-252] (heading) Artikel 28
+[DE-253] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-254] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-255] Brüssel, den 12. Juni 2025
+[DE-256] (heading) ANHANG I
+[DE-257] (heading) Muster für die Veröffentlichung der Marktdatenpolitik
+[DE-258] i)
+[DE-259] das Gebührenraster für die Bereitstellung der Marktdaten
+[DE-260] ii)
+[DE-261] die Bedingungen für die Bereitstellung der Marktdaten, einschließlich etwaiger indirekter Dienste, die erforderlich sind, um auf die Marktdaten zugreifen zu können
+[DE-262] iii)
+[DE-263] die Bedingungen der in Artikel 15 genannten Prüfung.]
+[DE-264] i)
+[DE-265] Gebühren pro Zähleinheit der Vorhandels- und Nachhandelsmarktdaten
+[DE-266] ii)
+[DE-267] Kundenkategorien und Kriterien, anhand deren diese Kategorien festgelegt wurden
+[DE-268] iii)
+[DE-269] Preisnachlasspolitik
+[DE-270] iv)
+[DE-271] Gebühren für andere Untergruppen von Informationen, einschließlich solcher, die entsprechend dem in der Delegierten Verordnung (EU) 2017/572 der Kommission festgelegten Disaggregationsniveau geliefert werden müssen
+[DE-272] v)
+[DE-273] sonstige Vertragsbedingungen
+[DE-274] (1)
+[DE-275] Anzahl der betreffenden Finanz-instrumente
+[DE-276] (2)
+[DE-277] Gesamtumsatz der betreffenden Finanz-instrumente
+[DE-278] (3)
+[DE-279] Verhältnis zwischen Vor- und Nachhandels-marktdaten
+[DE-280] (1)
+[DE-281] Liste der Kostenkategorien gemäß Artikel 2 dieser Verordnung
+[DE-282] (2)
+[DE-283] Umlageschlüssel (%)
+[DE-284] (3)
+[DE-285] Umlegungsgrundsätze
+[DE-286] (4)
+[DE-287] Bitte erläutern Sie, ob eine Marge enthalten ist und wie sichergestellt wird, dass diese angemessen ist.
+[DE-288] (heading) ANHANG II
+[DE-289] (heading) Muster für die Informationen, die der zuständigen Behörde gemäß Artikel 13 Absatz 4 der Verordnung (EU) Nr. 600/2014 zu übermitteln sind
+[DE-290] (heading) ABSCHNITT 1
+[DE-291] (heading) Marktdatenanbieter, der die Informationen übermittelt
+[DE-292] (heading) Tabelle 1.A
+[DE-293] (heading) llgemeine Angaben
+[DE-294] —
+[DE-295] der Rechtsform entsprechend der Eintragung im Register des Landes, nach dessen Recht das Unternehmen gegründet wurde, falls zutreffend
+[DE-296] —
+[DE-297] der Rechtsträgerkennung (Legal Entity Identifier, LEI) entsprechend LEI-Code nach ISO 17442, falls zutreffend]
+[DE-298] —
+[DE-299] Vorname(n) und Nachname(n),
+[DE-300] —
+[DE-301] Position des Ansprechpartners beim Marktdatenanbieter,
+[DE-302] —
+[DE-303] dienstliche E-Mail-Adresse.]
+[DE-304] (heading) Tabelle 2.B
+[DE-305] (heading) Informationen zur Gruppe
+[DE-306] ☐
+[DE-307] Ja
+[DE-308] ☐
+[DE-309] Nein
+[DE-310] ☐
+[DE-311] Ja
+[DE-312] ☐
+[DE-313] Nein
+[DE-314] —
+[DE-315] der Rechtsform entsprechend der Eintragung im Register des Landes, nach dessen Recht das Unternehmen gegründet wurde, falls zutreffend
+[DE-316] —
+[DE-317] der Rechtsträgerkennung (Legal Entity Identifier, LEI) entsprechend LEI-Code nach ISO 17442, falls zutreffend
+[DE-318] —
+[DE-319] der vollständigen Anschrift (d. h. Straße, Hausnummer, Postleitzahl, Stadt, Bundesland/Provinz) und des Landes]
+[DE-320] (heading) ABSCHNITT 2
+[DE-321] (heading) Angaben zu den bereitgestellten Daten
+[DE-322] ☐
+[DE-323] Vollständiges Orderbuch
+[DE-324] ☐
+[DE-325] Top of book
+[DE-326] ☐
+[DE-327] Letzter Verkauf
+[DE-328] ☐
+[DE-329] Auktionsungleichgewicht
+[DE-330] ☐
+[DE-331] Sonstige: (bitte angeben)
+[DE-332] (heading) ABSCHNITT 3
+[DE-333] (heading) Kosten
+[DE-334] (heading) 3.A Allgemeine Beschreibung des Systems
+[DE-335] (heading) 3.B Komponenten, die bei der Ermittlung der Kosten der Marktdaten berücksichtigt wurden
+[DE-336] (heading) 3.C Kosten der Marktdaten
+[DE-337] (heading) Tabelle zu den Gesamtkosten der für das Geschäftsjahr des Datenanbieters berechneten Daten
+[DE-338] (heading) ABSCHNITT 4
+[DE-339] (heading) Kundenkategorien
+[DE-340] ☐
+[DE-341] Ja
+[DE-342] ☐
+[DE-343] Nein
+[DE-344] (heading) ABSCHNITT 5
+[DE-345] (heading) Anagemessene Marge
+[DE-346] (heading) Marge pro Kundenkategorie
+[DE-347] (heading) ABSCHNITT 6
+[DE-348] (heading) Jährliche Kosten, Marge und Vertragsstrafen
+[DE-349] (heading) 6.A Marktdatenmarge
+[DE-350] (heading) 6.B Marktdaten im Vergleich zur Gesamtmarge
+[DE-351] Nur für die in Artikel 3 Absatz 2 Buchstabe c genannten Marktdatenanbieter
+[DE-352] (heading) ABSCHNITT 7
+[DE-353] (heading) Zzusatzliche Informationen
+[DE-354] ☐
+[DE-355] Ja
+[DE-356] ☐
+[DE-357] Nein
+[DE-358] ELI: http://data.europa.eu/eli/reg_del/2025/1156/oj
+[DE-359] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R1156
+TITLE: 
+[FR-00] (heading) RÈGLEMENT DÉLÉGUÉ (UE) 2025/1156 DE LA COMMISSION
+[FR-01] (heading) du 12 juin 2025
+[FR-02] (heading) complétant le règlement (UE) no 600/2014 du Parlement européen et du Conseil par des normes techniques de réglementation concernant l’obligation de mettre les données de marché à la disposition du public à des conditions commerciales raisonnables
+[FR-03] (heading) (Texte présentant de l’intérêt pour l’EEE)
+[FR-04] LA COMMISSION EUROPÉENNE,
+[FR-05] vu le traité sur le fonctionnement de l’Union européenne„
+[FR-06] vu le règlement (UE) no 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant le règlement (UE) no 648/2012 (1), et notamment son article 13, paragraphe 5, quatrième alinéa,
+[FR-07] considérant ce qui suit:
+[FR-08] (1)
+[FR-09] Pour avoir l’assurance que les données de marché seront fournies à des conditions commerciales raisonnables, selon des clauses contractuelles impartiales et équitables et de manière uniforme dans l’ensemble de l’Union, il est nécessaire de préciser les conditions que doivent respecter les opérateurs de marché et les entreprises d’investissement exploitant une plate-forme de négociation, les dispositifs de publication agréés (APA), les systèmes consolidés de publication (CTP) et les internalisateurs systématiques. Ces conditions doivent être définies de manière à garantir que l’obligation de fournir des données de marché à des conditions commerciales raisonnables soit suffisamment claire et effectivement respectée de manière uniforme, tout en tenant compte de la diversité des modes de fonctionnement et des structures de coûts des opérateurs de marché et des entreprises d’investissement qui exploitent une plate-forme de négociation, des APA, des CTP et des internalisateurs systématiques.
+[FR-10] (2)
+[FR-11] Pour avoir la garantie que les données de marché seront fournies à des conditions commerciales raisonnables, il est nécessaire de préciser comment calculer les coûts qui leur sont imputables. Seuls les coûts directement liés à la production et à la diffusion de ces données doivent être inclus dans ce calcul. Pour effectuer ce calcul, il y a lieu de distinguer plusieurs catégories de coûts, selon qu’il s’agit du coût des infrastructures utilisées pour produire et diffuser les données, du coût des actifs physiques et des logiciels assurant la connectivité nécessaire à cette production et à cette diffusion, des frais de personnel, de coûts financiers ou d’autres types de coûts, notamment des coûts administratifs liés à cette production et à cette diffusion. Pour éviter que des coûts ne soient comptabilisés deux fois, les coûts liés à la production et à la diffusion des données devraient chacun être affectés à une seule catégorie de coûts, en fonction de la nature du facteur de coût. Les frais d’audit ne devraient pas être inclus dans cette affectation des coûts de production et de diffusion des données de marché.
+[FR-12] (3)
+[FR-13] Les fournisseurs de données de marché, en particulier les plates-formes de négociation, proposent souvent différents services en dehors de la fourniture de données. Les coûts que supportent ces entités relèvent donc de catégories diverses: technologies et infrastructures, développement de logiciels, vente et commercialisation, analyse, recherche quantitative, fonctionnement ou conformité. Pour que les frais facturés pour la fourniture de données de marché correspondent à des conditions commerciales raisonnables, il est important de différencier, par exemple, les coûts imputables à l’activité principale de mise en relation d’acheteurs et de vendeurs des coûts directement imputables à la production et à la diffusion de telles données.
+[FR-14] (4)
+[FR-15] Il peut arriver que les actifs physiques, les logiciels, le personnel et les services administratifs soient partiellement affectés à la fourniture d’autres services sans lien direct avec la production ou la diffusion de données de marché. Dans ce cas, les coûts imputables à ces ressources partagées doivent être ventilés selon une méthode claire, en précisant dans quelle proportion chaque ressource contribue à la production et à la diffusion de données de marché. Les coûts financiers liés à ces ressources partagées doivent aussi être ventilés en fonction de la part de ces ressources qui est consacrée à la production et à la diffusion de telles données. Il convient de réexaminer chaque année la méthode utilisée pour ventiler les coûts, afin de vérifier qu’elle reste adaptée. Il convient que les fournisseurs de données de marché communiquent à l’autorité compétente concernée des justificatifs à l’appui de la méthode qu’ils ont retenue et des modifications qu’ils lui apportent.
+[FR-16] (5)
+[FR-17] La marge incluse dans les frais perçus par les fournisseurs de données de marché doit concilier la nécessité de préserver la viabilité commerciale de la production et de la diffusion de ces données pour ces fournisseurs et la nécessité d’assurer un accès aussi large que possible à ces données. Dans le cas des CTP, qui verront le jour dans les prochaines années, cette marge devrait être suffisante pour permettre d’assumer l’investissement de départ nécessaire et d’assurer leur viabilité commerciale jusqu’à ce qu’ils aient atteint une certaine maturité.
+[FR-18] (6)
+[FR-19] Pour avoir l’assurance que les données de marché seront fournies à des conditions commerciales raisonnables, il est nécessaire de préciser comment fixer la marge incluse dans les frais facturés pour ces données. Cette marge doit correspondre au bénéfice d’exploitation du fournisseur de données de marché, obtenu en déduisant de ses recettes toutes les dépenses liées à la production et à la diffusion de ces données. Ces dépenses doivent comprendre les coûts d’exploitation, tels que le coût des infrastructures, des actifs utilisés à des fins de connectivité ou du personnel employé à la production et à la diffusion des données, et les charges financières. Dans un but de plus grande transparence, la marge devrait être exprimée en pourcentage des coûts.
+[FR-20] (7)
+[FR-21] Pour que la marge incluse dans les frais perçus pour des données de marché soit raisonnable, il est nécessaire de préciser qu’elle ne doit pas être disproportionnée, par rapport au coût de production et de diffusion des données, et qu’elle doit être alignée sur les marges applicables à l’ensemble des activités du fournisseur.
+[FR-22] (8)
+[FR-23] Pour prévenir toute discrimination à l’égard des clients, les fournisseurs de données de marché doivent avoir des capacités modulables, de sorte que tous les clients puissent accéder rapidement aux données.
+[FR-24] (9)
+[FR-25] Ces dernières années, la possibilité d’appliquer des montants de frais différents, proportionnels à la valeur que les données de marché revêtent pour le client, a conduit à la création de plusieurs catégories de clients, un même client pouvant être classé simultanément dans plusieurs d’entre elles, avec à la clé un cumul de frais.
+[FR-26] (10)
+[FR-27] Pour que la fourniture des données de marché ait lieu à des conditions commerciales raisonnables, les fournisseurs de ces données devraient pouvoir définir des catégories de clients sur la base d’éléments factuels, notamment l’usage qui est fait des données ou la taille du client. Cette catégorisation devrait permettre à ces fournisseurs d’appliquer un traitement différencié à leurs clients en fonction de leurs caractéristiques factuelles. Les clients de chaque catégorie devraient pouvoir être clairement distingués des clients des autres catégories par un ou plusieurs éléments qui leur sont propres. Chaque client ne devrait relever que d’une seule catégorie. Les fournisseurs de données de marché pourraient par exemple créer des catégories de clients distinctes pour les redistributeurs de données, pour les clients professionnels et pour les clients non professionnels. Les critères utilisés pour créer des catégories de clients devraient être suffisamment généraux pour être applicables à tout un groupe de clients. Cette catégorisation devrait donc déboucher sur un nombre limité de catégories.
+[FR-28] (11)
+[FR-29] Pour que la fourniture des données de marché ait lieu à des conditions commerciales raisonnables, les frais facturés aux clients de chaque catégorie devraient couvrir le coût de la fourniture de ces données à ces clients et une marge raisonnable, exprimée en pourcentage de ce coût, qui devrait être la même pour tous les clients de cette catégorie. Les fournisseurs de données de marché devraient pouvoir facturer des frais différents pour des types de données différents (par exemple selon qu’il s’agit de données affichées ou non), en fonction de leur coût de production et de diffusion.
+[FR-30] (12)
+[FR-31] L’on a constaté ces dernières années une série de problèmes liés à l’inclusion, dans des contrats de fourniture de données de marché, de conditions générales préjudiciables aux clients. Certains de ces problèmes sont dus à la pratique consistant, pour les fournisseurs de données de marché, à imposer des obligations administratives coûteuses à leurs clients, notamment en leur demandant fréquemment de détailler l’utilisation qu’ils font de ces données. D’autres pratiques consistent à utiliser des termes ambigus dans les contrats de fourniture de données de marché, ou à modifier fréquemment ces derniers, ce qui oblige les clients à mobiliser des ressources pour les interpréter ou les réviser. Il est arrivé que des clients soient obligés de supprimer des données historiques de leurs systèmes à l’expiration d’un contrat, de payer des frais pour chaque site ou de respecter des restrictions inutiles concernant l’utilisation des données. De telles pratiques risquent d’imposer des coûts injustifiés aux utilisateurs des données de marché et devraient donc être interdites, si l’on veut que les conditions générales de ces contrats soient impartiales et équitables. Les exigences du présent règlement relatives aux clauses contractuelles équitables et impartiales devraient venir compléter les autres dispositions applicables du droit de l’Union, en particulier le règlement (UE) 2023/2854 du Parlement européen et du Conseil (2) (règlement sur les données), ainsi que d’autres règlements portant sur la protection des consommateurs, dont la directive 93/13/CEE du Conseil (3) (directive concernant les clauses abusives dans les contrats conclus avec les consommateurs).
+[FR-32] (13)
+[FR-33] Afin de renforcer la transparence, les fournisseurs de données de marché doivent veiller à ce que les conditions générales applicables à la fourniture de ces données soient formulées de manière claire et concise. Les clients doivent donc pouvoir les comprendre sans devoir consulter d’autres documents, à moins que ceux-ci ne leur soient clairement indiqués et qu’ils puissent les obtenir facilement.
+[FR-34] (14)
+[FR-35] Pour que les clients aient suffisamment de temps pour comprendre les modifications apportées à leur contrat de fourniture de données de marché et pour étudier et comparer les autres offres disponibles sur le marché, il convient, si les contrats autorisent les modifications unilatérales, que le fournisseur notifie toute modification de ce type au client 90 jours à l’avance. Afin d’éviter que des modifications unilatérales n’entraînent un surcroît de charges pour les clients, par exemple en augmentant les frais, les contrats devraient accorder aux clients un droit de résiliation sans pénalité en cas de modification unilatérale. La possibilité de résilier puis de renouveler un contrat ne devrait pas être utilisée par les fournisseurs de données de marché pour se soustraire au respect des garanties applicables en cas de modification unilatérale du contrat.
+[FR-36] (15)
+[FR-37] Pour que les clients qui achètent des données de marché auprès de plusieurs fournisseurs ou vendeurs différents n’aient pas à payer plusieurs fois pour les mêmes données, une offre de données de marché individualisée en fonction du client devrait être proposée aux clients qui en font la demande. Les CTP collectent des données auprès des plates-formes de négociation et des APA et les consolident en un flux électronique de données actualisé en continu qui fournit des données de marché essentielles et des données réglementaires. La fourniture de ces données par les CTP devrait donc être considérée comme distincte de la fourniture de données de marché par les plates-formes de négociation et les APA. Il s’ensuit que les CTP devraient pouvoir facturer des frais à un client pour des données de marché même si une plate-forme de négociation ou un APA lui en facture déjà.
+[FR-38] (16)
+[FR-39] Pour que les clients puissent obtenir des données de marché sans devoir acheter d’autres services, ces données devraient être proposées de manière dégroupée, indépendamment de tout autre service.
+[FR-40] (17)
+[FR-41] Les conditions générales relatives aux pénalités et aux audits ont été reconnues comme excessivement lourdes pour les clients acheteurs de données de marché et comme contribuant à porter le coût de ces données à un niveau supérieur à leur coût de production et de diffusion augmenté d’une marge raisonnable. Afin d’éviter les pénalités injustifiées, il ne devrait être possible d’infliger des pénalités que sur la base de preuves de violation du contrat de fourniture de données de marché. En outre, il convient que ces pénalités ne soient pas exagérément lourdes et que leur montant soit basé sur ce que le client aurait payé en l’absence de violation du contrat. De plus, pour permettre au client de prendre ses dispositions en temps utile pour éviter que la violation de contrat ne se reproduise, le fournisseur de données de marché devrait imposer la pénalité dans un délai raisonnable après cette violation. Ce délai raisonnable ne devrait pas dépasser cinq ans à compter de la date de notification d’un audit. Cette durée correspond à la durée de conservation d’enregistrements imposée aux entreprises d’investissement par l’article 16 de la directive 2014/65/UE du Parlement européen et du Conseil (4).
+[FR-42] (18)
+[FR-43] À l’heure actuelle, les contrats de fourniture de données de marché prévoient des audits qui sont lourds pour les clients en raison de leur fréquence, de leur longueur et de la charge de la preuve qu’ils leur imposent. Pour que ces contrats soient équitables et impartiaux, il conviendrait que lorsqu’ils prévoient la possibilité pour le fournisseur de demander des audits, leurs clauses exigent que l’audit repose sur des indications précises et crédibles d’une présumée violation commise pas plus de cinq ans avant la date de notification de l’audit. En outre, pour réduire les risques de partialité et accroître l’équité, les fournisseurs de données de marché qui conduisent un audit ne devraient pouvoir exiger que les informations nécessaires pour recueillir des éléments de preuve concernant l’infraction alléguée.
+[FR-44] (19)
+[FR-45] Pour permettre aux clients et aux autorités compétentes de vérifier si des données de marché sont fournies à des conditions commerciales raisonnables, les fournisseurs de ces données devraient publier en termes clairs et dépourvus d’ambiguïté toutes les informations pertinentes concernant leur offre. Ces informations devraient permettre aux clients et aux autorités compétentes de comprendre les politiques appliquées en matière de données de marché, notamment la manière dont est déterminé le niveau des frais pour ces données, et leur contenu, leur format et leur terminologie uniformisés. Les fournisseurs devraient fournir à l’autorité compétente, à sa demande, les informations relatives au coût total de production et de diffusion des données et à la marge raisonnable qu’ils appliquent, sous un format harmonisé.
+[FR-46] (20)
+[FR-47] Afin de permettre aux clients et aux autorités compétentes de comprendre comment sont calculés les frais, la politique en matière de données de marché devrait indiquer l’unité de comptage utilisée pour facturer les frais aux clients. Cette unité de comptage peut différer selon le type de données de marché (par exemple, les données affichées et les données non affichées), mais il ne doit y avoir qu’une seule unité de comptage par type de données. L’unité de comptage doit être liée aux coûts supportés pour fournir les données de marché.
+[FR-48] (21)
+[FR-49] Il est nécessaire, pour garantir la bonne mise en œuvre du présent règlement, de prévoir une date d’application différée, afin de laisser aux acteurs du marché agréés avant sa date d’entrée en vigueur le temps de reformuler leurs contrats, de les négocier et de les conclure, de manière à réduire le plus possible les risques de perturbations. Étant donné qu’il n’existe pas actuellement de CTP agréé et opérationnel, il n’est pas nécessaire de prévoir de date d’application différée pour ces systèmes.
+[FR-50] (22)
+[FR-51] Tout traitement de données à caractère personnel aux fins du présent règlement doit être effectué conformément au droit de l’Union en matière de protection des données à caractère personnel. À cet égard, tout traitement de données à caractère personnel effectué par des autorités nationales compétentes en application du présent règlement doit être effectué conformément au règlement (UE) 2016/679 du Parlement européen et du Conseil (5) et aux exigences nationales relatives à la protection des personnes physiques à l’égard du traitement des données à caractère personnel. Tout traitement de données à caractère personnel effectué par l’Autorité européenne des marchés financiers (AEMF) en application du présent règlement doit être effectué conformément au règlement (UE) 2018/1725 du Parlement européen et du Conseil (6).
+[FR-52] (23)
+[FR-53] Le présent règlement se fonde sur les projets de normes techniques de réglementation soumis à la Commission par l’AEMF.
+[FR-54] (24)
+[FR-55] L’AEMF a procédé à des consultations publiques ouvertes sur les projets de normes techniques de réglementation sur lesquels se fonde le présent règlement, analysé les coûts et avantages potentiels que ceux-ci impliquent et sollicité l’avis du groupe des parties intéressées au secteur financier institué par l’article 37 du règlement (UE) no 1095/2010 du Parlement européen et du Conseil (7).
+[FR-56] (25)
+[FR-57] Le Contrôleur européen de la protection des données a été consulté conformément à l’article 42, paragraphe 1, du règlement (UE) 2018/1725 et fait part de ses observations formelles le 17 mars 2025,
+[FR-58] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-59] (heading) CHAPITRE I
+[FR-60] (heading) DÉFINITIONS
+[FR-61] (heading) Article premier
+[FR-62] Aux fins du présent règlement, on entend par:
+[FR-63] a)
+[FR-64] «client de données de marché»: la personne physique ou morale qui signe un contrat de fourniture de données de marché et à qui sont facturés les frais de fourniture de ces données;
+[FR-65] b)
+[FR-66] «données de marché»: les informations publiées conformément aux articles 3 et 4, aux articles 6 à 11 bis et aux articles 14, 20, 21, 27 octies et 27 nonies du règlement (UE) no 600/2014 par les opérateurs de marché et les entreprises d’investissement exploitant une plate-forme de négociation, les dispositifs de publication agréés (APA), les fournisseurs de systèmes consolidés de publication (CTP) et les internalisateurs systématiques;
+[FR-67] c)
+[FR-68] «données de marché différées»: les données de marché mises à disposition 15 minutes après leur publication conformément à l’article 13, paragraphe 2, du règlement (UE) no 600/2014;
+[FR-69] d)
+[FR-70] «fournisseur de données de marché»: un opérateur de marché ou une entreprise d’investissement exploitant une plate-forme de négociation, un APA, un CTP ou un internalisateur systématique qui exerce une activité commerciale de diffusion de données de marché auprès de clients;
+[FR-71] e)
+[FR-72] «coût total»: le total des coûts supportés par le fournisseur de données de marché et directement liés à la production et à la diffusion de données de marché;
+[FR-73] f)
+[FR-74] «bénéfice d’exploitation»: le résultat obtenu par le fournisseur de données de marché en déduisant le total de ses coûts des recettes générées par la production et la diffusion de données de marché;
+[FR-75] g)
+[FR-76] «contrat de fourniture de données de marché»: tout accord, conclu entre le fournisseur de données de marché et le client de données de marché, relatif à la fourniture de données de marché et conforme aux informations et aux frais publiés dans la politique en matière de données de marché;
+[FR-77] h)
+[FR-78] «politique en matière de données de marché»: le ou les documents du fournisseur de données de marché qui contiennent les informations relatives à la fourniture de données de marché, conformément au chapitre V du présent règlement;
+[FR-79] i)
+[FR-80] «frais individualisés par client»: un modèle de facturation de frais pour des données de marché qui permet aux clients d’éviter une facturation multiple si les données ont été obtenues par l’intermédiaire de plusieurs fournisseurs ou redistributeurs de données de marché.
+[FR-81] (heading) CHAPITRE II
+[FR-82] (heading) CALCUL DU COÛT TOTAL ET DE LA MARGE APPLICABLE POUR LA FOURNITURE DE DONNÉES DE MARCHÉ
+[FR-83] (heading) Article 2
+[FR-84] 1. Les fournisseurs de données de marché calculent le total de leurs coûts par exercice comptable. Ce calcul englobe les catégories de coûts suivantes:
+[FR-85] a)
+[FR-86] les coûts d’infrastructure imputables aux actifs physiques, aux licences et locations de services de logiciels ou à toute autre infrastructure nécessaire à la production et à la diffusion de données de marché;
+[FR-87] b)
+[FR-88] les coûts de connectivité imputables aux actifs physiques et aux licences et locations de services de logiciels qui assurent la connectivité nécessaire à la production et à la diffusion de données de marché;
+[FR-89] c)
+[FR-90] le coût du personnel affecté à la production et à la diffusion de données de marché;
+[FR-91] d)
+[FR-92] les coûts financiers, y compris les amortissements et le coût du capital finançant les services de données de marché;
+[FR-93] e)
+[FR-94] les autres coûts, y compris les coûts administratifs nécessaires à la production et à la diffusion de données de marché.
+[FR-95] 2. Les coûts d’infrastructure qui sont partagés avec d’autres services sans lien direct avec la production et la diffusion de données de marché sont répartis en fonction de l’utilisation que fait chaque service de l’infrastructure concernée.
+[FR-96] 3. Les coûts de connectivité qui sont partagés avec d’autres services sans lien direct avec la production et la diffusion de données de marché sont répartis en fonction de l’utilisation que fait chaque service du cadre de connectivité concerné.
+[FR-97] 4. Le coût du personnel partiellement affecté à la production et à la diffusion de données de marché est réparti en fonction de la part de son travail que ce personnel consacre à la production et à la diffusion de données de marché.
+[FR-98] 5. Les coûts financiers liés aux infrastructures, à la connectivité et au personnel qui sont partagés avec d’autres services sans lien direct avec la production et la diffusion de données de marché sont répartis en fonction de l’utilisation des actifs et services concernés.
+[FR-99] 6. Les fournisseurs de données de marché doivent pouvoir expliquer tout autre coût qu’ils attribuent à la production et à la diffusion de données de marché et justifier la prise en compte de ce coût.
+[FR-100] 7. Les fournisseurs de données de marché réexaminent chaque année la méthode qu’ils utilisent pour la répartition des coûts prévue aux paragraphes 2 à 6.
+[FR-101] (heading) Article 3
+[FR-102] 1. La marge raisonnable appliquée pour les données de marché constitue le bénéfice d’exploitation.
+[FR-103] 2. La marge raisonnable appliquée pour les données de marché:
+[FR-104] a)
+[FR-105] est fixée en pourcentage du total des coûts;
+[FR-106] b)
+[FR-107] ne dépasse pas de manière disproportionnée le total des coûts;
+[FR-108] c)
+[FR-109] pour les fournisseurs de données de marché qui proposent des services autres que la production et la diffusion de données de marché, est raisonnablement comparable au bénéfice d’exploitation attribuable à l’ensemble des activités du fournisseur.
+[FR-110] 3. La marge raisonnable est obtenue en fixant les frais de fourniture de données de marché à un niveau permettant l’accès aux données au plus grand nombre possible de clients de données de marché.
+[FR-111] (heading) CHAPITRE III
+[FR-112] (heading) ACCÈS NON DISCRIMINATOIRE
+[FR-113] (heading) Article 4
+[FR-114] 1. Les fournisseurs de données de marché accordent l’accès à ces données sur une base non discriminatoire en ce qui concerne les frais, les conditions générales en matière d’accès, les dispositifs techniques et les canaux de distribution.
+[FR-115] 2. Les fournisseurs de données de marché appliquent le même barème de frais et les mêmes conditions générales d’accès aux données de marché à tous les clients qui sollicitent cet accès.
+[FR-116] 3. Les fournisseurs de données de marché disposent de capacités modulables afin de garantir en permanence aux clients de données de marché un accès rapide à ces données sur une base non discriminatoire.
+[FR-117] 4. Les fournisseurs de données de marché proposent aux clients le même ensemble d’options relatives aux dispositifs techniques et veillent à ce que ces dispositifs n’entraînent pas de discrimination ni d’avantage ou désavantage déloyal.
+[FR-118] 5. Les fournisseurs de données de marché doivent pouvoir justifier par des contraintes techniques avérées toute divergence entre les solutions proposées pour accéder aux données de marché.
+[FR-119] (heading) Article 5
+[FR-120] 1. Les fournisseurs de données de marché ne peuvent pratiquer une différenciation tarifaire que si celle-ci est déterminée sur la base d’une catégorisation des clients, et pour autant que toutes les conditions suivantes soient remplies:
+[FR-121] a)
+[FR-122] les critères utilisés pour définir ces catégories reposent sur des éléments factuels, facilement vérifiables et suffisamment généraux pour être applicables à tout un groupe de clients;
+[FR-123] b)
+[FR-124] la marge établie pour les données de marché conformément à l’article 3 est la même pour tous les clients d’une même catégorie;
+[FR-125] c)
+[FR-126] les différences entre les catégories sont claires et les clients sont en mesure de comprendre de quelle catégorie ils relèvent;
+[FR-127] d)
+[FR-128] chaque client ne relève que d’une seule catégorie.
+[FR-129] 2. Si la fourniture de données de marché à un même client entraîne différents surcoûts importants pour le fournisseur des données, celui-ci peut ajouter aux frais applicables une majoration déterminée en fonction des surcoûts supportés.
+[FR-130] 3. Les fournisseurs de données de marché ne peuvent accorder de remises ou d’autres réductions temporaires de frais que si ces remises ou réductions reposent sur des éléments factuels, facilement vérifiables et suffisamment généraux pour se rapporter à plus d’un client.
+[FR-131] (heading) Article 6
+[FR-132] Les fournisseurs de données de marché veillent à ce que les données de marché, y compris les données de marché différées, soient envoyées simultanément par tous les canaux de distribution.
+[FR-133] (heading) CHAPITRE IV
+[FR-134] (heading) CLAUSES CONTRACTUELLES IMPARTIALES ET ÉQUITABLES
+[FR-135] (heading) Article 7
+[FR-136] 1. Préalablement à la conclusion d’un contrat de fourniture de données de marché, le fournisseur de données de marché communique aux clients de données de marché, lorsqu’ils en font la demande, toutes les informations qui portent sur les frais réels et les dispositions applicables à ces clients et qui leur sont nécessaires pour comparer les offres de données de marché disponibles sur le marché et décider en connaissance de cause de l’opportunité de conclure le contrat en question.
+[FR-137] 2. Les informations mentionnées au paragraphe 1 concordent avec les frais annoncés dans la politique en matière de données de marché.
+[FR-138] (heading) Article 8
+[FR-139] 1. Le contrat de fourniture de données de marché assure l’équilibre des droits et des obligations des parties au contrat et respecte les exigences de bonne foi.
+[FR-140] 2. Les parties au contrat de fourniture de données de marché s’abstiennent de se livrer à des demandes ou à des transmissions d’informations fréquentes ou portant sur de gros volumes, si elles ne sont pas nécessaires pour la bonne exécution du contrat, ou à d’autres pratiques qui entraînent des surcoûts injustifiés pour l’une des parties.
+[FR-141] (heading) Article 9
+[FR-142] 1. Le contrat de fourniture de données de marché énonce de manière claire et concise les conditions générales applicables à la fourniture des données et permet au client de comprendre facilement les obligations et les droits qui en découlent.
+[FR-143] 2. Le contrat de fourniture de données de marché utilise des définitions et des termes clairs et compréhensibles et emploie la terminologie de la politique en matière de données de marché visée à l’article 18.
+[FR-144] (heading) Article 10
+[FR-145] Les fournisseurs de données de marché veillent à ce que les clauses du contrat de fourniture de données de marché soient conformes aux informations fournies dans la politique en matière de données de marché qu’ils ont publiée.
+[FR-146] (heading) Article 11
+[FR-147] Les conditions générales qui, dans des contrats de fourniture de données de marché, peuvent entraîner des frais supplémentaires ou des augmentations de frais, y compris des ajustements liés à l’inflation, sont clairement exposées dans ces contrats.
+[FR-148] (heading) Article 12
+[FR-149] 1. Les fournisseurs de données de marché prennent leurs dispositions pour garantir que chaque fourniture de données de marché ne soit facturée qu’une seule fois.
+[FR-150] 2. À cette fin, lorsque des données de marché ont été obtenues par l’intermédiaire de plusieurs fournisseurs ou redistributeurs de données de marché, les fournisseurs de données de marché offrent la possibilité de ne facturer des frais qu’une seule fois par client pour les mêmes données de marché.
+[FR-151] (heading) Article 13
+[FR-152] Les fournisseurs de données de marché ne groupent pas la fourniture de ces données avec d’autres services.
+[FR-153] (heading) Article 14
+[FR-154] 1. Les fournisseurs de données de marché indiquent clairement, dans le contrat de fourniture de données de marché, les violations des droits et obligations découlant de ce contrat qui donnent lieu à des pénalités.
+[FR-155] 2. Le montant des pénalités ne dépasse pas de manière déraisonnable les frais que le client aurait payés s’il avait respecté le contrat de fourniture de données de marché.
+[FR-156] 3. Une demande de paiement d’une pénalité ne peut être faite que dans un laps de temps raisonnable après la commission de la violation, qui ne peut dépasser cinq ans à compter de la date de notification d’un audit, et elle doit se baser sur des preuves manifestes de cette violation.
+[FR-157] (heading) Article 15
+[FR-158] S’il est prévu dans le contrat de fourniture de données de marché que le fournisseur des données puisse demander des audits pour établir s’il y eu violation du contrat, les clauses du contrat stipulent:
+[FR-159] a)
+[FR-160] que la demande d’audit repose sur des indices précis et crédibles d’une possible violation commise pas plus de cinq ans avant la date de notification de l’audit;
+[FR-161] b)
+[FR-162] que les documents et les informations demandées au client de données de marché se limitent à ce qui est nécessaire pour recueillir des preuves de la violation alléguée.
+[FR-163] (heading) Article 16
+[FR-164] 1. Si les conditions générales d’un contrat de fourniture de données de marché permettent au fournisseur des données de modifier unilatéralement les frais ou les conditions applicables à cette fourniture, cette modification est notifiée au client de données de marché 90 jours au moins avant d’entrer en vigueur.
+[FR-165] 2. Si les modifications mentionnées au paragraphe 1 se traduisent par des frais et des conditions moins avantageuses pour le client, ce dernier a le droit de résilier le contrat sans encourir de frais ou de pénalités supplémentaires. Ce droit est précisé dans le contrat de fourniture de données de marché.
+[FR-166] (heading) CHAPITRE V
+[FR-167] (heading) CONTENU, FORMAT ET TERMINOLOGIE DES POLITIQUES EN MATIÈRE DE DONNÉES DE MARCHÉ
+[FR-168] (heading) Article 17
+[FR-169] 1. Les fournisseurs de données de marché mettent à la disposition du public une politique en matière de données de marché qui apporte, en termes clairs et dépourvus d’ambiguïté, toutes les informations pertinentes concernant leur offre de données de marché. Ces informations comprennent:
+[FR-170] a)
+[FR-171] le barème des frais de fourniture des données de marché;
+[FR-172] b)
+[FR-173] les conditions générales régissant la fourniture des données de marché, y compris les services indirects nécessaires à l’accès aux données de marché;
+[FR-174] c)
+[FR-175] les conditions générales régissant les audits visés à l’article 15.
+[FR-176] 2. Les informations sur l’offre de données de marché publiées dans la politique en matière de données de marché permettent aux clients de comprendre les frais et les conditions générales qui leur sont applicables, préalablement à la conclusion d’un contrat de fourniture de données de marché.
+[FR-177] (heading) Article 18
+[FR-178] Outre les définitions pertinentes figurant à l’article 1er, les fournisseurs de données de marché adoptent la terminologie suivante dans leur politique en matière de données de marché et leurs barèmes de frais:
+[FR-179] a)
+[FR-180] «unité de comptage» désigne l’unité qui est utilisée pour mesurer le niveau de fourniture de données de marché à facturer au client et qui est appliquée à des fins tarifaires; le cas échéant, l’unité de comptage peut opérer une distinction entre données affichées et données non affichées, ou entre d’autres types de données;
+[FR-181] b)
+[FR-182] «client professionnel» désigne un client qui fournit un service financier réglementé ou exerce une activité financière réglementée ou qui fournit un service à des tiers;
+[FR-183] c)
+[FR-184] «client non professionnel» désigne un client qui ne répond pas à la définition du client professionnel donnée au point b);
+[FR-185] d)
+[FR-186] «données affichées» désigne des données de marché fournies à l’aide d’un moniteur ou d’un écran et lisibles par l’être humain;
+[FR-187] e)
+[FR-188] «données non affichées» désigne toutes les données de marché qui ne répondent pas à la définition des données affichées donnée au point d);
+[FR-189] f)
+[FR-190] «données historiques» désigne les données de marché qui se rapportent à une période antérieure au jour ouvrable précédent et qui sont archivées et stockées par le fournisseur de données de marché.
+[FR-191] (heading) Article 19
+[FR-192] 1. Les fournisseurs de données de marché mettent leur politique en matière de données de marché à disposition sur leurs sites web gratuitement, sur une base non discriminatoire et sous une forme aisément accessible. Si leur politique en matière de données de marché se compose de plusieurs documents, les fournisseurs de données de marché l’indiquent clairement et font en sorte que tous ces documents soient accessibles en un seul et même emplacement de leur site web.
+[FR-193] 2. Les fournisseurs de données de marché mettent leurs politiques en matière de données de marché des cinq années précédentes à disposition sur leur site web gratuitement, sur une base non discriminatoire et sous une forme aisément accessible et veillent à ce que la date et l’heure de publication et d’entrée en application de ces politiques soient clairement indiquées.
+[FR-194] (heading) Article 20
+[FR-195] 1. Les fournisseurs de données de marché indiquent dans leur politique en matière de données de marché, au moyen du modèle figurant à l’annexe I, les frais afférents à ces données, par unité de comptage utilisée pour mesurer la fourniture de données de marché.
+[FR-196] 2. Le fournisseur de données de marché n’utilise, pour un même type de données de marché, dont, le cas échéant, les données affichées et les données non affichées, qu’une seule unité de comptage basée sur les coûts de production et de distribution du type de données concerné.
+[FR-197] (heading) Article 21
+[FR-198] 1. Les fournisseurs de données de marché publient leur politique en matière de données de marché en utilisant le modèle fourni à l’annexe I. Ce modèle ne doit servir pour aucune autre information.
+[FR-199] 2. Les informations données par les fournisseurs de données de marché dans le cadre de leur politique en la matière sont toutes présentées de manière uniforme et avec le même niveau de détail et permettent de comparer facilement les offres aux clients de données de marché. Les informations sur les données pré- et post-négociation sont fournies séparément.
+[FR-200] (heading) Article 22
+[FR-201] 1. Les fournisseurs de données de marché incluent dans leur politique en matière de données de marché un résumé de la manière dont a été fixé le niveau des frais pour ces données, et une explication plus détaillée de la méthode employée pour comptabiliser les coûts.
+[FR-202] 2. L’explication de la méthode de comptabilisation des coûts comprend, au minimum, la liste de tous les types de coûts inclus dans les frais de fourniture des données de marché, avec des exemples de ces coûts, ainsi que les principes d’allocation et les clés de répartition des coûts partagés avec d’autres services sans lien direct avec la production et la diffusion de données de marché.
+[FR-203] 3. Les fournisseurs de données de marché indiquent s’ils incluent une marge dans les frais de fourniture des données de marché et expliquent comment ils veillent à ce que leurs marges soient raisonnables.
+[FR-204] 4. Les fournisseurs de données de marché mettent à jour les informations visées aux paragraphes 1, 2 et 3 du présent article immédiatement après avoir achevé le réexamen prévu par l’article 2, paragraphe 7.
+[FR-205] (heading) CHAPITRE VI
+[FR-206] (heading) ACCESSIBILITÉ, CONTENU ET FORMAT DES DONNÉES DE MARCHÉ DIFFÉRÉES
+[FR-207] (heading) Article 23
+[FR-208] Les opérateurs de marché et les entreprises d’investissement exploitant une plate-forme de négociation, les APA et les internalisateurs systématiques donnent accès aux données de marché différées à tous les clients sur une base non discriminatoire, sans exiger aucun type d’enregistrement.
+[FR-209] (heading) Article 24
+[FR-210] Les opérateurs de marché et les entreprises d’investissement exploitant une plate-forme de négociation, les APA et les internalisateurs systématiques mettent à la disposition du public les données de marché différées de tous les systèmes qu’ils exploitent, en respectant les critères suivants:
+[FR-211] a)
+[FR-212] les données de marché pré-négociation différées contiennent les meilleurs prix acheteurs et vendeurs disponibles sur le moment et l’importance des positions de négociation à ces prix;
+[FR-213] b)
+[FR-214] les données de marché post-négociation différées contiennent tous les champs pertinents aux fins de la transparence post-négociation tels que précisés dans les règlements délégués (UE) 2017/587 (8) et (UE) 2017/583 (9) de la Commission, à l’exception de tout autre champ.
+[FR-215] (heading) Article 25
+[FR-216] Les opérateurs de marché et les entreprises d’investissement exploitant une plate-forme de négociation, les APA et les internalisateurs systématiques mettent à la disposition du public les données de marché différées dans un format adapté aux besoins des clients, et pendant un laps de temps suffisant, comme suit:
+[FR-217] a)
+[FR-218] les données de marché pré-négociation différées sont mises à disposition, dans un format lisible par machine et par l’être humain, jusqu’au jour ouvrable suivant inclus;
+[FR-219] b)
+[FR-220] les données de marché post-négociation différées sont fournies dans un format lisible par machine et par l’être humain et sont mises à disposition dans des programmes d’utilisation courante qui permettent aux clients d’automatiser l’extraction de données.
+[FR-221] Aux fins du point b), les données post-négociation différées sont mises à disposition dans un même fichier pour l’ensemble des instruments négociés ou pour chaque catégorie d’instruments, ce fichier ne contenant que ces données différées. Pour chaque jour de négociation, les données sont mises à disposition dans un même fichier.
+[FR-222] Le fichier quotidien visé au deuxième alinéa est actualisé toutes les minutes. S’il s’écoule plus d’une minute entre deux communications de données, ce fichier est actualisé dès que les données de marché remplissent les conditions pour être publiées en différé. Il est mis à disposition au moins jusqu’à la fin du jour ouvrable suivant, afin de permettre l’extraction de données par les clients.
+[FR-223] (heading) CHAPITRE VII
+[FR-224] (heading) CONTENU, FORMAT ET TERMINOLOGIE DES INFORMATIONS À FOURNIR AUX AUTORITÉS COMPÉTENTES
+[FR-225] (heading) Article 26
+[FR-226] 1. Les fournisseurs de données de marché fournissent aux autorités compétentes, sur demande, des informations sur le total de leurs coûts et sur les marges raisonnables qu’ils appliquent, tels que visés au chapitre II, à l’aide du modèle fourni à l’annexe II.
+[FR-227] 2. Les informations fournies aux autorités compétentes comprennent:
+[FR-228] a)
+[FR-229] des informations détaillées aux fins de l’identification du fournisseur de données de marché et, le cas échéant, du groupe dont il fait partie;
+[FR-230] b)
+[FR-231] des informations détaillées sur le type de données de marché proposées;
+[FR-232] c)
+[FR-233] des informations détaillées sur le coût total, comprenant les éléments suivants:
+[FR-234] i)
+[FR-235] une description des infrastructures essentielles utilisées par le fournisseur de données de marché;
+[FR-236] ii)
+[FR-237] les composantes de cette infrastructure qui sont pertinentes pour déterminer le coût total;
+[FR-238] iii)
+[FR-239] l’indication des coûts imputables à la production et à la diffusion de données de marché;
+[FR-240] d)
+[FR-241] la marge raisonnable appliquée;
+[FR-242] e)
+[FR-243] des explications sur le mode de détermination du niveau des frais;
+[FR-244] f)
+[FR-245] en cas de différenciation tarifaire, une explication de la manière dont les coûts et les marges sont répartis, le cas échéant, entre les différentes catégories de clients;
+[FR-246] g)
+[FR-247] toute autre information ou pièce justificative jugée utile à l’examen des coûts totaux et des marges raisonnables par l’autorité compétente.
+[FR-248] (heading) CHAPITRE VIII
+[FR-249] (heading) DISPOSITIONS FINALES
+[FR-250] (heading) Article 27
+[FR-251] Pour les opérateurs de marché et les entreprises d’investissement exploitant une plate-forme de négociation, les APA et les internalisateurs systématiques agréés avant le 23 novembre 2025, le présent règlement est applicable à partir du 23 août 2026.
+[FR-252] (heading) Article 28
+[FR-253] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-254] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-255] Fait à Bruxelles, le 12 juin 2025.
+[FR-256] (heading) ANNEXE I
+[FR-257] (heading) Modèle pour la publication de la politique en matière de données de marché
+[FR-258] i)
+[FR-259] le barème des frais de fourniture des données de marché;
+[FR-260] ii)
+[FR-261] les conditions générales régissant la fourniture des données de marché, y compris les services indirects nécessaires à l’accès aux données de marché;
+[FR-262] iii)
+[FR-263] les conditions générales régissant les audits visés à l’article 15.]
+[FR-264] i)
+[FR-265] les frais pour les données de marché pré-négociation et post-négociation, par unité de comptage;
+[FR-266] ii)
+[FR-267] les catégories de clients et les critères utilisés pour les définir;
+[FR-268] iii)
+[FR-269] les politiques en matière de remises;
+[FR-270] iv)
+[FR-271] les frais pour les autres sous-ensembles d’informations, y compris ceux requis par le niveau de désagrégation des données appliqué conformément au règlement délégué (UE) 2017/572 de la Commission;
+[FR-272] v)
+[FR-273] les autres conditions contractuelles.
+[FR-274] 1)
+[FR-275] Nombre d’instruments couverts
+[FR-276] 2)
+[FR-277] Volume d’échanges total concernant les instruments couverts
+[FR-278] 3)
+[FR-279] Ratio entre données de marché pré- et post-négociation
+[FR-280] 1)
+[FR-281] Liste des types de coûts selon l’article 2 du présent règlement
+[FR-282] 2)
+[FR-283] Clés de répartition (en %)
+[FR-284] 3)
+[FR-285] Principes d’allocation
+[FR-286] 4)
+[FR-287] Veuillez expliquer si une marge est incluse et comment vous garantissez qu’elle est raisonnable
+[FR-288] (heading) ANNEXE II
+[FR-289] (heading) Modèle pour les informations à fournir à l’autorité compétente conformément à l’article 13, paragraphe 4, du règlement (UE) no 600/2014
+[FR-290] (heading) SECTION 1
+[FR-291] (heading) Fournisseur de données de marché communiquant les informations
+[FR-292] (heading) Tableau 1.A
+[FR-293] (heading) Informations générales
+[FR-294] —
+[FR-295] de la forme juridique indiquée dans le registre du pays d’immatriculation, le cas échéant, et
+[FR-296] —
+[FR-297] du code identifiant d’entité légale (code LEI — Legal Entity Identifier) selon la norme ISO 17442, le cas échéant.]
+[FR-298] —
+[FR-299] prénom(s) et nom de famille,
+[FR-300] —
+[FR-301] poste occupé au sein du fournisseur de données de marché,
+[FR-302] —
+[FR-303] adresse de courrier électronique professionnelle.]
+[FR-304] (heading) Tableau 2.B
+[FR-305] (heading) Informations sur le groupe
+[FR-306] ☐
+[FR-307] Oui
+[FR-308] ☐
+[FR-309] Non
+[FR-310] ☐
+[FR-311] Oui
+[FR-312] ☐
+[FR-313] Non
+[FR-314] —
+[FR-315] de la forme juridique indiquée dans le registre du pays d’immatriculation, le cas échéant, et
+[FR-316] —
+[FR-317] du code identifiant d’entité légale (LEI) selon la norme ISO 17442, le cas échéant.
+[FR-318] —
+[FR-319] Adresse complète (par exemple: rue, numéro, code postal, ville, État/province) et pays.]
+[FR-320] (heading) SECTION 2
+[FR-321] (heading) Informations sur les données fournies
+[FR-322] ☐
+[FR-323] intégralité du carnet d’ordres
+[FR-324] ☐
+[FR-325] haut du carnet d’ordres
+[FR-326] ☐
+[FR-327] dernière vente
+[FR-328] ☐
+[FR-329] déséquilibre des enchères
+[FR-330] ☐
+[FR-331] autre (veuillez préciser):
+[FR-332] (heading) SECTION 3
+[FR-333] (heading) Coûts
+[FR-334] (heading) 3.A Description générale du système
+[FR-335] (heading) 3.B Composantes prises en compte pour déterminer le coût des données de marché
+[FR-336] (heading) 3.C Coût des données de marché
+[FR-337] (heading) Tableau de synthèse du coût global des données calculé sur l’exercice comptable par le fournisseur de données
+[FR-338] (heading) SECTION 4
+[FR-339] (heading) Catégories de clients
+[FR-340] ☐
+[FR-341] Oui
+[FR-342] ☐
+[FR-343] Non
+[FR-344] (heading) SECTION 5
+[FR-345] (heading) Marge raisonnable
+[FR-346] (heading) Marge appliquée, par catégorie de clients
+[FR-347] (heading) SECTION 6
+[FR-348] (heading) Coût, marge et pénalités de l’exercice
+[FR-349] (heading) 6.A Marge appliquée pour les données de marché
+[FR-350] (heading) 6.B Données de marché comparées à la marge totale
+[FR-351] Uniquement pour les fournisseurs de données de marché visés à l’article 3, paragraphe 2, point c)
+[FR-352] (heading) SECTION 7
+[FR-353] (heading) Informations supplémentaires
+[FR-354] ☐
+[FR-355] Oui
+[FR-356] ☐
+[FR-357] Non
+[FR-358] ELI: http://data.europa.eu/eli/reg_del/2025/1156/oj
+[FR-359] ISSN 1977-0693 (electronic edition)

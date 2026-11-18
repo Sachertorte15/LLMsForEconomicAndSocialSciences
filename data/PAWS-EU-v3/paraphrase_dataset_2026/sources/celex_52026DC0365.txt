@@ -1,0 +1,2149 @@
+# RELEASE celex_52026DC0365
+
+## EN  http://publications.europa.eu/resource/cellar/6b293b2b-791e-11f1-bf5e-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL Long-term forecast of future inflows and outflows of the EU budget (2027-2034)
+[EN-00] (heading) Long-term forecast of future inflows and outflows of the EU budget (2027-2034)
+[EN-01] (heading) Table of Contents
+[EN-02] This report projects the inflows and outflows of the EU budget in accordance with Article 253(1)(c) of the Financial Regulation I . This sixth II edition forecasts the revenue and expenditure stemming from the Multiannual Financial Framework (MFF) 2021-2027 III , and the 2028-2034 MFF based on the Commission’s proposal for the next MFF IV for payments on 2028-2034 commitments.
+[EN-03] On the expenditure side, the report forecasts payments arising from commitments entered into under the current and previous MFFs, including the stock of outstanding commitments (RAL) expected at the end of 2027. As in last year’s report, it also projects payments related to commitments that would be entered into under the 2028-2034 MFF on the basis of the Commission proposal for the next MFF.
+[EN-04] Revenue for 2027 is based on the draft budget 2027. Revenue as of 2028 is forecast based on the 2025 Commission proposal for a new Own Resources Decision V . The revenue projections also consider the Agreement on the withdrawal of the United Kingdom of Great Britain and Northern Ireland from the European Union and the European Atomic Energy Community VI (‘Withdrawal Agreement’).
+[EN-05] The estimates for payments presented in this report are based on the revised expenditure ceilings (technical adjustment of the MFF for 2027) VII and the commitment appropriations included in the draft budget for 2027 VIII , which incorporates the programme-specific adjustments under Article 5 of the MFF Regulation IX (MFFR) X as well as re-use of decommitments under Article 15(3) XI of the Financial Regulation.
+[EN-06] As regards NextGenerationEU, all net borrowing to finance new disbursements will be completed by the end of 2026. Subsequently, only minor amounts, mainly for administrative expenditure will be made. NextGenerationEU disbursements fall outside of the scope of this report, which covers the period as of 2027.
+[EN-07] Over the period 2027-2034, payments are estimated at EUR 2 173 billion XII . The estimated annual average of outflows of the EU budget is EUR 272 billion.
+[EN-08] They are composed of:
+[EN-09] Payments on commitments made in the MFF 2021-2027 are paid partly in 2027 and partly in the MFF 2028-2034, for an estimated total of EUR 527 billion, or EUR 75.3 billion on average for 2027-2033. Around 40% of those payments, i.e. EUR 210 billion are expected in 2027 in line with the draft budget proposal. The remaining EUR 317 billion is projected to be paid mostly in the first 3 years of the new MFF. This is consistent with past implementation patterns as the programmes (notably cohesion policy) are reaching cruising speed. The payments on outstanding commitments stemming from MFFs prior to 2021-2027 are estimated at EUR 5.9 billion, or EUR 0.8 billion on average for 2027-2033. They are expected to decrease and be phased out by end 2033.
+[EN-10] As per the Commission proposal for the MFF 2028-2034 of July 2025 and last year’s report, payments on commitments made in the MFF 2028-2034 are on average EUR 234 billion per year, totalling EUR 1 641 billion over the period. Payments are overall rather frontloaded to the first half of the 7-year period as the new programmes are expected to have a quicker implementation pattern. As explained in last’ year report, the frontloading is the result of measures proposed to facilitate a timely start and a smoother implementation profile, resulting in a more even pattern of payments over the period.
+[EN-11] Chart 1 - Payments forecast by category
+[EN-12] Compared with the estimates underpinning the Commission proposal of July 2025, the current forecast indicates a lower level of payments by EUR 18 billion linked to changes in RAL payments (i.e. payments on commitments entered into before 2028). This difference is mainly driven by the acceleration of payments under the 2021-2027 cohesion policy in 2026 and 2027, which reduces the stock of outstanding commitments expected at the end of the current MFF and, consequently, the level of payments on pre-2028 commitments required during the 2028-2034 period.
+[EN-13] The proposed payment ceiling for the 2028-2034 MFF remains sufficient to cover overall the payment needs currently forecast over the period, with some variations across years. Under the current assumptions, payments may exceed the annual ceilings in 2030 (EUR 14 billion), 2032 (EUR 6 billion) and 2033 (EUR 4 billion). Payments would be below the ceilings in years 2028 (EUR 4 billion), 2029 (EUR 17 billion), and 2031 (EUR 21 billion). To ensure that the payment ceiling is respected in each year of the MFF, the use of the mechanisms provided for in the MFF Regulation to adjust annual payment ceiling levels may be required.
+[EN-14] The resulting difference between the overall current payment forecast and the proposed MFF payment ceilings should, however, be interpreted with caution. While the forecast for payments on existing commitments benefits from more recent implementation data, the payment profile of programmes under the future MFF is subject to the outcome of the ongoing negotiations. Changes to the overall size and composition of the MFF may affect the timing and level of future payment needs.
+[EN-15] Chart 2 - Payments forecast compared to MFF payment ceiling for the period 2027-2034
+[EN-16] (heading) 3.Payments in relation to the commitments of the 2021-2027 MFF
+[EN-17] Cohesion and the Common Agricultural Policy (CAP) represent more than half of the projected payments stemming from the 2021-2027 MFF.
+[EN-18] The implementation of cohesion policy funds is accelerating compared to last long-term payment forecast report XIII . The reinforcement for cohesion policy in 2026 XIV (EUR 3.4 billion for the European Regional Development Fund, EUR 0.6 billion for the Cohesion Fund, EUR 1.4 billion for the European Social Fund Plus) requires additional funding to cover the higher payment claims.
+[EN-19] This acceleration is the result of Member States submitting in 2025 payment applications well beyond the n+3 decommitment rule, driven by the flexibilities and financial incentives provided to Member States as part of the mid-term review of cohesion policy and the Strategic Technologies for Europe Platform (STEP) Regulation. This has increased the pressure on the 2026 budget (as reflected in the proposal for a draft amending budget 2/2026). This acceleration is forecast to continue in 2027 and 2028. The 2027 and 2028 forecast assumes that the submission of payment claims would align with the historical profile in the coming years, leading to disbursement of about 18% of the funds’ allocations in 2027, and to around 50% of the total allocations to be paid out from 2028 onwards.
+[EN-20] The payments forecast for Pillar I of the CAP, market-related expenditure and direct payments, amounts to EUR 40.6 billion in 2027, reflecting the most recent draft budget.
+[EN-21] The implementation of Pillar II under the CAP strategic plans – the European Agricultural Fund for Rural Development (EAFRD) – began in 2023. The transitional provisions extending the 2014-2020 programmes until 2022 enabling their continued implementation under the n+3 rule provided one more year to complete payments compared to the rules for the 2023-2027 CAP strategic plans, which are subject to the N+2 rule.
+[EN-22] The forecast of payments stemming from the MFF 2021-2027 includes payments from the 2023-2027 CAP Strategic Plans as well as those linked to the extension of the rural development programmes to 2021 and 2022, which will be completed by 2027. The forecast also considers the transfers between pillars of the Common Agricultural Policy communicated by Member States XV , which resulted in a net transfer of EUR 5.5 billion from Pillar I (EAGF) to Pillar II (EAFRD) for the years 2023-2027.
+[EN-23] The implementation of the 2023-2027 CAP plans is expected to reach its peak in 2028 with lower payments in 2029 and later in 2030, and closure expected in 2031. The completion of the 2014-2022 operational rural development programme and the latest payments are expected in 2027.
+[EN-24] For the Just Transition Fund, payments to date have been predominantly financed under its NextGenerationEU component, which will be used until the end of 2026, in line with legal deadlines. The first substantial payments under the MFF component are expected from 2026 onwards.
+[EN-25] The Ukraine Reserve, a special instrument that mobilises support for expenditure over and above the MFF expenditure ceilings for 2024-2027, is foreseen to conclude most payments by end-2027. EUR 0.9 billion would be covered in the 2028-2034 MFF as payments on outstanding commitments.
+[EN-26] (heading) 4.Payments in relation to the commitments of the 2028-2034 MFF
+[EN-27] The payments for the 2028-2034 MFF are forecast at EUR 1 641 billion over the period, covering over 80% of the MFF. Taking into account that the negotiations on the next MFF are ongoing, the data presented in the section are based on the Commission proposal of July 2025 and are as such the same as in last year’s report.
+[EN-28] The main driver of the payments profile in the 2028-2034 MFF will be the National and Regional Partnership Plans with a total EUR 965 billion forecast payments for the heading overall.
+[EN-29] As of 2028, the EU is due to start the repayment of the debt issued under NextGenerationEU. For the MFF 2028-2034, the Commission proposes a fixed amount of EUR 24 billion per year in current prices for the repayment of interest and capital of the non-repayable support provided under NextGenerationEU. This means an overall amount of EUR 168 billion over 2028-2034.
+[EN-30] The remaining payments in relation to this heading are mostly for decentralised agencies (such as Frontex and Europol) where the EU payments are made in full in the same year as the subsidy to the agency is committed.
+[EN-31] Payments under heading 2 total EUR 424 billion. Payments are mainly driven by the European Competitiveness Fund and Horizon Europe.
+[EN-32] Payments under heading 3 total EUR 135 billion. Payments are mainly driven by Global Europe.
+[EN-33] Special instruments fall under two categories:
+[EN-34] Thematic instrument (Ukraine) – The Ukraine Reserve will be a thematic special instrument (EUR 100 billion) to allow the Union to finance Ukraine’s recovery and reconstruction efforts as well as supporting the country’s accession path via pre-accession assistance. All support to Ukraine will be channelled and implemented through Global Europe. The MFF Regulation foresees that the annual amount mobilised under the Ukraine Reserve in a given year shall not exceed EUR 13.5 billion in 2025 prices. On 24 February 2026, the a Regulation XVI establishing a EUR 90 billion Ukraine support loan was adopted. On 23 May 2026, the 2021-2027 MFF Regulation was amended to allow the financial backing of this loan under the EU budget headroom, over and above the MFF ceilings, as well as to create a special instrument for the financing of the interest rate subsidy provided by the Union to Ukraine for the loan. This expenditure and the related contingent liabilities, to be covered under the EU budget headroom, is not included in the EUR 100 billion Ukraine Reserve proposed in July 2025.
+[EN-35] Non-thematic instruments – allocating additional amounts for specific MFF programmes subject to specific conditions. Their mobilisation and the subsequent payment needs cannot be forecast. For the Flexibility Instrument, the MFF Regulation for 2028-2034 foresees at minimum an annual fixed amount of EUR 2 000 million in 2025 prices.
+[EN-36] The expenditure covered by the mobilisation of special instruments is counted in addition to the MFF ceilings and is excluded for the purpose of establishing the margins for commitments and payments. Due to their nature and since they are subject to decisions of the budgetary authority on annual basis, the amounts for 2028-2034 presented in this report do not account for the mobilisation of these special instruments.
+[EN-37] (heading) 5.Decommitments
+[EN-38] The forecast of decommitments stemming from programmes under the current and prior MFFs until end-2034 stands at EUR 11 billion. It is substantially driven by the cohesion programmes under the current MFF and the European Agricultural Fund for Rural Development (EAFRD).
+[EN-39] The MFF 2028-2034 proposes substantive changes to the delivery modes aimed at simplifying and accelerating implementation, leading to a full take up of the commitments in the next MFF. Therefore, no specific decommitment forecast is assumed for programmes under the next MFF.
+[EN-40] Considering the latest available information, decommitments for the completion of the programmes 2014-2020 have increased compared to last year’s report from EUR 0.5 billion to EUR 1.6 billion. Overall, the risk of decommitments at the end of 2027 for the programmes 2021-2027 is low thanks to accelerated implementation, and additional pre-financing stemming from the mid-term review of cohesion policy. In 2025 and 2026, Member States have submitted payment applications exceeding the n+3 decommitment rule, and this trend is expected to continue in 2027. However, EUR 0.4 billion of decommitments are expected at closure, in line with implementation patterns of the previous programming period.
+[EN-41] The forecast of decommitments from rural development programmes 2014-2022 has decreased compared to the last forecast, from EUR 3.1 billion to EUR 1.5 billion expected in 2027. Earlier decommitments amounted to EUR 0.3 billion. Overall, decommitments under EAFRD for the 2014-2022 programmes are now estimated at 1.5% of the total allocation, noting an improvement compared to the 2007-2013 rural development programmes where the share of decommitments stood at 2%. As regards the timing, decommitments are expected by end-2027 when the closure of payments will be processed.
+[EN-42] At present, an amount of EUR 1 billion is expected to be decommitted under the 2023-2027 CAP Strategic Plans. Those decommitments are expected to take place between 2026 and 2030.
+[EN-43] For the programmes directly or indirectly managed by the Commission, the decommitment forecast is built on the latest project-level information. The projections for the decommitments related to the MFF 2021-2027 programmes are presented in table 2. They are consistent with the estimates from the payment schedules. However, the precise year of decommitment cannot be forecast with precision, as it depends on the closure of individual projects and actions.
+[EN-44] (heading) 6. Evolution of the level of outstanding commitments
+[EN-45] The next MFF is expected to start with EUR 321 billion RAL XVII , which is a decrease of EUR 18 billion compared to last year’s forecast (EUR 339 billion). This result is mostly driven by the revised expectations for cohesion policy programmes and increased payments in 2026-2027. The expected lower RAL at the start of the next MFF is directly translated in the corresponding lower forecast of payments for the completion of pre-2028 programmes in the next MFF.
+[EN-46] NextGenerationEU RAL will be absorbed by end-2026 when all the payments will be completed, except for small amounts mainly linked to administrative expenditure.
+[EN-47] Although the RAL is projected to increase in nominal terms from EUR 321 billion at the start of the MFF to EUR 344 billion at the end of 2034, its relative weight in the EU economy and in relation to the size of the MFF is expected to decline. The RAL would decrease from 1.6% of EU GNI at the end of 2027 to 1.3% at the end of 2034 and represent around one fifth of the 2028-2034 MFF, a lower ratio than projected for the current MFF. This points to a more contained stock of outstanding commitments than under previous programming periods and a reduced concentration of payments beyond the end of the MFF. The projected development reflects both the stronger implementation observed towards the end of the current MFF and the implementation features proposed for the 2028-2034 MFF, which are expected to lead to a timelier execution of programmes and a lower accumulation of outstanding commitments over time.
+[EN-48] For 2027, revenue is based on the draft budget 2027. Revenue as of 2028 remains as forecast in last year’s report as they reflect the Commission proposal for a new Own Resources Decision, which is currently negotiated. The residual GNI own resource estimate is mechanically adjusted to ensure an overall balance with the forecast payments, which have been updated for the completion of pre-2028 programmes.
+[EN-49] The EU budget is financed by own resources and other revenue. In addition, the Union is empowered to borrow funds to finance NextGenerationEU, which are channelled into the budget through external assigned revenue – with the net borrowing ending in 2026.
+[EN-50] The own resources needed to finance the budget are determined by total expenditure less ‘other revenue’. The forecast of the EU budget revenue is based on the principle that expenditure must be matched by revenue; therefore, total revenue equals total expenditure.
+[EN-51] Since 2021, in line with the Withdrawal Agreement (part V), the United Kingdom contributes to the EU budget in relation to outstanding commitments of previous financial frameworks. The United Kingdom’s contribution constitutes ‘other revenue’ of the EU budget. It will progressively phase out as payments on outstanding commitments are made in the next MFF, as presented in section 2.1. For 2028-2034, ‘other revenue’ includes the updated United Kingdom contribution.
+[EN-52] Own resources – currently traditional own resources as well as VAT, plastics and GNI-based own resources – account for most of the revenue needed to finance budget expenditure. The spending cycle determines the development of Member States’ own resources contributions over the forecast period.
+[EN-53] (heading) 8. Revenue sources
+[EN-54] For 2027 the revenues in this report reflect the draft budget 2027. For the next MFF, own resources are projected in line with the Commission proposal of July 2025. As per the forecast accompanying the Commission proposal, traditional own resources (customs duties) are projected to grow at the same rate as GNI in current prices of each Member State starting from the level of gross customs duties projected for the draft budget 2026, using the parameters of the new Own Resources Decision proposal for the next MFF.
+[EN-55] Revenue from the VAT-based own resource is projected starting from the VAT bases of the individual Member States included in the draft budget 2026. The VAT bases are projected to grow at the same rate as GNI in current prices.
+[EN-56] The plastics-based own resource is projected starting from non-recycled plastic packaging waste included in the draft budget 2026. The corresponding plastic packaging waste is projected to grow at the same rate as GNI in constant prices. Recycling rates are projected to converge linearly towards the EU recycling target of 55%, which must be achieved by 2030.
+[EN-57] The GNI-based own resource for the EU-27 is calculated as the remaining difference between all other own resources and other revenue on the one hand and the forecast expenditure on the other. The parameters for the own resources specified in the Own Resources Decision determine the Member States’ share in the total amount of own resources contributions that is needed to balance the EU budget.
+[EN-58] The Commission proposal for an Own Resources Decision includes several additional own resources.
+[EN-59] The revenue forecast for the own resource based on the European Emission Trading System (ETS1) is based on an assumed carbon price of EUR 88.33 in 2025 prices. The number of auctioned emission allowances is derived from the legal provisions in the ETS Directive XVIII .
+[EN-60] Regarding the own resource based on e-waste, first the underlying non-collected waste of electrical and electronic equipment (WEEE) in a Member State in a given year is calculated. Then, collection rates are projected to converge linearly towards the EU collection target of 65% by 2034.
+[EN-61] Revenue from the Tobacco Excise Duty Own Resource is projected based on the Tobacco Excise Duty Directive and its proposed recast.
+[EN-62] Revenue from the own resource based on the Carbon Border Adjustment Mechanism (CBAM) is projected assuming the same carbon price as for ETS1.
+[EN-63] The projections for the Corporate Resource for Europe (CORE) are based on 2023 firm-level data from the Orbis database. An annual lump-sum contribution from all companies that operate and sell in the EU is applied as specified in the Commission proposal for a new Own Resources Decision.
+[EN-64] Other revenue of the EU budget includes staff contributions, revenue accruing from the administrative operation of the institutions, contributions and refunds in connection with Union agreements and programmes, interest on late payments and fines, revenue from borrowing and lending operations, revenue from fees not assigned to specific expenditure, and miscellaneous revenue – as well as surpluses from previous years. Given their inherent volatility, most of these components are difficult to forecast in the long run. Therefore, the annual amount included in the Commission proposal for the next MFF of July 2025 (i.e. EUR 3 billion) is assumed to remain nominally constant over the forecast period.
+[EN-65] Since 2021, in addition to the above-mentioned items, other revenue of the EU budget includes the United Kingdom’s contribution related to outstanding commitments (RAL) for which the United Kingdom is liable, pension obligations and other components of the financial settlement, as laid down in the Withdrawal Agreement XIX . This is also reflected in the proposed financing of the draft budget 2027.
+[EN-66] The contribution of the United Kingdom related to outstanding commitments on 31 December 2020 is determined by applying the United Kingdom’s financing share to the forecast RAL payments for each year of the 2027-2034 period. The resulting annual contribution takes into account the payment modalities set out in Article 148 of the Withdrawal Agreement.
+[EN-67] The forecast of other revenue includes the United Kingdom’s contribution to pension liabilities for Members and EU high-level public office holders as specified in Article 142(5) of the Withdrawal Agreement. The United Kingdom contribution to staff pensions (an estimated EUR 351 million in the draft budget 2027) enters the EU budget as external assigned revenue and is therefore not part of the long-term forecast of other revenue.
+[EN-68] In any given year, the total own resources collected by the Union may not exceed the own resources ceiling set in the Council Decision (EU, Euratom) 2020/2053 of 1.4% of EU-27 GNI, with an additional temporary increase of 0.6% of EU GNI for covering all liabilities of the Union from the borrowing on the capital markets to fund NextGenerationEU.
+[EN-69] The proposed new Own Resources Decision sets the own resources ceilings for the period 2028-2034 as follows:
+[EN-70] The available margin under the permanent own resources celling (so-called headroom) is expected to decline as payments are expected to increase in 2027 compared to 2026, while the Union’s gross national income is expected to increase proportionally less over the same year. The margin under the permanent own resources ceiling in 2027 will be around EUR 84 billion.
+[EN-71] For 2028-2034, the margin under the new permanent ceiling proposed by the Commission is estimated at EUR 155 billion per year on average and the margin under the NGEU temporary ceiling at EUR 116 billion on average. This reflects updates in the forecast EU GNI for the Spring 2026 economic forecast, the updated needs for pre-2028 RAL payments and the minimal update in non-own resources payments linked to the UK contribution under the Withdrawal Agreement.
+[EN-72] For both the permanent and NGEU temporary own resources ceiling, the margin represents the free space below those ceilings after taking into account the own resources needed to finance the EU budget expenditures, and for the temporary ceilings – the own resources to cover the costs for NextGenerationEU interest coverage and repayments (as of 2028). This headroom is needed to cover additional outflows related to the possible materialisation of contingent liabilities and possible additional payment appropriations. Compared to the Commission Proposal for the next MFF in July 2025, there are additional contingent liabilities due to the Ukraine Support Loan which need to be covered via the headroom (i.e. the principal amount of EUR 90 billion and the associated financing costs).
+[EN-73] The forecast confirms that the payment ceiling proposed by the Commission for the 2028-2034 MFF remains sufficient to cover the expenditure currently expected over the period.
+[EN-74] Compared with the estimates underlying the Commission proposal of July 2025, the forecast for payments related to commitments entered into before 2028 has been revised downwards. This reflects stronger implementation and higher payment execution during the final years of the current MFF, resulting in a lower stock of outstanding commitments at the end of 2027. The profile of payments stemming from pre-2028 commitments nevertheless remains dependent on implementation developments in 2026 and 2027.
+[EN-75] At the same time, the forecast for payments linked to programmes proposed under the 2028-2034 MFF continues to be based on the Commission proposal of 2025. As negotiations on the future MFF are ongoing, parameters affecting future payment needs remain subject to change.
+[EN-76] The differences currently observed between the forecast level of payments and the proposed payment ceiling is subject to change, as payment requirements under the next MFF cannot yet be fully established. The reduction in estimated payments related to pre-2028 commitments reflects updated information on legacy needs, whereas the payment profile of future programmes remains provisional.
+[EN-77] The current forecast should therefore be regarded as an intermediate assessment based on the Commission proposal and the information available at this stage.
+[EN-78] The forecast also points to a more contained level of outstanding commitments relative to the size of the EU economy and of the future MFF. This positive development reflects both the stronger implementation observed towards the end of the current programming period and the implementation profile under the Commission proposal for the MFF 2028-2034.
+[EN-79] The revenue to finance the budget follows the MFF expenditure cycle. The proposed package of new own resources is expected to reduce the burden on Member States’ VAT and GNI-based contributions.
+[EN-80] (heading) Table 1.1 – Long-term forecast of future outflows over 2027-2034 for the MFF
+[EN-81] Year
+[EN-82] 2027
+[EN-83] 2028
+[EN-84] 2029
+[EN-85] 2030
+[EN-86] 2031
+[EN-87] 2032
+[EN-88] 2033
+[EN-89] 2034
+[EN-90] TOTAL
+[EN-91] Commitment Ceiling
+[EN-92] 188.8
+[EN-93] 269.5
+[EN-94] 282.9
+[EN-95] 283.1
+[EN-96] 290.4
+[EN-97] 294.1
+[EN-98] 285.4
+[EN-99] 279.7
+[EN-100] 2 173.7
+[EN-101] Payment Ceiling
+[EN-102] 199.7
+[EN-103] 270.0
+[EN-104] 300.7
+[EN-105] 297.1
+[EN-106] 292.8
+[EN-107] 277.4
+[EN-108] 274.7
+[EN-109] 267.5
+[EN-110] 2 179.8
+[EN-111] Commitments (programmed)*
+[EN-112] 199.9
+[EN-113] 269.5
+[EN-114] 282.9
+[EN-115] 283.1
+[EN-116] 290.4
+[EN-117] 294.1
+[EN-118] 285.4
+[EN-119] 279.7
+[EN-120] 2 184.8
+[EN-121] Forecast Payments**
+[EN-122] 212.0
+[EN-123] 265.6
+[EN-124] 284.1
+[EN-125] 310.7
+[EN-126] 272.0
+[EN-127] 283.4
+[EN-128] 278.5
+[EN-129] 267.5
+[EN-130] 2 173.9
+[EN-131] Of which Special Instruments***
+[EN-132] 12.8
+[EN-133] 0.7
+[EN-134] 0.3
+[EN-135] 0.0
+[EN-136] 0.0
+[EN-137] 0.0
+[EN-138] 0.0
+[EN-139] 0.0
+[EN-140] 13.8
+[EN-141] * In line with the draft budget for 2027 for year 2027, including the Ukraine Reserve allocation and appropriations stemming from Article 5 of the MFF Regulation and Article 15(3) of the Financial Regulation and Article 15(3) of the Financial Regulation.
+[EN-142] ** The amounts for special instruments in 2027 cover the Solidarity and Emergency Aid Reserve, the European Globalisation Adjustment Fund, the Brexit Adjustment Reserve, the Ukraine Reserve, the EURI Instrument, and the Flexibility Instrument. For subsequent years, only the payments on outstanding commitments for the Flexibility Instrument and the Ukraine Reserve, including for the Ukraine Support Loan debt service cost, are included. In the subsequent tables, the payments related to the mobilisations of special instruments are included within the respective headings.
+[EN-143] (heading) Table 1.2 – Payments in relation to the commitments of the 2021-2027 MFF
+[EN-144] MFF Heading
+[EN-145] 2027
+[EN-146] 2028
+[EN-147] 2029
+[EN-148] 2030
+[EN-149] 2031
+[EN-150] 2032
+[EN-151] 2033
+[EN-152] Total
+[EN-153] 1 Single Market, Innovation and Digital
+[EN-154] 22.1
+[EN-155] 16.5
+[EN-156] 8.3
+[EN-157] 6.5
+[EN-158] 3.1
+[EN-159] 3.5
+[EN-160] 1.5
+[EN-161] 61.5
+[EN-162] 2 Cohesion, Resilience and Values
+[EN-163] 81.8
+[EN-164] 69.0
+[EN-165] 57.9
+[EN-166] 53.4
+[EN-167] 5.1
+[EN-168] 0.9
+[EN-169] 0.4
+[EN-170] 268.5
+[EN-171] 2.1 Economic, Social and territorial cohesion
+[EN-172] 64.7
+[EN-173] 66.5
+[EN-174] 56.6
+[EN-175] 52.7
+[EN-176] 5.0
+[EN-177] 0.7
+[EN-178] 0.3
+[EN-179] 246.5
+[EN-180] 2.2 Resilience and Values
+[EN-181] 17.1
+[EN-182] 2.5
+[EN-183] 1.4
+[EN-184] 0.7
+[EN-185] 0.1
+[EN-186] 0.2
+[EN-187] 0.1
+[EN-188] 22.0
+[EN-189] 3 Natural Resources and Environment
+[EN-190] 61.4
+[EN-191] 17.9
+[EN-192] 13.8
+[EN-193] 2.4
+[EN-194] 2.4
+[EN-195] 0.4
+[EN-196] 0.2
+[EN-197] 98.5
+[EN-198] 3.1 Market related expenditure and direct payments
+[EN-199] 40.6
+[EN-200] 0.2
+[EN-201] 0.1
+[EN-202] 0.0
+[EN-203] 0.0
+[EN-204] 0.0
+[EN-205] 0.0
+[EN-206] 40.9
+[EN-207] 3.2 Other programmes of Natural Resources and Environment
+[EN-208] 20.7
+[EN-209] 17.8
+[EN-210] 13.7
+[EN-211] 2.4
+[EN-212] 2.4
+[EN-213] 0.4
+[EN-214] 0.2
+[EN-215] 57.5
+[EN-216] 4 Migration and Border Management
+[EN-217] 3.8
+[EN-218] 2.8
+[EN-219] 1.6
+[EN-220] 1.0
+[EN-221] 0.7
+[EN-222] 1.9
+[EN-223] 0.8
+[EN-224] 12.6
+[EN-225] 5 Security and Defence
+[EN-226] 2.2
+[EN-227] 2.1
+[EN-228] 1.6
+[EN-229] 1.3
+[EN-230] 0.9
+[EN-231] 0.3
+[EN-232] 0.1
+[EN-233] 8.5
+[EN-234] 6 Neighbourhood and the World
+[EN-235] 16.0
+[EN-236] 12.7
+[EN-237] 11.1
+[EN-238] 6.3
+[EN-239] 3.4
+[EN-240] 2.8
+[EN-241] 1.2
+[EN-242] 53.4
+[EN-243] 7 European Public Administration
+[EN-244] 13.7
+[EN-245] 0.0
+[EN-246] 0.0
+[EN-247] 0.0
+[EN-248] 0.0
+[EN-249] 0.0
+[EN-250] 0.0
+[EN-251] 13.7
+[EN-252] O Outside the MFF ceilings
+[EN-253] 7.6
+[EN-254] 0.6
+[EN-255] 0.3
+[EN-256] 0.0
+[EN-257] 0.0
+[EN-258] 0.0
+[EN-259] 0.0
+[EN-260] 8.4
+[EN-261] Special Instruments
+[EN-262] 1.9
+[EN-263] 0.0
+[EN-264] 0.0
+[EN-265] 0.0
+[EN-266] 0.0
+[EN-267] 0.0
+[EN-268] 0.0
+[EN-269] 1.9
+[EN-270] Total
+[EN-271] 210.3
+[EN-272] 121.7
+[EN-273] 94.5
+[EN-274] 70.9
+[EN-275] 15.6
+[EN-276] 9.8
+[EN-277] 4.2
+[EN-278] 527.0
+[EN-279] (heading) Table 1.3 – Payments for the completion of pre-2021 commitments
+[EN-280] MFF Heading
+[EN-281] 2027
+[EN-282] 2028
+[EN-283] 2029
+[EN-284] 2030
+[EN-285] 2031
+[EN-286] 2032
+[EN-287] 2033
+[EN-288] Total
+[EN-289] 1 Single Market, Innovation and Digital
+[EN-290] 0.7
+[EN-291] 0.5
+[EN-292] 0.2
+[EN-293] 0.2
+[EN-294] 0.1
+[EN-295] 0.2
+[EN-296] 0.1
+[EN-297] 2.1
+[EN-298] 2 Cohesion, Resilience and Values
+[EN-299] 0.0
+[EN-300] 0.0
+[EN-301] 0.0
+[EN-302] 0.0
+[EN-303] 0.0
+[EN-304] 0.0
+[EN-305] 0.0
+[EN-306] 0.1
+[EN-307] 2.1 Economic, Social and territorial cohesion
+[EN-308] 0.0
+[EN-309] 0.0
+[EN-310] 0.0
+[EN-311] 0.0
+[EN-312] 0.0
+[EN-313] 0.0
+[EN-314] 0.0
+[EN-315] 0.0
+[EN-316] 2.2 Resilience and Values
+[EN-317] 0.0
+[EN-318] 0.0
+[EN-319] 0.0
+[EN-320] 0.0
+[EN-321] 0.0
+[EN-322] 0.0
+[EN-323] 0.0
+[EN-324] 0.1
+[EN-325] 3 Natural Resources and Environment
+[EN-326] 0.1
+[EN-327] 0.1
+[EN-328] 0.1
+[EN-329] 0.0
+[EN-330] 0.0
+[EN-331] 0.0
+[EN-332] 0.0
+[EN-333] 0.4
+[EN-334] 3.1 Market related expenditure and direct payments
+[EN-335] 0.0
+[EN-336] 0.0
+[EN-337] 0.0
+[EN-338] 0.0
+[EN-339] 0.0
+[EN-340] 0.0
+[EN-341] 0.0
+[EN-342] 0.0
+[EN-343] 3.2 Other programmes of Natural Resources and Environment
+[EN-344] 0.1
+[EN-345] 0.1
+[EN-346] 0.1
+[EN-347] 0.0
+[EN-348] 0.0
+[EN-349] 0.0
+[EN-350] 0.0
+[EN-351] 0.4
+[EN-352] 4 Migration and Border Management
+[EN-353] 0.1
+[EN-354] 0.0
+[EN-355] 0.0
+[EN-356] 0.0
+[EN-357] 0.0
+[EN-358] 0.0
+[EN-359] 0.0
+[EN-360] 0.1
+[EN-361] 5 Security and Defence
+[EN-362] 0.0
+[EN-363] 0.1
+[EN-364] 0.0
+[EN-365] 0.0
+[EN-366] 0.0
+[EN-367] 0.0
+[EN-368] 0.0
+[EN-369] 0.1
+[EN-370] 6 Neighbourhood and the World
+[EN-371] 0.7
+[EN-372] 0.7
+[EN-373] 0.6
+[EN-374] 0.5
+[EN-375] 0.3
+[EN-376] 0.2
+[EN-377] 0.1
+[EN-378] 3.1
+[EN-379] Total
+[EN-380] 1.7
+[EN-381] 1.4
+[EN-382] 0.9
+[EN-383] 0.8
+[EN-384] 0.4
+[EN-385] 0.5
+[EN-386] 0.2
+[EN-387] 5.9
+[EN-388] (heading) Table 1.4 – Payments for 2028-2034 commitments
+[EN-389] MFF Heading
+[EN-390] 2028
+[EN-391] 2029
+[EN-392] 2030
+[EN-393] 2031
+[EN-394] 2032
+[EN-395] 2033
+[EN-396] 2034
+[EN-397] Total
+[EN-398] 1. Economic, social and territorial cohesion, agriculture, rural and maritime prosperity and security
+[EN-399] 108.0
+[EN-400] 122.6
+[EN-401] 150.8
+[EN-402] 150.7
+[EN-403] 157.8
+[EN-404] 144.3
+[EN-405] 130.3
+[EN-406] 964.6
+[EN-407] 2. Competitiveness, prosperity and security
+[EN-408] 14.8
+[EN-409] 40.6
+[EN-410] 57.4
+[EN-411] 68.8
+[EN-412] 73.1
+[EN-413] 82.9
+[EN-414] 86.2
+[EN-415] 423.7
+[EN-416] 3. Global Europe
+[EN-417] 4.8
+[EN-418] 9.9
+[EN-419] 14.6
+[EN-420] 19.6
+[EN-421] 24.8
+[EN-422] 28.9
+[EN-423] 32.3
+[EN-424] 134.8
+[EN-425] 4. Administration
+[EN-426] 14.9
+[EN-427] 15.6
+[EN-428] 16.3
+[EN-429] 16.9
+[EN-430] 17.5
+[EN-431] 18.1
+[EN-432] 18.7
+[EN-433] 117.9
+[EN-434] Total
+[EN-435] 142.6
+[EN-436] 188.7
+[EN-437] 239.0
+[EN-438] 256.0
+[EN-439] 273.2
+[EN-440] 274.1
+[EN-441] 267.5
+[EN-442] 1 641.0
+[EN-443] (heading) Table 2 – Forecast decommitments 2027-2034
+[EN-444] MFF Heading
+[EN-445] Completion
+[EN-446] MFF 2021-2027
+[EN-447] Total
+[EN-448] 1 Single Market, Innovation and Digital
+[EN-449] 1.1
+[EN-450] 1.3
+[EN-451] 2.4
+[EN-452] 2 Cohesion, Resilience and Values
+[EN-453] 1.7
+[EN-454] 1.3
+[EN-455] 2.9
+[EN-456] 2.1 Economic, Social and territorial cohesion
+[EN-457] 1.6
+[EN-458] 0.4
+[EN-459] 2.0
+[EN-460] 2.2 Resilience and Values
+[EN-461] 0.1
+[EN-462] 0.9
+[EN-463] 0.9
+[EN-464] 3 Natural Resources and Environment
+[EN-465] 2.3
+[EN-466] 1.2
+[EN-467] 3.5
+[EN-468] 3.1 Market related expenditure and direct payments
+[EN-469] 0.0
+[EN-470] 0.0
+[EN-471] 0.0
+[EN-472] 3.2 Other programmes of Natural Resources and Environment
+[EN-473] 2.3
+[EN-474] 1.2
+[EN-475] 3.5
+[EN-476] 4 Migration and Border Management
+[EN-477] 0.6
+[EN-478] 0.0
+[EN-479] 0.6
+[EN-480] 5 Security and Defence
+[EN-481] 0.1
+[EN-482] 0.0
+[EN-483] 0.1
+[EN-484] 6 Neighbourhood and the World
+[EN-485] 0.3
+[EN-486] 1.0
+[EN-487] 1.3
+[EN-488] Total
+[EN-489] 6.0
+[EN-490] 4.9
+[EN-491] 10.9
+[EN-492] The forecast for decommitments does not distinguish between fund sources for decommitments.
+[EN-493] (heading) Table 3 – Outstanding commitments 2027-2034
+[EN-494] Source
+[EN-495] RAL start-2028*
+[EN-496] Commitments 2028-2034
+[EN-497] Payments 2028-2034
+[EN-498] RAL
+[EN-499] end-2034
+[EN-500] MFF
+[EN-501] 320.9
+[EN-502] 1984.9
+[EN-503] 1961.9
+[EN-504] 343.9
+[EN-505] * The RAL at the start of 2028 excludes amounts generated from other fund sources or revenues and estimated decommitments.
+[EN-506] (heading) Table 4 – Long-term forecast of future inflows of the EU budget of 2027 and 2028-2034 MFF
+[EN-507] INFLOWS
+[EN-508] 2027*
+[EN-509] 2028
+[EN-510] 2029
+[EN-511] 2030
+[EN-512] 2031
+[EN-513] 2032
+[EN-514] 2033
+[EN-515] 2034
+[EN-516] Total
+[EN-517] Own Resources ceiling in % of EU Gross National Income**
+[EN-518] 2.00%
+[EN-519] 2.35%
+[EN-520] 2.35%
+[EN-521] 2.35%
+[EN-522] 2.35%
+[EN-523] 2.35%
+[EN-524] 2.35%
+[EN-525] 2.35%
+[EN-526] n/a
+[EN-527] Of which temporary increase for NGEU
+[EN-528] 0.60%
+[EN-529] 0.60%
+[EN-530] 0.60%
+[EN-531] 0.60%
+[EN-532] 0.60%
+[EN-533] 0.60%
+[EN-534] 0.60%
+[EN-535] 0.60%
+[EN-536] n/a
+[EN-537] Own Resources ceiling expressed in EUR billion
+[EN-538] A
+[EN-539] 403.8
+[EN-540] 493.0
+[EN-541] 511.4
+[EN-542] 530.1
+[EN-543] 548.0
+[EN-544] 566.1
+[EN-545] 584.2
+[EN-546] 602.3
+[EN-547] n/a
+[EN-548] Of which temporary increase for NGEU
+[EN-549] A’
+[EN-550] 121.2
+[EN-551] 125.9
+[EN-552] 130.6
+[EN-553] 135.3
+[EN-554] 139.9
+[EN-555] 144.5
+[EN-556] 149.1
+[EN-557] 153.8
+[EN-558] n/a
+[EN-559] Total own resources
+[EN-560] B
+[EN-561] 208.9
+[EN-562] 262.2
+[EN-563] 281.0
+[EN-564] 307.6
+[EN-565] 269.0
+[EN-566] 280.5
+[EN-567] 275.6
+[EN-568] 264.6
+[EN-569] 2149.4
+[EN-570] Of which own resources to finance NGEU liabilities
+[EN-571] B’
+[EN-572] 9.9
+[EN-573] 24.0
+[EN-574] 24.0
+[EN-575] 24.0
+[EN-576] 24.0
+[EN-577] 24.0
+[EN-578] 24.0
+[EN-579] 24.0
+[EN-580] of which
+[EN-581] Net amount of traditional own resources***
+[EN-582] 25.0
+[EN-583] 34.5
+[EN-584] 35.7
+[EN-585] 36.8
+[EN-586] 38.0
+[EN-587] 39.2
+[EN-588] 40.4
+[EN-589] 41.6
+[EN-590] 291.3
+[EN-591] VAT-based own resource
+[EN-592] 26.0
+[EN-593] 26.6
+[EN-594] 27.5
+[EN-595] 28.3
+[EN-596] 29.2
+[EN-597] 30.1
+[EN-598] 31.0
+[EN-599] 31.9
+[EN-600] 230.4
+[EN-601] Plastic-based own resource
+[EN-602] 6.5
+[EN-603] 9.3
+[EN-604] 9.5
+[EN-605] 9.7
+[EN-606] 9.9
+[EN-607] 10.1
+[EN-608] 10.3
+[EN-609] 10.5
+[EN-610] 75.6
+[EN-611] European Emission Trading System-based own resource (ETS1)
+[EN-612] 8.8
+[EN-613] 11.7
+[EN-614] 11.3
+[EN-615] 13.0
+[EN-616] 11.7
+[EN-617] 10.3
+[EN-618] 8.8
+[EN-619] 75.6
+[EN-620] E-waste-based own resource
+[EN-621] 16.2
+[EN-622] 16.5
+[EN-623] 16.7
+[EN-624] 16.9
+[EN-625] 17.1
+[EN-626] 17.3
+[EN-627] 17.4
+[EN-628] 118.0
+[EN-629] Tobacco Excise Duty-based own resource
+[EN-630] 13.0
+[EN-631] 12.7
+[EN-632] 12.4
+[EN-633] 12.8
+[EN-634] 12.5
+[EN-635] 12.2
+[EN-636] 12.7
+[EN-637] 88.3
+[EN-638] Carbon Border Adjustment Mechanism (CBAM)-based own resource
+[EN-639] 0.9
+[EN-640] 1.0
+[EN-641] 1.3
+[EN-642] 1.5
+[EN-643] 1.9
+[EN-644] 2.0
+[EN-645] 2.2
+[EN-646] 10.8
+[EN-647] Corporate Resource for Europe (CORE)
+[EN-648] 7.4
+[EN-649] 7.5
+[EN-650] 7.5
+[EN-651] 7.6
+[EN-652] 7.7
+[EN-653] 7.8
+[EN-654] 7.9
+[EN-655] 53.3
+[EN-656] GNI-based own resource
+[EN-657] 151.4
+[EN-658] 145.5
+[EN-659] 159.1
+[EN-660] 183.7
+[EN-661] 140.1
+[EN-662] 150.3
+[EN-663] 144.4
+[EN-664] 131.6
+[EN-665] 1 205.9
+[EN-666] Other revenue (incl. fees and provisional UK contribution, European Travel Information and Authorisation System (ETIAS) fee)
+[EN-667] C
+[EN-668] 3.1
+[EN-669] 3.4
+[EN-670] 3.2
+[EN-671] 3.1
+[EN-672] 3.0
+[EN-673] 2.9
+[EN-674] 2.9
+[EN-675] 2.9
+[EN-676] 24.4
+[EN-677] TOTAL REVENUE
+[EN-678] D=B+C
+[EN-679] 212.0
+[EN-680] 265.6
+[EN-681] 284.1
+[EN-682] 310.7
+[EN-683] 272.0
+[EN-684] 283.4
+[EN-685] 278.5
+[EN-686] 267.5
+[EN-687] 2 173.9
+[EN-688] Available margin under the Own Resources ceiling
+[EN-689] A-B
+[EN-690] 194.9
+[EN-691] 230.7
+[EN-692] 230.4
+[EN-693] 222.5
+[EN-694] 279.0
+[EN-695] 285.6
+[EN-696] 308.5
+[EN-697] 337.8
+[EN-698] n/a
+[EN-699] of which margin under the temporary increase for NGEU
+[EN-700] A'- B’
+[EN-701] 111.2
+[EN-702] 101.9
+[EN-703] 106.6
+[EN-704] 111.3
+[EN-705] 115.9
+[EN-706] 120.5
+[EN-707] 125.1
+[EN-708] 129.8
+[EN-709] n/a
+[EN-710] * Corresponds to DB2027 figures, based on Own Resources Decision 2020.
+[EN-711] ** Own Resources ceiling – calculated based on the Spring 2026 economic forecast for the gross national income of the EU-27
+[EN-712] *** Traditional own resources are estimated on the basis of a 10% retention rate for collection costs for 2028-2034.
+
+## DE  http://publications.europa.eu/resource/cellar/6b293b2b-791e-11f1-bf5e-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Langfristige Prognose der Zu- und Abflüsse des EU-Haushalts (2027-2034)
+[DE-01] (heading) Inhaltsverzeichnis
+[DE-02] In diesem Bericht werden gemäß Artikel 253 Absatz 1 Buchstabe c der Haushaltsordnung I die Zu- und Abflüsse des EU-Haushalts prognostiziert. Diese sechste Ausgabe II enthält eine Prognose der Einnahmen und Ausgaben im Rahmen des Mehrjährigen Finanzrahmens (MFR) 2021-2027 III ; und für den Zeitraum 2028-2034 basieren diese Prognosen auf dem Vorschlag der Kommission zur Festlegung des nächsten MFR IV für Zahlungen für die Mittelbindungen 2028-2034.
+[DE-03] Auf der Ausgabenseite werden in dem Bericht Prognosen der Zahlungen bereitgestellt, die sich aus den im Rahmen des laufenden und der früheren MFR eingegangenen Mittelbindungen ergeben, einschließlich des für Ende 2027 erwarteten Bestands an noch abzuwickelnden Mittelbindungen (reste à liquider, RAL). Wie bereits im Bericht des Vorjahres werden auch hier die Zahlungen im Zusammenhang mit Mittelbindungen prognostiziert, die entsprechend dem Vorschlag der Kommission für den nächsten MFR im Rahmen des MFR 2028-2034 voraussichtlich eingegangen werden.
+[DE-04] Die Einnahmen für das Jahr 2027 basieren auf dem Entwurf des Haushaltsplans 2027. Die Einnahmen ab 2028 werden auf der Grundlage des Vorschlags der Kommission aus dem Jahr 2025 für einen neuen Eigenmittelbeschluss V prognostiziert. Bei den erwarteten Einnahmen wird auch das Abkommen über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft VI (im Folgenden „Austrittsabkommen“) berücksichtigt.
+[DE-05] Die in diesem Bericht enthaltenen Schätzungen der Zahlungen basieren auf den geänderten Ausgabenobergrenzen (technische Anpassung des MFR für 2027) VII und den im Entwurf des Haushaltsplans 2027 VIII vorgesehenen Mittelbindungen, wobei die programmspezifischen Anpassungen gemäß Artikel 5 IX der MFR-Verordnung X sowie die Wiederverwendung von durch Aufhebung von Mittelbindungen freigegebenen Mitteln gemäß Artikel 15 Absatz 3 XI der Haushaltsordnung berücksichtigt sind.
+[DE-06] Im Hinblick auf NextGenerationEU werden alle Aufnahmen von Nettomitteln zur Finanzierung neuer Auszahlungen bis Ende 2026 abgeschlossen sein. In der Folge werden nur noch geringfügige Beträge, hauptsächlich für Verwaltungsausgaben, anfallen. Die Auszahlungen im Rahmen von NextGenerationEU fallen nicht in den Gegenstandsbereich dieses Berichts, der sich auf den Zeitraum ab 2027 bezieht.
+[DE-07] Die Zahlungen für den Zeitraum 2027-2034 werden auf 2 173 Mrd. EUR geschätzt XII . Der jährliche Durchschnitt der Abflüsse des EU-Haushalts wird auf 272 Mrd. EUR geschätzt.
+[DE-08] Dieser Betrag setzt sich zusammen aus:
+[DE-09] Zahlungen aufgrund von Mittelbindungen im Rahmen des MFR 2021-2027 erfolgen teilweise im Jahr 2027 und teilweise im Rahmen des MFR 2028-2034; ihr geschätzter Gesamtbetrag beläuft sich auf 527 Mrd. EUR, was einem Durchschnitt von 75,3 Mrd. EUR für den Zeitraum 2027-2033 entspricht. Etwa 40 % dieser Zahlungen, d. h. 210 Mrd. EUR, werden gemäß dem vorgeschlagenen Haushaltsentwurf für das Jahr 2027 erwartet. Die verbleibenden 317 Mrd. EUR werden voraussichtlich größtenteils in den ersten drei Jahren des neuen MFR ausgezahlt. Dies steht im Einklang mit früheren Mustern der Ausführung, da die Programme (insbesondere die Programme der Kohäsionspolitik) nun ihre volle Leistungsfähigkeit erreichen. Die Höhe der Zahlungen für noch abzuwickelnde Mittelbindungen aus MFR vor dem Zeitraum 2021-2027 wird für den Zeitraum 2027-2033 auf 5,9 Mrd. EUR geschätzt, was einem jährlichen Durchschnitt von 0,8 Mrd. EUR entspricht. Es wird erwartet, dass diese Zahlungen abnehmen und bis Ende 2033 auslaufen werden.
+[DE-10] Dem Vorschlag der Kommission für den MFR 2028-2034 vom Juli 2025 und dem Bericht des vergangenen Jahres zufolge belaufen sich die Zahlungen aufgrund von Mittelbindungen im Rahmen des MFR 2028-2034 auf durchschnittlich 234 Mrd. EUR pro Jahr, was einem Gesamtbetrag von 1 641 Mrd. EUR für diesen Zeitraum entspricht. Die Zahlungen werden insgesamt eher auf die erste Hälfte des Siebenjahreszeitraums vorgezogen, da bei den neuen Programmen mit einem schnelleren Ausführungsmuster zu rechnen ist. Wie im Vorjahresbericht erläutert, ist die vorgezogene Bereitstellung von Mitteln das Ergebnis von Maßnahmen, die vorgeschlagen wurden, um einen rechtzeitigen Beginn und ein möglichst einheitliches Ausführungsprofil zu ermöglichen, was zu einer gleichmäßigeren Verteilung der Zahlungen über den gesamten Zeitraum führt.
+[DE-11] Diagramm 1– Prognose der Zahlungen nach Kategorie
+[DE-12] Im Vergleich zu den geschätzten Werten, die dem Vorschlag der Kommission vom Juli 2025 zugrunde lagen, deutet die aktuelle Prognose auf eine Verringerung der Höhe der Zahlungen um 18 Mrd. EUR hin, was auf Veränderungen bei den Zahlungen aufgrund von noch abzuwickelnden Mittelbindungen (d. h. Zahlungen aufgrund von vor 2028 eingegangenen Mittelbindungen) zurückzuführen ist. Diese Differenz ergibt sich in erster Linie aus der Beschleunigung der Zahlungen im Rahmen der Kohäsionspolitik 2021-2027 in den Jahren 2026 und 2027, wodurch sich der zum Ende des derzeitigen MFR erwartete Bestand an noch abzuwickelnden Mittelbindungen und folglich die Höhe der Zahlungen für vor 2028 eingegangene Mittelbindungen, die im Zeitraum 2028-2034 erforderlich sind, verringert.
+[DE-13] Die für den MFR 2028-2034 vorgeschlagene Obergrenze der Mittel für Zahlungen reicht nach wie vor aus, um den derzeit für diesen Zeitraum prognostizierten Bedarf an Mitteln für Zahlungen insgesamt zu decken, wobei es zwischen den einzelnen Jahren gewisse Abweichungen gibt. Nach den derzeitigen Annahmen könnten die Zahlungen die jährlichen Obergrenzen für 2030 (14 Mrd. EUR), 2032 (6 Mrd. EUR) und 2033 (4 Mrd. EUR) überschreiten. Die Zahlungen werden in den Jahren 2028 (4 Mrd. EUR), 2029 (17 Mrd. EUR) und 2031 (21 Mrd. EUR) voraussichtlich unter den Obergrenzen liegen. Um sicherzustellen, dass die Obergrenze der Mittel für Zahlungen in jedem Jahr des MFR eingehalten wird, kann es erforderlich sein, die in der MFR-Verordnung vorgesehenen Mechanismen zur Anpassung der jährlichen Obergrenzen für Mittel für Zahlungen anzuwenden.
+[DE-14] Die sich daraus ergebende Differenz zwischen der aktuellen Gesamtprognose der Mittel für Zahlungen und den im vorgeschlagenen MFR vorgesehenen Obergrenzen der Mittel für Zahlungen sollte jedoch mit Vorsicht gedeutet werden. Während bei der Prognose für die Zahlungen im Rahmen bestehender Mittelbindungen aktuellere Ausführungsdaten berücksichtigt werden, hängt das Zahlungsprofil der Programme im Rahmen des künftigen MFR vom Ergebnis der laufenden Verhandlungen ab. Änderungen des Gesamtumfangs und der Zusammensetzung des MFR können sich auf den Zeitplan und die Höhe des künftigen Zahlungsbedarfs auswirken.
+[DE-15] Diagramm 2– Prognostizierte Zahlungen im Vergleich zur MFR-Obergrenze der Mittel für Zahlungen für den Zeitraum 2027-2034
+[DE-16] (heading) 3.Zahlungen in Bezug auf Mittelbindungen im Rahmen des MFR 2021-2027
+[DE-17] Auf die Kohäsionspolitik und die Gemeinsame Agrarpolitik (GAP) entfällt mehr als die Hälfte der voraussichtlichen Mittel für Zahlungen im Rahmen des MFR 2021-2027.
+[DE-18] Die Ausführung der Mittel der Kohäsionspolitik schreitet im Vergleich zum letzten Bericht über die langfristige Zahlungsprognose XIII schneller voran. Die Aufstockung der Mittel für die Kohäsionspolitik im Jahr 2026 XIV (3,4 Mrd. EUR für den Europäischen Fonds für regionale Entwicklung, 0,6 Mrd. EUR für den Kohäsionsfonds, 1,4 Mrd. EUR für den Europäischen Sozialfonds Plus) erfordert zusätzliche Mittel zur Deckung der höheren Zahlungsanträge.
+[DE-19] Diese Beschleunigung ist darauf zurückzuführen, dass die Mitgliedstaaten im Jahr 2025 Zahlungsanträge eingereicht haben, die weit über die n+3-Regel für die Aufhebung von Mittelbindungen hinausgehen; ausschlaggebend hierfür waren die Flexibilitätsregelungen und finanziellen Anreize, die den Mitgliedstaaten im Rahmen der Halbzeitüberprüfung der Kohäsionspolitik und der Verordnung zur Einrichtung der Plattform „Strategische Technologien für Europa“ (STEP) gewährt wurden. Dies hat den Druck auf den Haushalt 2026 erhöht (wie aus dem Vorschlag für den Entwurf des Berichtigungshaushaltsplans Nr. 2 für den Gesamthaushaltsplan 2026 hervorgeht). Es ist zu erwarten, dass sich diese Beschleunigung auch in den Jahren 2027 und 2028 fortsetzen wird. In der Prognose für die Jahre 2027 und 2028 wird davon ausgegangen, dass die Einreichung von Zahlungsanträgen in den kommenden Jahren dem historischen Profil entsprechen wird, was dazu führen dürfte, dass im Jahr 2027 etwa 18 % der Mittelzuweisungen und ab 2028 rund 50 % der Gesamtzuweisungen ausgezahlt werden.
+[DE-20] Die für die Säule I der Gemeinsamen Agrarpolitik (GAP) – marktbezogene Ausgaben und Direktzahlungen – prognostizierten Mittel für Zahlungen belaufen sich für das Jahr 2027 auf 40,6 Mrd. EUR, was dem jüngsten Haushaltsentwurf entspricht.
+[DE-21] Mit der Umsetzung der Säule II im Rahmen der GAP-Strategiepläne – des Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) – wurde 2023 begonnen. Durch die Übergangsbestimmungen, mit denen die Programme für den Zeitraum 2014-2020 bis 2022 verlängert wurden, um deren weitere Umsetzung im Rahmen der n+3-Regel zu ermöglichen, wurde im Vergleich zu den Vorschriften für die GAP-Strategiepläne für den Zeitraum 2023-2027, die der N+2-Regel unterliegen, ein weiteres Jahr für den Abschluss der Zahlungen eingeräumt.
+[DE-22] Die Prognose der Zahlungen im Rahmen des MFR 2021-2027 umfasst Zahlungen aus den GAP-Strategieplänen für den Zeitraum 2023-2027 sowie Zahlungen im Zusammenhang mit der Verlängerung der Programme zur Entwicklung des ländlichen Raums bis 2021 und 2022, die bis 2027 abgeschlossen sein werden. In dieser Prognose werden auch die von den Mitgliedstaaten mitgeteilten Übertragungen zwischen den Säulen der Gemeinsamen Agrarpolitik berücksichtigt XV , die im Zeitraum 2023-2027 zu einer Nettoübertragung von 5,5 Mrd. EUR von Säule I (EGFL) auf Säule II (ELER) führen.
+[DE-23] Die Umsetzung der GAP-Pläne für den Zeitraum 2023-2027 wird voraussichtlich 2028 ihren Höhepunkt erreichen, wobei die Zahlungen 2029 und später im Jahr 2030 niedriger ausfallen werden; der Abschluss wird voraussichtlich 2031 erfolgen. Der Abschluss des operationellen Programms zur Entwicklung des ländlichen Raums 2014-2022 und die letzten Zahlungen werden für das Jahr 2027 erwartet.
+[DE-24] Bei dem Fonds für einen gerechten Übergang wurden die bisherigen Zahlungen überwiegend im Rahmen der Komponente NextGenerationEU finanziert, die gemäß den gesetzlichen Fristen bis Ende 2026 zur Verfügung stehen wird. Die ersten erheblichen Zahlungen im Rahmen dieser Komponente des MFR werden voraussichtlich ab 2026 erfolgen.
+[DE-25] Die Ukrainereserve, ein besonderes Instrument zur Mobilisierung von Mitteln für Ausgaben, die über die Obergrenzen der Mittel für Zahlungen des MFR für den Zeitraum 2024-2027 hinausgehen, wird voraussichtlich bis Ende 2027 den Großteil der Zahlungen abgeschlossen haben. 0,9 Mrd. EUR werden voraussichtlich im MFR 2028-2034 als Zahlungen für noch abzuwickelnde Mittelbindungen berücksichtigt.
+[DE-26] (heading) 4.Zahlungen in Bezug auf Mittelbindungen im Rahmen des MFR 2028-2034
+[DE-27] Die Zahlungen für den MFR 2028-2034 werden für diesen Zeitraum auf 1 641 Mrd. EUR geschätzt, was mehr als 80 % des MFR entspricht. Da die Verhandlungen über den nächsten MFR noch nicht abgeschlossen sind, beruhen die in diesem Abschnitt dargestellten Daten auf dem Vorschlag der Kommission vom Juli 2025 und entsprechen somit denen des Vorjahresberichts.
+[DE-28] Der wichtigste Faktor für das Zahlungsprofil im MFR 2028-2034 werden die Pläne für national-regionale Partnerschaften sein, für die unter dieser Rubrik eine Prognose für Zahlungen in Höhe von 965 Mrd. EUR insgesamt vorliegt.
+[DE-29] Ab 2028 beginnt die EU mit der Rückzahlung der im Rahmen von NextGenerationEU aufgenommenen Schulden. Für den MFR 2028-2034 schlägt die Kommission einen festen Betrag von 24 Mrd. EUR pro Jahr zu jeweiligen Preisen für die Rückzahlung von Zinsen und Kapital der nicht rückzahlbaren Unterstützung im Rahmen von NextGenerationEU vor. Dies entspricht einem Gesamtbetrag von 168 Mrd. EUR für den Zeitraum 2028-2034.
+[DE-30] Die noch zu leistenden Zahlungen unter dieser Rubrik betreffen hauptsächlich dezentrale Agenturen (wie Frontex und Europol), bei denen die EU-Zahlungen vollständig im selben Jahr erfolgen, in dem die Mittelbindungen zugunsten der Agenturen erfolgen.
+[DE-31] Die Zahlungen unter Rubrik 2 belaufen sich auf insgesamt 424 Mrd. EUR. Der Großteil der Zahlungen entfällt auf den Europäischen Fonds für Wettbewerbsfähigkeit und das Programm „Horizont Europa“.
+[DE-32] Die Zahlungen unter Rubrik 3 belaufen sich auf insgesamt 135 Mrd. EUR. Der Großteil der Zahlungen entfällt auf das Instrument „Europa in der Welt“.
+[DE-33] Es gibt zwei Kategorien von besonderen Instrumenten:
+[DE-34] Thematisches Instrument (Ukraine) – Die Ukrainereserve wird ein thematisches besonderes Instrument (100 Mrd. EUR) sein, das es der Union ermöglichen wird, die Erholungs- und Wiederaufbaubemühungen der Ukraine zu finanzieren und den Weg des Landes zum Beitritt durch Heranführungshilfe zu unterstützen. Die gesamte Unterstützung für die Ukraine wird über das Instrument „Europa in der Welt“ bereitgestellt und umgesetzt. In der MFR-Verordnung ist vorgesehen, dass der im Rahmen der Ukrainereserve in einem bestimmten Jahr bereitgestellte Betrag 13,5 Mrd. EUR zu Preisen von 2025 nicht übersteigen darf. Am 24. Februar 2026 wurde eine Verordnung XVI zur Einrichtung eines Unterstützungsdarlehens für die Ukraine in Höhe von 90 Mrd. EUR angenommen. Am 23. Mai 2026 erfolgte eine Änderung der MFR-Verordnung 2021-2027, um die finanzielle Absicherung dieses Darlehens im Rahmen des im EU-Haushalt vorgesehenen Handlungsspielraums über die Obergrenzen des MFR hinaus zu ermöglichen und ein besonderes Instrument zur Finanzierung des Zinszuschusses einzurichten, den die Union der Ukraine für das Darlehen gewährt. Diese Ausgaben und die damit verbundenen Eventualverbindlichkeiten, die aus dem im EU-Haushalt vorgesehenen Handlungsspielraum gedeckt werden sollen, sind nicht in der im Juli 2025 vorgeschlagenen Ukrainereserve in Höhe von 100 Mrd. EUR enthalten.
+[DE-35] Nicht-thematische Instrumente – In deren Rahmen werden zusätzliche Beträge für bestimmte MFR-Programme unter bestimmten Bedingungen zugewiesen. Die Inanspruchnahme dieser Instrumente und der sich daraus ergebende Zahlungsbedarf können nicht vorhergesagt werden. Für das Flexibilitätsinstrument ist in der MFR-Verordnung für den Zeitraum 2028-2034 ein jährlicher Festbetrag von mindestens 2 000 Mio. EUR zu Preisen von 2025 vorgesehen.
+[DE-36] Die durch die Inanspruchnahme von besonderen Instrumenten abgedeckten Ausgaben werden nicht auf die Obergrenzen des MFR angerechnet und bleiben bei der Ermittlung der Spielräume für Mittelbindungen und Zahlungen unberücksichtigt. Aufgrund ihrer Art und des Umstands, dass sie den jährlichen Beschlüssen der Haushaltsbehörde unterliegen, sind bei den in diesem Bericht dargestellten Beträgen für den Zeitraum 2028-2034 die Inanspruchnahme dieser besonderen Instrumente nicht berücksichtigt.
+[DE-37] (heading) 5.Aufhebungen von Mittelbindungen
+[DE-38] Die Höhe der Aufhebungen von Mittelbindungen aus Programmen im Rahmen des derzeitigen und früherer MFR bis Ende 2034 wird auf 11 Mrd. EUR geschätzt. Dies ist im Wesentlichen auf die Kohäsionsprogramme im Rahmen des derzeitigen MFR und des Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zurückzuführen.
+[DE-39] Im MFR 2028-2034 werden wesentliche Änderungen der Umsetzungsmodelle vorgeschlagen, die darauf abzielen, die Umsetzung zu vereinfachen und zu beschleunigen, damit die im nächsten MFR vorgesehenen Mittelbindungen in vollem Umfang ausgeschöpft werden können. Daher wird für Programme im Rahmen des nächsten MFR keine konkrete Prognose für die Aufhebung von Mittelbindungen vorgenommen.
+[DE-40] Nach den neuesten verfügbaren Informationen sind die aufgehobenen Mittelbindungen für den Abschluss der Programme 2014-2020 im Vergleich zum Vorjahresbericht von 0,5 Mrd. EUR auf 1,6 Mrd. EUR gestiegen. Insgesamt verringert sich das Risiko von Aufhebungen der Mittelbindungen zum Ende des Jahres 2027 für die Programme 2021-2027 dank einer beschleunigten Umsetzung und zusätzlicher Vorfinanzierungen, die sich aus der Halbzeitüberprüfung der Kohäsionspolitik ergeben. In den Jahren 2025 und 2026 haben die Mitgliedstaaten Zahlungsanträge eingereicht, die über die n+3-Regel für die Aufhebung von Mittelbindungen hinausgehen, und dieser Trend dürfte sich auch im Jahr 2027 fortsetzen. Allerdings werden zum Abschluss des aktuellen Programmplanungszeitraums Aufhebungen von Mittelbindungen in Höhe von 0,4 Mrd. EUR erwartet, was den Ausführungsmustern des vorangegangenen Programmplanungszeitraums entspricht.
+[DE-41] Die Prognose für die Aufhebungen von Mittelbindungen aus den Programmen zur Entwicklung des ländlichen Raums für den Zeitraum 2014-2022 ist im Vergleich zur letzten Prognose von 3,1 Mrd. EUR auf für das Jahr 2027 erwartete 1,5 Mrd. EUR gesunken. Frühere Aufhebungen von Mittelbindungen beliefen sich auf 0,3 Mrd. EUR. Insgesamt werden die Aufhebungen von Mittelbindungen im Rahmen des ELER für die Programme des Zeitraums 2014-2022 nun auf 1,5 % der Gesamtzuweisung geschätzt, was eine Verbesserung gegenüber den Programmen zur Entwicklung des ländlichen Raums für den Zeitraum 2007-2013 darstellt, bei denen der Anteil der Aufhebungen von Mittelbindungen bei 2 % lag. Im Hinblick auf den Zeitplan werden die Aufhebungen von Mittelbindungen voraussichtlich bis Ende 2027 erfolgen, wenn die Abschlusszahlungen abgewickelt werden.
+[DE-42] Derzeit wird davon ausgegangen, dass im Rahmen der GAP-Strategiepläne für den Zeitraum 2023-2027 Mittelbindungen in Höhe von 1 Mrd. EUR aufgehoben werden. Diese Aufhebungen werden voraussichtlich zwischen 2026 und 2030 erfolgen.
+[DE-43] Für die von der Kommission direkt oder indirekt verwalteten Programme stützt sich die Prognose für die aufgehobenen Mittelbindungen auf die aktuellsten Informationen auf Projektebene. Die Prognosen für die Aufhebungen von Mittelbindungen im Zusammenhang mit den Programmen des MFR 2021-2027 sind in Tabelle 2 dargestellt. Sie stimmen mit den Schätzungen aus den Zahlungsplänen überein. Das genaue Jahr der Aufhebung der Mittelbindung kann jedoch nicht exakt vorhergesagt werden, da die Aufhebung vom Abschluss einzelner Projekte und Maßnahmen abhängt.
+[DE-44] (heading) 6. Entwicklung der Höhe der noch abzuwickelnden Mittelbindungen
+[DE-45] Der nächste MFR wird voraussichtlich mit noch abzuwickelnden Mittelbindungen in Höhe von 321 Mrd. EUR XVII beginnen, was einem Rückgang von 18 Mrd. EUR gegenüber der Prognose des Vorjahres (339 Mrd. EUR) entspricht. Dieses Ergebnis ist vor allem auf die korrigierten Erwartungen hinsichtlich der kohäsionspolitischen Programme und auf höhere Zahlungen in den Jahren 2026-2027 zurückzuführen. Der zu Beginn des nächsten MFR erwartete Rückgang der noch abzuwickelnden Mittelbindungen schlägt sich unmittelbar in einer entsprechend niedrigeren Prognose der Zahlungen für den Abschluss von Programmen aus der Zeit vor 2028 im nächsten MFR nieder.
+[DE-46] Die noch abzuwickelnden Mittelbindungen aus NextGenerationEU werden bis Ende 2026 abgeschlossen sein, wenn alle Zahlungen erfolgt sind, mit Ausnahme kleinerer Beträge, die hauptsächlich mit Verwaltungsausgaben zusammenhängen.
+[DE-47] Obwohl die noch abzuwickelnden Mittelbindungen nominal voraussichtlich von 321 Mrd. EUR zu Beginn des MFR auf 344 Mrd. EUR Ende 2034 steigen werden, dürfte ihr relatives Gewicht in der EU-Wirtschaft und im Verhältnis zum Umfang des MFR zurückgehen. Die noch abzuwickelnden Mittelbindungen werden voraussichtlich von 1,6 % des BNE der EU zum Ende 2027 auf 1,3 % Ende 2034 sinken und etwa ein Fünftel des MFR 2028-2034 ausmachen, was unter dem für den derzeitigen MFR prognostizierten Wert liegt. Dies deutet darauf hin, dass der Bestand an noch abzuwickelnden Mittelbindungen geringer sein wird als in früheren Programmplanungszeiträumen und sich die Zahlungen weniger auf den Zeitraum über das Ende des MFR hinaus konzentrieren werden. Die prognostizierte Entwicklung spiegelt sowohl die gegen Ende des derzeitigen MFR beobachtete intensivere Mittelverwendung als auch die für den MFR 2028-2034 vorgeschlagenen Ausführungsmerkmale wider, die voraussichtlich zu einer zügigeren Durchführung der Programme und im Zeitverlauf zu einer geringeren Anhäufung noch abzuwickelnder Mittelbindungen führen werden.
+[DE-48] Die Einnahmen für 2027 beruhen auf dem Entwurf des Haushaltsplans 2027. Die Einnahmen für das Jahr 2028 entsprechen weiterhin den Prognosen aus dem Bericht des Vorjahres, da sie den Vorschlag der Kommission für einen neuen Eigenmittelbeschluss widerspiegeln, über den derzeit verhandelt wird. Die Schätzung der verbleibenden BNE-Eigenmittelbeträge wird rechnerisch angepasst, um insgesamt ein ausgewogenes Verhältnis zu den Prognosen der Zahlungen sicherzustellen, die im Hinblick auf den Abschluss der Programme aus der Zeit vor 2028 aktualisiert wurden.
+[DE-49] Der EU-Haushalt wird aus Eigenmitteln und sonstigen Einnahmen finanziert. Darüber hinaus wird die Union ermächtigt, Mittel für die Finanzierung von NextGenerationEU aufzunehmen, die dem Haushalt im Wege von externen zweckgebundenen Einnahmen zugeführt werden, wobei die Aufnahme von Nettokrediten im Jahr 2026 endet.
+[DE-50] Die zur Finanzierung des Haushalts erforderlichen Eigenmittel errechnen sich durch Abzug der „sonstigen Einnahmen“ vom Betrag der Gesamtausgaben. Die Prognose der Einnahmen des EU-Haushalts beruht auf dem Grundsatz, wonach den Ausgaben entsprechende Einnahmen gegenüberstehen müssen, d. h. die Gesamteinnahmen müssen den Gesamtausgaben entsprechen.
+[DE-51] Seit 2021 leistet das Vereinigte Königreich im Einklang mit dem Austrittsabkommen (Teil V) einen Beitrag zum EU-Haushalt in Bezug auf die ausstehenden Mittelbindungen der vorangegangenen Finanzrahmen. Der Beitrag des Vereinigten Königreichs fällt im EU-Haushalt unter „Sonstige Einnahmen“. Dieser wird schrittweise eingestellt, sobald die Zahlungen für noch abzuwickelnde Mittelbindungen im Rahmen des nächsten MFR vorgenommen werden, wie in Abschnitt 2.1 dargelegt. Für den Zeitraum 2028-2034 umfasst der Posten „Sonstige Einnahmen“ den aktualisierten Beitrag des Vereinigten Königreichs.
+[DE-52] Die Eigenmittel – derzeit die traditionellen Eigenmittel sowie Mehrwertsteuer-Eigenmittel (im Folgenden „MwSt-Eigenmittel“), Eigenmittel auf der Grundlage von Verpackungsabfällen aus Kunststoff (im Folgenden „Kunststoff-Eigenmittel“) und BNE-Eigenmittel – machen den größten Teil der Einnahmen aus, die zur Finanzierung der Haushaltsausgaben erforderlich sind. Die Entwicklung der Eigenmittelbeiträge der Mitgliedstaaten im Prognosezeitraum wird durch den Ausgabenzyklus bestimmt.
+[DE-53] (heading) 8. Einnahmequellen
+[DE-54] Die in diesem Bericht ausgewiesenen Einnahmen für das Jahr 2027 entsprechen dem Haushaltsentwurf 2027. Für den nächsten MFR werden die Eigenmittel im Einklang mit dem Vorschlag der Kommission vom Juli 2025 veranschlagt. Gemäß der dem Vorschlag der Kommission beigefügten Prognose werden die traditionellen Eigenmittel (Zölle) ausgehend von dem für den Haushaltsentwurf 2026 prognostizierten Bruttozollaufkommen unter Zugrundelegung der Parameter des neuen Vorschlags für einen Eigenmittelbeschluss für den nächsten MFR voraussichtlich im gleichen Maße wie das BNE zu jeweiligen Preisen der einzelnen Mitgliedstaaten ansteigen.
+[DE-55] Die Einnahmen aus den MwSt-Eigenmitteln werden ausgehend von den im Haushaltsentwurf 2026 enthaltenen MwSt-Bemessungsgrundlagen der einzelnen Mitgliedstaaten prognostiziert. Die MwSt-Bemessungsgrundlagen werden voraussichtlich im gleichen Maße wie das BNE zu jeweiligen Preisen ansteigen.
+[DE-56] Die Kunststoff-Eigenmittel werden voraussichtlich mit nicht recycelten Verpackungsabfällen aus Kunststoff veranschlagt, die im Haushaltsentwurf 2026 vorgesehen sind. Die entsprechenden Verpackungsabfälle aus Kunststoff werden voraussichtlich im gleichen Maße ansteigen wie das BNE zu konstanten Preisen. Die Recyclingquoten dürften sich dem EU-Recyclingziel von 55 % linear annähern, das bis 2030 erreicht werden muss.
+[DE-57] Die BNE-Eigenmittel für die EU-27 werden als verbleibende Differenz zwischen allen anderen Eigenmitteln und sonstigen Einnahmen einerseits und den veranschlagten Ausgaben andererseits berechnet. Die im Eigenmittelbeschluss festgelegten Parameter für Eigenmittel bestimmen den Anteil der Mitgliedstaaten am Gesamtbetrag der Eigenmittelbeiträge, der für einen ausgeglichenen EU-Haushalt erforderlich ist.
+[DE-58] Der Vorschlag der Kommission für einen Eigenmittelbeschluss enthält mehrere zusätzliche Eigenmittel.
+[DE-59] Die Prognose der Einnahmen für die Eigenmittel auf der Grundlage des Europäischen Emissionshandelssystems (EHS1) basieren auf einem angenommenen CO2-Preis von 88,33 EUR zu Preisen von 2025. Die Zahl der versteigerten Emissionszertifikate ergibt sich aus den Rechtsvorschriften der Emissionshandelsrichtlinie XVIII .
+[DE-60] Was die Eigenmittel auf der Grundlage von E-Abfall betrifft, so werden zunächst die zugrunde liegenden nicht gesammelten Elektro- und Elektronik-Altgeräte in einem Mitgliedstaat in einem bestimmten Jahr berechnet. Die Sammelquoten dürften sich dem EU-Ziel von 65 % bis 2034 linear annähern.
+[DE-61] Die Einnahmen aus den Eigenmitteln auf der Grundlage der Verbrauchsteuer auf Tabak werden auf der Grundlage der Richtlinie über Verbrauchsteuern auf Tabak und ihrer vorgeschlagenen Neufassung veranschlagt.
+[DE-62] Die Einnahmen aus den Eigenmitteln auf der Grundlage des CO2-Grenzausgleichssystems (CBAM) werden unter Zugrundelegung des gleichen CO2-Preises wie für das EHS1 prognostiziert.
+[DE-63] Die Prognosen für den Unternehmensbeitrag für Europa basieren auf unternehmensbezogenen Daten aus dem Jahr 2023 aus der Orbis-Datenbank. Gemäß dem Vorschlag der Kommission für einen neuen Eigenmittelbeschluss leisten alle Unternehmen, die in der EU tätig sind und dort verkaufen, einen jährlichen Pauschalbeitrag.
+[DE-64] Die sonstigen Einnahmen des EU-Haushaltsplans umfassen Beiträge des Personals, Einnahmen aus der laufenden Verwaltungstätigkeit der Organe, Beiträge und Erstattungen im Rahmen von Abkommen und Programmen der Union, Verzugszinsen und Geldbußen, Einnahmen aus Anleihe- und Darlehensgeschäften, Einnahmen aus Gebühren, die keinen bestimmten Ausgaben zugeordnet sind, und sonstige Einnahmen – sowie Überschüsse aus Vorjahren. Angesichts ihrer inhärenten Volatilität ist eine langfristige Prognose der meisten dieser Komponenten schwierig. Daher wird davon ausgegangen, dass der im Vorschlag der Kommission für den nächsten MFR vom Juli 2025 enthaltene jährliche Betrag (d. h. 3 Mrd. EUR) über den Prognosezeitraum nominal konstant bleibt.
+[DE-65] Ab 2021 umfassen die sonstigen Einnahmen des EU-Haushalts neben den vorstehend genannten Posten den Beitrag des Vereinigten Königreichs zu noch abzuwickelnden Mittelbindungen, für die das Vereinigte Königreich haftet, Pensionsverpflichtungen und andere Komponenten der einheitlichen Finanzregelung gemäß dem Austrittsabkommen XIX . Dies wird auch in der vorgeschlagenen Finanzierung des Haushaltsentwurfs 2027 berücksichtigt.
+[DE-66] Der Beitrag des Vereinigten Königreichs zu den noch abzuwickelnden Mittelbindungen zum 31. Dezember 2020 wird über die Anwendung des Anteils des Vereinigten Königreichs an der Finanzierung auf die geschätzten Zahlungen aufgrund von noch abzuwickelnden Mittelbindungen für jedes Jahr innerhalb des Zeitraums 2027-2034 bestimmt. Der sich daraus ergebende jährliche Beitrag wird unter Berücksichtigung der in Artikel 148 des Austrittsabkommens festgelegten Zahlungsmodalitäten festgelegt.
+[DE-67] Die Prognose der sonstigen Einnahmen umfasst den Beitrag des Vereinigten Königreichs zu den Verbindlichkeiten in Bezug auf die Ruhegehälter für Mitglieder und hochrangige Amtsträger in der EU gemäß Artikel 142 Absatz 5 des Austrittsabkommens. Der Beitrag des Vereinigten Königreichs zu den Ruhegehältern (schätzungsweise 351 Mio. EUR im Haushaltsentwurf 2027) wird als externe zweckgebundene Einnahme in den EU-Haushalt eingestellt und ist daher nicht Teil der langfristigen Prognose der sonstigen Einnahmen.
+[DE-68] Der Gesamtbetrag der von der Union erhobenen Eigenmittel darf in keinem Jahr die im Beschluss (EU, Euratom) 2020/2053 des Rates festgelegte Eigenmittelobergrenze von 1,4 % des BNE der EU-27 überschreiten, wobei eine vorübergehende Erhöhung um 0,6 % des BNE der EU vorgesehen ist, um alle aus den Anleihen an den Kapitalmärkten zur Finanzierung von NextGenerationEU resultierenden Verbindlichkeiten zu decken.
+[DE-69] Im vorgeschlagenen neuen Eigenmittelbeschluss werden die Eigenmittelobergrenzen für den Zeitraum 2028-2034 wie folgt festgelegt:
+[DE-70] Der verfügbare Spielraum im Rahmen der festen Eigenmittelobergrenze (der sogenannte Handlungsspielraum) dürfte sich verringern, da die Zahlungen im Jahr 2027 im Vergleich zu 2026 voraussichtlich steigen werden, während das Bruttonationaleinkommen der Union im selben Jahr voraussichtlich proportional weniger steigen wird. Der Spielraum im Rahmen der festen Eigenmittelobergrenze wird im Jahr 2027 etwa 84 Mrd. EUR betragen.
+[DE-71] Für den Zeitraum 2028-2034 wird der Spielraum im Rahmen der von der Kommission vorgeschlagenen neuen festen Obergrenze auf durchschnittlich 155 Mrd. EUR pro Jahr und der Spielraum im Rahmen der befristeten Obergrenze für NextGenerationEU auf durchschnittlich 116 Mrd. EUR geschätzt. Dies spiegelt die Aktualisierungen der Prognose für das BNE der EU im Rahmen der Frühjahrsprognose 2026, den aktualisierten Bedarf an Zahlungen für noch abzuwickelnde Mittelbindungen vor 2028 sowie die geringfügige Aktualisierung der Nicht-Eigenmittelzahlungen im Zusammenhang mit dem Beitrag des Vereinigten Königreichs gemäß dem Austrittsabkommen wider.
+[DE-72] Sowohl bei der festen als auch bei der befristeten Eigenmittelobergrenze für NextGenerationEU entspricht der Spielraum dem Freiraum unterhalb dieser Obergrenzen, nachdem die zur Finanzierung der Ausgaben des EU-Haushalts erforderlichen Eigenmittel berücksichtigt wurden; bei den befristeten Obergrenzen entspricht der Spielraum den Eigenmitteln zur Deckung der Kosten für die Zinsdeckung und die Rückzahlungen im Rahmen von NextGenerationEU (ab 2028). Dieser Handlungsspielraum ist erforderlich, um zusätzliche Mittelabflüsse im Zusammenhang mit dem möglichen Eintreten von Eventualverbindlichkeiten und möglichen zusätzlichen Mitteln für Zahlungen abzudecken. Im Vergleich zum Vorschlag der Kommission für den nächsten MFR vom Juli 2025 bestehen aufgrund des Unterstützungsdarlehens für die Ukraine zusätzliche Eventualverbindlichkeiten, die über den Handlungsspielraum gedeckt werden müssen (d. h. der Kapitalbetrag in Höhe von 90 Mrd. EUR und die damit verbundenen Finanzierungskosten).
+[DE-73] Im Rahmen der Prognose wird bestätigt, dass die von der Kommission für den MFR 2028-2034 vorgeschlagene Obergrenze der Mittel für Zahlungen weiterhin ausreicht, um die derzeit für diesen Zeitraum erwarteten Ausgaben zu decken.
+[DE-74] Im Vergleich zu den geschätzten Werten, die dem Vorschlag der Kommission vom Juli 2025 zugrunde lagen, wurde die Prognose für die Zahlungen aufgrund von vor 2028 eingegangenen Mittelbindungen nach unten korrigiert. Dies deutet auf eine intensivere Mittelverwendung und eine höhere Ausführung der Zahlungen in den letzten Jahren des derzeitigen MFR hin, was zu einem geringeren Bestand an noch abzuwickelnden Mittelbindungen zum Ende des Jahres 2027 führen wird. Das Profil der Zahlungen, die sich aus Mittelbindungen von vor 2028 ergeben, hängt jedoch weiterhin von den Entwicklungen bei der Ausführung in den Jahren 2026 und 2027 ab.
+[DE-75] Gleichzeitig beruht die Prognose für die Zahlungen im Zusammenhang mit den im Rahmen des MFR 2028-2034 vorgeschlagenen Programmen weiterhin auf dem Vorschlag der Kommission aus dem Jahr 2025. Da die Verhandlungen über den künftigen MFR noch nicht abgeschlossen sind, können sich die Parameter, die sich auf den künftigen Zahlungsbedarf auswirken, noch ändern.
+[DE-76] Die derzeit festgestellten Differenzen zwischen der prognostizierten Höhe der Zahlungen und der vorgeschlagenen Obergrenze der Mittel für Zahlungen können sich noch ändern, da der Zahlungsbedarf im Rahmen des nächsten MFR noch nicht vollständig ermittelt werden kann. Die Verringerung der geschätzten Zahlungen im Zusammenhang mit Mittelbindungen aus der Zeit vor 2028 spiegelt aktualisierte Informationen über den bisherigen Bedarf wider, wohingegen das Zahlungsprofil künftiger Programme weiterhin als vorläufig anzusehen ist.
+[DE-77] Die aktuelle Prognose sollte daher als Zwischenbewertung auf der Grundlage des Vorschlags der Kommission und der derzeit verfügbaren Informationen betrachtet werden.
+[DE-78] Die Prognose deutet zudem darauf hin, dass die noch abzuwickelnden Mittelbindungen im Verhältnis zur Größe der EU-Wirtschaft und zum künftigen MFR in einem überschaubaren Rahmen bleiben werden. Diese positive Entwicklung spiegelt sowohl die gegen Ende des laufenden Programmplanungszeitraums zu verzeichnende intensivere Mittelverwendung als auch das Ausführungsprofil gemäß dem Vorschlag der Kommission für den MFR 2028-2034 wider.
+[DE-79] Die Einnahmen zur Finanzierung des Haushalts folgen dem Ausgabenzyklus des MFR. Das vorgeschlagene Paket neuer Eigenmittel dürfte die Belastung der Mitgliedstaaten durch ihre MwSt- und BNE-basierten Beiträge verringern.
+[DE-80] (heading) Tabelle 1.1 – Langfristige Prognose der künftigen Abflüsse des MFR für den Zeitraum 2027-2034
+[DE-81] Jahr
+[DE-82] 2027
+[DE-83] 2028
+[DE-84] 2029
+[DE-85] 2030
+[DE-86] 2031
+[DE-87] 2032
+[DE-88] 2033
+[DE-89] 2034
+[DE-90] INSGESAMT
+[DE-91] Obergrenze der Mittel für Verpflichtungen
+[DE-92] 188,8
+[DE-93] 269,5
+[DE-94] 282,9
+[DE-95] 283,1
+[DE-96] 290,4
+[DE-97] 294,1
+[DE-98] 285,4
+[DE-99] 279,7
+[DE-100] 2 173,7
+[DE-101] Obergrenze der Mittel für Zahlungen
+[DE-102] 199,7
+[DE-103] 270,0
+[DE-104] 300,7
+[DE-105] 297,1
+[DE-106] 292,8
+[DE-107] 277,4
+[DE-108] 274,7
+[DE-109] 267,5
+[DE-110] 2 179,8
+[DE-111] Mittel für Verpflichtungen (geplant)*
+[DE-112] 199,9
+[DE-113] 269,5
+[DE-114] 282,9
+[DE-115] 283,1
+[DE-116] 290,4
+[DE-117] 294,1
+[DE-118] 285,4
+[DE-119] 279,7
+[DE-120] 2 184,8
+[DE-121] Prognostizierte Zahlungen**
+[DE-122] 212,0
+[DE-123] 265,6
+[DE-124] 284,1
+[DE-125] 310,7
+[DE-126] 272,0
+[DE-127] 283,4
+[DE-128] 278,5
+[DE-129] 267,5
+[DE-130] 2 173,9
+[DE-131] Davon für besondere Instrumente***
+[DE-132] 12,8
+[DE-133] 0,7
+[DE-134] 0,3
+[DE-135] 0,0
+[DE-136] 0,0
+[DE-137] 0,0
+[DE-138] 0,0
+[DE-139] 0,0
+[DE-140] 13,8
+[DE-141] * Im Einklang mit dem Entwurf des Haushaltsplans für das Jahr 2027, einschließlich der Zuweisung für die Ukrainereserve sowie der Mittel aus Artikel 5 der MFR-Verordnung und Artikel 15 Absatz 3 der Haushaltsordnung.
+[DE-142] ** Die Beträge für die besonderen Instrumente im Jahr 2027 decken die Solidaritäts- und Soforthilfereserve, den Europäischen Fonds für die Anpassung an die Globalisierung, die Reserve für die Anpassung an den Brexit, die Ukrainereserve, das EURI-Instrument und das Flexibilitätsinstrument ab. Für die Folgejahre sind lediglich die Zahlungen für noch abzuwickelnde Mittelbindungen im Rahmen des Flexibilitätsinstruments und der Ukrainereserve, einschließlich der Schuldendienstkosten für das Unterstützungsdarlehen für die Ukraine, berücksichtigt. In den folgenden Tabellen sind die Zahlungen im Zusammenhang mit der Inanspruchnahme der besonderen Instrumente in den jeweiligen Rubriken erfasst.
+[DE-143] (heading) Tabelle 1.2 – Mittel für Zahlungen für neue Mittelbindungen im Rahmen des MFR 2021-2027
+[DE-144] MFR-Rubrik
+[DE-145] 2027
+[DE-146] 2028
+[DE-147] 2029
+[DE-148] 2030
+[DE-149] 2031
+[DE-150] 2032
+[DE-151] 2033
+[DE-152] Insgesamt
+[DE-153] 1. Binnenmarkt, Innovation und Digitales
+[DE-154] 22,1
+[DE-155] 16,5
+[DE-156] 8,3
+[DE-157] 6,5
+[DE-158] 3,1
+[DE-159] 3,5
+[DE-160] 1,5
+[DE-161] 61,5
+[DE-162] 2. Zusammenhalt, Resilienz und Werte
+[DE-163] 81,8
+[DE-164] 69,0
+[DE-165] 57,9
+[DE-166] 53,4
+[DE-167] 5,1
+[DE-168] 0,9
+[DE-169] 0,4
+[DE-170] 268,5
+[DE-171] 2.1 Wirtschaftlicher, sozialer und territorialer Zusammenhalt
+[DE-172] 64,7
+[DE-173] 66,5
+[DE-174] 56,6
+[DE-175] 52,7
+[DE-176] 5,0
+[DE-177] 0,7
+[DE-178] 0,3
+[DE-179] 246,5
+[DE-180] 2.2 Resilienz und Werte
+[DE-181] 17,1
+[DE-182] 2,5
+[DE-183] 1,4
+[DE-184] 0,7
+[DE-185] 0,1
+[DE-186] 0,2
+[DE-187] 0,1
+[DE-188] 22,0
+[DE-189] 3. Natürliche Ressourcen und Umwelt
+[DE-190] 61,4
+[DE-191] 17,9
+[DE-192] 13,8
+[DE-193] 2,4
+[DE-194] 2,4
+[DE-195] 0,4
+[DE-196] 0,2
+[DE-197] 98,5
+[DE-198] 3.1 Marktbezogene Ausgaben und Direktzahlungen
+[DE-199] 40,6
+[DE-200] 0,2
+[DE-201] 0,1
+[DE-202] 0,0
+[DE-203] 0,0
+[DE-204] 0,0
+[DE-205] 0,0
+[DE-206] 40,9
+[DE-207] 3.2 Sonstige Programme der Rubrik „Natürliche Ressourcen und Umwelt“
+[DE-208] 20,7
+[DE-209] 17,8
+[DE-210] 13,7
+[DE-211] 2,4
+[DE-212] 2,4
+[DE-213] 0,4
+[DE-214] 0,2
+[DE-215] 57,5
+[DE-216] 4. Migration und Grenzmanagement
+[DE-217] 3,8
+[DE-218] 2,8
+[DE-219] 1,6
+[DE-220] 1,0
+[DE-221] 0,7
+[DE-222] 1,9
+[DE-223] 0,8
+[DE-224] 12,6
+[DE-225] 5. Sicherheit und Verteidigung
+[DE-226] 2,2
+[DE-227] 2,1
+[DE-228] 1,6
+[DE-229] 1,3
+[DE-230] 0,9
+[DE-231] 0,3
+[DE-232] 0,1
+[DE-233] 8,5
+[DE-234] 6. Nachbarschaft und die Welt
+[DE-235] 16,0
+[DE-236] 12,7
+[DE-237] 11,1
+[DE-238] 6,3
+[DE-239] 3,4
+[DE-240] 2,8
+[DE-241] 1,2
+[DE-242] 53,4
+[DE-243] 7. Europäische öffentliche Verwaltung
+[DE-244] 13,7
+[DE-245] 0,0
+[DE-246] 0,0
+[DE-247] 0,0
+[DE-248] 0,0
+[DE-249] 0,0
+[DE-250] 0,0
+[DE-251] 13,7
+[DE-252] O. Außerhalb der MFR-Obergrenzen
+[DE-253] 7,6
+[DE-254] 0,6
+[DE-255] 0,3
+[DE-256] 0,0
+[DE-257] 0,0
+[DE-258] 0,0
+[DE-259] 0,0
+[DE-260] 8,4
+[DE-261] Besondere Instrumente
+[DE-262] 1,9
+[DE-263] 0,0
+[DE-264] 0,0
+[DE-265] 0,0
+[DE-266] 0,0
+[DE-267] 0,0
+[DE-268] 0,0
+[DE-269] 1,9
+[DE-270] Insgesamt
+[DE-271] 210,3
+[DE-272] 121,7
+[DE-273] 94,5
+[DE-274] 70,9
+[DE-275] 15,6
+[DE-276] 9,8
+[DE-277] 4,2
+[DE-278] 527,0
+[DE-279] (heading) Tabelle 1.3 – Zahlungen für die Abwicklung von Mittelbindungen vor 2021
+[DE-280] MFR-Rubrik
+[DE-281] 2027
+[DE-282] 2028
+[DE-283] 2029
+[DE-284] 2030
+[DE-285] 2031
+[DE-286] 2032
+[DE-287] 2033
+[DE-288] Insgesamt
+[DE-289] 1. Binnenmarkt, Innovation und Digitales
+[DE-290] 0,7
+[DE-291] 0,5
+[DE-292] 0,2
+[DE-293] 0,2
+[DE-294] 0,1
+[DE-295] 0,2
+[DE-296] 0,1
+[DE-297] 2,1
+[DE-298] 2. Zusammenhalt, Resilienz und Werte
+[DE-299] 0,0
+[DE-300] 0,0
+[DE-301] 0,0
+[DE-302] 0,0
+[DE-303] 0,0
+[DE-304] 0,0
+[DE-305] 0,0
+[DE-306] 0,1
+[DE-307] 2.1 Wirtschaftlicher, sozialer und territorialer Zusammenhalt
+[DE-308] 0,0
+[DE-309] 0,0
+[DE-310] 0,0
+[DE-311] 0,0
+[DE-312] 0,0
+[DE-313] 0,0
+[DE-314] 0,0
+[DE-315] 0,0
+[DE-316] 2.2 Resilienz und Werte
+[DE-317] 0,0
+[DE-318] 0,0
+[DE-319] 0,0
+[DE-320] 0,0
+[DE-321] 0,0
+[DE-322] 0,0
+[DE-323] 0,0
+[DE-324] 0,1
+[DE-325] 3. Natürliche Ressourcen und Umwelt
+[DE-326] 0,1
+[DE-327] 0,1
+[DE-328] 0,1
+[DE-329] 0,0
+[DE-330] 0,0
+[DE-331] 0,0
+[DE-332] 0,0
+[DE-333] 0,4
+[DE-334] 3.1 Marktbezogene Ausgaben und Direktzahlungen
+[DE-335] 0,0
+[DE-336] 0,0
+[DE-337] 0,0
+[DE-338] 0,0
+[DE-339] 0,0
+[DE-340] 0,0
+[DE-341] 0,0
+[DE-342] 0,0
+[DE-343] 3.2 Sonstige Programme der Rubrik „Natürliche Ressourcen und Umwelt“
+[DE-344] 0,1
+[DE-345] 0,1
+[DE-346] 0,1
+[DE-347] 0,0
+[DE-348] 0,0
+[DE-349] 0,0
+[DE-350] 0,0
+[DE-351] 0,4
+[DE-352] 4. Migration und Grenzmanagement
+[DE-353] 0,1
+[DE-354] 0,0
+[DE-355] 0,0
+[DE-356] 0,0
+[DE-357] 0,0
+[DE-358] 0,0
+[DE-359] 0,0
+[DE-360] 0,1
+[DE-361] 5. Sicherheit und Verteidigung
+[DE-362] 0,0
+[DE-363] 0,1
+[DE-364] 0,0
+[DE-365] 0,0
+[DE-366] 0,0
+[DE-367] 0,0
+[DE-368] 0,0
+[DE-369] 0,1
+[DE-370] 6. Nachbarschaft und die Welt
+[DE-371] 0,7
+[DE-372] 0,7
+[DE-373] 0,6
+[DE-374] 0,5
+[DE-375] 0,3
+[DE-376] 0,2
+[DE-377] 0,1
+[DE-378] 3,1
+[DE-379] Insgesamt
+[DE-380] 1,7
+[DE-381] 1,4
+[DE-382] 0,9
+[DE-383] 0,8
+[DE-384] 0,4
+[DE-385] 0,5
+[DE-386] 0,2
+[DE-387] 5,9
+[DE-388] (heading) Tabelle 1.4 – Zahlungen für die Mittelbindungen 2028-2034
+[DE-389] MFR-Rubrik
+[DE-390] 2028
+[DE-391] 2029
+[DE-392] 2030
+[DE-393] 2031
+[DE-394] 2032
+[DE-395] 2033
+[DE-396] 2034
+[DE-397] Insgesamt
+[DE-398] 1. Wirtschaftlicher, sozialer und territorialer Zusammenhalt, Landwirtschaft, ländlicher Raum, Meere, Wohlstand und Sicherheit
+[DE-399] 108,0
+[DE-400] 122,6
+[DE-401] 150,8
+[DE-402] 150,7
+[DE-403] 157,8
+[DE-404] 144,3
+[DE-405] 130,3
+[DE-406] 964,6
+[DE-407] 2. Wettbewerbsfähigkeit, Wohlstand und Sicherheit
+[DE-408] 14,8
+[DE-409] 40,6
+[DE-410] 57,4
+[DE-411] 68,8
+[DE-412] 73,1
+[DE-413] 82,9
+[DE-414] 86,2
+[DE-415] 423,7
+[DE-416] 3. Europa in der Welt
+[DE-417] 4,8
+[DE-418] 9,9
+[DE-419] 14,6
+[DE-420] 19,6
+[DE-421] 24,8
+[DE-422] 28,9
+[DE-423] 32,3
+[DE-424] 134,8
+[DE-425] 4. Verwaltung
+[DE-426] 14,9
+[DE-427] 15,6
+[DE-428] 16,3
+[DE-429] 16,9
+[DE-430] 17,5
+[DE-431] 18,1
+[DE-432] 18,7
+[DE-433] 117,9
+[DE-434] Insgesamt
+[DE-435] 142,6
+[DE-436] 188,7
+[DE-437] 239,0
+[DE-438] 256,0
+[DE-439] 273,2
+[DE-440] 274,1
+[DE-441] 267,5
+[DE-442] 1 641,0
+[DE-443] (heading) Tabelle 2 – Prognose für die Aufhebung von Mittelbindungen im Zeitraum 2027-2034
+[DE-444] MFR-Rubrik
+[DE-445] Abschluss
+[DE-446] MFR 2021-2027
+[DE-447] Insgesamt
+[DE-448] 1. Binnenmarkt, Innovation und Digitales
+[DE-449] 1,1
+[DE-450] 1,3
+[DE-451] 2,4
+[DE-452] 2. Zusammenhalt, Resilienz und Werte
+[DE-453] 1,7
+[DE-454] 1,3
+[DE-455] 2,9
+[DE-456] 2.1 Wirtschaftlicher, sozialer und territorialer Zusammenhalt
+[DE-457] 1,6
+[DE-458] 0,4
+[DE-459] 2,0
+[DE-460] 2.2 Resilienz und Werte
+[DE-461] 0,1
+[DE-462] 0,9
+[DE-463] 0,9
+[DE-464] 3. Natürliche Ressourcen und Umwelt
+[DE-465] 2,3
+[DE-466] 1,2
+[DE-467] 3,5
+[DE-468] 3.1 Marktbezogene Ausgaben und Direktzahlungen
+[DE-469] 0,0
+[DE-470] 0,0
+[DE-471] 0,0
+[DE-472] 3.2 Sonstige Programme der Rubrik „Natürliche Ressourcen und Umwelt“
+[DE-473] 2,3
+[DE-474] 1,2
+[DE-475] 3,5
+[DE-476] 4. Migration und Grenzmanagement
+[DE-477] 0,6
+[DE-478] 0,0
+[DE-479] 0,6
+[DE-480] 5. Sicherheit und Verteidigung
+[DE-481] 0,1
+[DE-482] 0,0
+[DE-483] 0,1
+[DE-484] 6. Nachbarschaft und die Welt
+[DE-485] 0,3
+[DE-486] 1,0
+[DE-487] 1,3
+[DE-488] Insgesamt
+[DE-489] 6,0
+[DE-490] 4,9
+[DE-491] 10,9
+[DE-492] In der Prognose für die Aufhebung von Mittelbindungen wird nicht zwischen den Finanzierungsquellen für die Aufhebung von Mittelbindungen unterschieden.
+[DE-493] (heading) Tabelle 3 – Noch abzuwickelnde Mittelbindungen 2027-2034
+[DE-494] Quelle
+[DE-495] Noch abzuwickelnde Mittelbindungen Anfang 2028*
+[DE-496] Mittelbindungen 2028-2034
+[DE-497] Zahlungen 2028-2034
+[DE-498] Noch abzuwickelnde Mittelbindungen
+[DE-499] Ende 2034
+[DE-500] MFR
+[DE-501] 320,9
+[DE-502] 1 984,9
+[DE-503] 1 961,9
+[DE-504] 343,9
+[DE-505] * In den noch abzuwickelnden Mittelbindungen zu Beginn des Jahres 2028 sind Beträge aus anderen Finanzierungsquellen oder Einnahmen sowie geschätzte aufgehobene Mittelbindungen nicht enthalten.
+[DE-506] (heading) Tabelle 4 – Langfristige Prognose der künftigen Zuflüsse des EU-Haushalts 2027 und des MFR 2028-2034
+[DE-507] ZUFLÜSSE
+[DE-508] 2027*
+[DE-509] 2028
+[DE-510] 2029
+[DE-511] 2030
+[DE-512] 2031
+[DE-513] 2032
+[DE-514] 2033
+[DE-515] 2034
+[DE-516] Insgesamt
+[DE-517] Obergrenze für Eigenmittel in % des Bruttonationaleinkommens der EU**
+[DE-518] 2,00 %
+[DE-519] 2,35 %
+[DE-520] 2,35 %
+[DE-521] 2,35 %
+[DE-522] 2,35 %
+[DE-523] 2,35 %
+[DE-524] 2,35 %
+[DE-525] 2,35 %
+[DE-526] entfällt
+[DE-527] Davon vorübergehende Aufstockung für NGEU
+[DE-528] 0,60 %
+[DE-529] 0,60 %
+[DE-530] 0,60 %
+[DE-531] 0,60 %
+[DE-532] 0,60 %
+[DE-533] 0,60 %
+[DE-534] 0,60 %
+[DE-535] 0,60 %
+[DE-536] entfällt
+[DE-537] Obergrenze für Eigenmittel in Mrd. EUR
+[DE-538] A
+[DE-539] 403,8
+[DE-540] 493,0
+[DE-541] 511,4
+[DE-542] 530,1
+[DE-543] 548,0
+[DE-544] 566,1
+[DE-545] 584,2
+[DE-546] 602,3
+[DE-547] entfällt
+[DE-548] Davon vorübergehende Aufstockung für NGEU
+[DE-549] A‘
+[DE-550] 121,2
+[DE-551] 125,9
+[DE-552] 130,6
+[DE-553] 135,3
+[DE-554] 139,9
+[DE-555] 144,5
+[DE-556] 149,1
+[DE-557] 153,8
+[DE-558] entfällt
+[DE-559] Eigenmittel insgesamt
+[DE-560] B
+[DE-561] 208,9
+[DE-562] 262,2
+[DE-563] 281,0
+[DE-564] 307,6
+[DE-565] 269,0
+[DE-566] 280,5
+[DE-567] 275,6
+[DE-568] 264,6
+[DE-569] 2 149,4
+[DE-570] Davon Eigenmittel zur Finanzierung von NGEU-Verbindlichkeiten
+[DE-571] B‘
+[DE-572] 9,9
+[DE-573] 24,0
+[DE-574] 24,0
+[DE-575] 24,0
+[DE-576] 24,0
+[DE-577] 24,0
+[DE-578] 24,0
+[DE-579] 24,0
+[DE-580] davon
+[DE-581] Nettobetrag der traditionellen Eigenmittel***
+[DE-582] 25,0
+[DE-583] 34,5
+[DE-584] 35,7
+[DE-585] 36,8
+[DE-586] 38,0
+[DE-587] 39,2
+[DE-588] 40,4
+[DE-589] 41,6
+[DE-590] 291,3
+[DE-591] MwSt-Eigenmittel
+[DE-592] 26,0
+[DE-593] 26,6
+[DE-594] 27,5
+[DE-595] 28,3
+[DE-596] 29,2
+[DE-597] 30,1
+[DE-598] 31,0
+[DE-599] 31,9
+[DE-600] 230,4
+[DE-601] Kunststoff-Eigenmittel
+[DE-602] 6,5
+[DE-603] 9,3
+[DE-604] 9,5
+[DE-605] 9,7
+[DE-606] 9,9
+[DE-607] 10,1
+[DE-608] 10,3
+[DE-609] 10,5
+[DE-610] 75,6
+[DE-611] Eigenmittel auf der Grundlage des Europäischen Emissionshandelssystems (EHS1)
+[DE-612] 8,8
+[DE-613] 11,7
+[DE-614] 11,3
+[DE-615] 13,0
+[DE-616] 11,7
+[DE-617] 10,3
+[DE-618] 8,8
+[DE-619] 75,6
+[DE-620] Eigenmittel auf der Grundlage von E-Abfällen
+[DE-621] 16,2
+[DE-622] 16,5
+[DE-623] 16,7
+[DE-624] 16,9
+[DE-625] 17,1
+[DE-626] 17,3
+[DE-627] 17,4
+[DE-628] 118,0
+[DE-629] Eigenmittel auf der Grundlage der Verbrauchsteuer auf Tabak
+[DE-630] 13,0
+[DE-631] 12,7
+[DE-632] 12,4
+[DE-633] 12,8
+[DE-634] 12,5
+[DE-635] 12,2
+[DE-636] 12,7
+[DE-637] 88,3
+[DE-638] Eigenmittel auf der Grundlage des CO2-Grenzausgleichssystems (CBAM)
+[DE-639] 0,9
+[DE-640] 1,0
+[DE-641] 1,3
+[DE-642] 1,5
+[DE-643] 1,9
+[DE-644] 2,0
+[DE-645] 2,2
+[DE-646] 10,8
+[DE-647] Unternehmensbeitrag für Europa (CORE)
+[DE-648] 7,4
+[DE-649] 7,5
+[DE-650] 7,5
+[DE-651] 7,6
+[DE-652] 7,7
+[DE-653] 7,8
+[DE-654] 7,9
+[DE-655] 53,3
+[DE-656] BNE-Eigenmittel
+[DE-657] 151,4
+[DE-658] 145,5
+[DE-659] 159,1
+[DE-660] 183,7
+[DE-661] 140,1
+[DE-662] 150,3
+[DE-663] 144,4
+[DE-664] 131,6
+[DE-665] 1 205,9
+[DE-666] Sonstige Einnahmen (einschließlich Gebühren und vorläufiger Beitrag des Vereinigten Königreichs, Gebühr für das Europäische Reiseinformations- und ‑genehmigungssystem (ETIAS))
+[DE-667] C
+[DE-668] 3,1
+[DE-669] 3,4
+[DE-670] 3,2
+[DE-671] 3,1
+[DE-672] 3,0
+[DE-673] 2,9
+[DE-674] 2,9
+[DE-675] 2,9
+[DE-676] 24,4
+[DE-677] GESAMTBETRAG DER EINNAHMEN
+[DE-678] D = B + C
+[DE-679] 212,0
+[DE-680] 265,6
+[DE-681] 284,1
+[DE-682] 310,7
+[DE-683] 272,0
+[DE-684] 283,4
+[DE-685] 278,5
+[DE-686] 267,5
+[DE-687] 2 173,9
+[DE-688] Verfügbarer Spielraum im Rahmen der Eigenmittelobergrenze
+[DE-689] A – B
+[DE-690] 194,9
+[DE-691] 230,7
+[DE-692] 230,4
+[DE-693] 222,5
+[DE-694] 279,0
+[DE-695] 285,6
+[DE-696] 308,5
+[DE-697] 337,8
+[DE-698] entfällt
+[DE-699] Davon Spielraum im Rahmen der vorübergehenden Aufstockung für NGEU
+[DE-700] A' – B‘
+[DE-701] 111,2
+[DE-702] 101,9
+[DE-703] 106,6
+[DE-704] 111,3
+[DE-705] 115,9
+[DE-706] 120,5
+[DE-707] 125,1
+[DE-708] 129,8
+[DE-709] entfällt
+[DE-710] * Entspricht den Zahlen des HE2027 auf der Grundlage des Eigenmittelbeschlusses 2020.
+[DE-711] ** Eigenmittelobergrenze – berechnet auf der Grundlage der Frühjahrsprognose 2026 für das Bruttonationaleinkommen der EU-27.
+[DE-712] *** Traditionelle Eigenmittel werden auf der Grundlage eines Einbehaltungssatzes von 10 % für Erhebungskosten für den Zeitraum 2028-2034 veranschlagt.
+
+## FR  http://publications.europa.eu/resource/cellar/6b293b2b-791e-11f1-bf5e-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Prévisions à long-terme concernant les entrées et les sorties futures du budget de l'UE (2027-2034)
+[FR-01] (heading) Table des matières
+[FR-02] Le présent rapport fournit des prévisions concernant les entrées et sorties du budget de l’UE conformément aux dispositions de l’article 253, paragraphe 1, point c), du règlement financier I . Cette sixième II édition prévoit les recettes et les dépenses découlant du cadre financier pluriannuel (CFP) 2021-2027 III , ainsi que le CFP pour la période 2028-2034, sur la base de la proposition de la Commission relative au prochain CFP IV pour les paiements correspondants aux engagements 2028-2034.
+[FR-03] En ce qui concerne les dépenses, le rapport prévoit les paiements qui découlent des engagements contractés au titre du CFP actuel et des CFP précédents, y compris le stock d’engagements restant à liquider (RAL) attendu à la fin de 2027. Comme dans le rapport de l’année dernière, il prévoit également des paiements liés à des engagements qui seraient contractés au titre du CFP 2028-2034 sur la base de la proposition de la Commission pour le prochain CFP.
+[FR-04] Les recettes pour 2027 sont fondées sur le projet de budget 2027. À partir de 2028, les recettes font l’objet de prévisions sur la base de la proposition de la Commission de 2025 en faveur d’une nouvelle décision relative aux ressources propres V . Les projections de recettes tiennent également compte de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique VI (ci-après l’«accord de retrait»).
+[FR-05] Les estimations concernant les paiements présentées dans le présent rapport sont fondées sur les plafonds de dépenses révisés (ajustement technique du CFP pour 2027) VII et sur les crédits d’engagement qui figurent dans le projet de budget 2027 VIII , laquelle inclut les ajustements spécifiques par programme au titre de l’article 5 du règlement CFP IX X , ainsi que la réutilisation des dégagements au titre de l’article 15, paragraphe 3 XI , du règlement financier.
+[FR-06] En ce qui concerne NextGenerationEU, tous les besoins de financement destinés à financer de nouveaux décaissements seront achevés d’ici la fin de 2026. Par la suite, seuls des montants mineurs, principalement destinés aux dépenses administratives, seront versés. Les décaissements au titre de NextGenerationEU ne relèvent pas du champ d’application du présent rapport, qui couvre la période à partir de 2027.
+[FR-07] Sur la période 2027-2034, les paiements sont estimés à 2 173 milliards d’EUR XII . La moyenne annuelle estimée des sorties de trésorerie du budget de l’UE est de 272 milliards d’EUR.
+[FR-08] Ces sorties de trésorerie sont composées des éléments suivants:
+[FR-09] Les paiements correspondants aux engagements effectués au titre du CFP 2021-2027 sont payés en partie en 2027 et en partie au titre du CFP 2028-2034, pour un montant total estimé à 527 milliards d’EUR, ou 75,3 milliards d’EUR en moyenne pour la période 2027-2033. Environ 40 % de ces paiements, soit 210 milliards d’EUR, sont attendus en 2027, conformément à la proposition de projet de budget. Les 317 milliards d’EUR restants devraient être versés principalement au cours des trois premières années du nouveau CFP. Cela est cohérent avec les schémas de mise en œuvre passés au fur et à mesure que les programmes (notamment la politique de cohésion) atteignent leur vitesse de croisière. Les paiements correspondant aux engagements restant à liquider au titre des CFP précédant la période 2021-2027 sont estimés à 5,9 milliards d’EUR ou 0,8 milliard d’EUR en moyenne pour la période 2027-2033. Ils devraient diminuer et être progressivement supprimés d’ici à la fin de 2033.
+[FR-10] Conformément à la proposition de la Commission relative au CFP 2028-2034 de juillet 2025 et au rapport de l’année dernière, les paiements correspondants aux engagements au titre du CFP 2028-2034 s’élèvent en moyenne à 234 milliards d’EUR par an, soit un total de 1 641 milliards d’EUR sur la période. Dans l’ensemble, les paiements sont plutôt concentrés sur la première moitié de la période de sept ans, étant donné que les nouveaux programmes devraient être mis en œuvre plus rapidement. Comme expliqué dans le rapport de l’année dernière, la concentration en début de période est le résultat de mesures proposées pour faciliter un démarrage en temps utile et un profil de mise en œuvre plus fluide, ce qui se traduit par une répartition plus homogène des paiements au cours de la période.
+[FR-11] Graphique1 — Prévisions de paiements par catégorie
+[FR-12] Par rapport aux estimations qui sous-tendent la proposition de la Commission de juillet 2025, les prévisions actuelles indiquent un niveau de paiements inférieur de 18 milliards d’EUR lié à l’évolution des paiements RAL (c’est-à-dire les paiements relatifs aux engagements contractés avant 2028). Cette différence est principalement due à l’accélération des paiements au titre de la politique de cohésion 2021-2027 en 2026 et 2027, qui réduit le stock d’engagements restant à liquider attendu à la fin du CFP actuel et, par conséquent, le niveau des paiements sur les engagements antérieurs à 2028 requis au cours de la période 2028-2034.
+[FR-13] Le plafond des paiements proposé pour le CFP 2028-2034 reste suffisant pour couvrir globalement les besoins de paiement actuellement prévus au cours de la période, avec certaines variations d’une année à l’autre. Selon les hypothèses actuelles, les paiements pourraient dépasser les plafonds annuels en 2030 (14 milliards d’EUR), 2032 (6 milliards d’EUR) et 2033 (4 milliards d’EUR). Les paiements seraient inférieurs aux plafonds en 2028 (4 milliards d’EUR), 2029 (17 milliards d’EUR) et 2031 (21 milliards d’EUR). Afin de garantir le respect du plafond des paiements pour chaque année du CFP, il peut être nécessaire de recourir aux mécanismes prévus dans le règlement CFP pour ajuster les plafonds annuels des paiements.
+[FR-14] La différence qui en résulte entre les prévisions de paiement actuelles globales et les plafonds de paiement proposés dans le CFP devrait toutefois être interprétée avec prudence. Alors que les prévisions de paiements sur les engagements existants bénéficient de données plus récentes sur la mise en œuvre, le profil de paiement des programmes relevant du futur CFP dépend de l’issue des négociations en cours. Les modifications apportées à la taille et à la composition globales du CFP peuvent avoir une incidence sur le calendrier et le niveau des besoins de paiement futurs.
+[FR-15] Graphique 2 — Comparaison entre les prévisions de paiements et les plafonds de paiements du CFP pour la période 2027-2034
+[FR-16] (heading) 3.Paiements liés aux engagements du CFP 2021-2027
+[FR-17] La politique de cohésion et la politique agricole commune (PAC) représentent plus de la moitié des paiements prévus découlant du CFP 2021-2027.
+[FR-18] La mise en œuvre des fonds de la politique de cohésion s’accélère par rapport au dernier rapport sur les prévisions de paiement à long terme XIII . Le renforcement de la politique de cohésion en 2026 XIV (3,4 milliards d’EUR pour le Fonds européen de développement régional, 0,6 milliard d’EUR pour le Fonds de cohésion, 1,4 milliard d’EUR pour le Fonds social européen plus) nécessite un financement supplémentaire pour couvrir les demandes de paiement plus élevées.
+[FR-19] Cette accélération résulte du fait que les États membres ont présenté en 2025 des demandes de paiement bien au-delà de la règle de dégagement N+3, sous l’effet des flexibilités et des incitations financières accordées aux États membres dans le cadre de l’examen à mi-parcours de la politique de cohésion et du règlement établissant la plateforme «Technologies stratégiques pour l’Europe» (STEP). Cela a accru la pression sur le budget 2026 (comme le reflète la proposition de projet de budget rectificatif nº 2/2026). Cette accélération devrait se poursuivre en 2027 et 2028. Les prévisions pour 2027 et 2028 partent du principe que la présentation des demandes de paiement serait conforme au profil historique dans les années à venir, ce qui entraînerait le décaissement d’environ 18 % des dotations des fonds en 2027 et d’environ 50 % du total des dotations à verser à partir de 2028.
+[FR-20] Les prévisions de paiements pour le premier pilier de la PAC, à savoir les dépenses liées au marché et les paiements directs, s’élèvent à 40,6 milliards d’EUR en 2027, ce qui correspond au tout dernier projet de budget.
+[FR-21] La mise en œuvre du pilier II dans le cadre des plans stratégiques relevant de la PAC, le Fonds européen agricole pour le développement rural (Feader), a débuté en 2023. Les dispositions transitoires prolongeant les programmes 2014-2020 jusqu’en 2022 afin de permettre la poursuite de leur mise en œuvre au titre de la règle N+3, ont accordé une année supplémentaire pour achever les paiements par rapport aux règles applicables aux plans stratégiques relevant de la PAC 2023-2027, qui sont soumis à la règle N+2.
+[FR-22] Les prévisions de paiements découlant du CFP 2021-2027 intègrent les paiements des plans stratégiques relevant de la PAC 2023-2027 ainsi que les paiements réalisés dans le cadre de la prorogation des programmes de développement rural en 2021 et 2022, qui seront achevés d’ici 2027. Les prévisions tiennent également compte des transferts, notifiés par les États membres XV , entre les différents piliers de la PAC, qui ont donné lieu à un transfert net de 5,5 milliards d’EUR du pilier I (Fonds européen agricole de garantie, ou FEAGA) vers le pilier II (Feader) pour les années 2023 à 2027.
+[FR-23] La mise en œuvre des plans relevant de la PAC 2023-2027 devrait atteindre son pic en 2028, avec des paiements plus faibles en 2029 et plus tard en 2030, avec une clôture prévue en 2031. L’achèvement du programme opérationnel de développement rural 2014-2022 et les derniers paiements devraient intervenir en 2027.
+[FR-24] En ce qui concerne le Fonds pour une transition juste, les paiements effectués jusqu’à présent ont été principalement financés au titre de son volet NextGenerationEU, qui sera utilisé jusqu’à la fin de 2026, conformément aux délais légaux. Les premiers paiements substantiels au titre du volet CFP sont attendus à partir de 2026.
+[FR-25] La réserve pour l’Ukraine, instrument spécial qui mobilise un soutien aux dépenses au-delà des plafonds de dépenses du CFP pour la période 2024-2027, devrait clôturer la plupart des paiements d’ici à la fin de 2027. De plus, 0,9 milliard d’EUR seraient couverts dans le CFP 2028-2034 en tant que paiements sur les engagements restant à liquider.
+[FR-26] (heading) 4.Paiements liés aux engagements du CFP 2028-2034
+[FR-27] Les paiements pour le CFP 2028-2034 devraient s’élever à 1 641 milliards d’EUR sur la période, couvrant plus de 80 % du CFP. Compte tenu du fait que les négociations sur le prochain CFP sont en cours, les données présentées dans la section reposent sur la proposition de la Commission de juillet 2025 et sont, en tant que telles, les mêmes que dans le rapport de l’année dernière.
+[FR-28] Les plans de partenariat nationaux et régionaux seront le principal moteur du profil des paiements dans le CFP 2028-2034 avec des prévisions de paiements s’élevant au total à 965 milliards d’EUR pour l’ensemble de cette rubrique.
+[FR-29] À partir de 2028, l’UE devrait commencer à rembourser la dette émise au titre de NextGenerationEU. Pour le CFP 2028-2034, la Commission propose un montant fixe de 24 milliards d’EUR par an en prix courants pour le remboursement des intérêts et du capital du soutien non remboursable fourni au titre de NextGenerationEU. Cela représente un montant total de 168 milliards d’EUR pour la période 2028-2034.
+[FR-30] Les paiements restants au titre de cette rubrique sont principalement destinés aux agences décentralisées (telles que Frontex et Europol), pour lesquelles les paiements de l’UE sont effectués intégralement au cours de la même année que celle de l’engagement de la subvention accordée à l’agence.
+[FR-31] Les paiements au titre de la rubrique 2 s’élèvent à 424 milliards d’EUR. Les paiements sont principalement assurés par le Fonds européen pour la compétitivité et par Horizon Europe.
+[FR-32] Les paiements au titre de la rubrique 3 s’élèvent à 135 milliards d’EUR. Les paiements sont principalement effectués par l’intermédiaire de l’instrument «Europe dans le monde».
+[FR-33] Les instruments spéciaux relèvent de deux catégories:
+[FR-34] Instrument thématique (Ukraine) — La réserve pour l’Ukraine sera un instrument spécial thématique (100 milliards d’EUR) pour permettre à l’Union de financer les efforts de redressement et de reconstruction de l’Ukraine et de soutenir le pays sur la voie de l’adhésion au moyen de l’aide de préadhésion. Tout le soutien à l’Ukraine sera acheminé et mis en œuvre par l’intermédiaire de l'instrument «Europe dans le monde». Le règlement CFP prévoit que le montant annuel mobilisé au titre de la réserve pour l’Ukraine au cours d’une année donnée ne dépasse pas 13,5 milliards d’EUR aux prix de 2025. Le 24 février 2026, un règlement XVI établissant un prêt de soutien de 90 milliards d’EUR à l’Ukraine a été adopté. Le 23 mai 2026, le règlement CFP 2021-2027 a été modifié pour permettre le soutien financier de ce prêt dans le cadre de la marge de manœuvre budgétaire de l’UE, au-delà des plafonds du CFP, ainsi que pour créer un instrument spécial pour le financement de la bonification d’intérêts accordée par l’Union à l’Ukraine pour le prêt. Ces dépenses et les passifs éventuels correspondants, qui doivent être couverts par la marge de manœuvre du budget de l’UE, ne sont pas inclus dans la réserve pour l’Ukraine de 100 milliards d’EUR proposée en juillet 2025.
+[FR-35] Instruments non thématiques — Allocation de montants supplémentaires pour des programmes spécifiques du CFP sous réserve de conditions spécifiques. Leur mobilisation et les besoins de paiement qui en découlent ne peuvent être prévus. En ce qui concerne l’instrument de flexibilité, le règlement CFP pour la période 2028-2034 prévoit au minimum un montant fixe annuel de 2 000 millions d’EUR aux prix de 2025.
+[FR-36] Les dépenses couvertes par la mobilisation d’instruments spéciaux sont comptabilisées en plus des plafonds du CFP et sont exclues aux fins de l’établissement des marges pour les engagements et les paiements. En raison de leur nature et étant donné qu’ils font l’objet de décisions de l’autorité budgétaire sur une base annuelle, les montants pour la période 2028-2034 présentés dans le présent rapport ne tiennent pas compte de la mobilisation de ces instruments spéciaux.
+[FR-37] (heading) 5.Dégagements
+[FR-38] Les prévisions de dégagement découlant des programmes au titre du CFP actuel et des CFP antérieurs jusqu’à fin 2034 s’élèvent à 11 milliards d’EUR. Cette hausse dépend essentiellement de la mise en œuvre des programmes de cohésion au titre de l’actuel CFP et du fonds européen agricole pour le développement rural (Feader).
+[FR-39] Le CFP 2028-2034 propose d’apporter des modifications substantielles des modes de mise en œuvre en vue de simplifier et d’accélérer cette dernière, de manière à ce que les engagements soient pleinement adoptés dans le prochain CFP. Par conséquent, aucune prévision de dégagement spécifique n’est supposée pour les programmes relevant du prochain CFP.
+[FR-40] Compte tenu des dernières informations disponibles, les dégagements pour l’achèvement des programmes 2014-2020 ont augmenté par comparaison avec le rapport de l’année dernière, passant de 0,5 milliard d’EUR à 1,6 milliard d’EUR. Dans l’ensemble, le risque de dégagements à la fin de 2027 pour le programme 2021-2027 est réduit grâce à l’accélération de la mise en œuvre et aux préfinancements supplémentaires découlant de l’examen à mi-parcours de la politique de cohésion. En 2025 et 2026, les États membres ont présenté des demandes de paiement dépassant la règle de dégagement N+3, et cette tendance devrait se poursuivre en 2027. Toutefois, 0,4 milliard d’EUR de dégagements sont attendus à la clôture, conformément aux schémas de mise en œuvre de la période de programmation précédente.
+[FR-41] Les prévisions relatives aux dégagements des programmes de développement rural 2014-2022 ont diminué par rapport aux dernières prévisions, passant de 3,1 milliards d’EUR à 1,5 milliard d’EUR attendus en 2027. Les dégagements antérieurs se sont élevés à 0,3 milliard d’EUR. Dans l’ensemble, les dégagements au titre du Feader pour les programmes de la période 2014-2022 sont désormais estimés à 1,5 % de la dotation totale, ce qui témoigne d’une amélioration par rapport aux programmes de développement rural de la période 2007-2013, pour lesquels la part des dégagements s’élevait à 2 %. En ce qui concerne le calendrier, les dégagements sont attendus d’ici la fin de 2027, lorsque la clôture des paiements sera traitée.
+[FR-42] À l’heure actuelle, un montant de 1 milliard d’EUR devrait être dégagé au titre des plans stratégiques relevant de la PAC 2023-2027. Ces dégagements devraient avoir lieu entre 2026 et 2030.
+[FR-43] Pour les programmes gérés directement ou indirectement par la Commission, les prévisions de dégagements s’appuient sur les dernières informations au niveau des projets. Les projections relatives aux dégagements liés aux programmes du CFP 2021-2027 sont présentées dans le tableau 2. Elles sont cohérentes par rapport aux estimations des échéanciers de paiement. Toutefois, l’année précise du dégagement ne peut être prévue avec précision, car elle dépend de la clôture des différents projets et actions.
+[FR-44] (heading) 6. Évolution du niveau des engagements restant à liquider
+[FR-45] Le prochain CFP devrait commencer avec un RAL de 321 milliards d’EUR XVII , ce qui, par rapport aux prévisions de l’an dernier (339 milliards d’EUR), représente une baisse de 18 milliards d’EUR. Ce résultat est principalement dû aux attentes révisées pour les programmes de la politique de cohésion et à l’augmentation des paiements en 2026-2027. La baisse attendue du RAL au début du prochain CFP se traduit directement par la baisse correspondante des prévisions de paiements pour l’achèvement des programmes antérieurs à 2028 dans le prochain CFP.
+[FR-46] Pour NextGenerationEU, le RAL sera absorbé d’ici à la fin de 2026, date à laquelle tous les paiements auront été effectués, à l’exception des petits montants liés principalement aux dépenses administratives.
+[FR-47] Bien que le RAL devrait augmenter en termes nominaux, passant de 321 milliards d’EUR au début du CFP à 344 milliards d’EUR à la fin de 2034, son poids relatif dans l’économie de l’UE et par rapport à la taille du CFP devrait diminuer. Le RAL passerait de 1,6 % du RNB de l’UE à la fin de 2027 à 1,3 % à la fin de 2034 et représenterait environ un cinquième du CFP 2028-2034, soit un ratio inférieur à celui prévu pour le CFP actuel. Cela témoigne d’un stock plus limité d’engagements restant à liquider que lors des périodes de programmation précédentes et d’une concentration réduite des paiements au-delà de la fin du CFP. L’évolution prévue tient compte à la fois du renforcement de la mise en œuvre observé vers la fin du CFP actuel et des modalités de mise en œuvre proposées pour le CFP 2028-2034, qui devraient conduire à une exécution plus rapide des programmes et à une accumulation plus faible des engagements restant à liquider au fil du temps.
+[FR-48] Pour 2027, les recettes sont fondées sur le projet de budget 2027. Les recettes de 2028 restent telles que prévues dans le rapport de l’année dernière, car elles reflètent la proposition de la Commission de nouvelle décision relative aux ressources propres, qui est en cours de négociation. L’estimation des ressources propres RNB résiduelles est ajustée mécaniquement afin d’assurer un équilibre global avec les prévisions de paiements, qui ont été mises à jour pour l’achèvement des programmes antérieurs à 2028.
+[FR-49] Le budget de l’UE est financé par les ressources propres et d’autres recettes. En outre, l’Union est habilitée à emprunter des fonds pour financer NextGenerationEU, qui sont acheminés vers le budget au moyen de recettes affectées externes, avec le besoin de financement qui se termine en 2026.
+[FR-50] Le montant des ressources propres nécessaires au financement du budget est obtenu en calculant la différence entre le total des dépenses et les recettes diverses. Les prévisions concernant les recettes budgétaires de l’UE sont fondées sur le principe selon lequel il doit y avoir un équilibre entre les dépenses et les recettes; le total des recettes est donc égal au total des dépenses.
+[FR-51] Depuis 2021, conformément à l’accord de retrait (partie V), le Royaume-Uni contribue au budget de l’UE en ce qui concerne les engagements restant à liquider des cadres financiers antérieurs. La contribution du Royaume-Uni constitue une «autre recette» du budget de l’UE. Elle sera progressivement supprimée, au fur et à mesure que les paiements relatifs aux engagements restant à liquider seront effectués dans le prochain CFP, comme indiqué à la section 2.1. Pour la période 2028-2034, les «autres recettes» incluent la contribution actualisée du Royaume-Uni.
+[FR-52] Les ressources propres (actuellement les ressources propres traditionnelles ainsi que la TVA, les matières plastiques et les ressources propres fondées sur le RNB) représentent la majorité des recettes nécessaires pour financer les dépenses budgétaires. C’est le cycle des dépenses qui détermine l’évolution des contributions propres aux États membres au cours de la période de prévision.
+[FR-53] (heading) 8. Sources de recettes
+[FR-54] Pour 2027, les recettes figurant dans le présent rapport reflètent le projet de budget 2027. Pour le prochain CFP, les ressources propres sont prévues conformément à la proposition de la Commission de juillet 2025. Selon les prévisions accompagnant la proposition de la Commission, les ressources propres traditionnelles (droits de douane) devraient augmenter au même rythme que le RNB en prix courants de chaque État membre, à commencer par le niveau des droits de douane bruts prévu pour le projet de budget 2026, en utilisant les paramètres de la nouvelle proposition de décision relative aux ressources propres pour le prochain CFP.
+[FR-55] Les recettes provenant de la ressource propre fondée sur la TVA sont prévues à partir des assiettes TVA des différents États membres incluses dans le projet de budget 2026. Les assiettes TVA devraient augmenter au même taux que le RNB à prix courants.
+[FR-56] La ressource propre fondée sur le plastique est prévue à partir des déchets d’emballages en plastique non recyclés inclus dans le projet de budget 2026. Les déchets d’emballages en plastique correspondants devraient augmenter au même rythme que le RNB à prix constants. Les taux de recyclage devraient converger de manière linéaire vers l’objectif de recyclage de l’UE de 55 %, qui doit être atteint d’ici à 2030.
+[FR-57] La ressource propre fondée sur le RNB pour l’EU-27 est calculée comme la différence restante entre toutes les autres ressources propres et autres recettes, d’une part, et les dépenses prévues, d’autre part. Les paramètres relatifs aux ressources propres précisés dans la décision relative aux ressources propres déterminent la part des États membres dans le montant total des contributions en ressources propres qui est nécessaire pour équilibrer le budget de l’UE.
+[FR-58] La proposition de décision relative aux ressources propres présentée par la Commission comprend plusieurs ressources propres supplémentaires.
+[FR-59] Les prévisions de recettes pour la ressource propre fondée sur le système européen d’échange de quotas d’émission (SEQE 1) reposent sur un prix du carbone présumé de 88,33 EUR aux prix de 2025. Le nombre de quotas d’émission mis aux enchères découle des dispositions juridiques de la directive SEQE XVIII .
+[FR-60] En ce qui concerne la ressource propre fondée sur les déchets électroniques, il convient tout d’abord de calculer la quantité de déchets d’équipements électriques et électroniques (DEEE) sous-jacents non collectés dans un État membre au cours d’une année donnée. Les taux de collecte devraient converger de manière linéaire vers l’objectif de collecte de l’UE de 65 % d’ici à 2034.
+[FR-61] Les recettes provenant de la ressource propre relative aux droits d’accise sur le tabac sont prévues sur la base de la directive relative aux droits d’accise sur le tabac et de sa proposition de refonte.
+[FR-62] Les recettes provenant de la ressource propre fondée sur le mécanisme d’ajustement carbone aux frontières (MACF) sont estimées sur la base du même prix du carbone que pour le SEQE 1.
+[FR-63] Les projections pour la ressource pour l’Europe provenant des entreprises (CORE) sont fondées sur les données de 2023 de la base de données Orbis au niveau des entreprises. Une contribution forfaitaire annuelle de toutes les entreprises qui opèrent et vendent dans l’UE est appliquée conformément à la proposition de la Commission en faveur d’une nouvelle décision relative aux ressources propres.
+[FR-64] Les autres recettes du budget de l’UE comprennent les contributions du personnel, les recettes provenant du fonctionnement administratif des institutions, les contributions et les restitutions dans le cadre des accords et des programmes de l’UE, les intérêts de retard et les amendes, les recettes provenant des opérations d’emprunt et de prêt, les recettes provenant de frais non attribués à des dépenses spécifiques et les recettes diverses ainsi que les excédents des années précédentes. En raison de la volatilité qui les caractérise, la plupart de ces composantes sont difficiles à prévoir à long terme. Par conséquent, le montant annuel inclus dans la proposition de la Commission pour le prochain CPF de juillet 2025 (soit 3 milliards d’EUR) devrait rester constant en termes nominaux au cours de la période couverte par les prévisions.
+[FR-65] Depuis 2021, outre les postes susmentionnés, les autres recettes du budget de l’UE comprendront également la contribution versée par le Royaume-Uni liée aux engagements restant à liquider (RAL) dont le Royaume-Uni est redevable, les obligations de retraite, ainsi que d’autres composantes du règlement financier, comme prévu dans l’accord de retrait XIX . La proposition de financement du projet de budget 2027 en tient également compte.
+[FR-66] La contribution du Royaume-Uni liée aux engagements restant à liquider au 31 décembre 2020 est déterminée en appliquant la part du Royaume-Uni dans le financement aux paiements du RAL prévus pour chaque année de la période 2027-2034. La contribution annuelle qui en résulte tient compte des modalités de paiement fixées à l’article 148 de l’accord de retrait.
+[FR-67] Les prévisions relatives aux autres recettes incluent la contribution du Royaume-Uni aux engagements en matière de pension des membres et des titulaires de charges publiques de haut niveau de l’Union européenne, comme précisé à l’article 142, paragraphe 5, de l’accord de retrait. La contribution du Royaume-Uni aux pensions du personnel (estimée à 351 millions d’EUR dans le projet de budget 2027) est inscrite au budget de l’UE en tant que recettes affectées externes et ne fait donc pas partie des prévisions à long terme d’autres recettes.
+[FR-68] Au cours d’une année donnée, le total des ressources propres perçues par l’Union ne peut dépasser le plafond des ressources propres fixé dans la décision (UE, Euratom) 2020/2053 du Conseil, qui est de 1,4 % du RNB de l’EU-27, avec une augmentation temporaire supplémentaire de 0,6 % du RNB de l’Union pour couvrir l’ensemble des engagements de l’Union découlant des emprunts sur les marchés de capitaux pour financer NextGenerationEU.
+[FR-69] La proposition de nouvelle décision relative aux ressources propres fixe les plafonds des ressources propres pour la période 2028-2034 comme suit:
+[FR-70] La marge disponible sous le plafond permanent des ressources propres (la «marge de manœuvre») devrait décroître, étant donné que les paiements devraient augmenter en 2027 par rapport à 2026, tandis que le revenu national brut de l’Union devrait moins augmenter en proportion au cours de la même année. La marge sous le plafond permanent des ressources propres en 2027 sera d’environ 84 milliards d’EUR.
+[FR-71] Pour la période 2028-2034, la marge sous le nouveau plafond permanent proposé par la Commission est estimée à 155 milliards d’EUR par an en moyenne et la marge sous le plafond temporaire de NextGenerationEU à 116 milliards d’EUR en moyenne. Cela reflète les mises à jour des prévisions du RNB de l’UE pour les prévisions économiques du printemps 2026, les besoins actualisés pour les paiements du RAL antérieurs à 2028 et l’actualisation minimale des paiements de ressources non propres liés à la contribution du Royaume-Uni au titre de l’accord de retrait.
+[FR-72] Tant pour le plafond permanent que pour le plafond temporaire des ressources propres de NextGenerationEU, la marge représente l’espace libre sous ces plafonds après prise en compte des ressources propres nécessaires au financement des dépenses budgétaires de l’UE, et pour les plafonds temporaires, les ressources propres destinées à couvrir les coûts de la couverture des intérêts et des remboursements de NextGenerationEU (à partir de 2028). Cette marge de manœuvre est nécessaire afin de couvrir les sorties supplémentaires liées à l’éventuelle matérialisation de passifs éventuels et d’éventuels crédits de paiement supplémentaires. Par rapport à la proposition de la Commission pour le prochain CFP de juillet 2025, il existe des passifs éventuels supplémentaires dus au prêt de soutien à l’Ukraine qui doivent être couverts par la marge de manœuvre (c’est-à-dire le montant principal de 90 milliards d’EUR et les coûts de financement associés).
+[FR-73] Les prévisions confirment que le plafond des paiements proposé par la Commission pour le CFP 2028-2034 reste suffisant pour couvrir les dépenses actuellement attendues au cours de la période.
+[FR-74] Par rapport aux estimations qui sous-tendent la proposition de la Commission de juillet 2025, les prévisions de paiement relatives aux engagements contractés avant 2028 ont été revues à la baisse. Cela s’explique par une mise en œuvre soutenue et une exécution des paiements plus importante au cours des dernières années du CFP actuel, ce qui se traduira par une diminution du stock d’engagements restant à liquider à la fin de 2027. Le profil des paiements découlant des engagements antérieurs à 2028 reste néanmoins tributaire de l’évolution de la mise en œuvre en 2026 et 2027.
+[FR-75] Dans le même temps, les prévisions relatives aux paiements liés aux programmes proposés au titre du CFP 2028-2034 continuent d’être fondées sur la proposition de la Commission de 2025. Étant donné que les négociations sur le futur CFP sont en cours, les paramètres ayant une incidence sur les besoins de paiement futurs restent susceptibles d’être modifiés.
+[FR-76] Les différences actuellement observées entre le niveau prévu des paiements et le plafond des paiements proposé sont susceptibles d’évoluer, étant donné que les exigences en matière de paiements au titre du prochain CFP ne peuvent pas encore être pleinement établies. La réduction des paiements estimés liés aux engagements antérieurs à 2028 reflète les informations actualisées sur les besoins hérités du passé, tandis que le profil des paiements des futurs programmes reste provisoire.
+[FR-77] Les prévisions actuelles devraient donc être considérées comme une évaluation intermédiaire fondée sur la proposition de la Commission et les informations disponibles à ce stade.
+[FR-78] Les prévisions indiquent également un niveau plus limité d’engagements restant à liquider par rapport à la taille de l’économie de l’UE et du futur CFP. Cette évolution positive reflète à la fois le renforcement de la mise en œuvre observé vers la fin de la période de programmation actuelle et le profil de mise en œuvre prévu dans la proposition de la Commission pour le CFP 2028-2034.
+[FR-79] Les recettes destinées à financer le budget suivent le cycle de dépenses du CFP. L’ensemble de nouvelles ressources propres proposé devrait réduire la charge pesant sur les contributions des États membres fondées sur la TVA et le RNB.
+[FR-80] (heading) Tableau 1.1 — Prévisions à long terme concernant les sorties futures au cours de la période 2027-2034 pour le CFP
+[FR-81] Année
+[FR-82] 2027
+[FR-83] 2028
+[FR-84] 2029
+[FR-85] 2030
+[FR-86] 2031
+[FR-87] 2032
+[FR-88] 2033
+[FR-89] 2034
+[FR-90] TOTAL
+[FR-91] Plafond des engagements
+[FR-92] 188,8
+[FR-93] 269,5
+[FR-94] 282,9
+[FR-95] 283,1
+[FR-96] 290,4
+[FR-97] 294,1
+[FR-98] 285,4
+[FR-99] 279,7
+[FR-100] 2 173,7
+[FR-101] Plafond des paiements
+[FR-102] 199,7
+[FR-103] 270,0
+[FR-104] 300,7
+[FR-105] 297,1
+[FR-106] 292,8
+[FR-107] 277,4
+[FR-108] 274,7
+[FR-109] 267,5
+[FR-110] 2 179,8
+[FR-111] Engagements (programmés)*
+[FR-112] 199,9
+[FR-113] 269,5
+[FR-114] 282,9
+[FR-115] 283,1
+[FR-116] 290,4
+[FR-117] 294,1
+[FR-118] 285,4
+[FR-119] 279,7
+[FR-120] 2 184,8
+[FR-121] Paiements prévus**
+[FR-122] 212,0
+[FR-123] 265,6
+[FR-124] 284,1
+[FR-125] 310,7
+[FR-126] 272,0
+[FR-127] 283,4
+[FR-128] 278,5
+[FR-129] 267,5
+[FR-130] 2 173,9
+[FR-131] Dont instruments spéciaux***
+[FR-132] 12,8
+[FR-133] 0,7
+[FR-134] 0,3
+[FR-135] 0,0
+[FR-136] 0,0
+[FR-137] 0,0
+[FR-138] 0,0
+[FR-139] 0,0
+[FR-140] 13,8
+[FR-141] * Conformément au projet de budget pour l’année 2027, y compris la dotation de la réserve pour l’Ukraine et les crédits attribués au titre de l’article 5 du règlement CFP et de l’article 15, paragraphe 3, du règlement financier.
+[FR-142] ** Les montants alloués aux instruments spéciaux en 2027 couvrent la réserve de solidarité et d’aide d’urgence, le Fonds européen d’ajustement à la mondialisation, la réserve d’ajustement au Brexit, la réserve pour l’Ukraine, l’instrument EURI et l’instrument de flexibilité. Pour les années suivantes, seuls les paiements relatifs aux engagements restant à liquider au titre de l’instrument de flexibilité et de la réserve pour l’Ukraine, y compris pour le coût du service de la dette du prêt de soutien à l’Ukraine, sont inclus. Dans les tableaux suivants, les paiements liés aux mobilisations des instruments spéciaux sont inclus dans les rubriques respectives.
+[FR-143] (heading) Tableau 1.2 — Paiements liés aux engagements du CFP 2021-2027
+[FR-144] Rubrique du CFP
+[FR-145] 2027
+[FR-146] 2028
+[FR-147] 2029
+[FR-148] 2030
+[FR-149] 2031
+[FR-150] 2032
+[FR-151] 2033
+[FR-152] Total
+[FR-153] 1 Marché unique, innovation et numérique
+[FR-154] 22,1
+[FR-155] 16,5
+[FR-156] 8,3
+[FR-157] 6,5
+[FR-158] 3,1
+[FR-159] 3,5
+[FR-160] 1,5
+[FR-161] 61,5
+[FR-162] 2 Cohésion, résilience et valeurs
+[FR-163] 81,8
+[FR-164] 69,0
+[FR-165] 57,9
+[FR-166] 53,4
+[FR-167] 5,1
+[FR-168] 0,9
+[FR-169] 0,4
+[FR-170] 268,5
+[FR-171] 2.1 Cohésion économique, sociale et territoriale
+[FR-172] 64,7
+[FR-173] 66,5
+[FR-174] 56,6
+[FR-175] 52,7
+[FR-176] 5,0
+[FR-177] 0,7
+[FR-178] 0,3
+[FR-179] 246,5
+[FR-180] 2.2 Résilience et valeurs
+[FR-181] 17,1
+[FR-182] 2,5
+[FR-183] 1,4
+[FR-184] 0,7
+[FR-185] 0,1
+[FR-186] 0,2
+[FR-187] 0,1
+[FR-188] 22,0
+[FR-189] 3 Ressources naturelles et environnement
+[FR-190] 61,4
+[FR-191] 17,9
+[FR-192] 13,8
+[FR-193] 2,4
+[FR-194] 2,4
+[FR-195] 0,4
+[FR-196] 0,2
+[FR-197] 98,5
+[FR-198] 3.1 Dépenses relatives au marché et paiements directs
+[FR-199] 40,6
+[FR-200] 0,2
+[FR-201] 0,1
+[FR-202] 0,0
+[FR-203] 0,0
+[FR-204] 0,0
+[FR-205] 0,0
+[FR-206] 40,9
+[FR-207] 3.2 Autres programmes «Ressources naturelles et environnement»
+[FR-208] 20,7
+[FR-209] 17,8
+[FR-210] 13,7
+[FR-211] 2,4
+[FR-212] 2,4
+[FR-213] 0,4
+[FR-214] 0,2
+[FR-215] 57,5
+[FR-216] 4 Migration et gestion des frontières
+[FR-217] 3,8
+[FR-218] 2,8
+[FR-219] 1,6
+[FR-220] 1,0
+[FR-221] 0,7
+[FR-222] 1,9
+[FR-223] 0,8
+[FR-224] 12,6
+[FR-225] 5 Sécurité et défense
+[FR-226] 2,2
+[FR-227] 2,1
+[FR-228] 1,6
+[FR-229] 1,3
+[FR-230] 0,9
+[FR-231] 0,3
+[FR-232] 0,1
+[FR-233] 8,5
+[FR-234] 6 Le voisinage et le monde
+[FR-235] 16,0
+[FR-236] 12,7
+[FR-237] 11,1
+[FR-238] 6,3
+[FR-239] 3,4
+[FR-240] 2,8
+[FR-241] 1,2
+[FR-242] 53,4
+[FR-243] 7 Administration publique européenne
+[FR-244] 13,7
+[FR-245] 0,0
+[FR-246] 0,0
+[FR-247] 0,0
+[FR-248] 0,0
+[FR-249] 0,0
+[FR-250] 0,0
+[FR-251] 13,7
+[FR-252] O Hors plafonds du CPF
+[FR-253] 7,6
+[FR-254] 0,6
+[FR-255] 0,3
+[FR-256] 0,0
+[FR-257] 0,0
+[FR-258] 0,0
+[FR-259] 0,0
+[FR-260] 8,4
+[FR-261] Instruments spéciaux
+[FR-262] 1,9
+[FR-263] 0,0
+[FR-264] 0,0
+[FR-265] 0,0
+[FR-266] 0,0
+[FR-267] 0,0
+[FR-268] 0,0
+[FR-269] 1,9
+[FR-270] Total
+[FR-271] 210,3
+[FR-272] 121,7
+[FR-273] 94,5
+[FR-274] 70,9
+[FR-275] 15,6
+[FR-276] 9,8
+[FR-277] 4,2
+[FR-278] 527,0
+[FR-279] (heading) Tableau 1.3 — Paiements relatifs à l’achèvement des engagements antérieurs à 2021
+[FR-280] Rubrique du CFP
+[FR-281] 2027
+[FR-282] 2028
+[FR-283] 2029
+[FR-284] 2030
+[FR-285] 2031
+[FR-286] 2032
+[FR-287] 2033
+[FR-288] Total
+[FR-289] 1 Marché unique, innovation et numérique
+[FR-290] 0,7
+[FR-291] 0,5
+[FR-292] 0,2
+[FR-293] 0,2
+[FR-294] 0,1
+[FR-295] 0,2
+[FR-296] 0,1
+[FR-297] 2,1
+[FR-298] 2 Cohésion, résilience et valeurs
+[FR-299] 0,0
+[FR-300] 0,0
+[FR-301] 0,0
+[FR-302] 0,0
+[FR-303] 0,0
+[FR-304] 0,0
+[FR-305] 0,0
+[FR-306] 0,1
+[FR-307] 2.1 Cohésion économique, sociale et territoriale
+[FR-308] 0,0
+[FR-309] 0,0
+[FR-310] 0,0
+[FR-311] 0,0
+[FR-312] 0,0
+[FR-313] 0,0
+[FR-314] 0,0
+[FR-315] 0,0
+[FR-316] 2.2 Résilience et valeurs
+[FR-317] 0,0
+[FR-318] 0,0
+[FR-319] 0,0
+[FR-320] 0,0
+[FR-321] 0,0
+[FR-322] 0,0
+[FR-323] 0,0
+[FR-324] 0,1
+[FR-325] 3 Ressources naturelles et environnement
+[FR-326] 0,1
+[FR-327] 0,1
+[FR-328] 0,1
+[FR-329] 0,0
+[FR-330] 0,0
+[FR-331] 0,0
+[FR-332] 0,0
+[FR-333] 0,4
+[FR-334] 3.1 Dépenses relatives au marché et paiements directs
+[FR-335] 0,0
+[FR-336] 0,0
+[FR-337] 0,0
+[FR-338] 0,0
+[FR-339] 0,0
+[FR-340] 0,0
+[FR-341] 0,0
+[FR-342] 0,0
+[FR-343] 3.2 Autres programmes «Ressources naturelles et environnement»
+[FR-344] 0,1
+[FR-345] 0,1
+[FR-346] 0,1
+[FR-347] 0,0
+[FR-348] 0,0
+[FR-349] 0,0
+[FR-350] 0,0
+[FR-351] 0,4
+[FR-352] 4 Migration et gestion des frontières
+[FR-353] 0,1
+[FR-354] 0,0
+[FR-355] 0,0
+[FR-356] 0,0
+[FR-357] 0,0
+[FR-358] 0,0
+[FR-359] 0,0
+[FR-360] 0,1
+[FR-361] 5 Sécurité et défense
+[FR-362] 0,0
+[FR-363] 0,1
+[FR-364] 0,0
+[FR-365] 0,0
+[FR-366] 0,0
+[FR-367] 0,0
+[FR-368] 0,0
+[FR-369] 0,1
+[FR-370] 6 Le voisinage et le monde
+[FR-371] 0,7
+[FR-372] 0,7
+[FR-373] 0,6
+[FR-374] 0,5
+[FR-375] 0,3
+[FR-376] 0,2
+[FR-377] 0,1
+[FR-378] 3,1
+[FR-379] Total
+[FR-380] 1,7
+[FR-381] 1,4
+[FR-382] 0,9
+[FR-383] 0,8
+[FR-384] 0,4
+[FR-385] 0,5
+[FR-386] 0,2
+[FR-387] 5,9
+[FR-388] (heading) Tableau 1.4 — Paiements correspondant aux engagements 2028-2034
+[FR-389] Rubrique du CFP
+[FR-390] 2028
+[FR-391] 2029
+[FR-392] 2030
+[FR-393] 2031
+[FR-394] 2032
+[FR-395] 2033
+[FR-396] 2034
+[FR-397] Total
+[FR-398] 1. Cohésion économique, sociale et territoriale, agriculture, prospérité et sécurité rurales et maritimes
+[FR-399] 108,0
+[FR-400] 122,6
+[FR-401] 150,8
+[FR-402] 150,7
+[FR-403] 157,8
+[FR-404] 144,3
+[FR-405] 130,3
+[FR-406] 964,6
+[FR-407] 2. Compétitivité, prospérité et sécurité
+[FR-408] 14,8
+[FR-409] 40,6
+[FR-410] 57,4
+[FR-411] 68,8
+[FR-412] 73,1
+[FR-413] 82,9
+[FR-414] 86,2
+[FR-415] 423,7
+[FR-416] 3. L’Europe dans le monde
+[FR-417] 4,8
+[FR-418] 9,9
+[FR-419] 14,6
+[FR-420] 19,6
+[FR-421] 24,8
+[FR-422] 28,9
+[FR-423] 32,3
+[FR-424] 134,8
+[FR-425] 4. Mode de gestion
+[FR-426] 14,9
+[FR-427] 15,6
+[FR-428] 16,3
+[FR-429] 16,9
+[FR-430] 17,5
+[FR-431] 18,1
+[FR-432] 18,7
+[FR-433] 117,9
+[FR-434] Total
+[FR-435] 142,6
+[FR-436] 188,7
+[FR-437] 239,0
+[FR-438] 256,0
+[FR-439] 273,2
+[FR-440] 274,1
+[FR-441] 267,5
+[FR-442] 1 641,0
+[FR-443] (heading) Tableau 2 — Dégagements prévus pour la période 2027-2034
+[FR-444] Rubrique du CFP
+[FR-445] Achèvement
+[FR-446] CFP 2021-2027
+[FR-447] Total
+[FR-448] 1 Marché unique, innovation et numérique
+[FR-449] 1,1
+[FR-450] 1,3
+[FR-451] 2,4
+[FR-452] 2 Cohésion, résilience et valeurs
+[FR-453] 1,7
+[FR-454] 1,3
+[FR-455] 2,9
+[FR-456] 2.1 Cohésion économique, sociale et territoriale
+[FR-457] 1,6
+[FR-458] 0,4
+[FR-459] 2,0
+[FR-460] 2.2 Résilience et valeurs
+[FR-461] 0,1
+[FR-462] 0,9
+[FR-463] 0,9
+[FR-464] 3 Ressources naturelles et environnement
+[FR-465] 2,3
+[FR-466] 1,2
+[FR-467] 3,5
+[FR-468] 3.1 Dépenses relatives au marché et paiements directs
+[FR-469] 0,0
+[FR-470] 0,0
+[FR-471] 0,0
+[FR-472] 3.2 Autres programmes «Ressources naturelles et environnement»
+[FR-473] 2,3
+[FR-474] 1,2
+[FR-475] 3,5
+[FR-476] 4 Migration et gestion des frontières
+[FR-477] 0,6
+[FR-478] 0,0
+[FR-479] 0,6
+[FR-480] 5 Sécurité et défense
+[FR-481] 0,1
+[FR-482] 0,0
+[FR-483] 0,1
+[FR-484] 6 Le voisinage et le monde
+[FR-485] 0,3
+[FR-486] 1,0
+[FR-487] 1,3
+[FR-488] Total
+[FR-489] 6,0
+[FR-490] 4,9
+[FR-491] 10,9
+[FR-492] Les prévisions de dégagements ne font pas de distinction entre les sources de financement pour les dégagements.
+[FR-493] (heading) Tableau 3 — Engagements restant à liquider prévus pour la période 2027-2034
+[FR-494] Sources
+[FR-495] RAL début 2028*
+[FR-496] Engagements 2028-2034
+[FR-497] Paiements 2028-2034
+[FR-498] RAL
+[FR-499] fin 2034
+[FR-500] CFP
+[FR-501] 320,9
+[FR-502] 1984,9
+[FR-503] 1961,9
+[FR-504] 343,9
+[FR-505] * Le RAL au début de 2028 exclut les montants générés par d’autres sources de financement ou recettes et les dégagements estimés.
+[FR-506] (heading) Tableau 4 — Prévisions à long terme concernant les entrées futures du budget de l’UE du CFP 2027 et 2028-2034
+[FR-507] ENTRÉES DE TRÉSORERIE
+[FR-508] 2027*
+[FR-509] 2028
+[FR-510] 2029
+[FR-511] 2030
+[FR-512] 2031
+[FR-513] 2032
+[FR-514] 2033
+[FR-515] 2034
+[FR-516] Total
+[FR-517] Plafond des ressources propres en pourcentage du revenu national brut de l’UE**
+[FR-518] 2,00 %
+[FR-519] 2,35 %
+[FR-520] 2,35 %
+[FR-521] 2,35 %
+[FR-522] 2,35 %
+[FR-523] 2,35 %
+[FR-524] 2,35 %
+[FR-525] 2,35 %
+[FR-526] s.o.
+[FR-527] Dont augmentation temporaire pour NextGenerationEU
+[FR-528] 0,60 %
+[FR-529] 0,60 %
+[FR-530] 0,60 %
+[FR-531] 0,60 %
+[FR-532] 0,60 %
+[FR-533] 0,60 %
+[FR-534] 0,60 %
+[FR-535] 0,60 %
+[FR-536] s.o.
+[FR-537] Plafond des ressources propres en milliards d’EUR
+[FR-538] A
+[FR-539] 403,8
+[FR-540] 493,0
+[FR-541] 511,4
+[FR-542] 530,1
+[FR-543] 548,0
+[FR-544] 566,1
+[FR-545] 584,2
+[FR-546] 602,3
+[FR-547] s.o.
+[FR-548] Dont augmentation temporaire pour NextGenerationEU
+[FR-549] A’
+[FR-550] 121,2
+[FR-551] 125,9
+[FR-552] 130,6
+[FR-553] 135,3
+[FR-554] 139,9
+[FR-555] 144,5
+[FR-556] 149,1
+[FR-557] 153,8
+[FR-558] s.o.
+[FR-559] Total des ressources propres
+[FR-560] B
+[FR-561] 208,9
+[FR-562] 262,2
+[FR-563] 281,0
+[FR-564] 307,6
+[FR-565] 269,0
+[FR-566] 280,5
+[FR-567] 275,6
+[FR-568] 264,6
+[FR-569] 2149,4
+[FR-570] Dont ressources propres destinées à financer les engagements au titre de l’instrument NextGenerationEU
+[FR-571] B’
+[FR-572] 9,9
+[FR-573] 24,0
+[FR-574] 24,0
+[FR-575] 24,0
+[FR-576] 24,0
+[FR-577] 24,0
+[FR-578] 24,0
+[FR-579] 24,0
+[FR-580] Dont
+[FR-581] montant net des ressources propres traditionnelles***
+[FR-582] 25,0
+[FR-583] 34,5
+[FR-584] 35,7
+[FR-585] 36,8
+[FR-586] 38,0
+[FR-587] 39,2
+[FR-588] 40,4
+[FR-589] 41,6
+[FR-590] 291,3
+[FR-591] Ressource propre «TVA»
+[FR-592] 26,0
+[FR-593] 26,6
+[FR-594] 27,5
+[FR-595] 28,3
+[FR-596] 29,2
+[FR-597] 30,1
+[FR-598] 31,0
+[FR-599] 31,9
+[FR-600] 230,4
+[FR-601] Ressource propre «plastique»
+[FR-602] 6,5
+[FR-603] 9,3
+[FR-604] 9,5
+[FR-605] 9,7
+[FR-606] 9,9
+[FR-607] 10,1
+[FR-608] 10,3
+[FR-609] 10,5
+[FR-610] 75,6
+[FR-611] Ressource propre fondée sur le système d’échange de quotas d’émission de l’Union européenne (SEQE 1)
+[FR-612] 8,8
+[FR-613] 11,7
+[FR-614] 11,3
+[FR-615] 13,0
+[FR-616] 11,7
+[FR-617] 10,3
+[FR-618] 8,8
+[FR-619] 75,6
+[FR-620] Ressource propre fondée sur les déchets électroniques
+[FR-621] 16,2
+[FR-622] 16,5
+[FR-623] 16,7
+[FR-624] 16,9
+[FR-625] 17,1
+[FR-626] 17,3
+[FR-627] 17,4
+[FR-628] 118,0
+[FR-629] Ressource propre fondée sur les droits d’accise sur le tabac
+[FR-630] 13,0
+[FR-631] 12,7
+[FR-632] 12,4
+[FR-633] 12,8
+[FR-634] 12,5
+[FR-635] 12,2
+[FR-636] 12,7
+[FR-637] 88,3
+[FR-638] Ressource propre fondée sur le mécanisme d’ajustement carbone aux frontières (MACF)
+[FR-639] 0,9
+[FR-640] 1,0
+[FR-641] 1,3
+[FR-642] 1,5
+[FR-643] 1,9
+[FR-644] 2,0
+[FR-645] 2,2
+[FR-646] 10,8
+[FR-647] Ressource pour l’Europe provenant des entreprises (CORE)
+[FR-648] 7,4
+[FR-649] 7,5
+[FR-650] 7,5
+[FR-651] 7,6
+[FR-652] 7,7
+[FR-653] 7,8
+[FR-654] 7,9
+[FR-655] 53,3
+[FR-656] Ressource propre «RNB»
+[FR-657] 151,4
+[FR-658] 145,5
+[FR-659] 159,1
+[FR-660] 183,7
+[FR-661] 140,1
+[FR-662] 150,3
+[FR-663] 144,4
+[FR-664] 131,6
+[FR-665] 1 205,9
+[FR-666] Autres recettes [y compris les droits et la contribution provisoire du Royaume-Uni, les frais du système européen d’information et d’autorisation concernant les voyages (ETIAS)]
+[FR-667] C
+[FR-668] 3,1
+[FR-669] 3,4
+[FR-670] 3,2
+[FR-671] 3,1
+[FR-672] 3,0
+[FR-673] 2,9
+[FR-674] 2,9
+[FR-675] 2,9
+[FR-676] 24,4
+[FR-677] TOTAL DES RECETTES
+[FR-678] D = B + C
+[FR-679] 212,0
+[FR-680] 265,6
+[FR-681] 284,1
+[FR-682] 310,7
+[FR-683] 272,0
+[FR-684] 283,4
+[FR-685] 278,5
+[FR-686] 267,5
+[FR-687] 2 173,9
+[FR-688] Marge disponible au titre du plafond des ressources propres
+[FR-689] A-B
+[FR-690] 194,9
+[FR-691] 230,7
+[FR-692] 230,4
+[FR-693] 222,5
+[FR-694] 279,0
+[FR-695] 285,6
+[FR-696] 308,5
+[FR-697] 337,8
+[FR-698] s.o.
+[FR-699] dont marge au titre de l’augmentation temporaire pour NextGenerationEU
+[FR-700] A'- B’
+[FR-701] 111,2
+[FR-702] 101,9
+[FR-703] 106,6
+[FR-704] 111,3
+[FR-705] 115,9
+[FR-706] 120,5
+[FR-707] 125,1
+[FR-708] 129,8
+[FR-709] s.o.
+[FR-710] * Correspond aux chiffres du PB 2027, sur la base de la décision relative aux ressources propres de 2020.
+[FR-711] ** Plafond des ressources propres — calculé sur la base des prévisions économiques du printemps 2026 concernant le revenu national brut de l’EU-27.
+[FR-712] *** Les ressources propres traditionnelles sont estimées sur la base d’un taux de retenue de 10 % pour les frais de perception pour 2028-2034.

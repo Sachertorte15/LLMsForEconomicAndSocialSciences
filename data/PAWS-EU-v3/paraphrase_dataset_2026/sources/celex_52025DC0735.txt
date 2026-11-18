@@ -1,0 +1,73 @@
+# RELEASE celex_52025DC0735
+
+## EN  http://publications.europa.eu/resource/cellar/cb8a1d6e-d051-11f0-8da2-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the functioning of the European carbon market in 2024
+[EN-00] (heading) on the functioning of the European carbon market in 2024
+[EN-01] (heading) Table of Contents
+[EN-02] (heading) 1.Introduction
+[EN-03] (heading) 2.State of play of the EU ETS
+[EN-04] The EU ETS applies in all 27 EU Member States plus Iceland, Liechtenstein and Norway, as well as to electricity generation plants in Northern Ireland . Since January 2020, the EU ETS has been linked with Switzerland’s emissions trading system (Swiss ETS).
+[EN-05] (heading) 3.Cap on emissions
+[EN-06] (heading) 4.Auctioning of allowances
+[EN-07] (heading) 5.Free allocation of allowances
+[EN-08] (heading) 6.EU carbon market
+[EN-09] (heading) 7.Emission trends
+[EN-10] Figures 4 and 5 illustrate trends in emissions from fossil fuel combustion in installations covered by the EU ETS – as a share of installations’ total emissions and by fuel type, respectively. Not all emissions under the ETS originate from the combustion of fossil fuels. Some emissions originate directly from industrial processes. Figure 4 shows the share of emissions from fossil fuel combustion in installations’ total emissions, and Figure 5 shows the breakdown of combustion emissions by fuel type.
+[EN-11] Altogether, emissions are on a downward trend driven by the decarbonisation of the power sector – the deployment of renewables, coal being replaced by natural gas and an increasing use of biomass. As shown in Figure 5, the trend of an increased use of hard coal observed in 2022 (linked to the increase in natural gas prices due to Russia’s invasion of Ukraine) has reversed to 2024 having the lowest share of hard coal since 2013.
+[EN-12] Figure 5 . Trend in the share of emissions from the combustion of different fuels in installations covered by the EU ETS (2013-2024). Labels show the %-share of installations’ total combustion emissions. Labels are not shown if emissions from the combustion of a particular fuel never exceed a 3%-share. Other fossil fuels* refer to fuels not already listed in the legend. Emissions from the combustion of biomass are zero-rated under the EU ETS, hence they are shown on top of installations’ total combustion emissions.
+[EN-13] (heading) 8.Revenues from the EU ETS
+[EN-14] In order to increase the technical, financial and operational maturity of innovative projects, project development assistance (PDA) is administered through the European Investment Bank. In 2024, the EIB signed 23 PDA agreements and proceeded with their execution. Since the start of the programme, 62 projects have signed a support agreement and were completed. The impact of PDA is increasingly visible, with nine projects that had previously been unsuccessful having secured a grant under the 2023 Innovation Fund Call. PDA has also been expanded now to be open to project developers who have not yet applied to the Fund, with applications directly to the EIB.
+[EN-15] (heading) 9.Aviation
+[EN-16] (heading) 10. Maritime transport
+[EN-17] (heading) 11. EU ETS implementation framework
+[EN-18] (heading) 12. EU ETS in the context of the EU’s climate and energy governance
+[EN-19] (heading) 13. Link between the EU ETS and the Swiss ETS
+[EN-20] (heading) 14. Summary
+
+## DE  http://publications.europa.eu/resource/cellar/cb8a1d6e-d051-11f0-8da2-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) über das Funktionieren des europäischen CO2-Marktes im Jahr 2024
+[DE-01] (heading) Inhalt
+[DE-02] (heading) 1.Einleitung
+[DE-03] (heading) 2.Aktueller Stand des EU-EHS
+[DE-04] Das EU-EHS gilt in allen 27 EU-Mitgliedstaaten sowie in Island, Liechtenstein und Norwegen. Außerdem gilt es für Stromerzeugungsanlagen in Nordirland . Seit Januar 2020 ist das EU-EHS auch mit dem Schweizer Emissionshandelssystem (Schweizer EHS) verknüpft.
+[DE-05] (heading) 3.Emissionsobergrenzen
+[DE-06] (heading) 4.Versteigerung von Zertifikaten
+[DE-07] (heading) 5.Kostenlose Zuteilung von Zertifikaten
+[DE-08] (heading) 6.CO2-Markt der EU
+[DE-09] (heading) 7.Emissionstrends
+[DE-10] Abbildung 4 und Abbildung 5 zeigen die Entwicklung der Emissionen aus der Verbrennung fossiler Brennstoffe in unter das EU-EHS fallenden Anlagen als Anteil an den Gesamtemissionen der Anlagen bzw. nach Brennstoffart. Nicht alle unter das EHS fallenden Emissionen stammen aus der Verbrennung fossiler Brennstoffe. Einige Emissionen stammen direkt aus industriellen Prozessen. Abbildung 4 zeigt den Anteil der Emissionen aus der Verbrennung fossiler Brennstoffe an den Gesamtemissionen von Anlagen und in Abbildung 5 sind die Emissionen aus der Verbrennung nach Brennstoffart aufgeschlüsselt.
+[DE-11] Insgesamt sind die Emissionen rückläufig, was auf die Dekarbonisierung des Energiesektors – den Ausbau erneuerbarer Energien, den Ersatz von Kohle durch Erdgas und die zunehmende Nutzung von Biomasse – zurückzuführen ist. Wie aus Abbildung 5 hervorgeht, hat sich der im Jahr 2022 beobachtete Trend einer erhöhten Nutzung von Steinkohle (der mit dem Anstieg der Erdgaspreise aufgrund der russischen Invasion in die Ukraine zusammenhing) umgekehrt, sodass 2024 der geringste Anteil an Steinkohle seit 2013 zu verzeichnen war.
+[DE-12] Abbildung 5. Entwicklung des Anteils der Emissionen aus der Verbrennung verschiedener Brennstoffe in vom EU-EHS erfassten Anlagen (2013-2024). Die Aufschriften geben den Prozentanteil der Gesamtemissionen aus Verbrennung der Anlagen an. Keine Angaben, wenn die Emissionen aus der Verbrennung eines bestimmten Brennstoffs zu keinem Zeitpunkt einen Anteil von 3 % überschreiten. Bei den anderen fossilen Brennstoffen* handelt es sich um Brennstoffe, die nicht bereits in der Legende aufgeführt sind. Emissionen aus der Verbrennung von Biomasse werden im Rahmen des EU-EHS mit Null bewertet und daher zusätzlich zu den Gesamtemissionen aus Verbrennung der Anlagen ausgewiesen.
+[DE-13] (heading) 8.Einnahmen aus dem EU-EHS
+[DE-14] Um die technische, finanzielle und operative Reife innovativer Projekte zu erhöhen, bietet die Europäische Investitionsbank Unterstützung bei der Projektentwicklung an. 2024 unterzeichnete die EIB 23 Vereinbarungen zur Unterstützung bei der Projektentwicklung und begann mit deren Durchführung. Seit Beginn des Programms haben 62 Projekte eine Unterstützungsvereinbarung unterzeichnet und wurden abgeschlossen. Die Wirkung der Vereinbarung zur Unterstützung bei der Projektentwicklung wird zunehmend sichtbar. So haben neun Projekte, die zuvor keinen Erfolg hatten, im Rahmen der Aufforderung zur Einreichung von Vorschlägen des Innovationsfonds von 2023 eine Finanzhilfe erhalten. Die Vereinbarung zur Unterstützung bei der Projektentwicklung wurde erweitert und steht nun auch Projektentwicklern offen, die noch keinen Antrag auf Unterstützung aus dem Fonds gestellt haben. Sie können ihre Anträge jetzt direkt bei der EIB einreichen.
+[DE-15] (heading) 9.Luftverkehr
+[DE-16] (heading) 10. Seeverkehr
+[DE-17] (heading) 11. Rahmen für die Umsetzung des EU-EHS
+[DE-18] (heading) 12. Das EU-EHS im Kontext des Governance-Systems für die Energie- und die Klimapolitik der EU
+[DE-19] (heading) 13. Verknüpfung zwischen dem EU-EHS und dem EHS der Schweiz
+[DE-20] (heading) 14. Zusammenfassung
+
+## FR  http://publications.europa.eu/resource/cellar/cb8a1d6e-d051-11f0-8da2-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) sur le fonctionnement du marché européen du carbone en 2024
+[FR-01] (heading) Table des matières
+[FR-02] (heading) 1.Introduction
+[FR-03] (heading) 2.État d’avancement du SEQE de l’UE
+[FR-04] Le SEQE de l’UE s’applique dans les 27 États membres de l’UE, en Islande, au Liechtenstein et en Norvège, ainsi qu’aux installations de production d’électricité en Irlande du Nord . Depuis janvier 2020, le SEQE de l’UE est couplé au système suisse d’échange de quotas d’émission (SEQE suisse).
+[FR-05] (heading) 3.Plafond des émissions
+[FR-06] (heading) 4.Mise aux enchères des quotas
+[FR-07] (heading) 5.Allocation de quotas à titre gratuit
+[FR-08] (heading) 6.Marché du carbone de l’UE
+[FR-09] (heading) 7.Tendances en matière d’émissions
+[FR-10] Figures 4 Les graphiques 4 et 5 illustrent l’évolution des émissions provenant de la combustion de combustibles fossiles dans les installations couvertes par le SEQE de l’UE – respectivement en pourcentage des émissions totales des installations et par type de combustible. Toutes les émissions relevant du SEQE ne proviennent pas de la combustion de combustibles fossiles. Certaines émissions proviennent directement de procédés industriels. Le graphique 4 montre la part des émissions provenant de la combustion de combustibles fossiles dans les émissions totales des installations, et le graphique 5 montre la ventilation des émissions de combustion par type de combustible.
+[FR-11] Dans l’ensemble, les émissions sont en baisse grâce à la décarbonation du secteur de l’électricité, à savoir le déploiement des énergies renouvelables, le remplacement du charbon par le gaz naturel et l’utilisation croissante de la biomasse. Comme le montre le graphique Figure 5, la tendance à l’utilisation accrue de la houille observée en 2022 (et liée à la hausse des prix du gaz naturel due à l’invasion de l’Ukraine par la Russie) s’est inversée en 2024, la part du charbon atteignant son niveau le plus bas depuis 2013.
+[FR-12] Graphique 5. Évolution de la part des émissions provenant de la combustion de différents combustibles dans les installations couvertes par le SEQE de l’UE (2013-2024). Les étiquettes indiquent la part en % du total des émissions de combustion des installations. Il n’y a pas d’étiquettes si les émissions provenant de la combustion d’un combustible donné ne dépassent jamais une part de 3 %. Les autres combustibles fossiles* correspondent à des combustibles qui ne figurent pas déjà dans la légende. Les émissions provenant de la combustion de la biomasse sont égales à zéro dans le cadre du SEQE de l’UE, de sorte qu’elles s’ajoutent au total des émissions de combustion des installations.
+[FR-13] (heading) 8.Recettes tirées du SEQE de l’UE
+[FR-14] Afin d’accroître la maturité technique, financière et opérationnelle des projets innovants, l’assistance au développement de projets (ADP) est gérée par la Banque européenne d’investissement. En 2024, la BEI a signé 23 conventions de programme d’ADP et a procédé à leur exécution. Depuis le début du programme, 62 projets ont signé une convention de soutien et ont été achevés. L’incidence de l’ADP est de plus en plus visible; ainsi, neuf projets précédemment infructueux ont obtenu une subvention dans le cadre de l’appel lancé en 2023 au titre du Fonds pour l’innovation. L’ADP a également été étendue pour être ouverte aux porteurs de projets qui n’ont pas encore introduit de demande auprès du Fonds, les demandes étant désormais directement adressées à la BEI.
+[FR-15] (heading) 9.Secteur de l’aviation
+[FR-16] (heading) 10. Transport maritime
+[FR-17] (heading) 11. Cadre de mise en œuvre du SEQE de l’UE
+[FR-18] (heading) 12. Le SEQE de l’UE dans le contexte de la gouvernance climatique et énergétique de l’UE
+[FR-19] (heading) 13. Couplage du SEQE de l’UE et du SEQE de la Suisse
+[FR-20] (heading) 14. Synthèse

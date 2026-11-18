@@ -1,0 +1,721 @@
+# RELEASE celex_32025R2188
+
+## EN  http://publications.europa.eu/resource/celex/32025R2188
+TITLE: Commission Delegated Regulation (EU) 2025/2188 of 19 September 2025 supplementing Regulation (EU) 2024/1991 of the European Parliament and of the Council by establishing a science-based method for monitoring pollinator diversity and pollinator populations
+[EN-00] (heading) COMMISSION DELEGATED REGULATION (EU) 2025/2188
+[EN-01] (heading) of 19 September 2025
+[EN-02] (heading) supplementing Regulation (EU) 2024/1991 of the European Parliament and of the Council by establishing a science-based method for monitoring pollinator diversity and pollinator populations
+[EN-03] (heading) (Text with EEA relevance)
+[EN-04] THE EUROPEAN COMMISSION,
+[EN-05] Having regard to the Treaty on the Functioning of the European Union,
+[EN-06] Having regard to Regulation (EU) 2024/1991 of the European Parliament and of the Council of 24 June 2024 on nature restoration and amending Regulation (EU) 2022/869 (1), and in particular Article 10(2),
+[EN-07] Whereas:
+[EN-08] (1)
+[EN-09] Regulation (EU) 2024/1991 requires Member States to improve pollinator diversity and reverse the decline of pollinator populations at the latest by 2030 and thereafter to achieve an increasing trend of pollinator populations, measured at least every six years from 2030, until satisfactory levels are achieved.
+[EN-10] (2)
+[EN-11] The Commission is to establish a science-based method for monitoring pollinator diversity and pollinator populations (the ‘monitoring method’) that provides a standardised approach for collecting annual data on the abundance and diversity of pollinator species across ecosystems, and for assessing pollinator population trends and the effectiveness of restoration measures.
+[EN-12] (3)
+[EN-13] Regulation (EU) 2024/1991 requires Member States to monitor annually the abundance and diversity of pollinator species using the monitoring method and to report the results of the monitoring to the Commission.
+[EN-14] (4)
+[EN-15] To ensure the collection of high-quality data and thereby a scientifically sound assessment of progress towards the target for restoration of pollinator populations, the monitoring method should be based on established scientific principles and methods. Despite being standardised across Member States, the monitoring method should allow sufficient flexibility to address local environmental conditions.
+[EN-16] (5)
+[EN-17] The scope of the monitoring method should target the taxonomic groups of pollinators for which there is sufficient technical capacity for monitoring or where such capacity can be built cost-effectively in the short term. The scope should be reviewed and broadened to additional taxonomic groups of pollinators when the technical capacity increases in the future.
+[EN-18] (6)
+[EN-19] To ensure the cost-effectiveness of the monitoring method, a variety of approaches should be used for monitoring of common pollinator species and rare pollinator species. Common species should be monitored on sites selected by applying a stratified random sampling approach. Rare pollinator species should be monitored by targeted field visits as population trends for these species cannot be discerned by stratified random sampling at a limited number of monitoring sites.
+[EN-20] (7)
+[EN-21] Considering the limited capacity for monitoring of rare pollinator species by targeted field visits, efforts should be focused on the most threatened species at Union or national level, and Member States should be allowed to limit the monitoring to 15 rare pollinator species. The number of rare pollinator species to be monitored should be reviewed and enlarged when capacity for targeted monitoring increases in the future.
+[EN-22] (8)
+[EN-23] Regulation (EU) 2024/1991 requires Member States to ensure that the monitoring data comes from an adequate number of monitoring sites to ensure representativeness across their territories. For this, and to ensure that the trend in pollinator abundance and diversity can be confidently determined, it is necessary to set a minimum for the number of monitoring sites at which data is to be collected in each Member State. Setting this minimum number will allow Member States to monitor a larger number of monitoring sites so they can better detect changes in pollinator abundance and diversity.
+[EN-24] (9)
+[EN-25] The activity of pollinators is affected by various environmental conditions, which depend on local circumstances. Therefore, the monitoring should be limited to periods in which pollinators are active at the adult stage of their life cycle. Suitable environmental conditions for monitoring should be defined at national, regional, or local level, as appropriate.
+[EN-26] (10)
+[EN-27] The diversity of common pollinator species should be described using the Shannon-Wiener Diversity Index (2), a widely accepted metric for quantifying biological diversity. The abundance of common pollinator species should be quantified by combining the abundances of individual pollinator species for which monitoring data are sufficient.
+[EN-28] (11)
+[EN-29] It is appropriate to combine abundance and diversity of all common species monitored into a single common pollinator indicator, which provides one value per Member State per year.
+[EN-30] (12)
+[EN-31] Alien species, as defined in Regulation (EU) No 1143/2014 of the European Parliament and of the Council (3), should not be taken into account when assessing the abundance and diversity of pollinator species, since the presence of such species cannot be considered as a contribution to native pollinator communities but rather constitutes a threat to biodiversity.
+[EN-32] (13)
+[EN-33] Since the Shannon-Wiener Diversity Index is not a suitable metric for the diversity of rare species, in order to represent the overall diversity of pollinator species, both common and rare, it is appropriate to integrate rare pollinator species into the assessment of pollinator diversity through a pollinator species richness indicator, i.e. an indicator that combines the number of rare and common pollinator species recorded in a Member State. The monitoring of rare species should exclude moths, because the monitoring burden cannot be estimated due to the current lack of red list assessments for moths.
+[EN-34] (14)
+[EN-35] To assess the effectiveness of restoration measures implemented in a Member State, trends in the abundance and diversity of pollinator species should be estimated in agricultural ecosystems, forest ecosystems, and other ecosystems, respectively, given that the restoration measures are substantially different in each of those ecosystem types,
+[EN-36] HAS ADOPTED THIS REGULATION:
+[EN-37] (heading) Article 1
+[EN-38] For the purpose of this Regulation, the following definitions shall apply:
+[EN-39] (1)
+[EN-40] ‘bees’ means species of Anthophila (Apoidea), excluding the honeybee (Apis mellifera);
+[EN-41] (2)
+[EN-42] ‘hoverflies’ means species of Syrphidae;
+[EN-43] (3)
+[EN-44] ‘butterflies’ means species of Papilionoidea;
+[EN-45] (4)
+[EN-46] ‘moths’ means species of the following families of Heterocera: Brachodidae, Castniidae, Cimeliidae, Drepanidae, Erebidae (including Lymantriinae), Euteliidae, Geometridae, Heterogynidae, Limacodidae, Noctuidae, Nolidae, Notodontidae, Sesiidae, Sphingidae, Uraniidae, and Zygaenidae, provided they have a wingspan of 20 mm or more assessed on the basis of literature;
+[EN-47] (5)
+[EN-48] ‘day-active moths’ means species of moths that are active in the daytime at the adult stage of their lifecycle;
+[EN-49] (6)
+[EN-50] ‘night-active moths’ means species of moths that are active at night at the adult stage of their lifecycle;
+[EN-51] (7)
+[EN-52] ‘LUCAS master grid’ means a variation of the INSPIRE Lambert Azimuthal Equal Area 1 km Grid (Grid_ETRS89-LAEA_1km), based on the ETRS89 Lambert Azimuthal Equal Area Coordinate Reference System (ETRS89-LAEA), with a fixed projection centre at 52° N, 10° E (4);
+[EN-53] (8)
+[EN-54] ‘stratified random sampling of monitoring sites’ means a standardised statistical sampling, where monitoring sites have an equal probability of being selected from a population that is partitioned in sub-populations (strata);
+[EN-55] (9)
+[EN-56] ‘biogeographical regions’ means biogeographical regions listed in Article 1, point (c)(iii), of Council Directive 92/43/EEC (5);
+[EN-57] (10)
+[EN-58] ‘other ecosystems’ means ecosystems other than agricultural ecosystems and forest ecosystems that are aggregated in one stratum;
+[EN-59] (11)
+[EN-60] ‘transect walk’ means a data collection method in which a surveyor walks a predetermined route (transect) in order to gather field data on pollinator species;
+[EN-61] (12)
+[EN-62] ‘observation period’ means the period of the year which corresponds to the flying season of the large majority of the pollinator species;
+[EN-63] (13)
+[EN-64] ‘light trap’ means a device which attracts pollinator species during the night-time by using light and captures them in a container;
+[EN-65] (14)
+[EN-66] ‘assessment period’ means the time period over which progress to the target referred to in Article 10(1) of Regulation (EU) 2024/1991 is assessed;
+[EN-67] (15)
+[EN-68] ‘alien species’ means alien species as defined in Article 3(1) of Regulation (EU) No 1143/2014.
+[EN-69] (heading) Article 2
+[EN-70] Member States shall collect data on the abundance and diversity of pollinator species in the following taxonomic groups:
+[EN-71] (a)
+[EN-72] bees;
+[EN-73] (b)
+[EN-74] hoverflies;
+[EN-75] (c)
+[EN-76] butterflies;
+[EN-77] (d)
+[EN-78] moths.
+[EN-79] (heading) Article 3
+[EN-80] 1. A site for data collection (‘monitoring site’) shall be a 2 km-by-2 km square centred on a point of the LUCAS master grid.
+[EN-81] 2. By way of derogation from paragraph 1, Member States may use pre-established monitoring sites, insofar as those sites were selected in accordance with the requirements set out in paragraphs 4, 5 and 6.
+[EN-82] 3. Member States shall collect data on the abundance and diversity of pollinator species on the minimum number of monitoring sites set out in Annex I.
+[EN-83] 4. Member States shall select the monitoring sites by applying stratified random sampling. The stratification shall be by biogeographical region and by the following ecosystem types:
+[EN-84] (a)
+[EN-85] agricultural ecosystems;
+[EN-86] (b)
+[EN-87] forest ecosystems;
+[EN-88] (c)
+[EN-89] other ecosystems.
+[EN-90] In addition to the stratification referred to in the first subparagraph, Member States may apply stratification by NUTS regions, classes of altitude, protection status or more refined categories of land use or land cover.
+[EN-91] The number of sites in each stratum shall be proportional to the geographical share of that stratum in the terrestrial territory of a given Member State.
+[EN-92] 5. The procedure for stratified random sampling of sites shall ensure representativeness across the national territory.
+[EN-93] The distances between the monitoring sites shall be at least:
+[EN-94] (a)
+[EN-95] 10 km for Member States with a terrestrial territory above 75 000 km2;
+[EN-96] (b)
+[EN-97] 5 km for Member States with a terrestrial territory between 20 000 km2 and 75 000 km2;
+[EN-98] (c)
+[EN-99] 1 km for Member States with a terrestrial territory between 1 000 km2 and 20 000 km2.
+[EN-100] There shall be no minimum distance between the monitoring sites for Member States with a terrestrial territory below 1 000 km2.
+[EN-101] 6. When applying the stratified random sampling of monitoring sites, Member States may exclude a monitoring site if it meets at least one of the following exclusion criteria:
+[EN-102] (a)
+[EN-103] more than 30 % of the monitoring site is without terrestrial vegetation;
+[EN-104] (b)
+[EN-105] the monitoring site is partially or fully located in urban centres, urban clusters or peri-urban areas;
+[EN-106] (c)
+[EN-107] at least 30 % of the monitoring site is inaccessible due to the presence of public infrastructure or because the monitoring site is located in a public area with restricted access, such as a military zone, border zone or hunting zone;
+[EN-108] (d)
+[EN-109] at least 30 % of the monitoring site is inaccessible because the monitoring site is located in a private area which is a border zone or hunting zone;
+[EN-110] (e)
+[EN-111] the monitoring site is situated at a latitude above 65° N;
+[EN-112] (f)
+[EN-113] data collection at the monitoring site is hindered for at least one of the following reasons:
+[EN-114] (i)
+[EN-115] the monitoring site is far away from the nearest road accessible with motor vehicles (more than 2 km), or it is separated from the road by significant physical or natural obstacles, making regular access difficult;
+[EN-116] (ii)
+[EN-117] the monitoring site is located on an island smaller than 50 km2 or it can only be reached by a boat trip of more than two hours from a port with a regular ferry service;
+[EN-118] (iii)
+[EN-119] at least 30 % of the monitoring site has a slope of more than 20 degrees;
+[EN-120] (g)
+[EN-121] the monitoring site cannot be attributed to one of the strata referred to in paragraph 4
+[EN-122] 7. Member States shall draw up a list of the monitoring sites selected in accordance with paragraphs 4, 5 and 6 within their territory (‘list of monitoring sites’).
+[EN-123] The list of monitoring sites shall not be changed in the course of an assessment period.
+[EN-124] 8. By way of derogation from paragraph 7, second subparagraph, a site on the list of monitoring sites may be replaced at any time if it can be concluded that it fulfils at least one of the exclusion criteria set out in paragraph 6. Monitoring sites that are excluded from the list shall be replaced by applying stratified random sampling as referred to in paragraphs 4, 5 and 6.
+[EN-125] 9. Member States shall inform the Commission and the European Environment Agency of the list of monitoring sites, and any change to it, without delay. The European Environment Agency shall make the list publicly available.
+[EN-126] (heading) Article 4
+[EN-127] Member States shall define, for each site, the observation period during which the data collection in accordance with Articles 5 and 6 shall take place every year. The observation period shall not be changed in the course of an assessment period.
+[EN-128] (heading) Article 5
+[EN-129] 1. During the observation period set out in accordance with Article 4, Member States shall collect data on bees, hoverflies, butterflies and day-active moths on each monitoring site by undertaking transect walks.
+[EN-130] 2. Transect walks shall be undertaken separately for:
+[EN-131] (a)
+[EN-132] bees;
+[EN-133] (b)
+[EN-134] hoverflies;
+[EN-135] (c)
+[EN-136] butterflies and day-active moths.
+[EN-137] 3. The transect walks shall be carried out at the same monitoring site once a month during the observation period, with a minimum time interval of three weeks.
+[EN-138] 4. By way of derogation from paragraph 3, where the environmental conditions referred to in paragraph 7 are not met over an extended period of time which prevents the execution of the transect walks once per month, the transect walks may be carried out less frequently than once per month.
+[EN-139] 5. By way of derogation from paragraph 3, Member States may carry out transect walks at higher frequency at monitoring sites where the observation period is shorter than six months. In this case, the minimum time interval shall be less than three weeks.
+[EN-140] 6. For each transect walk, the following environmental parameters shall be recorded:
+[EN-141] (a)
+[EN-142] temperature (in °C);
+[EN-143] (b)
+[EN-144] cloud cover (in oktas);
+[EN-145] (c)
+[EN-146] wind speed (in m/s);
+[EN-147] (d)
+[EN-148] fog (presence/absence);
+[EN-149] (e)
+[EN-150] precipitation (presence/absence);
+[EN-151] (f)
+[EN-152] start time (hh:mm);
+[EN-153] (g)
+[EN-154] any other relevant parameters that may affect the data collection.
+[EN-155] 7. Transect walks shall be undertaken under environmental conditions during which the species referred to in paragraph 1 are active at the adult stage of their lifecycle. For this purpose, for the environmental parameters listed in paragraph 6, points (a) to (f), Member States shall specify the conditions under which the transect walks are to be undertaken. Those conditions may be adapted to local circumstances and shall not be changed in the course of an assessment period.
+[EN-156] 8. The length of each transect walk shall be 1 km.
+[EN-157] 9. The same transect trajectory shall be used for bees, hoverflies, butterflies and day-active moths at each monitoring site. The transect trajectory shall be fully positioned within the boundaries of the monitoring site. The transect trajectory may be continuous or split in parts. It shall be geo-referenced and mapped before the data collection starts. Each part of the transect trajectory shall be attributed to one of the ecosystem types referred to in Article 3(4), first subparagraph. The transect trajectory on each monitoring site shall not be changed unless it becomes partly or fully inaccessible due to force majeure.
+[EN-158] 10. The transect shall be walked in a forward direction at constant speed for a total effective observation time of 60 minutes. The observation time shall not include the time needed for catching, handling, identifying or recording of specimens.
+[EN-159] 11. Data shall be collected within the following delineated three-dimensional observation space around the person carrying out the transect walk (‘the surveyor’):
+[EN-160] (a)
+[EN-161] for bees and hoverflies: 1,5 m to each side of the surveyor, 1,5 m ahead of the surveyor, and 1,5 m above the surveyor;
+[EN-162] (b)
+[EN-163] for butterflies and day-active moths: 2,5 m to each side of the surveyor, 5 m ahead of the surveyor, and 5 m above the surveyor.
+[EN-164] 12. Each recording of a specimen shall be attributed to one of the ecosystem types referred to in Article 3(4), first subparagraph.
+[EN-165] (heading) Article 6
+[EN-166] 1. During the observation period set out in accordance with Article 4, Member States shall collect data on night-active moths at each monitoring site by using light traps.
+[EN-167] 2. The light traps shall be active for one night a month during the observation period, with a minimum time interval between active periods of a light trap at the same monitoring site of three weeks.
+[EN-168] 3. By way of derogation from paragraph 2, where the environmental conditions referred to in paragraph 6 are not met over an extended period of time which prevents the monthly placing of light traps, the light traps may be placed less frequently than once a month.
+[EN-169] 4. By way of derogation from paragraph 2, the light traps may be placed more frequently than once a month at monitoring sites where the observation period is shorter than six months. In this case, the minimum time interval shall be less than three weeks.
+[EN-170] 5. During the active period of each light trap, the following environmental parameters shall be recorded:
+[EN-171] (a)
+[EN-172] temperature (in °C);
+[EN-173] (b)
+[EN-174] cloud cover (in oktas);
+[EN-175] (c)
+[EN-176] wind speed (in m/s);
+[EN-177] (d)
+[EN-178] fog (presence/absence);
+[EN-179] (e)
+[EN-180] precipitation (presence/absence);
+[EN-181] (f)
+[EN-182] principal moon phase (new moon, first quarter, full moon, last quarter);
+[EN-183] (g)
+[EN-184] any other relevant parameters that may affect the data collection.
+[EN-185] 6. Light traps shall be placed under environmental conditions during which the species referred to in paragraph 1 are active at the adult stage of their lifecycle. For this purpose, for the environmental parameters listed in paragraph 5, points (a) to (f), Member States shall specify the conditions under which the light traps are to be placed. Those conditions may be adapted to the circumstances at each site and shall not be changed in the course of an assessment period.
+[EN-186] 7. Two light traps shall be placed at each monitoring site, with a distance of at least 50 m between them. The light traps shall be placed at least 10 m from water bodies, and at least 50 m from artificial light sources. They shall be placed in such a manner that the top of the light source is between 30 cm and 1 m above ground level. A 1 m radius around each trap shall be free of obstructions that could block the light of the trap.
+[EN-187] 8. The position of the light traps shall be georeferenced and mapped for each monitoring site before data collection starts. Each light trap shall be attributed to one of the ecosystem types referred to in Article 3(4), first subparagraph. The location of each light trap shall not be changed in the course of an assessment period, unless it becomes inaccessible due to force majeure.
+[EN-188] 9. Member States shall use an identical light trap design and an identical light source type at all monitoring sites. The light trap design and the light source type shall not be changed in the course of an assessment period.
+[EN-189] By way of derogation from the first subparagraph, a different light trap design and light source type may be used in latitudes higher than 60° N.
+[EN-190] The light source of each light trap shall have a high output in the ultra-violet and blue light range (350-550 nm). The light sources shall be duly maintained with no substantial changes in light intensity or spectral composition over time.
+[EN-191] (heading) Article 7
+[EN-192] 1. Member States shall carry out targeted monitoring of all bee, hoverfly and butterfly species that are assessed as critically endangered. For this purpose, Member State may use the EU Red List of Threatened Species (6), or a national red list of species, or both.
+[EN-193] 2. By way of derogation from paragraph 1, if the number of species established in accordance with paragraph 1 is higher than 15, Member States may limit the number of species to be monitored to 15.
+[EN-194] 3. Member States shall draw up a list of species to be monitored in accordance with paragraphs 1 and 2 and notify it to the Commission. That list shall not be changed in the course of an assessment period.
+[EN-195] 4. Species on the list referred to in paragraph 3 shall be monitored by targeted field visits at least once per year at known locations of the species, establishing their presence or absence. Member States may discontinue the monitoring of a species in a given year once its presence has been established at least at one location.
+[EN-196] 5. All recordings of species referred to in paragraph 3 shall be geo-referenced.
+[EN-197] (heading) Article 8
+[EN-198] Member States shall identify observed or caught specimens of target species to the species level by using expert-based diagnostics, DNA-based methods, artificial intelligence, or other scientifically proven methods.
+[EN-199] (heading) Article 9
+[EN-200] 1. The trends in pollinator abundance and diversity shall be assessed based on the data collected by Member States in accordance with this Regulation.
+[EN-201] 2. To carry out the assessment referred to in paragraph 1, a common pollinator indicator shall be calculated for each Member State using the method set out in Annex II, and a pollinator species richness indicator shall be calculated for each Member State using the method set out in Annex III.
+[EN-202] 3. Alien species shall be excluded from the scope of the assessment.
+[EN-203] 4. The first assessment period shall start 16 December 2026 and shall end in 2030. Thereafter, each subsequent assessment period shall last six years.
+[EN-204] (heading) Article 10
+[EN-205] For the purpose of assessing the effectiveness of the restoration measures in accordance with Article 10(3) of Regulation (EU) 2024/1991, the common pollinator indicator shall be calculated separately for each of the ecosystem types referred to in Article 3(4), first subparagraph.
+[EN-206] (heading) Article 11
+[EN-207] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-208] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-209] Done at Brussels, 19 September 2025.
+[EN-210] (heading) ANNEX I
+[EN-211] (heading) MINIMUM NUMBER OF MONITORING SITES
+[EN-212] (heading) ANNEX II
+[EN-213] (heading) COMMON POLLINATOR INDICATOR
+[EN-214] (heading) 1. General rules
+[EN-215] (1)
+[EN-216] (2)
+[EN-217] (heading) 2. Annual species abundance indices
+[EN-218] (1)
+[EN-219] (2)
+[EN-220] (3)
+[EN-221] (4)
+[EN-222] (heading) 3. Annual species diversity indices
+[EN-223] (1)
+[EN-224] (2)
+[EN-225] (heading) 4. Trends in species abundance and in species diversity
+[EN-226] (1)
+[EN-227] (2)
+[EN-228] (3)
+[EN-229] (heading) 5. Calculation of the common pollinator indicator
+[EN-230] (1)
+[EN-231] (2)
+[EN-232] (3)
+[EN-233] (heading) ANNEX III
+[EN-234] (heading) POLLINATOR SPECIES RICHNESS INDICATOR
+[EN-235] ELI: http://data.europa.eu/eli/reg_del/2025/2188/oj
+[EN-236] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R2188
+TITLE: 
+[DE-00] (heading) DELEGIERTE VERORDNUNG (EU) 2025/2188 DER KOMMISSION
+[DE-01] (heading) vom 19. September 2025
+[DE-02] (heading) zur Ergänzung der Verordnung (EU) 2024/1991 des Europäischen Parlaments und des Rates durch Festlegung einer wissenschaftlich fundierten Methode zur Überwachung der Vielfalt von Bestäubern und der Bestäuberpopulationen
+[DE-03] (heading) (Text von Bedeutung für den EWR)
+[DE-04] DIE EUROPÄISCHE KOMMISSION —
+[DE-05] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union,
+[DE-06] gestützt auf die Verordnung (EU) 2024/1991 des Europäischen Parlaments und des Rates vom 24. Juni 2024 über die Wiederherstellung der Natur und zur Änderung der Verordnung (EU) 2022/869 (1), insbesondere auf Artikel 10 Absatz 2,
+[DE-07] in Erwägung nachstehender Gründe:
+[DE-08] (1)
+[DE-09] Gemäß der Verordnung (EU) 2024/1991 sind die Mitgliedstaaten verpflichtet, die Vielfalt der Bestäuber zu verbessern und den Rückgang der Bestäuberpopulationen bis spätestens 2030 umzukehren und anschließend einen steigenden Trend bei den Bestäuberpopulationen zu erreichen, der ab 2030 mindestens alle sechs Jahre gemessen wird, bis ein zufriedenstellendes Niveau erreicht ist.
+[DE-10] (2)
+[DE-11] Die Kommission soll eine wissenschaftlich fundierte Methode zur Überwachung der Vielfalt von Bestäubern und Bestäuberpopulationen (im Folgenden „Überwachungsmethode“) festlegen, die einen standardisierten Ansatz für die Erhebung jährlicher Daten über die Abundanz und Vielfalt der Bestäuberarten in allen Ökosystemen sowie für die Bewertung der Entwicklung der Bestäuberpopulation und der Wirksamkeit der Wiederherstellungsmaßnahmen bietet.
+[DE-12] (3)
+[DE-13] Gemäß der Verordnung (EU) 2024/1991 sind die Mitgliedstaaten verpflichtet, die Abundanz und Vielfalt der Bestäuberarten jährlich anhand der Überwachungsmethode zu überwachen und der Kommission über die Ergebnisse der Überwachung Bericht zu erstatten.
+[DE-14] (4)
+[DE-15] Um die Erhebung hochwertiger Daten und damit eine wissenschaftlich fundierte Bewertung der Fortschritte bei der Erreichung des Ziels der Wiederherstellung der Bestäuberpopulationen sicherzustellen, sollte die Überwachungsmethode auf etablierten wissenschaftlichen Grundsätzen und Methoden beruhen. Wenngleich alle Mitgliedstaaten einer standardisierten Überwachungsmethode folgen, sollte die Methode ausreichend Flexibilität bieten, um den lokalen Umweltbedingungen Rechnung zu tragen.
+[DE-16] (5)
+[DE-17] Der Umfang der Überwachungsmethode sollte auf die taxonomischen Bestäubergruppen ausgerichtet sein, für die ausreichende technische Kapazitäten für die Überwachung vorhanden sind oder für die solche Kapazitäten kurzfristig kosteneffizient aufgebaut werden können. Der Umfang sollte überprüft und auf zusätzliche taxonomische Bestäubergruppen ausgeweitet werden, wenn die technische Kapazität künftig steigt.
+[DE-18] (6)
+[DE-19] Um die Kosteneffizienz der Überwachungsmethode sicherzustellen, sollten bei der Überwachung häufiger und seltener Bestäuberarten unterschiedliche Ansätze verfolgt werden. Häufige Arten sollten an Standorten überwacht werden, die nach einem Verfahren für stratifizierte Zufallsstichproben ausgewählt werden. Seltene Bestäuberarten sollten durch gezielte Vor-Ort-Begehungen überwacht werden, da die Populationstrends bei diesen Arten nicht durch stratifizierte Zufallsstichproben an einer begrenzten Anzahl von Überwachungsstellen bestimmt werden können.
+[DE-20] (7)
+[DE-21] Angesichts der begrenzten Kapazitäten für die Überwachung seltener Bestäuberarten durch gezielte Vor-Ort-Begehungen sollten sich die Anstrengungen auf die auf Unionsebene oder nationaler Ebene am stärksten gefährdeten Arten konzentrieren, und die Mitgliedstaaten sollten die Möglichkeit haben, die Überwachung auf 15 seltene Bestäuberarten zu beschränken. Die Zahl der zu überwachenden seltenen Bestäuberarten sollte überprüft und erweitert werden, wenn die Kapazitäten für eine gezielte Überwachung künftig steigen.
+[DE-22] (8)
+[DE-23] Gemäß der Verordnung (EU) 2024/1991 sind die Mitgliedstaaten verpflichtet sicherzustellen, dass die Überwachungsdaten von einer angemessenen Anzahl von Standorten stammen, damit die Repräsentativität in ihren Hoheitsgebieten gewährleistet ist. Zu diesem Zweck und um sicherzustellen, dass die Entwicklung in Bezug auf die Abundanz und Vielfalt von Bestäubern zuverlässig bestimmt werden kann, ist es erforderlich, eine Mindestzahl an Überwachungsstandorten, an denen Daten zu erheben sind, in jedem Mitgliedstaat festzulegen. Durch die Festlegung dieser Mindestzahl können die Mitgliedstaaten eine größere Zahl von Überwachungsstandorten überwachen, sodass sie Veränderungen bei der Abundanz und Vielfalt von Bestäubern besser erkennen können.
+[DE-24] (9)
+[DE-25] Die Aktivität von Bestäubern wird von verschiedenen Umweltbedingungen beeinflusst, die von den örtlichen Gegebenheiten abhängen. Daher sollte die Überwachung auf Zeiträume beschränkt werden, in denen die Bestäuber sich in der Erwachsenenphase ihres Lebenszyklus sind. Gegebenenfalls sollten geeignete Umweltbedingungen für die Überwachung auf nationaler, regionaler oder lokaler Ebene festgelegt werden.
+[DE-26] (10)
+[DE-27] Die Vielfalt der häufigen Bestäuberarten sollte anhand des Shannon-Index (2), einer weithin anerkannten Messgröße zur Quantifizierung der biologischen Vielfalt, beschrieben werden. Die Abundanz häufiger Bestäuberarten sollte quantifiziert werden, indem die Abundanzen einzelner Bestäuberarten, für die Überwachungsdaten in ausreichender Menge vorliegen, kombiniert werden.
+[DE-28] (11)
+[DE-29] Es ist angezeigt, die Abundanz und Vielfalt aller überwachten häufigen Arten zu einem einzigen Indikator für häufige Bestäuber zu kombinieren, der einen Wert pro Mitgliedstaat und Jahr liefert.
+[DE-30] (12)
+[DE-31] Gebietsfremde Arten im Sinne der Verordnung (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates (3) sollten bei der Bewertung der Abundanz und Vielfalt von Bestäuberarten nicht berücksichtigt werden, da das Vorhandensein solcher Arten nicht als Beitrag zu einheimischen Bestäubergemeinschaften betrachtet werden kann, sondern vielmehr eine Bedrohung für die biologische Vielfalt darstellt.
+[DE-32] (13)
+[DE-33] Da der Shannon-Index als Messgröße für die Vielfalt seltener Arten nicht geeignet ist, ist es zur Darstellung der allgemeinen Vielfalt von (sowohl häufigen als auch seltenen) Bestäuberarten angezeigt, seltene Bestäuberarten anhand eines Indikators für den Artenreichtum von Bestäubern, d. h. eines Indikators, der die Zahl der in einem Mitgliedstaat erfassten seltenen und häufigen Bestäuberarten kombiniert, in die Bewertung der Vielfalt der Bestäuber einzubeziehen. Bei der Überwachung seltener Arten sollten Motten ausgenommen werden, da der Überwachungsaufwand aufgrund des derzeitigen Mangels an Bewertungen für Motten im Rahmen der Roten Liste nicht abgeschätzt werden kann.
+[DE-34] (14)
+[DE-35] Um die Wirksamkeit der in einem Mitgliedstaat durchgeführten Wiederherstellungsmaßnahmen zu bewerten, sollten Trends in Bezug auf die jeweilige Abundanz und Vielfalt von Bestäuberarten in landwirtschaftlichen Ökosystemen, Waldökosystemen und anderen Ökosystemen geschätzt werden, da sich die Wiederherstellungsmaßnahmen für jeden dieser Ökosystemtypen erheblich unterscheiden —
+[DE-36] HAT FOLGENDE VERORDNUNG ERLASSEN:
+[DE-37] (heading) Artikel 1
+[DE-38] Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+[DE-39] 1.
+[DE-40] „Bienen“ Arten von Anthophila (Apoidea), ausgenommen Honigbienen (Apis mellifera);
+[DE-41] 2.
+[DE-42] „Schwebfliegen“ Arten von Syrphidae;
+[DE-43] 3.
+[DE-44] „Schmetterlinge“ Arten von Papilionoidea;
+[DE-45] 4.
+[DE-46] „Motten“ Arten der folgenden Familien von Heterocera: Brachodidae, Castniidae, Cimeliidae, Drepanidae, Erebidae (einschließlich Lymantriinae), Euteliidae, Geometridae, Heterogynidae, Limacodidae, Noctuidae, Nolidae, Notodontidae, Sesiidae, Sphingidae, Uraniidae und Zygaenidae, sofern ihre Flügelspanne gemäß der entsprechenden Literatur mindestens 20 mm beträgt;
+[DE-47] 5.
+[DE-48] „tagaktive Motten“ Mottenarten, die in der Erwachsenenphase ihres Lebenszyklus tagsüber aktiv sind;
+[DE-49] 6.
+[DE-50] „nachtaktive Motten“ Mottenarten, die in der Erwachsenenphase ihres Lebenszyklus nachts aktiv sind;
+[DE-51] 7.
+[DE-52] „LUCAS-Mastergitter“ eine Variation des 1 km-Gitters der Lambertschen flächentreuen Azimutalprojektion (Gitter ETRS89-LAEA_1km, INSPIRE)) auf Grundlage des Koordinatenreferenzsystems ETRS89 (ETRS89-LAEA), dessen Projektionszentrum im Punkt 52° N, 10° O liegt (4);
+[DE-53] 8.
+[DE-54] „stratifizierte Zufallsstichprobe von Überwachungsstandorten“ eine standardisierte statistische Stichprobe, bei der die Überwachungsstandorte mit gleicher Wahrscheinlichkeit aus einer Grundgesamtheit ausgewählt werden, die in Teilgesamtheiten (Schichten) unterteilt ist;
+[DE-55] 9.
+[DE-56] „biogeografische Regionen“ die in Artikel 1 Buchstabe c Ziffer iii der Richtlinie 92/43/EWG des Rates (5) aufgeführten biogeografischen Regionen;
+[DE-57] 10.
+[DE-58] „andere Ökosysteme“ andere Ökosysteme als Agrarökosysteme und Waldökosysteme, die in einer Schicht zusammengefasst werden;
+[DE-59] 11.
+[DE-60] „Transektbegehung“ eine Datenerhebungsmethode, bei der ein Erheber eine vorgegebene Route (Transekt) abläuft, um Felddaten über Bestäuberarten zu erheben;
+[DE-61] 12.
+[DE-62] „Beobachtungszeitraum“ den Zeitraum des Jahres, der der Flugsaison der überwiegenden Mehrheit der Bestäuberarten entspricht;
+[DE-63] 13.
+[DE-64] „Lichtfalle“ ein Gerät, das Bestäuberarten in der Nacht mittels Licht anzieht und in einem Behälter einfängt;
+[DE-65] 14.
+[DE-66] „Bewertungszeitraum“ den Zeitraum, in dem die Fortschritte bei der Erreichung des in Artikel 10 Absatz 1 der Verordnung (EU) 2024/1991 genannten Ziels bewertet werden;
+[DE-67] 15.
+[DE-68] „gebietsfremde Arten“ gebietsfremde Arten im Sinne von Artikel 3 Nummer 1 der Verordnung (EU) Nr. 1143/2014.
+[DE-69] (heading) Artikel 2
+[DE-70] Die Mitgliedstaaten erheben Daten über die Abundanz und Vielfalt der Bestäuberarten in den folgenden taxonomischen Gruppen:
+[DE-71] a)
+[DE-72] Bienen;
+[DE-73] b)
+[DE-74] Schwebfliegen;
+[DE-75] c)
+[DE-76] Schmetterlinge;
+[DE-77] d)
+[DE-78] Motten.
+[DE-79] (heading) Artikel 3
+[DE-80] (1) Ein Standort für die Datenerhebung (im Folgenden „Überwachungsstandort“) muss ein 2×2 km großes Quadrat sein, zentriert auf einem Punkt des LUCAS-Mastergitters.
+[DE-81] (2) Abweichend von Absatz 1 können die Mitgliedstaaten bereits festgelegte Überwachungsstandorte nutzen, sofern diese gemäß den Anforderungen der Absätze 4, 5 und 6 ausgewählt wurden.
+[DE-82] (3) Die Mitgliedstaaten erheben Daten über die Abundanz und Vielfalt der Bestäuberarten für die Mindestanzahl an Überwachungsstandorten gemäß Anhang I.
+[DE-83] (4) Die Mitgliedstaaten wählen die Überwachungsstandorte nach einem Verfahren für stratifizierte Zufallsstichproben aus. Die Schichtung erfolgt nach biogeografischen Regionen und nach den folgenden Ökosystemtypen:
+[DE-84] a)
+[DE-85] Agrarökosysteme;
+[DE-86] b)
+[DE-87] Waldökosysteme;
+[DE-88] c)
+[DE-89] Andere Ökosysteme.
+[DE-90] Zusätzlich zu der Schichtung gemäß Absatz 1 können die Mitgliedstaaten eine Schichtung nach NUTS-Regionen, Höhenklassen, Schutzstatus oder detaillierteren Kategorien von Landnutzung oder Bodenbedeckung vornehmen.
+[DE-91] Die Zahl der Standorte jeder Schicht verhält sich proportional zum geografischen Anteil dieser Schicht am terrestrischen Hoheitsgebiet des betreffenden Mitgliedstaats.
+[DE-92] (5) Das Verfahren für stratifizierte Zufallsstichproben von Überwachungsstandorten muss die Repräsentativität im gesamten nationalen Hoheitsgebiet gewährleisten.
+[DE-93] Es müssen folgende Mindestabstände zwischen den Überwachungsstandorten liegen:
+[DE-94] a)
+[DE-95] 10 km bei Mitgliedstaaten mit einem terrestrischen Hoheitsgebiet von mehr als 75 000 km2;
+[DE-96] b)
+[DE-97] 5 km bei Mitgliedstaaten mit einem terrestrischen Hoheitsgebiet zwischen 20 000 km2 und 75 000 km2;
+[DE-98] c)
+[DE-99] 1 km bei Mitgliedstaaten mit einem terrestrischen Hoheitsgebiet zwischen 1 000 km2 und 20 000 km2.
+[DE-100] Für Mitgliedstaaten mit einem terrestrischen Hoheitsgebiet von weniger als 1 000 km2 gibt es keine Vorgaben zum Mindestabstand zwischen den Überwachungsstandorten.
+[DE-101] (6) Bei stratifizierten Zufallsstichproben von Überwachungsstandorten können die Mitgliedstaaten einen Überwachungsstandort ausschließen, wenn er mindestens eines der folgenden Ausschlusskriterien erfüllt:
+[DE-102] a)
+[DE-103] an mehr als 30 % des Überwachungsstandorts gibt es keine Landvegetation;
+[DE-104] b)
+[DE-105] der Überwachungsstandort liegt teilweise oder vollständig in einem Stadtzentrum, einem städtischen Raum oder einem stadtnahen Gebiet;
+[DE-106] c)
+[DE-107] mindestens 30 % des Überwachungsstandorts sind aufgrund der öffentlichen Infrastruktur oder seiner Lage in einem öffentlichen Bereich mit eingeschränktem Zugang, z. B. in einer Militärzone, einem Grenzgebiet oder einem Jagdrevier, unzugänglich;
+[DE-108] d)
+[DE-109] mindestens 30 % des Überwachungsstandorts sind aufgrund seiner Lage auf einem Privatgrundstück, bei dem es sich um ein Grenzgebiet oder Jagdrevier handelt, unzugänglich;
+[DE-110] e)
+[DE-111] der Überwachungsstandort liegt auf einem Breitengrad oberhalb von 65°N;
+[DE-112] f)
+[DE-113] die Datenerhebung an dem Überwachungsstandort wird aus mindestens einem der folgenden Gründe behindert:
+[DE-114] i)
+[DE-115] der Überwachungsstandort liegt weit von der nächstgelegenen, für Kraftfahrzeuge zugänglichen Straße entfernt (mehr als 2 km) oder ist von der Straße durch erhebliche physische oder natürliche Hindernisse getrennt, was den regelmäßigen Zugang erschwert;
+[DE-116] ii)
+[DE-117] der Überwachungsstandort befindet sich auf einer Insel mit einer Fläche von weniger als 50 km2 oder kann von einem Hafen mit einer regelmäßigen Fährverbindung nur durch eine mehr als zwei Stunden dauernden Bootsfahrt erreicht werden;
+[DE-118] iii)
+[DE-119] eine Fläche von mindestens 30 % des Überwachungsstandorts weist ein Gefälle von mehr als 20 Grad auf;
+[DE-120] g)
+[DE-121] der Überwachungsstandort kann keiner der in Absatz 4 genannten Schichten zugeordnet werden.
+[DE-122] (7) Die Mitgliedstaaten erstellen eine Liste der gemäß Absatz 4, 5 und 6 ausgewählten Überwachungsstandorte in ihrem Hoheitsgebiet (im Folgenden „Liste der Überwachungsstandorte“).
+[DE-123] Die Liste der Überwachungsstandorte darf während eines Bewertungszeitraums nicht geändert werden.
+[DE-124] (8) Abweichend von Absatz 7 Unterabsatz 2 kann ein Standort in der Liste der Überwachungsstandorte jederzeit ersetzt werden, wenn davon auszugehen ist, dass er mindestens eines der Ausschlusskriterien gemäß Absatz 6 erfüllt. Überwachungsstandorte, die von der Liste entfernt werden, sind gemäß dem Verfahren für stratifizierte Zufallsstichproben nach Absatz 4, 5 und 6 zu ersetzen.
+[DE-125] (9) Die Mitgliedstaaten unterrichten die Kommission und die Europäische Umweltagentur unverzüglich über die Liste der Überwachungsstandorte sowie über jede Änderung derselben. Die Europäische Umweltagentur macht die Liste öffentlich zugänglich.
+[DE-126] (heading) Artikel 4
+[DE-127] Die Mitgliedstaaten legen für jeden Standort den Beobachtungszeitraum fest, in dem die jährliche Datenerhebung gemäß den Artikeln 5 und 6 erfolgt. Der Beobachtungszeitraum darf während eines Bewertungszeitraums nicht geändert werden.
+[DE-128] (heading) Artikel 5
+[DE-129] (1) Während des Beobachtungszeitraums gemäß Artikel 4 erheben die Mitgliedstaaten Daten über Bienen, Schwebfliegen, Schmetterlinge und tagaktive Motten an jedem Überwachungsstandort, indem sie Transektbegehungen durchführen.
+[DE-130] (2) Transektbegehungen sind getrennt durchzuführen für:
+[DE-131] a)
+[DE-132] Bienen;
+[DE-133] b)
+[DE-134] Schwebfliegen;
+[DE-135] c)
+[DE-136] Schmetterlinge und tagaktive Motten.
+[DE-137] (3) Die Transektbegehungen sind während des Beobachtungszeitraums einmal monatlich an demselben Überwachungsstandort durchzuführen, wobei das Mindestzeitintervall bei drei Wochen liegen muss.
+[DE-138] (4) Abweichend von Absatz 3 können in Fällen, in denen die in Absatz 7 genannten Umweltbedingungen über einen längeren Zeitraum nicht erfüllt sind, sodass die monatliche Durchführung der Transektbegehungen nicht möglich ist, die Transektbegehungen seltener als einmal monatlich durchgeführt werden.
+[DE-139] (5) Abweichend von Absatz 3 können die Mitgliedstaaten an Überwachungsstandorten, an denen der Beobachtungszeitraum kürzer als sechs Monate ist, häufigere Transektbegehungen durchführen. In diesem Fall muss das Mindestzeitintervall bei unter drei Wochen liegen.
+[DE-140] (6) Für jede Transektbegehung sind die folgenden Umweltparameter aufzuzeichnen:
+[DE-141] a)
+[DE-142] Temperatur (in °C);
+[DE-143] b)
+[DE-144] Bewölkung (in Okta);
+[DE-145] c)
+[DE-146] Windgeschwindigkeit (in m/s);
+[DE-147] d)
+[DE-148] Nebel (vorhanden/nicht vorhanden);
+[DE-149] e)
+[DE-150] Niederschlag (vorhanden/nicht vorhanden);
+[DE-151] f)
+[DE-152] Startzeit (hh:mm);
+[DE-153] g)
+[DE-154] sonstige relevante Parameter, die sich auf die Datenerhebung auswirken können.
+[DE-155] (7) Transektbegehungen werden unter Umweltbedingungen durchgeführt, in denen die in Absatz 1 genannten Arten sich in der Erwachsenenphase ihres Lebenszyklus befinden. Zu diesem Zweck legen die Mitgliedstaaten für die in Absatz 6 Buchstaben a bis f aufgeführten Umweltparameter die Bedingungen fest, unter denen die Transektbegehungen durchgeführt werden sollen. Diese Bedingungen können an die örtlichen Gegebenheiten angepasst werden und dürfen während eines Bewertungszeitraums nicht geändert werden.
+[DE-156] (8) Die Länge jeder Transektbegehung beträgt 1 km.
+[DE-157] (9) Für Bienen, Schwebfliegen, Schmetterlinge und tagaktive Motten ist an jedem Überwachungsstandort dieselbe Transektlinie zu nutzen. Die Transektlinie ist vollständig innerhalb der Grenzen des Überwachungsstandorts zu positionieren. Die Transektlinie kann kontinuierlich verlaufen oder in einzelne Abschnitte aufgeteilt sein. Vor Beginn der Datenerhebung ist die Transektlinie zu georeferenzieren und zu kartographieren. Jeder Abschnitt der Transektlinie wird einem der in Artikel 3 Absatz 4 Unterabsatz 1 genannten Ökosystemtypen zugeordnet. Die Transektlinie eines Überwachungsstandorts darf nicht geändert werden, es sei denn, sie wird aufgrund höherer Gewalt teilweise oder vollständig unzugänglich.
+[DE-158] (10) Der Transekt ist bei konstanter Geschwindigkeit geradeaus abzulaufen, wobei die tatsächliche Beobachtungszeit insgesamt 60 Minuten betragen muss. Die Beobachtungszeit umfasst nicht die Zeit, die für den Fang, die Behandlung, die Bestimmung oder die Aufzeichnung von Exemplaren erforderlich ist.
+[DE-159] (11) Die Daten werden innerhalb des folgenden dreidimensionalen Beobachtungsraums um die Person erhoben, die die Transektbegehung durchführt (im Folgenden „Erheber“):
+[DE-160] a)
+[DE-161] Bienen und Schwebfliegen: 1,5 m zu jeder Seite des Erhebers, 1,5 m vor dem Erheber und 1,5 m über dem Erheber;
+[DE-162] b)
+[DE-163] Schmetterlinge und tagaktive Motten: 2,5 m zu jeder Seite des Erhebers, 5 m vor dem Erheber und 5 m über dem Erheber.
+[DE-164] (12) Jede Aufzeichnung eines Exemplars wird einem der in Artikel 3 Absatz 4 Unterabsatz 1 genannten Ökosystemtypen zugeordnet.
+[DE-165] (heading) Artikel 6
+[DE-166] (1) Während des Beobachtungszeitraums gemäß Artikel 4 erheben die Mitgliedstaaten Daten über nachtaktive Motten an jedem Überwachungsstandort mithilfe von Lichtfallen.
+[DE-167] (2) Die Lichtfallen werden während des Beobachtungszeitraums eine Nacht pro Monat aktiviert, wobei zwischen den aktiven Zeiträumen einer Lichtfalle an demselben Überwachungsstandort mindestens drei Wochen liegen müssen.
+[DE-168] (3) Abweichend von Absatz 2 können in Fällen, in denen die in Absatz 6 genannten Umweltbedingungen über einen längeren Zeitraum nicht erfüllt sind, sodass die monatliche Aufstellung von Lichtfallen nicht möglich ist, die Lichtfallen seltener als monatlich aufgestellt werden.
+[DE-169] (4) Abweichend von Absatz 2 können die Lichtfallen an Überwachungsstandorten, an denen der Beobachtungszeitraum kürzer als sechs Monate ist, häufiger als monatlich aufgestellt werden. In diesem Fall muss das Mindestzeitintervall bei unter drei Wochen liegen.
+[DE-170] (5) Während die Lichtfalle aktiviert ist, sind die folgenden Umgebungsparameter aufzuzeichnen:
+[DE-171] a)
+[DE-172] Temperatur (in °C);
+[DE-173] b)
+[DE-174] Bewölkung (in Okta);
+[DE-175] c)
+[DE-176] Windgeschwindigkeit (in m/s);
+[DE-177] d)
+[DE-178] Nebel (vorhanden/nicht vorhanden);
+[DE-179] e)
+[DE-180] Niederschlag (vorhanden/nicht vorhanden);
+[DE-181] f)
+[DE-182] vorherrschende Mondphase (Neumond, zunehmender Halbmond, Vollmond, abnehmender Halbmond);
+[DE-183] g)
+[DE-184] sonstige relevante Parameter, die sich auf die Datenerhebung auswirken können.
+[DE-185] (6) Lichtfallen werden unter Umweltbedingungen aufgestellt, in denen die in Absatz 1 genannten Arten sich in der Erwachsenenphase ihres Lebenszyklus befinden. Zu diesem Zweck legen die Mitgliedstaaten für die in Absatz 5 Buchstaben a bis f aufgeführten Umweltparameter die Bedingungen fest, unter denen die Lichtfallen aufgestellt werden sollen. Diese Bedingungen können an die Gegebenheiten an jedem Überwachungsstandort angepasst werden und dürfen während eines Bewertungszeitraums nicht geändert werden.
+[DE-186] (7) An jedem Überwachungsstandort sind zwei Lichtfallen im Abstand von mindestens 50 m aufzustellen. Die Lichtfallen sind im Abstand von mindestens 10 m zu Wasserkörpern und mindestens 50 m zu künstlichen Lichtquellen aufzustellen. Sie sind so aufzustellen, dass sich die Oberkante der Lichtquelle zwischen 30 cm und 1 m über dem Boden befindet. Ein Radius von 1 m um jede Falle muss frei von Hindernissen sein, die das Licht der Falle blockieren könnten.
+[DE-187] (8) Vor Beginn der Datenerhebung ist die Position der Lichtfallen für jeden Überwachungsstandort zu georeferenzieren und zu kartographieren. Jede Lichtfalle wird einem der in Artikel 3 Absatz 4 Unterabsatz 1 genannten Ökosystemtypen zugeordnet. Die Position der Lichtfallen darf während eines Bewertungszeitraums nicht geändert werden, es sei denn, sie wird aufgrund höherer Gewalt unzugänglich.
+[DE-188] (9) Die Mitgliedstaaten nutzen an allen Überwachungsstandorten identisch gestaltete Lichtfallen sowie einen identischen Lichtquellentyp. Die Gestaltung der Lichtfalle und der Lichtquellentyp dürfen während eines Bewertungszeitraums nicht geändert werden.
+[DE-189] Abweichend von Unterabsatz 1 können auf Breitengraden oberhalb von 60° N anders gestaltete Lichtfallen und ein anderer Lichtquellentyp genutzt werden.
+[DE-190] Die Lichtquelle jeder Lichtfalle muss eine hohe Strahlleistung im Ultraviolett- und Blaulichtbereich haben (350-550 nm). Die Lichtquellen sind ordnungsgemäß zu warten, ohne dass sich die Lichtstärke oder die spektrale Zusammensetzung im Laufe der Zeit wesentlich verändern.
+[DE-191] (heading) Artikel 7
+[DE-192] (1) Die Mitgliedstaaten führen eine gezielte Überwachung aller Bienen-, Schwebfliegen- und Schmetterlingsarten durch, die als vom Aussterben bedroht eingestuft werden. Zu diesem Zweck können die Mitgliedstaaten die Rote Liste gefährdeter Arten der EU (6), eine nationale Rote Liste oder beides verwenden.
+[DE-193] (2) Abweichend von Absatz 1 können die Mitgliedstaaten, wenn die Zahl der gemäß Absatz 1 ermittelten Arten mehr als 15 beträgt, die Zahl der zu überwachenden Arten auf 15 beschränken.
+[DE-194] (3) Die Mitgliedstaaten erstellen eine Liste der gemäß den Absätzen 1 und 2 zu überwachenden Arten und legen diese Liste der Kommission vor. Diese Liste darf während eines Bewertungszeitraums nicht geändert werden.
+[DE-195] (4) Arten, die in der in Absatz 3 genannten Liste aufgeführt sind, werden durch gezielte Vor-Ort-Begehungen mindestens einmal jährlich an Orten, an denen die jeweilige Art bekanntermaßen vorkommt, überwacht, um festzustellen, ob sie vorhanden sind oder nicht. Die Mitgliedstaaten können die Überwachung einer Art in einem bestimmten Jahr einstellen, sobald ihr Vorkommen an mindestens einem Ort festgestellt wurde.
+[DE-196] (5) Alle Aufzeichnungen der in Absatz 3 genannten Arten sind zu georeferenzieren.
+[DE-197] (heading) Artikel 8
+[DE-198] Die Mitgliedstaaten bestimmten die Arten beobachteter oder gefangener Exemplare von Zielarten, indem sie Diagnostik durch Fachleute, DNA-basierte Methoden, künstliche Intelligenz oder andere wissenschaftlich erprobte Methoden anwenden.
+[DE-199] (heading) Artikel 9
+[DE-200] (1) Die Entwicklungen bei der Abundanz und Vielfalt der Bestäuber werden auf der Grundlage der von den Mitgliedstaaten gemäß dieser Verordnung erhobenen Daten bewertet.
+[DE-201] (2) Zur Durchführung der Bewertung gemäß Absatz 1 wird für jeden Mitgliedstaat nach der Methode gemäß Anhang II ein Indikator für häufige Bestäuber sowie nach der Methode gemäß Anhang III ein Indikator für den Artenreichtum von Bestäubern berechnet.
+[DE-202] (3) Gebietsfremde Arten sind von der Bewertung ausgenommen.
+[DE-203] (4) Der erste Bewertungszeitraum beginnt am 16. Dezember 2026 und endet im Jahr 2030. Danach erstreckt sich jeder nachfolgende Bewertungszeitraum auf sechs Jahre.
+[DE-204] (heading) Artikel 10
+[DE-205] Für die Zwecke der Bewertung der Wirksamkeit der Wiederherstellungsmaßnahmen gemäß Artikel 10 Absatz 3 der Verordnung (EU) 2024/1991 wird der Indikator für häufige Bestäuber für jeden der in Artikel 3 Absatz 4 Unterabsatz 1 genannten Ökosystemtypen getrennt berechnet.
+[DE-206] (heading) Artikel 11
+[DE-207] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-208] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-209] Brüssel, den 19. September 2025
+[DE-210] (heading) ANHANG I
+[DE-211] (heading) MINDESTANZAHL DER ÜBERWACHUNGSSTANDORTE
+[DE-212] (heading) ANHANG II
+[DE-213] (heading) INDIKATOR FÜR HÄUFIGE BESTÄUBER
+[DE-214] (heading) 1. Allgemeine Bestimmungen
+[DE-215] (1)
+[DE-216] (2)
+[DE-217] (heading) 2. Jährliche Abundanzindizes der Arten
+[DE-218] (1)
+[DE-219] (2)
+[DE-220] (3)
+[DE-221] (4)
+[DE-222] (heading) 3. Jährliche Diversitätsindizes der Arten
+[DE-223] (1)
+[DE-224] (2)
+[DE-225] (heading) 4. Entwicklungen in Bezug auf die Abundanz und Vielfalt der Arten
+[DE-226] (1)
+[DE-227] (2)
+[DE-228] (3)
+[DE-229] (heading) 5. Berechnung des Indikators für häufige Bestäuber
+[DE-230] (1)
+[DE-231] (2)
+[DE-232] (3)
+[DE-233] (heading) ANHANG III
+[DE-234] (heading) INDIKATOR FÜR DEN ARTENREICHTUM VON BESTÄUBERN
+[DE-235] ELI: http://data.europa.eu/eli/reg_del/2025/2188/oj
+[DE-236] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R2188
+TITLE: 
+[FR-00] (heading) RÈGLEMENT DÉLÉGUÉ (UE) 2025/2188 DE LA COMMISSION
+[FR-01] (heading) du 19 septembre 2025
+[FR-02] (heading) complétant le règlement (UE) 2024/1991 du Parlement européen et du Conseil en établissant une méthode scientifique de surveillance de la diversité des pollinisateurs et des populations de pollinisateurs
+[FR-03] (heading) (Texte présentant de l’intérêt pour l’EEE)
+[FR-04] LA COMMISSION EUROPÉENNE,
+[FR-05] vu le traité sur le fonctionnement de l’Union européenne,
+[FR-06] vu le règlement (UE) 2024/1991 du Parlement européen et du Conseil du 24 juin 2024 relatif à la restauration de la nature et modifiant le règlement (UE) 2022/869 (1), et notamment son article 10, paragraphe 2,
+[FR-07] considérant ce qui suit:
+[FR-08] (1)
+[FR-09] Le règlement (UE) 2024/1991 impose aux États membres d’améliorer la diversité des pollinisateurs et d’inverser le déclin des populations de pollinisateurs d’ici à 2030 au plus tard, puis d’obtenir une tendance à l’augmentation de ces populations, mesurée au moins tous les six ans à partir de 2030, jusqu’à ce que des niveaux satisfaisants soient atteints.
+[FR-10] (2)
+[FR-11] La Commission est tenue d’établir une méthode scientifique pour surveiller la diversité des pollinisateurs et les populations de pollinisateurs (ci-après la «méthode de surveillance») qui fournit une approche normalisée pour la collecte de données annuelles sur l’abondance et la diversité des espèces de pollinisateurs dans tous les écosystèmes, ainsi que pour l’évaluation de l’évolution des populations de pollinisateurs et de l’efficacité des mesures de restauration.
+[FR-12] (3)
+[FR-13] Le règlement (UE) 2024/1991 impose aux États membres de surveiller chaque année, à l’aide de la méthode de surveillance, l’abondance et la diversité des espèces de pollinisateurs et de communiquer les résultats de cette surveillance à la Commission.
+[FR-14] (4)
+[FR-15] Afin de faire en sorte que les données collectées soient de haute qualité et, partant, de garantir une évaluation solide sur le plan scientifique des progrès accomplis dans la réalisation de l’objectif de restauration des populations de pollinisateurs, la méthode de surveillance devrait être fondée sur des principes et des méthodes scientifiques établis. Bien qu’elle soit normalisée dans l’ensemble des États membres, la méthode de surveillance devrait laisser une marge de manœuvre suffisante pour que les conditions environnementales locales puissent être prises en compte.
+[FR-16] (5)
+[FR-17] Le champ d’application de la méthode de surveillance devrait inclure les groupes taxonomiques de pollinisateurs pour lesquels les capacités techniques de surveillance sont suffisantes ou pour lesquels de telles capacités peuvent être constituées de manière rentable à court terme. Le champ d’application devrait être revu et étendu à d’autres groupes taxonomiques de pollinisateurs une fois que les capacités techniques auront augmenté.
+[FR-18] (6)
+[FR-19] Pour faire en sorte que la méthode de surveillance présente un bon rapport coût-efficacité, il convient d’utiliser diverses approches pour surveiller les espèces communes et les espèces rares de pollinisateurs. Les espèces communes devraient être surveillées dans des sites sélectionnés par échantillonnage aléatoire stratifié. Les espèces rares de pollinisateurs devraient être surveillées au moyen de visites ciblées sur le terrain, étant donné qu’il n’est pas possible de suivre l’évolution des populations de ces espèces par échantillonnage aléatoire stratifié dans un nombre limité de sites de surveillance.
+[FR-20] (7)
+[FR-21] Compte tenu des capacités limitées disponibles pour surveiller les espèces rares de pollinisateurs au moyen de visites ciblées sur le terrain, il convient de concentrer les efforts sur les espèces les plus menacées au niveau de l’Union ou au niveau national; les États membres devraient ainsi être autorisés à limiter la surveillance à 15 espèces rares de pollinisateurs. Le nombre d’espèces rares de pollinisateurs à surveiller devrait être revu à la hausse une fois que les capacités de surveillance ciblée auront augmenté.
+[FR-22] (8)
+[FR-23] Le règlement (UE) 2024/1991 impose aux États membres de veiller à ce que les données de surveillance proviennent d’un nombre suffisant de sites pour garantir que l’ensemble de leur territoire soit représenté. À cette fin, et pour que l’évolution de l’abondance et de la diversité des pollinisateurs puisse être évaluée de manière fiable, il est nécessaire de fixer pour chaque État membre un nombre minimal de sites de surveillance dans lesquels les données doivent être collectées. L’établissement de ce nombre minimal permettra aux États membres de surveiller un plus grand nombre de sites de surveillance afin de mieux détecter les variations dans l’abondance et la diversité des pollinisateurs.
+[FR-24] (9)
+[FR-25] L’activité des pollinisateurs est influencée par diverses conditions environnementales, qui dépendent des circonstances locales. Par conséquent, la surveillance devrait être limitée aux périodes pendant lesquelles les pollinisateurs sont actifs au stade adulte de leur cycle de vie. Les conditions environnementales appropriées pour la surveillance devraient être définies au niveau national, régional ou local, selon le cas.
+[FR-26] (10)
+[FR-27] La diversité des espèces communes de pollinisateurs devrait être décrite au moyen de l’indice de diversité de Shannon-Wiener (2), qui est largement accepté pour quantifier la diversité biologique. L’abondance des espèces communes de pollinisateurs devrait être quantifiée en combinant les indices d’abondance de chacune des espèces de pollinisateurs pour lesquelles des données de surveillance suffisantes ont été recueillies.
+[FR-28] (11)
+[FR-29] Il convient de combiner l’abondance et la diversité de toutes les espèces communes surveillées en un seul indicateur «pollinisateurs communs», qui donne une valeur par État membre et par an.
+[FR-30] (12)
+[FR-31] Les espèces exotiques, au sens du règlement (UE) no 1143/2014 du Parlement européen et du Conseil (3), ne devraient pas être prises en compte dans l’évaluation de l’abondance et de la diversité des espèces de pollinisateurs, étant donné que la présence de ces espèces ne peut être considérée comme une contribution aux communautés indigènes de pollinisateurs; elle représente plutôt une menace pour la biodiversité.
+[FR-32] (13)
+[FR-33] Étant donné que l’indice de diversité de Shannon-Wiener n’est pas approprié pour mesurer la diversité des espèces rares, il convient, pour représenter la diversité globale des espèces de pollinisateurs, tant communes que rares, d’intégrer les espèces rares de pollinisateurs dans l’évaluation de la diversité des pollinisateurs au moyen d’un indicateur «richesse des espèces de pollinisateurs», à savoir un indicateur combinant le nombre d’espèces de pollinisateurs rares et communes enregistrées dans chaque État membre. La surveillance des espèces rares devrait exclure les papillons de nuit, car la charge que représente la surveillance de ces espèces ne peut pas être estimée en raison de l’absence, à ce jour, d’évaluations de la liste rouge pour les papillons de nuit.
+[FR-34] (14)
+[FR-35] Afin d’évaluer l’efficacité des mesures de restauration mises en œuvre dans les États membres, il y a lieu d’estimer l’évolution de l’abondance et de la diversité des espèces de pollinisateurs respectivement dans les écosystèmes agricoles, les écosystèmes forestiers et dans d’autres écosystèmes, étant donné que les mesures de restauration sont sensiblement différentes dans chacun de ces types d’écosystèmes,
+[FR-36] A ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-37] (heading) Article premier
+[FR-38] Aux fins du présent règlement, on entend par:
+[FR-39] 1)
+[FR-40] «abeilles»: les espèces d’Anthophila (Apoidea), à l’exclusion des abeilles mellifères (Apis mellifera);
+[FR-41] 2)
+[FR-42] «syrphes»: les espèces de Syrphidae;
+[FR-43] 3)
+[FR-44] «papillons»: les espèces de Papilionoidea;
+[FR-45] 4)
+[FR-46] «papillons de nuit»: les espèces appartenant aux familles suivantes d’Heterocera: Brachodidae, Castniidae, Cimeliidae, Drepanidae, Erebidae (y compris les Lymantriinae), Euteliidae, Geometridae, Heterogynidae, Limacodidae, Noctuidae, Nolidae, Notodontidae, Sesiidae, Sphingidae, Uraniidae et Zygaenidae, à condition qu’elles fassent 20 mm ou plus d’envergure d’après la littérature spécialisée;
+[FR-47] 5)
+[FR-48] «papillons de nuit diurnes»: les espèces de papillons de nuit qui sont actives en journée au stade adulte de leur cycle de vie;
+[FR-49] 6)
+[FR-50] «papillons de nuit nocturnes»: les espèces de papillons de nuit qui sont actives la nuit au stade adulte de leur cycle de vie;
+[FR-51] 7)
+[FR-52] «grille de référence LUCAS»: une variation de la Grid_ETRS89-LAEA_1km (grille s’inscrivant dans le cadre d’INSPIRE, basée sur la projection azimutale équivalente de Lambert et divisée en cellules de 1 km de côté), fondée sur le référentiel de coordonnées ETRS89 utilisant la projection azimutale équivalente de Lambert (ETRS89-LAEA), dont le centre de projection est fixé aux coordonnées 52° N, 10° E (4);
+[FR-53] 8)
+[FR-54] «échantillonnage aléatoire stratifié des sites de surveillance»: un échantillonnage statistique normalisé dans le cadre duquel les sites de surveillance ont une probabilité égale d’être sélectionnés parmi une population divisée en sous-populations (strates);
+[FR-55] 9)
+[FR-56] «régions biogéographiques»: les régions biogéographiques énumérées à l’article 1er, point c), iii), de la directive 92/43/CEE du Conseil (5);
+[FR-57] 10)
+[FR-58] «autres écosystèmes»: les écosystèmes autres que les écosystèmes agricoles et les écosystèmes forestiers, regroupés en une seule strate;
+[FR-59] 11)
+[FR-60] «marche-transect»: une méthode de collecte de données selon laquelle un observateur suit en marchant un itinéraire prédéterminé (transect) pour recueillir des données sur le terrain à propos des espèces de pollinisateurs;
+[FR-61] 12)
+[FR-62] «période d’observation»: la période de l’année qui correspond à la saison de vol de la grande majorité des espèces de pollinisateurs;
+[FR-63] 13)
+[FR-64] «piège lumineux»: un dispositif qui attire les espèces de pollinisateurs pendant la nuit en utilisant une source lumineuse et qui permet de les capturer dans un contenant;
+[FR-65] 14)
+[FR-66] «période d’évaluation»: la période au cours de laquelle sont évalués les progrès accomplis dans la réalisation de l’objectif visé à l’article 10, paragraphe 1, du règlement (UE) 2024/1991;
+[FR-67] 15)
+[FR-68] «espèces exotiques»: les espèces exotiques au sens de l’article 3, point 1), du règlement (UE) no 1143/2014.
+[FR-69] (heading) Article 2
+[FR-70] Les États membres collectent des données sur l’abondance et la diversité des espèces de pollinisateurs appartenant aux groupes taxonomiques suivants:
+[FR-71] a)
+[FR-72] abeilles;
+[FR-73] b)
+[FR-74] syrphes;
+[FR-75] c)
+[FR-76] papillons;
+[FR-77] d)
+[FR-78] papillons de nuit.
+[FR-79] (heading) Article 3
+[FR-80] 1. Un site pour la collecte de données («site de surveillance») correspond à un carré de 2 km de côté centré sur un point de la grille de référence LUCAS.
+[FR-81] 2. Par dérogation au paragraphe 1, les États membres peuvent utiliser des sites de surveillance préétablis à condition que ces sites aient été sélectionnés conformément aux exigences énoncées aux paragraphes 4, 5 et 6.
+[FR-82] 3. Les États membres collectent des données sur l’abondance et la diversité des espèces de pollinisateurs dans le nombre minimal de sites de surveillance fixé à l’annexe I.
+[FR-83] 4. Les États membres sélectionnent les sites de surveillance en procédant à un échantillonnage aléatoire stratifié. La stratification se fait par région biogéographique et en fonction des types d’écosystèmes suivants:
+[FR-84] a)
+[FR-85] écosystèmes agricoles;
+[FR-86] b)
+[FR-87] écosystèmes forestiers;
+[FR-88] c)
+[FR-89] autres écosystèmes.
+[FR-90] Outre la stratification visée au premier alinéa, les États membres peuvent appliquer une stratification par région NUTS, par classe d’altitude, par statut de protection ou selon des catégories plus précises d’utilisation ou d’occupation des sols.
+[FR-91] Le nombre de sites que contient chaque strate est proportionnel à la part géographique que représente cette strate sur le territoire terrestre d’un État membre donné.
+[FR-92] 5. La procédure d’échantillonnage aléatoire stratifié des sites garantit que l’ensemble du territoire national est représenté.
+[FR-93] La distance entre les sites de surveillance est au minimum de:
+[FR-94] a)
+[FR-95] 10 km pour les États membres dont la superficie du territoire terrestre est supérieure à 75 000 km2;
+[FR-96] b)
+[FR-97] 5 km pour les États membres dont la superficie du territoire terrestre est comprise entre 20 000 km2 et 75 000 km2;
+[FR-98] c)
+[FR-99] 1 km pour les États membres dont la superficie du territoire terrestre est comprise entre 1 000 km2 et 20 000 km2.
+[FR-100] Pour les États membres dont la superficie du territoire terrestre est inférieure à 1 000 km2, aucune distance minimale entre les sites de surveillance n’est imposée.
+[FR-101] 6. Lorsqu’ils procèdent à l’échantillonnage aléatoire stratifié des sites de surveillance, les États membres peuvent exclure tout site de surveillance qui remplit au moins l’un des critères d’exclusion suivants:
+[FR-102] a)
+[FR-103] plus de 30 % du site de surveillance est dépourvu de végétation terrestre;
+[FR-104] b)
+[FR-105] le site de surveillance se trouve partiellement ou entièrement dans des centres urbains, des pôles urbains ou des zones périurbaines;
+[FR-106] c)
+[FR-107] au moins 30 % du site de surveillance est inaccessible en raison de la présence d’infrastructures publiques ou parce que le site de surveillance est situé dans un espace public à accès restreint tel qu’une zone militaire, une zone frontalière ou une zone de chasse;
+[FR-108] d)
+[FR-109] au moins 30 % du site de surveillance est inaccessible parce que le site de surveillance est situé dans un espace privé qui est une zone frontalière ou une zone de chasse;
+[FR-110] e)
+[FR-111] le site de surveillance se trouve à une latitude supérieure à 65° N;
+[FR-112] f)
+[FR-113] la collecte de données sur le site de surveillance est entravée au moins pour l’une des raisons suivantes:
+[FR-114] i)
+[FR-115] le site de surveillance est éloigné (de plus de 2 km) de la route accessible par véhicule à moteur la plus proche, ou il est séparé de la route par d’importants obstacles physiques ou naturels, ce qui rend difficile l’accès régulier au site;
+[FR-116] ii)
+[FR-117] le site de surveillance se trouve sur une île de moins de 50 km2 de superficie ou ne peut être atteint qu’au moyen d’un voyage en bateau de plus de deux heures au départ d’un port disposant d’un service régulier de transbordeurs;
+[FR-118] iii)
+[FR-119] au moins 30 % du site de surveillance présente une pente supérieure à 20 degrés;
+[FR-120] g)
+[FR-121] le site de surveillance ne peut pas être classé dans l’une des strates visées au paragraphe 4.
+[FR-122] 7. Les États membres dressent une liste des sites de surveillance sélectionnés sur leur territoire conformément aux paragraphes 4, 5 et 6 («liste des sites de surveillance»).
+[FR-123] La liste des sites de surveillance ne peut pas être modifiée au cours d’une période d’évaluation.
+[FR-124] 8. Par dérogation au paragraphe 7, deuxième alinéa, un site inscrit sur la liste des sites de surveillance peut être remplacé à tout moment s’il peut être établi qu’il remplit au moins un des critères d’exclusion énoncés au paragraphe 6. Les sites de surveillance exclus de la liste sont remplacés en procédant à un échantillonnage aléatoire stratifié conformément aux paragraphes 4, 5 et 6.
+[FR-125] 9. Les États membres transmettent la liste des sites de surveillance à la Commission et à l’Agence européenne pour l’environnement et les informent de toute modification apportée à celle-ci, et ce sans délai. L’Agence européenne pour l’environnement met cette liste à la disposition du public.
+[FR-126] (heading) Article 4
+[FR-127] Les États membres définissent, pour chaque site, la période d’observation au cours de laquelle a lieu chaque année la collecte des données conformément aux articles 5 et 6. La période d’observation ne peut pas être modifiée au cours d’une période d’évaluation.
+[FR-128] (heading) Article 5
+[FR-129] 1. Au cours de la période d’observation définie conformément à l’article 4, les États membres collectent des données sur les abeilles, les syrphes, les papillons et les papillons de nuit diurnes dans chaque site de surveillance en effectuant des marches-transects.
+[FR-130] 2. Des marches-transects sont effectuées séparément pour:
+[FR-131] a)
+[FR-132] les abeilles;
+[FR-133] b)
+[FR-134] les syrphes;
+[FR-135] c)
+[FR-136] les papillons et les papillons de nuit diurnes.
+[FR-137] 3. Pendant la période d’observation, les marches-transects sont effectuées une fois par mois sur le même site de surveillance, avec un intervalle de temps minimal de trois semaines.
+[FR-138] 4. Par dérogation au paragraphe 3, lorsque les conditions environnementales visées au paragraphe 7 ne sont pas remplies pendant une période prolongée rendant impossible la réalisation de marches-transects une fois par mois, celles-ci peuvent être effectuées moins souvent qu’une fois par mois.
+[FR-139] 5. Par dérogation au paragraphe 3, les États membres peuvent effectuer des marches-transects plus fréquemment sur les sites de surveillance dont la période d’observation est inférieure à six mois. Dans ce cas, l’intervalle de temps minimal est inférieur à trois semaines.
+[FR-140] 6. Pour chaque marche-transect, les paramètres environnementaux suivants sont enregistrés:
+[FR-141] a)
+[FR-142] la température (en °C);
+[FR-143] b)
+[FR-144] la nébulosité (en octas);
+[FR-145] c)
+[FR-146] la vitesse du vent (en m/s);
+[FR-147] d)
+[FR-148] le brouillard (présence/absence);
+[FR-149] e)
+[FR-150] les précipitations (présence/absence);
+[FR-151] f)
+[FR-152] l’heure de début (hh:mm);
+[FR-153] g)
+[FR-154] tout autre paramètre pertinent susceptible d’avoir une incidence sur la collecte des données.
+[FR-155] 7. Les marches-transects sont effectuées dans des conditions environnementales où les espèces visées au paragraphe 1 sont actives au stade adulte de leur cycle de vie. À cette fin, eu égard aux paramètres environnementaux énumérés au paragraphe 6, points a) à f), les États membres précisent les conditions dans lesquelles les marches-transects doivent être effectuées. Ces conditions peuvent être adaptées aux circonstances locales et ne peuvent pas être modifiées au cours d’une période d’évaluation.
+[FR-156] 8. La longueur de chaque marche-transect est de 1 km.
+[FR-157] 9. Le même transect est utilisé pour les abeilles, les syrphes, les papillons et les papillons de nuit diurnes sur chaque site de surveillance. Le tracé du transect doit être entièrement compris dans les limites du site de surveillance. Le tracé du transect peut être continu ou divisé en parties. Il est géoréférencé et cartographié avant le début de la collecte de données. Chaque partie du tracé du transect se voit attribuée à l’un des types d’écosystèmes visés à l’article 3, paragraphe 4, premier alinéa. Le tracé du transect sur chaque site de surveillance ne peut être modifié que s’il devient partiellement ou complètement inaccessible en raison d’un cas de force majeure.
+[FR-158] 10. La marche le long du transect se fait en se déplaçant vers l’avant à une vitesse constante pendant une durée d’observation effective totale de 60 minutes. La durée d’observation n’inclut pas le temps nécessaire à la capture, à la manipulation, à l’identification ou à l’enregistrement des spécimens.
+[FR-159] 11. Les données sont collectées dans l’espace d’observation tridimensionnel délimité comme suit autour de la personne effectuant la marche-transect («observateur»):
+[FR-160] a)
+[FR-161] pour les abeilles et les syrphes: à 1,5 m de chaque côté de l’observateur, 1,5 m devant lui et 1,5 m au-dessus de lui;
+[FR-162] b)
+[FR-163] pour les papillons et les papillons de nuit diurnes: à 2,5 m de chaque côté de l’observateur, 5 m devant lui et 5 m au-dessus de lui.
+[FR-164] 12. Chaque enregistrement d’un spécimen se voit attribué à l’un des types d’écosystèmes visés à l’article 3, paragraphe 4, premier alinéa.
+[FR-165] (heading) Article 6
+[FR-166] 1. Au cours de la période d’observation définie conformément à l’article 4, les États membres collectent des données sur les papillons de nuit nocturnes dans chaque site de surveillance en utilisant des pièges lumineux.
+[FR-167] 2. Les pièges lumineux sont activés une nuit par mois pendant la période d’observation, avec un intervalle de temps minimal de trois semaines entre les périodes d’activation d’un piège lumineux sur le même site de surveillance.
+[FR-168] 3. Par dérogation au paragraphe 2, lorsque les conditions environnementales visées au paragraphe 6 ne sont pas remplies pendant une période prolongée rendant impossible l’installation de pièges lumineux une fois par mois, ceux-ci peuvent être installés moins souvent qu’une fois par mois.
+[FR-169] 4. Par dérogation au paragraphe 2, les pièges lumineux peuvent être installés plus fréquemment qu’une fois par mois sur les sites de surveillance dont la période d’observation est inférieure à six mois. Dans ce cas, l’intervalle de temps minimal est inférieur à trois semaines.
+[FR-170] 5. Pendant la période d’activation de chaque piège lumineux, les paramètres environnementaux suivants sont enregistrés:
+[FR-171] a)
+[FR-172] la température (en °C);
+[FR-173] b)
+[FR-174] la nébulosité (en octas);
+[FR-175] c)
+[FR-176] la vitesse du vent (en m/s);
+[FR-177] d)
+[FR-178] le brouillard (présence/absence);
+[FR-179] e)
+[FR-180] les précipitations (présence/absence);
+[FR-181] f)
+[FR-182] la phase principale de la lune (nouvelle lune, premier quartier, pleine lune, dernier quartier);
+[FR-183] g)
+[FR-184] tout autre paramètre pertinent susceptible d’avoir une incidence sur la collecte des données.
+[FR-185] 6. Les pièges lumineux sont installés dans des conditions environnementales où les espèces visées au paragraphe 1 sont actives au stade adulte de leur cycle de vie. À cette fin, eu égard aux paramètres environnementaux énumérés au paragraphe 5, points a) à f), les États membres précisent les conditions dans lesquelles les pièges lumineux doivent être installés. Ces conditions peuvent être adaptées aux circonstances locales et ne peuvent pas être modifiées au cours d’une période d’évaluation.
+[FR-186] 7. Deux pièges lumineux sont installés sur chaque site de surveillance, à une distance d’au moins 50 m l’un de l’autre. Les pièges lumineux sont installés à une distance d’au moins 10 m des masses d’eau et d’au moins 50 m des sources lumineuses artificielles. Ils sont installés de sorte que la partie supérieure de la source lumineuse se trouve à une hauteur de 30 cm à 1 m au-dessus du niveau du sol. Aucun obstacle susceptible de bloquer la lumière du piège ne doit se trouver dans un rayon de 1 m autour de chaque piège.
+[FR-187] 8. La position des pièges lumineux est géoréférencée et cartographiée pour chaque site de surveillance avant le début de la collecte de données. Chaque piège lumineux se voit attribué à l’un des types d’écosystèmes visés à l’article 3, paragraphe 4, premier alinéa. L’emplacement de chaque piège lumineux ne peut être modifié au cours d’une période d’évaluation que si ce piège devient inaccessible en raison d’un cas de force majeure.
+[FR-188] 9. Les États membres utilisent la même conception de piège lumineux et le même type de source lumineuse dans tous les sites de surveillance. La conception du piège lumineux et le type de source lumineuse ne peuvent pas être modifiés au cours d’une période d’évaluation.
+[FR-189] Par dérogation au premier alinéa, une conception de piège lumineux différente et un type de source lumineuse différent peuvent être utilisés dans les latitudes supérieures à 60° N.
+[FR-190] La source lumineuse de chaque piège émet de la lumière à haute intensité dans la gamme des ultraviolets et de la lumière bleue (350-550 nm). Les sources lumineuses sont dûment entretenues et leur intensité lumineuse ou leur composition spectrale ne subissent pas de modifications substantielles au fil du temps.
+[FR-191] (heading) Article 7
+[FR-192] 1. Les États membres procèdent à une surveillance ciblée de toutes les espèces d’abeilles, de syrphes et de papillons considérées comme étant en danger critique. À cette fin, ils peuvent utiliser la liste rouge européenne des espèces menacées (6), ou une liste rouge nationale d’espèces, ou les deux.
+[FR-193] 2. Par dérogation au paragraphe 1, si le nombre d’espèces établi conformément au paragraphe 1 est supérieur à 15, les États membres peuvent limiter à 15 le nombre d’espèces à surveiller.
+[FR-194] 3. Les États membres dressent une liste des espèces à surveiller conformément aux paragraphes 1 et 2 et la transmettent à la Commission. Cette liste ne peut pas être modifiée au cours d’une période d’évaluation.
+[FR-195] 4. Les espèces inscrites sur la liste visée au paragraphe 3 sont surveillées au moyen de visites ciblées sur le terrain au moins une fois par an dans les sites où leur présence est connue, afin d’établir leur présence ou leur absence. Les États membres peuvent mettre un terme à la surveillance d’une espèce au cours d’une année donnée une fois que sa présence a été établie au moins dans un lieu.
+[FR-196] 5. Tous les enregistrements des espèces visées au paragraphe 3 sont géoréférencés.
+[FR-197] (heading) Article 8
+[FR-198] Les États membres identifient les spécimens des espèces cibles observés ou capturés au niveau de l’espèce en ayant recours à des experts, à des méthodes fondées sur l’ADN, à l’intelligence artificielle ou à d’autres méthodes scientifiquement éprouvées.
+[FR-199] (heading) Article 9
+[FR-200] 1. L’évolution de l’abondance et de la diversité des pollinisateurs est évaluée à partir des données collectées par les États membres conformément au présent règlement.
+[FR-201] 2. Aux fins de l’évaluation visée au paragraphe 1, un indicateur «pollinisateurs communs» est calculé pour chaque État membre à l’aide de la méthode définie à l’annexe II, et un indicateur «richesse des espèces de pollinisateurs» est calculé pour chaque État membre à l’aide de la méthode définie à l’annexe III.
+[FR-202] 3. Les espèces exotiques sont exclues du champ de l’évaluation.
+[FR-203] 4. La première période d’évaluation débute le 16 décembre 2026 et se termine en 2030. Par la suite, chaque période d’évaluation dure six ans.
+[FR-204] (heading) Article 10
+[FR-205] Aux fins de l’évaluation de l’efficacité des mesures de restauration conformément à l’article 10, paragraphe 3, du règlement (UE) 2024/1991, l’indicateur «pollinisateurs communs» est calculé séparément pour chacun des types d’écosystèmes visés à l’article 3, paragraphe 4, premier alinéa.
+[FR-206] (heading) Article 11
+[FR-207] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-208] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-209] Fait à Bruxelles, le 19 septembre 2025.
+[FR-210] (heading) ANNEXE I
+[FR-211] (heading) NOMBRE MINIMAL DE SITES DE SURVEILLANCE
+[FR-212] (heading) ANNEXE II
+[FR-213] (heading) INDICATEUR «POLLINISATEURS COMMUNS»
+[FR-214] (heading) 1. Règles générales
+[FR-215] 1)
+[FR-216] 2)
+[FR-217] (heading) 2. Indices annuels d’abondance des espèces
+[FR-218] 1)
+[FR-219] 2)
+[FR-220] 3)
+[FR-221] 4)
+[FR-222] (heading) 3. Indices annuels de diversité des espèces
+[FR-223] 1)
+[FR-224] 2)
+[FR-225] (heading) 4. Évolution de l’abondance des espèces et de la diversité des espèces
+[FR-226] 1)
+[FR-227] 2)
+[FR-228] 3)
+[FR-229] (heading) 5. Calcul de l’indicateur «pollinisateurs communs»
+[FR-230] 1)
+[FR-231] 2)
+[FR-232] 3)
+[FR-233] (heading) ANNEXE III
+[FR-234] (heading) INDICATEUR «RICHESSE DES ESPÈCES DE POLLINISATEURS»
+[FR-235] ELI: http://data.europa.eu/eli/reg_del/2025/2188/oj
+[FR-236] ISSN 1977-0693 (electronic edition)

@@ -1,0 +1,974 @@
+# RELEASE celex_52026DC0326
+
+## EN  http://publications.europa.eu/resource/cellar/31db8a21-6fae-11f1-ae88-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL AND THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE Report on the implementation of Regulation (EU) 2020/740 on the labelling of tyres with respect to fuel efficiency and other parameters
+[EN-00] (heading) Report on the implementation of Regulation (EU) 2020/740 on the labelling of tyres with respect to fuel efficiency and other parameters
+[EN-01] (heading) 1.Introduction
+[EN-02] (heading) 1.1.Policy and legal context
+[EN-03] Tyres are a critical component of every road vehicle. Tyre rolling resistance directly affects the vehicle’s energy consumption. Encouraging the demand for, and the development and production of, more efficient tyres can therefore reduce fuel costs, emissions and imports of fossil fuels – or increase the range of electric vehicles by reducing the electricity needed per driven kilometre. The first formal EU act on efficient tyres was adopted in the wake of the 1973 oil crisis, recommending ‘that the fitting of radial-ply tyres on all vehicles, including heavy goods vehicles, be encouraged’ by Member States ().
+[EN-04] Fifty years on, radial tyres have become the default technology, but road transport still accounts for a significant part of total EU final energy consumption (around a quarter), and the vast majority of that energy still comes from oil. Meanwhile, innovation in tyre design and materials has made further efficiency gains possible. Estimates suggest that replacing high rolling resistance tyres with low resistance ones could cut average energy consumption of passenger cars by some 2% (). For heavy duty vehicles, rolling resistance from tyres is far more important, and the potential for efficiency gains greater: rolling resistance influences energy use up to one third in diesel trucks and over half in a more efficient electric ones ().
+[EN-05] At the same time, another tyre parameter, wet grip, is critical for safety as it determines a vehicle’s breaking distance. Wet grip and rolling resistance are competing metrics, and for customers deciding on which type of tyre to buy there may be some trade-offs between safety and energy performance. To make well-informed purchasing decisions, customers should therefore have information on both parameters. To this end, the first EU Tyre Labelling Regulation (TLR hereafter) was adopted in 2009 and revised in 2020. Tyre labels provide easy to understand information to stimulate demand for, and competition in the supply of, better tyres.
+[EN-06] The TLR’s legal bases are Article 114 and 194 of the Treaty on the Functioning of the European Union. The Regulation’s scope covers tyres for passenger vehicles (C1), vans and light trucks (C2) and heavy trucks and buses (C3) (). The TLR works in tandem with minimum performance requirements set in other legislation. Type-approval legislation, in particular UNECE Regulation 117, establishes the most important minimum performance standards for tyres placed on the EU market in terms of rolling resistance, wet grip, noise, snow grip and ice grip. Relevant minimum performance standards are also set in UNECE Regulations 30 (C1 tyres), 54 (C2, C3 tyres), 172 (re-treaded tyres). While no EU ecodesign legislation has yet been adopted for tyres, tyres are included in the 2025-2030 working plan on ecodesign and energy labelling ().
+[EN-07] (heading) 1.2.Main changes in the 2020 revision of the Tyre Labelling Regulation
+[EN-08] The key changes introduced by the 2020 revision were to:
+[EN-09] (heading) 1.3.Scope of this report
+[EN-10] Article 15 of the TLR requires the Commission to carry out an evaluation of the Regulation and submit a report to the European Parliament, the Council and the European Economic and Social Committee. The report is to assess ‘how effectively this Regulation and the delegated acts adopted pursuant thereto have led end-users to choose higher‐performing tyres, taking into account the impact … on business, fuel consumption, safety, greenhouse gas emissions, consumer awareness and market surveillance activities. The report shall also assess the costs and benefits of mandatory independent third‐party verification of the information provided in the tyre label, taking into account experience gained with regard to the broader framework provided by Regulation (EC) No 661/2009’.
+[EN-11] This report focuses on the following topics:
+[EN-12] Some aspects are analysed as part of the Impact Assessment accompanying the omnibus simplification proposal on energy-efficient product legislation adopted in parallel with, and informed by, this report and the underlying analysis. A separate report on the implementation of the Energy Labelling Regulation (Regulation (EU) 2017/1369) is adopted in parallel to the present report.
+[EN-13] (heading) 1.4.Analytical basis
+[EN-14] This report builds on several sources of data and input including:
+[EN-15] (heading) 2.The redesigned tyre label
+[EN-16] A 2018 review study () found that the tyre label had not reached its full potential because end users were not well aware of its existence and it was not being adequately enforced by the MSAs. The study also found that some intrinsic factors were hindering the success of the label, such as a misleading performance class subdivision, inaccurate and incomplete information and lack of trust in what some respondents considered a self-declaration.
+[EN-17] The updated tyre labelling legislation has applied since 1 May 2021. Figure 1 compares the original and the revised label. The new label includes several new features:
+[EN-18] (heading) 3.Consumer awareness, use and understanding of the tyre label
+[EN-19] Consumer understanding of the tyre label was tested through a consumer survey. The main findings are summarised below:
+[EN-20] TYPE
+[EN-21] Class
+[EN-22] Size
+[EN-23] BRAND
+[EN-24] Size
+[EN-25] Figure 2. Consumers self-reported understanding of the tyre label elements (baseline = all respondents (n=4 590).
+[EN-26] As Figure 2 shows, most consumers find the tyre label easy to understand. Only 9 to 18% report difficulty with any specific element. A large majority, consider all current label elements relevant, particularly wet grip (94%). The majority (78%) felt that the amount of information present on the label is appropriate. Other parameters not currently featured on the label, such as mileage, were rated as equally or more relevant. Noise and microplastic release are viewed as less important or not influencing consumers’ choice ().
+[EN-27] The survey confirmed the results of a 2019 study () and found that the label played a meaningful role in guiding the consumers and professional buyers who checked it. About 80% of both groups stated the label helped them select more efficient or safer tyres.
+[EN-28] Tyre dealers and distributors are familiar with the label and generally view it positively. This does not consistently translate into proactive use during sales. Half the interviewed salespeople say that they only discuss the label if the consumer prompts them to do so. One in six discourages customers from relying on the label, pointing out that it is only based on a self-declaration; instead, they base their recommendations on profit margins, discounts, incentives, stock availability or customers’ budget.
+[EN-29] Figure 3. Tyre dealers’ and distributors’ perception of the tyre label (baseline = all respondents (n=201).
+[EN-30] About half of vehicle dealers see little value in including tyre labels for all available options in vehicle purchase offers, due to low customer interest at the time of sale or because the customer does not have the option to make a selection (). Consequently, these dealers consider the current requirements disproportionately burdensome and suggest that a smaller or simplified version of the label should be allowed for use in purchase offers ().
+[EN-31] The EPREL website is recognised as a valuable source of additional information by the consumers, professional buyers, dealers and distributors familiar with it, although actual usage appears limited. However, information on some important parameters is currently missing in the database (). Some dealers noted that EPREL simplifies their work, as it reduces their reliance on suppliers for information. Some dealers have integrated APIs to link their websites directly to EPREL, enabling automatic display of tyre labels and product information sheets in the correct language.
+[EN-32] (heading) 4.Market evolution
+[EN-33] Technological progress has enabled simultaneous improvements in rolling resistance and wet grip, while UNECE parallel legislation has banned tyres that would have been in rolling resistance classes F and G. This trend is continuing and, particularly for C1 tyres, UNECE requirements will not allow any new tyre in class E and most of D class to be placed on the market. As a result, the current scale offers less differentiation for purchase choices and a weaker competitive incentive for manufacturers to innovate. Similarly, for noise, all tyres, already since before the Regulation entered into force, have been in classes A and B.
+[EN-34] The TLR requires suppliers to register tyres in EPREL before placing them on the market. By 2025 EPREL had listed almost 230 000 tyre types: 81% C1, 10% C2 and 9% C3. The parameters of those registrations are presented below.
+[EN-35] (heading) 4.1.C1 tyres
+[EN-36] (heading) 4.1.1.Rolling resistance
+[EN-37] Figure 2 shows the estimated C1 tyre average rolling resistance, based on label classes and date of placing on the market (). The dashed line shows the extrapolated business-as-usual (BaU) case to 2024 based on the models registered in EPREL from 2015 through 2021, with modest progress for new tyre types placed on the market.
+[EN-38] The average rolling resistance of new tyres placed on the market since 2021 appears to have dramatically improved (). It is estimated that there has been a 5.1% reduction in C1 tyre rolling resistance since 2021 compared to BaU.
+[EN-39] (heading) 4.1.2.Wet grip
+[EN-40] Figure 5 shows the estimated average C1 tyre wet grip. Although less pronounced, wet grip performance also appears to have improved compared to BaU for tyres placed on the market after 2021 ().
+[EN-41] It is estimated that there has been about a 2.4% improvement in wet grip performance compared to BaU. This results in shorter braking distances on a wet road.
+[EN-42] (heading) 4.1.3.External rolling noise
+[EN-43] Figure 6 shows the estimated average external noise, based on the declared value. Noise has increased slightly only until 2018, possibly as a result of the trade-off with wet grip (which improved significantly), and of a trend towards larger aspect ratio tyres in new car models. There is no discernible divergence from BaU.
+[EN-44] (heading) 4.2.C2 and C3 tyres
+[EN-45] Similar trends to those for C1 tyres were found for C2 and C3 tyres. For C3 tyres, an improvement in rolling resistance of about 7.3% was found compared to BaU. Other factors may have contributed to the progress shown by the EPREL data. Increased focus on safety and the wider share of electric vehicles on the roads may have stimulated improvements in rolling resistance ().
+[EN-46] Although rolling resistance, wet grip and noise are conversely interrelated parameters, it is possible to improve all three simultaneously. In 2025, several manufacturers offered tyres with A-class for all three parameters.
+[EN-47] Share of new models: 5 - 10% > 10%
+[EN-48] C1
+[EN-49] Rolling Resistance
+[EN-50] 2015
+[EN-51] A
+[EN-52] B
+[EN-53] C
+[EN-54] D
+[EN-55] E
+[EN-56] Wet Grip
+[EN-57] A
+[EN-58] 0.0%
+[EN-59] 0.5%
+[EN-60] 2.0%
+[EN-61] 2.3%
+[EN-62] 0.0%
+[EN-63] 4.8%
+[EN-64] B
+[EN-65] 0.0%
+[EN-66] 1.9%
+[EN-67] 19.8%
+[EN-68] 11.6%
+[EN-69] 0.7%
+[EN-70] 34.0%
+[EN-71] C
+[EN-72] 0.0%
+[EN-73] 0.5%
+[EN-74] 21.0%
+[EN-75] 22.5%
+[EN-76] 2.5%
+[EN-77] 46.6%
+[EN-78] D
+[EN-79] 0.0%
+[EN-80] 0.1%
+[EN-81] 2.6%
+[EN-82] 9.6%
+[EN-83] 0.7%
+[EN-84] 12.9%
+[EN-85] E
+[EN-86] 0.0%
+[EN-87] 0.0%
+[EN-88] 0.2%
+[EN-89] 0.8%
+[EN-90] 0.7%
+[EN-91] 1.7%
+[EN-92] 0.0%
+[EN-93] 3.0%
+[EN-94] 45.7%
+[EN-95] 46.7%
+[EN-96] 4.6%
+[EN-97] C1
+[EN-98] Rolling Resistance
+[EN-99] 2020
+[EN-100] A
+[EN-101] B
+[EN-102] C
+[EN-103] D
+[EN-104] E
+[EN-105] Wet Grip
+[EN-106] A
+[EN-107] 0.7%
+[EN-108] 1.7%
+[EN-109] 7.5%
+[EN-110] 2.9%
+[EN-111] 0.0%
+[EN-112] 12.8%
+[EN-113] B
+[EN-114] 1.4%
+[EN-115] 2.4%
+[EN-116] 18.9%
+[EN-117] 16.4%
+[EN-118] 0.9%
+[EN-119] 40.0%
+[EN-120] C
+[EN-121] 0.1%
+[EN-122] 0.7%
+[EN-123] 11.2%
+[EN-124] 23.6%
+[EN-125] 0.5%
+[EN-126] 36.1%
+[EN-127] D
+[EN-128] 0.0%
+[EN-129] 0.2%
+[EN-130] 1.4%
+[EN-131] 6.6%
+[EN-132] 0.5%
+[EN-133] 8.7%
+[EN-134] E
+[EN-135] 0.0%
+[EN-136] 0.3%
+[EN-137] 0.7%
+[EN-138] 0.3%
+[EN-139] 1.2%
+[EN-140] 2.4%
+[EN-141] 2.2%
+[EN-142] 5.3%
+[EN-143] 39.6%
+[EN-144] 49.8%
+[EN-145] 3.2%
+[EN-146] C1
+[EN-147] Rolling Resistance
+[EN-148] 2024
+[EN-149] A
+[EN-150] B
+[EN-151] C
+[EN-152] D
+[EN-153] E
+[EN-154] Wet Grip
+[EN-155] A
+[EN-156] 1.1%
+[EN-157] 5.1%
+[EN-158] 9.5%
+[EN-159] 3.6%
+[EN-160] 0.0%
+[EN-161] 19.4%
+[EN-162] B
+[EN-163] 2.2%
+[EN-164] 6.6%
+[EN-165] 24.9%
+[EN-166] 7.7%
+[EN-167] 0.6%
+[EN-168] 42.1%
+[EN-169] C
+[EN-170] 0.3%
+[EN-171] 1.3%
+[EN-172] 17.6%
+[EN-173] 7.5%
+[EN-174] 0.4%
+[EN-175] 27.2%
+[EN-176] D
+[EN-177] 0.2%
+[EN-178] 0.6%
+[EN-179] 3.7%
+[EN-180] 4.9%
+[EN-181] 0.5%
+[EN-182] 9.9%
+[EN-183] E
+[EN-184] 0.0%
+[EN-185] 0.1%
+[EN-186] 1.1%
+[EN-187] 0.1%
+[EN-188] 0.1%
+[EN-189] 1.4%
+[EN-190] 3.9%
+[EN-191] 13.8%
+[EN-192] 56.8%
+[EN-193] 23.9%
+[EN-194] 1.6%
+[EN-195] Figure 7 illustrates how rolling resistance and wet grip have evolved over the last decade. The tables depict the relative proportion of tyre models in 2015, 2020 and 2024 in each combination of the parameters.
+[EN-196] Over this period, the models placed on the market shift toward the upper left corner, simultaneously improving rolling resistance and wet grip. The largest segment moves from a combination of D for rolling resistance and C for wet grip in 2015 and 2020 to C and B, respectively, in 2024.
+[EN-197] (heading) 5.Delegated acts
+[EN-198] Article 13 of the TLR empowers the Commission to adopt delegated acts to:
+[EN-199] (heading) 5.1.Retreaded tyres
+[EN-200] Retreaded tyres are worn tyres that are remanufactured with a new tread replacing the worn one to give them a second or even third life. Retreading results in a reduction in materials and energy used, and related GHG emissions, close to two thirds. In 2022, three industry organisations, ETRMA, ETRTO, and BIPAVER, submitted a proposal to the Commission () to label retreaded C3 tyres. The Commission conducted a preliminary technical study and started to prepare the analytical basis for a proposal. Stakeholders have been consulted, and work is ongoing.
+[EN-201] (heading) 5.2.Abrasion and mileage
+[EN-202] As mentioned in chapter 3, and resulting from two consumer surveys in multiple countries, an indicator of potential useful service life (or ‘mileage’) of tyres would boost customers interest in the tyre label: together with rolling resistance, it is an indicator of economic savings, potentially compensating a higher upfront purchase cost of replacement tyres. No suitable test method for measuring tyre abrasion and mileage was available until recently, thus the Commission have been unable to take action for introducing information requirements (as from Article 13.3).
+[EN-203] Work is in progress, in the specially constituted UNECE Tyre Abrasion Task Force (TF-TA) () to set abrasion testing methods for C1, C2 and C3 tyres. The C1 UNECE abrasion test () includes two methodologies: an on-road vehicle convoy method, conducted under limited weather and climatic conditions, and an in-door drum method (). The former test covers 8 000 km on open public roads (). Work for C2 and C3 tyres is ongoing, and conclusions are expected in 2027 for C2 tyres but later for C3 tyres.
+[EN-204] The Commission has urged TA-TF to develop a metric linked to tyre wear to assess mileage potential () as the activity has focused, so far, solely on setting abrasion minimum requirements. In the meantime, a threshold limit for C1 tyres has been set in the Euro 7 Regulation.
+[EN-205] Applicable Requirement
+[EN-206] C1 Tyres
+[EN-207] C2 Tyres
+[EN-208] C3 Tyres
+[EN-209] New tyre models from:
+[EN-210] 1 July 2028
+[EN-211] 1 April 2030
+[EN-212] 1 April 2032
+[EN-213] All tyre models from:
+[EN-214] 1 July 2030
+[EN-215] 1 April 2032
+[EN-216] 1 April 2034
+[EN-217] Non-compliant models in market until:
+[EN-218] 30 June 2032
+[EN-219] 31 March 2034
+[EN-220] 31 March 2036
+[EN-221] (heading) 5.3.Other aspects
+[EN-222] The labelling of retreaded tyres would require amending multiple TLR annexes. In addition, the TLR also lacks clarity or detailed requirements for some respects (nested labels, public parameters, compliance documentation). This is source of uncertainty for suppliers and both tyres and vehicle dealers and complicates compliance (). Alignment with the legislation on labelled energy-related products, would solve most of the problems.
+[EN-223] (heading) 6.Market surveillance and enforcement
+[EN-224] Regulation (EC) No 765/2008 () sets out the procedure for compliance verification by national market surveillance authorities (MSAs) for tyre labelling and for cross-border market surveillance. Regulation (EU) 2019/1020 () on market surveillance and compliance of products amended Regulation (EC) No 765/2008, extending its scope and aligning definitions and accreditation rules for testing facilities.
+[EN-225] In addition, the TLR creates certain obligations for suppliers (manufacturers, importers and authorised representatives) and dealers or distributors, including the obligation to cooperate with MSAs and take immediate action in case of non-compliance. Specific requirements are set for internet hosting service providers.
+[EN-226] Tyres are complex, safety-critical products. Assessing tyre quality and compliance requires specific skills and expertise. To verify performance, MSAs need specialised, costly equipment and dedicated test grounds or tracks.
+[EN-227] Most performance and compliance testing by MSAs is currently done on appliances (fridges, washing machines, light bulbs), and very few have specific expertise and experience on tyres. In many countries, few human and financial resources are allocated to compliance control, so most perform only controls on formal aspects. Moreover, in about half of Member States, labelling and type-approval competences are split between different authorities, with little or no coordination between them, even though the testing equipment and procedures used are the same.
+[EN-228] Several Member States do conduct controls, and these show high non-compliance rates. Ireland reported results for 36 tyre models in ICSMS (); it found that only 33% were compliant in 2024 and 51% in 2025. Germany reported results for 60 tyre models tested; it found that 37% were compliant in 2023 and 58% in 2024. National MSAs generally conduct market surveillance using a risk-based approach, meaning that the non-compliance rates found are not necessarily representative of market averages. Data from tests performed by the JRC, however, also show very high non-compliance figures. As regards tyres entering the EU market, customs controls at the EU external borders remained limited and, accordingly, the discovery of non-compliance cases low.
+[EN-229] Under the TLR, Member States are obliged to lay down rules on effective, proportionate and dissuasive penalties, as well as establish enforcement mechanisms for infringements of the Regulation, and notify the Commission, by 1 May 2021, of those rules. The list of penalties notified has been published in the Energy Efficient Products portal ().
+[EN-230] (heading) 6.1.Type approval vs tyre labelling
+[EN-231] Type approval is not performed on every tyre model but only at the level of ‘tyre family’ and using the ‘worst-case’ scenario, for each of the regulated parameters. For example, for rolling resistance, among the tyres with the same tread pattern but different aspect ratios, the one with the lowest load index and largest aspect ratio is considered as the worst-case representative tyre. This means that out of 10 or 20 tyres in the same family and with the same tread design, only one is tested for rolling resistance, another for wet grip and possibly another for noise.
+[EN-232] For tyre labelling, every single member of a tyre family is in principle tested, using the same testing method.
+[EN-233] This means that compliance control and verification of the class claimed on the label, unless the same as the worst case is indicated, needs a specific testing on the specific tyre and cannot rely on the test results of the type approval for the whole family.
+[EN-234] (heading) 6.2.EU support to MSAs
+[EN-235] The Energy Efficiency Compliant Products 4 ( EEPLIANT4 ) is an EU co-funded Concerted Action under the LIFE programme, the EU’s funding instrument for the environment and climate action . EEPLIANT4 includes a tyres work package under which TLR compliance checks will be carried out. Only four MSAs are participating: Cyprus, Estonia, the Netherlands, and Portugal, coordinated by PROSAFE ().
+[EN-236] Project
+[EN-237] Programme
+[EN-238] Running time
+[EN-239] EU contribution
+[EN-240] MSTyr15
+[EN-241] European Commission’s Horizon 2020
+[EN-242] 2016-2019
+[EN-243] €1 854 673
+[EN-244] EEPLIANT4
+[EN-245] LIFE
+[EN-246] 2024-2029
+[EN-247] €7 999 999
+[EN-248] The Commission also supports MSA activities through:
+[EN-249] Article 34(4) of the MSR obliges Member States to report in-depth checks on compliance. By autumn 2025, the ICSMS database listed 230 in-depth TLR inspections. F igure 8 shows the results by Member State. Member States not appearing in the table did not report any checks in ICSMS.
+[EN-250] Out of the TLR checks reported, 5 found tyres posing a serious risk and 16 a high risk. Correction measures included warnings (14), orders to withdraw the model from the market (2) and a ban (2). Other measures included changes in EPREL (1) and a change to the label (1). Often the correction measure is not reported.
+[EN-251] 2020
+[EN-252] 2021
+[EN-253] 2022
+[EN-254] 2023
+[EN-255] 2024
+[EN-256] 2025
+[EN-257] Spain
+[EN-258] 30%
+[EN-259] 84%
+[EN-260] 68%
+[EN-261] Germany
+[EN-262] 90%
+[EN-263] 93%
+[EN-264] 37%
+[EN-265] 58%
+[EN-266] Ireland
+[EN-267] 33%
+[EN-268] 51%
+[EN-269] Luxembourg
+[EN-270] 100%
+[EN-271] Croatia
+[EN-272] 100%
+[EN-273] European Union
+[EN-274] 50%
+[EN-275] Portugal
+[EN-276] 0%
+[EN-277] 100%
+[EN-278] 0%
+[EN-279] Denmark
+[EN-280] 0%
+[EN-281] (heading) 6.3.Commission role in market surveillance
+[EN-282] Tyre testing is technically demanding and appears not to be a priority for Member States. Insufficient compliance information in EPREL, a large number of models, high testing costs (€1 k to €10 k per unit), difficulty to build expertise, lack of laboratory capacity, different distribution of responsibilities between national bodies in Member States and lack of coordination contribute to insufficient control, high non-compliance rates and – possibly relatedly - distrust by customers and distributors (see the survey findings about perceptions of tyre labels as unreliable due to being based on self-declaration). Figure 1 shows the surprising rates of non-compliance for the tyres tested by JRC in the years 2021-2024.
+[EN-283] Stronger involvement by the Commission would be beneficial. Such a strategy is being implemented for vehicle safety since 2020. Here, while Member States play a central role and conduct surveillance testing, the Commission provides a second layer of control and performs independent tests. The Commission is empowered () to test vehicles and their parts, impose administrative fines directly on manufacturers and order EU-wide recalls (). Tyre type approval is within the scope of the Commission’s competence, but tyre labelling falls outside it. Currently, EU-level testing campaigns are organised to assess compliance of tyres sold on the EU market, complementing national controls and filling gaps where national capacities may be limited (). A centralised, coordinated approach, also covering labelling, would create synergies and guarantee impartiality, without conflict of interest (). Furthermore, the additional cost of labelling compliance checks would be minimal, as they are based on the same tests required by UNECE Regulation 117.
+[EN-284] (heading) 7.Possible third-party verification and testing
+[EN-285] The Commission has sought to assess the costs and benefits of mandatory independent third-party verification of the information provided in the tyre label, taking into account the experience gained with the broader framework provided by Regulation (EC) No 661/2009.
+[EN-286] Third-party verification can help compensate MSA deficiencies in budget, labs, staff, coordination and necessary skills. Using third parties could ensure access to state-of-the-art laboratory equipment and specialised staff. Several labs have already gained experience in the broader type-approval framework provided by Regulation (EU) 2019/2144 and are also already accredited to conduct all TLR testing activities. However, third-party testing and certification fees can be significant. Table shows indicative prices for testing for C1 tyre TLR parameters in laboratories accredited for tyre type-approval legislation.
+[EN-287] ECE 117 R. Annex 3 – Noise
+[EN-288] €1 100
+[EN-289] €2 000
+[EN-290] ECE 117 R. Annex 5 - Wet Grip
+[EN-291] €950
+[EN-292] €1 500
+[EN-293] ECE 117 R. Annex 6 (CR) – Rolling Resistance
+[EN-294] €650
+[EN-295] €1 250
+[EN-296] ECE 117 R. Annex 7 3PMSF - Snow Performance
+[EN-297] €3 200
+[EN-298] €5 500
+[EN-299] Total for the test procedure:
+[EN-300] €5 900
+[EN-301] €10 250
+[EN-302] Two options exist to mitigate these high third-party verification costs.
+[EN-303] (heading) 8.Test machine alignment
+[EN-304] The rolling resistance coefficient (RRC) used to assess the energy efficiency class of a tyre is measured in a laboratory using a specific machine. Major manufacturers carry out their own RRC testing. Some independent test laboratories also have their own machines. Regular calibration, or realignment, of machines is needed to ensure repeatable, consistent measurements. Some non-EU countries rely on a central body to provide this calibration service (). There is no such EU central body. Instead, a ‘virtual reference machine’ and a procedure have been put in place, described in Annex V to the TLR. Every two years, a pool of 11 participating laboratories perform a resource-intense ‘round-robin’ process to align their machines and provide a reference ().
+[EN-305] The Commission could develop an alternative to this periodical and burdensome calibration exercise of the pool of different laboratories by establishing a single physical reference laboratory one, possibly with a second row of independent laboratories providing the service to manufacturers worldwide. The cost of such a laboratory could be covered through fees for calibration services. It should be noted that the machines used for RRC testing are the same as those used for type approval. Using the same machines ensures that the labelling measurements are better aligned with the type-approval measurements and reduces double testing.
+[EN-306] (heading) 9.Issues identified as part of implementation
+[EN-307] Some issues related to the TLR have been identified during implementation, most of which could be addressed by amending TLR annexes. The most pertinent ones, along with possible solutions, are outlined below.
+[EN-308] (heading) 9.1.Promotional material, catalogues, vehicle offers
+[EN-309] The TLR provides no detail on the format, size and modalities for the display of labels in catalogues, online stores or promotional material or vehicle offers. The only stipulation is that the size should be no smaller than 75x100 mm. This lack of detail has led to legal uncertainty on the one hand and to widespread non-conformity on the other. One practical solution, which other energy label delegated acts have provided for in a specific annex, is the option to use a simplified, small-format label, in the form of a ‘class arrow with range’, possibly combined with a ‘nested display mechanism’ for online pages. Figure 10 provides an example of how such an indication might be used for tyres.
+[EN-310] (heading) 9.2.Insufficient parameters in EPREL to select tyres
+[EN-311] Annex III to the TLR lists the data to be uploaded in EPREL: the description is very generic, and some crucial parameters are not mentioned, thus making the publicly available information insufficient for important real-use scenarios (). Most of the missing parameter values may be provided in EPREL but on a voluntary basis. This limits the usability of EPREL for determining for determining choices, e.g. by fleet managers of the freight transport sector () or, again, selection by vehicle manufacturers for original equipment choice (). Mandatory registration of all parameters relevant for the purchase choice would enable such choices by customers and better exploit the label savings potential, by making full use of digitalisation and EPREL. Moreover, identifying tyres meeting the EU taxonomy criteria is not intuitive. A dedicated filter function may remedy this situation.
+[EN-312] (heading) 9.3.Insufficient information to perform compliance checks
+[EN-313] Annex VI to the TLR lists the information for the compliance part of EPREL. The list is generic and in practice constitutes a barrier to effective compliance control, particularly in those countries where responsibility for type approval and tyre labelling is separated. Aligning the format of parameters to be provided in EPREL for tyre labelling with that used for energy labelling would address this issue. The lack of clarity also leads to diverging interpretations and a considerable burden on MSAs, which have to request documentation from the supplier, instead of finding it in EPREL. As every single member of a tyre family must in principle be tested unless the class indicated on the label corresponds to the ‘worst case’, the availability of test reports would make it possible to simplify the compliance control activity, reducing costs and the administrative burden on Member States.
+[EN-314] (heading) 9.4.Limited separation in performance classes
+[EN-315] Tyre performance thresholds are set in the UNECE regulations. These are periodically reviewed and updated. Generally, the updated requirements apply first to new tyre types, type-approved after entry into force of the limits, and later to existing types.
+[EN-316] Technological progress has permitted more stringent requirements to be set in type-approval legislation, which has banned tyres belonging to the worst classes. However, the TLR revision did not include any rescaling or adjustment of classes. As a result, all tyres now fit in only three or four rolling resistance and wet grip classes. This reduced range decreases customer interest in the tyre label and reduces the supplier’s incentive to innovate in order to differentiate their products from those of their competitors. Pending a future rescaling, this issue might be mitigated by requiring suppliers to enter in the public part of EPREL the RRC and the wet grip index (WGI) measured or estimated to rate the class, as is already required for noise (), allowing professional buyers and other interested users to differentiate among products within a class using EPREL.
+[EN-317] (heading) 10.Conclusion
+[EN-318] The revised TLR has driven measurable improvements in tyre performance, notably a 5.1% reduction in rolling resistance and 2.4% improvement in wet grip for C1 tyres since 2021, compared to business-as-usual trends. Similar trends were found for C2 and C3 tyres. For the latter, the improvement in rolling resistance has been even 7.3%. The market has thus shifted towards higher-performing tyres, with more models now available that achieve top (A) ratings across all parameters.
+[EN-319] However, consumer awareness of and trust in the label remain limited, partly due to inconsistent enforcement and reliance on self-declaration. Market surveillance appeared not a priority for Member States, it requires specialised expertise and tools, is difficult to carry out and, when performed, reveals high non-compliance rates. This highlights the need to strengthen coordination, resources and expertise at both national and EU levels. While third-party verification and testing could mitigate some of the current shortcomings in market surveillance, this would come at significant cost. The current test machine alignment exercise is cumbersome and the biannual exercise burdensome: a single reference laboratory, possibly managed by Commission (JRC), may simplify the process and ensure increased stability, with costs recovered by directly providing alignment services. The machines could be used for testing for both the labelling and R.117 compliance.
+[EN-320] EPREL is a valuable tool, but the lack of mandatory requirements to fill in relevant data fields limits its usability for consumers, fleet managers and procurers. Meanwhile, progress on abrasion and mileage labelling is delayed by the absence of standardised test methods, though ongoing work at UNECE may yield solutions by 2027.
+[EN-321] Finally, the TLR implementation has revealed additional shortcomings, including the lack of a ‘nested’ label mechanism definition. Crowding of tyre models in the best 3 classes, for rolling resistance and in particular for wet grip and in 2 performance classes for noise emissions undermines customer interest in the tyre label.
+[EN-322] The modifications in the omnibus proposal presented in parallel to this report aim to better address some of the different shortcomings whilst also simplifying compliance respect where possible, for suppliers and retailers. At the same time, certain issues (such as those linked to mileage, abrasion, re-treading, testing machine alignment and testing for compliance verification) can only be tackled when additional preparatory work has progressed.
+
+## DE  http://publications.europa.eu/resource/cellar/31db8a21-6fae-11f1-ae88-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Bericht über die Durchführung der Verordnung (EU) 2020/740 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter
+[DE-01] (heading) 1.Einführung
+[DE-02] (heading) 1.1.Politischer und rechtlicher Hintergrund
+[DE-03] Reifen sind ein kritischer Bestandteil jedes Straßenfahrzeugs. Der Reifenrollwiderstand wirkt sich unmittelbar auf den Energieverbrauch des Fahrzeugs aus. Durch Förderung der Nachfrage nach effizienteren Reifen und Unterstützung ihrer Entwicklung und Herstellung lassen sich die Kraftstoffkosten, die Emissionen und die Einfuhren fossiler Brennstoffe somit senken bzw. lässt sich die Reichweite von Elektrofahrzeugen durch Verringerung des Strombedarfs pro gefahrenem Kilometer erhöhen. Der erste förmliche EU-Rechtsakt über effiziente Reifen wurde nach der Ölkrise von 1973 angenommen. Darin heißt es: „Die Ausstattung von Fahrzeugen, einschließlich Lastfahrzeugen, mit Gürtelreifen soll [von den Mitgliedstaaten] gefördert werden“.
+[DE-04] Heute, fünfzig Jahre später, sind Radialreifen Standardtechnologie. Allerdings entfällt immer noch ein erheblicher Teil des gesamten Endenergieverbrauchs der EU (etwa ein Viertel) auf den Straßenverkehr, und der überwiegende Teil dieser Energie stammt nach wie vor aus Öl. In der Zwischenzeit konnten durch Innovationen in den Bereichen Reifengestaltung und Werkstoffe weitere Effizienzgewinne erzielt werden. Schätzungen zufolge könnte der durchschnittliche Energieverbrauch von Personenkraftwagen durch die Verwendung von Reifen mit niedrigem Rollwiderstand anstatt von Reifen mit hohem Rollwiderstand um etwa 2 % gesenkt werden. Bei schweren Nutzfahrzeugen ist der Rollwiderstand von Reifen weitaus wichtiger, und das Potenzial für Effizienzgewinne ist größer: Der Rollwiderstand wirkt sich bei Diesel-Lkw um bis zu einem Drittel und bei effizienteren Elektro-Lkw um mehr als die Hälfte auf den Energieverbrauch aus.
+[DE-05] Gleichzeitig ist ein weiterer Reifenparameter, die Nasshaftung, für die Sicherheit von entscheidender Bedeutung, da er den Bremsweg eines Fahrzeugs bestimmt. Nasshaftung und Rollwiderstand sind zwei in Konkurrenz zueinander stehende Parameter, und Kunden müssen bei der Wahl des Reifentyps möglicherweise Kompromisse zwischen Sicherheit und Energieeffizienz machen. Um fundierte Kaufentscheidungen treffen zu können, sollten die Kunden daher über Informationen zu beiden Parametern verfügen. Zu diesem Zweck wurde 2009 die erste EU-Verordnung über die Kennzeichnung von Reifen (im Folgenden „Reifenkennzeichnungsverordnung“) angenommen und 2020 überarbeitet. Reifenkennzeichnungen liefern leicht verständliche Informationen, um die Nachfrage nach besseren Reifen und den Wettbewerb beim entsprechenden Reifenangebot zu fördern.
+[DE-06] Rechtsgrundlage der Reifenkennzeichnungsverordnung sind die Artikel 114 und 194 des Vertrags über die Arbeitsweise der Europäischen Union. Der Anwendungsbereich der Verordnung erstreckt sich auf Reifen für Personenkraftwagen (C1), leichte Nutzfahrzeuge (C2) und schwere Lastkraftwagen und Busse (C3). Die Reifenkennzeichnungsverordnung gilt parallel zu den in anderen Rechtsvorschriften festgelegten Mindestleistungsanforderungen. In den Rechtsvorschriften für die Typgenehmigung, insbesondere in der UNECE-Regelung Nr. 117, sind die wichtigsten Mindestleistungsstandards in Bezug auf Rollwiderstand, Nasshaftung, Rollgeräusch, Schneegriffigkeit und Eisgriffigkeit festgelegt, die für in der EU in Verkehr gebrachte Reifen gelten. Einschlägige Mindestleistungsstandards sind auch in den UNECE-Regelungen 30 (Reifen der Klasse C1), 54 (Reifen der Klassen C2, C3) und 172 (runderneuerte Reifen) festgelegt. Obwohl noch keine EU-Ökodesign-Vorschriften für Reifen erlassen wurden, sind Reifen Teil des Arbeitsprogramms 2025-2030 für Ökodesign und Energieverbrauchskennzeichnung.
+[DE-07] (heading) 1.2.Wichtigste bei der Überarbeitung der Verordnung über die Kennzeichnung von Reifen im Jahr 2020 vorgenommene Änderungen
+[DE-08] Die wichtigsten Änderungen, die bei der Überarbeitung im Jahr 2020 eingeführt wurden, waren:
+[DE-09] (heading) 1.3.Gegenstand dieses Berichts
+[DE-10] Gemäß Artikel 15 Reifenkennzeichnungsverordnung muss die Kommission eine Evaluierung der Verordnung durchführen und dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht vorlegen. In dem Bericht muss sie bewerten, inwiefern Endnutzer durch diese Verordnung und die in ihrem Rahmen erlassenen delegierten Rechtsakte erfolgreich dazu veranlasst wurden, sich für leistungsfähigere Reifen zu entscheiden, wobei sie auch die Auswirkungen auf Unternehmen, Kraftstoffverbrauch, Sicherheit, Treibhausgasemissionen, Verbraucherbewusstsein und Marktüberwachungstätigkeiten berücksichtigen muss. Zudem muss sie in diesem Bericht Kosten und Nutzen der obligatorischen Überprüfung der in der Reifenkennzeichnung bereitgestellten Angaben durch unabhängige Dritte bewerten und dabei die Erfahrungen berücksichtigen, die in Bezug auf den in der Verordnung (EG) Nr. 661/2009 vorgesehenen breiter angelegten Rahmen gewonnen wurden.
+[DE-11] Im Mittelpunkt dieses Berichts stehen folgende Themen:
+[DE-12] Einige Aspekte werden im Rahmen der Folgenabschätzung zum Omnibus-Vereinfachungsvorschlag zu Rechtsvorschriften für energieeffiziente Produkte analysiert, der parallel zu diesem Bericht angenommen wurde und sich auf diesen Bericht und die zugrunde liegende Analyse stützt. Parallel zum vorliegenden Bericht wird ein gesonderter Bericht über die Durchführung der Verordnung zur Energieverbrauchskennzeichnung (Verordnung (EU) 2017/1369) angenommen.
+[DE-13] (heading) 1.4.Analysegrundlage
+[DE-14] Dieser Bericht stützt sich auf mehrere Datenquellen und Beiträge, darunter:
+[DE-15] (heading) 2.Die neu gestaltete Reifenkennzeichnung
+[DE-16] Bei einer Überprüfungsstudie aus dem Jahr 2018 wurde festgestellt, dass das Potenzial der Reifenkennzeichnung noch nicht voll ausgeschöpft worden war, da die Endnutzer nur begrenzt von ihrer Existenz wussten und sie von den Marktüberwachungsbehörden nicht angemessen durchgesetzt wurde. In der Studie wurde auch festgestellt, dass einige inhärente Faktoren den Erfolg der Kennzeichnung behinderten, wie etwa eine irreführende Unterteilung der Leistungsklassen in Unterklassen, ungenaue und unvollständige Informationen und mangelndes Vertrauen in das, was einige Befragte als Eigenerklärungen erachteten.
+[DE-17] Die aktualisierten Rechtsvorschriften zur Reifenkennzeichnung gelten seit dem 1. Mai 2021. Abbildung 1 zeigt einen Vergleich zwischen der ursprünglichen und der überarbeiteten Kennzeichnung. Die neue Kennzeichnung umfasst mehrere Neuerungen:
+[DE-18] (heading) 3.Sensibilisierung der Verbraucher für die Reifenkennzeichnung, Nutzung der Reifenkennzeichnung durch die Verbraucher und Verständlichkeit der Reifenkennzeichnung für die Verbraucher
+[DE-19] Die Verständlichkeit der Reifenkennzeichnung für die Verbraucher wurde im Rahmen einer Verbraucherumfrage untersucht. Die wichtigsten Ergebnisse sind nachstehend zusammengefasst:
+[DE-20] Abbildung 2. Eigene Angaben der Verbraucher zur Verständlichkeit der Elemente der Reifenkennzeichnung (Basiswert = alle Befragten (n=4 590).
+[DE-21] Wie Abbildung 2 zeigt, hält die Mehrheit der Verbraucher die Reifenkennzeichnung für leicht verständlich. Nur 9 % bis 18 % berichten von Schwierigkeiten mit spezifischen Elementen. Eine große Mehrheit erachtet alle aktuellen Elemente der Kennzeichnung als relevant, insbesondere die Nasshaftung (94 %). Die Mehrheit (78 %) hält die Menge der auf der Kennzeichnung enthaltenen Informationen für angemessen. Andere Parameter, die derzeit nicht Teil der Kennzeichnung sind, wie die Laufleistung, wurden als gleichermaßen relevant oder als relevanter eingestuft. Der Geräuschpegel und die Freisetzung von Mikroplastik werden als weniger wichtig erachtet oder beeinflussen die Entscheidung der Verbraucher nicht.
+[DE-22] Die Umfrage untermauerte die Ergebnisse einer Studie aus dem Jahr 2019 und ergab, dass die Kennzeichnung für Verbraucher und gewerbliche Käufer, die auf die Kennzeichnung achteten, eine wichtige Hilfestellung war. Etwa 80 % der beiden Gruppen gaben an, dass die Kennzeichnung ihnen bei der Auswahl effizienterer oder sichererer Reifen geholfen hat.
+[DE-23] Reifenhändler und Vertreiber von Reifen sind mit der Kennzeichnung vertraut und sehen sie im Allgemeinen positiv. Dies bedeutet jedoch nicht immer, dass die Kennzeichnung bei Verkäufen proaktiv genutzt wird. Die Hälfte der befragten Verkäufer gibt an, dass sie nur auf die Kennzeichnung eingehen, wenn sie vom Verbraucher dazu aufgefordert werden. Jeder Sechste rät den Kunden davon ab, sich auf die Kennzeichnung zu verlassen, da diese allein auf einer Eigenerklärung beruht; stattdessen stützen sie ihre Empfehlungen auf Gewinnspannen, Preisnachlässe, Anreize, die Verfügbarkeit von Lagerbeständen oder das Kundenbudget.
+[DE-24] Abbildung 3. Wahrnehmung der Reifenkennzeichnung durch Reifenhändler und Vertreiber von Reifen (Basiswert = alle Befragten (n=201)).
+[DE-25] Etwa die Hälfte der Fahrzeughändler hält es aufgrund eines geringen Kundeninteresses zum Zeitpunkt des Verkaufs oder mangels Wahlmöglichkeit des Kunden für wenig sinnvoll, Reifenkennzeichnungen für alle verfügbaren Optionen in die Kaufangebote für Fahrzeuge aufzunehmen. Folglich halten diese Händler die derzeitigen Anforderungen für unverhältnismäßig aufwendig und schlagen vor, eine kleinere oder vereinfachte Version der Kennzeichnung zur Verwendung in Kaufangeboten zuzulassen.
+[DE-26] Die EPREL-Website wird von den Verbrauchern, gewerblichen Käufern, Händlern und Vertreibern, die sie kennen, als wertvolle Quelle für zusätzliche Informationen erachtet, wenngleich ihre tatsächliche Nutzung begrenzt zu sein scheint. Allerdings fehlen in der Datenbank derzeit Informationen zu einigen wichtigen Parametern. Einige Händler wiesen darauf hin, dass EPREL ihre Arbeit erleichtert, da sie nun nicht mehr so stark von der Bereitstellung entsprechender Informationen durch die Lieferanten abhängig sind. Einige Händler haben APIs integriert, um ihre Websites direkt mit EPREL zu verknüpfen, sodass Reifenkennzeichnungen und Produktdatenblätter automatisch in der richtigen Sprache angezeigt werden können.
+[DE-27] (heading) 4.Marktentwicklung
+[DE-28] Durch den technischen Fortschritt waren Verbesserungen beim Rollwiderstand und gleichzeitig bei der Nasshaftung möglich, während im Rahmen von parallel verabschiedeten UNECE-Rechtsvorschriften Reifen verboten wurden, die in die Rollwiderstandsklassen F und G eingestuft worden wären. Dieser Trend setzt sich fort, und insbesondere bei Reifen der Klasse C1 wird es aufgrund der UNECE-Anforderungen nicht möglich sein, neue Reifen der Klasse E und einen Großteil neuer Reifen der Klasse D in Verkehr zu bringen. Infolgedessen bietet die derzeitige Skala im Hinblick auf Kaufentscheidungen einen geringeren Grad der Differenzierung und darüber hinaus weniger wettbewerbsbezogene Anreize für die Hersteller, Innovationen voranzubringen. Ebenso wurden – was den Geräuschpegel angeht – alle Reifen bereits vor dem Inkrafttreten der Verordnung in die Klassen A und B eingestuft.
+[DE-29] Nach der Reifenkennzeichnungsverordnung müssen die Lieferanten Reifen in EPREL registrieren, bevor sie sie in Verkehr bringen. 2025 enthielt EPREL fast 230 000 Reifentypen: 81 % C1, 10 % C2 und 9 % C3. Die Parameter dieser Registrierungen sind nachstehend aufgeführt.
+[DE-30] (heading) 4.1.Reifen der Klasse C1
+[DE-31] (heading) 4.1.1.Rollwiderstand
+[DE-32] Abbildung 2 zeigt den geschätzten durchschnittlichen Rollwiderstand von Reifen der Klasse C1 basierend auf den Kennzeichnungsklassen und des Datums des Inverkehrbringens. Die gestrichelte Linie zeigt die bis 2024 extrapolierte Business-as-Usual-(BaU-) Entwicklung auf Grundlage der von 2015 bis 2021 in EPREL erfassten Modelle. Dabei wird für neu in Verkehr gebrachte Reifentypen von einer moderaten Verbesserung ausgegangen.
+[DE-33] Der durchschnittliche Rollwiderstand neuer Reifen, die seit 2021 in Verkehr gebracht werden, hat sich offenbar enorm verbessert. Schätzungen zufolge hat sich der Rollwiderstand von Reifen der Klasse C1 seit 2021 gegenüber dem BaU-Szenario um 5,1 % verringert.
+[DE-34] (heading) 4.1.2.Nasshaftung
+[DE-35] In Abbildung 5 ist der geschätzte durchschnittliche Nasshaftungswert für Reifen der Klasse C1 angegeben. Auch die Nasshaftungseigenschaften haben sich gegenüber dem BaU-Szenario für Reifen, die nach 2021 in Verkehr gebracht werden, offensichtlich verbessert, wenn auch nicht ganz so stark.
+[DE-36] Schätzungen zufolge hat sich die Nasshaftungsleistung gegenüber dem BaU-Szenario um etwa 2,4 % verbessert. Dies führt zu kürzeren Bremswegen auf nasser Fahrbahn.
+[DE-37] (heading) 4.1.3.Externes Rollgeräusch
+[DE-38] Aus Abbildung 6 geht das geschätzte durchschnittliche externe Rollgeräusch auf der Grundlage des angegebenen Werts hervor. Das externe Rollgeräusch nahm lediglich bis 2018 leicht zu, möglicherweise infolge des Zielkonflikts mit der Nasshaftung (die sich deutlich verbessert hat), sowie des Trends zu Reifen mit größerem Querschnittsverhältnis bei neuen Fahrzeugmodellen. Es ist keine erkennbare Abweichung vom BaU-Szenario festzustellen.
+[DE-39] (heading) 4.2.Reifen der Klassen C2 und C3
+[DE-40] Bei Reifen der Klassen C2 und C3 wurden ähnliche Trends wie bei Reifen der Klasse C1 festgestellt. Bei Reifen der Klasse C3 wurde eine Verbesserung des Rollwiderstands um etwa 7,3 % gegenüber dem BaU-Szenario festgestellt. Auch andere Faktoren könnten zu den an den EPREL-Daten ablesbaren Fortschritten beigetragen haben. Der verstärkte Fokus auf die Sicherheit und der zunehmende Anteil von Elektrofahrzeugen im Straßenverkehr könnten zu Verbesserungen beim Rollwiderstand geführt haben.
+[DE-41] Wenngleich Rollwiderstand, Nasshaftung und Rollgeräusch in einem gegenläufigen Zusammenhang stehen, ist es möglich, alle drei Parameter gleichzeitig zu verbessern. Im Jahr 2025 hatten mehrere Hersteller Reifen im Angebot, die bei allen drei Parametern die Klasse A erreichten.
+[DE-42] Anteil neuer Modelle: 5-10 % > 10 %
+[DE-43] C1
+[DE-44] Rollwiderstand
+[DE-45] 2015
+[DE-46] A
+[DE-47] B
+[DE-48] C
+[DE-49] D
+[DE-50] E
+[DE-51] Nasshaftung
+[DE-52] A
+[DE-53] 0,0 %
+[DE-54] 0,5 %
+[DE-55] 2,0 %
+[DE-56] 2,3 %
+[DE-57] 0,0 %
+[DE-58] 4,8 %
+[DE-59] B
+[DE-60] 0,0 %
+[DE-61] 1,9 %
+[DE-62] 19,8 %
+[DE-63] 11,6 %
+[DE-64] 0,7 %
+[DE-65] 34,0 %
+[DE-66] C
+[DE-67] 0,0 %
+[DE-68] 0,5 %
+[DE-69] 21,0 %
+[DE-70] 22,5 %
+[DE-71] 2,5 %
+[DE-72] 46,6 %
+[DE-73] D
+[DE-74] 0,0 %
+[DE-75] 0,1 %
+[DE-76] 2,6 %
+[DE-77] 9,6 %
+[DE-78] 0,7 %
+[DE-79] 12,9 %
+[DE-80] E
+[DE-81] 0,0 %
+[DE-82] 0,0 %
+[DE-83] 0,2 %
+[DE-84] 0,8 %
+[DE-85] 0,7 %
+[DE-86] 1,7 %
+[DE-87] 0,0 %
+[DE-88] 3,0 %
+[DE-89] 45,7 %
+[DE-90] 46,7 %
+[DE-91] 4,6 %
+[DE-92] C1
+[DE-93] Rollwiderstand
+[DE-94] 2020
+[DE-95] A
+[DE-96] B
+[DE-97] C
+[DE-98] D
+[DE-99] E
+[DE-100] Nasshaftung
+[DE-101] A
+[DE-102] 0,7 %
+[DE-103] 1,7 %
+[DE-104] 7,5 %
+[DE-105] 2,9 %
+[DE-106] 0,0 %
+[DE-107] 12,8 %
+[DE-108] B
+[DE-109] 1,4 %
+[DE-110] 2,4 %
+[DE-111] 18,9 %
+[DE-112] 16,4 %
+[DE-113] 0,9 %
+[DE-114] 40,0 %
+[DE-115] C
+[DE-116] 0,1 %
+[DE-117] 0,7 %
+[DE-118] 11,2 %
+[DE-119] 23,6 %
+[DE-120] 0,5 %
+[DE-121] 36,1 %
+[DE-122] D
+[DE-123] 0,0 %
+[DE-124] 0,2 %
+[DE-125] 1,4 %
+[DE-126] 6,6 %
+[DE-127] 0,5 %
+[DE-128] 8,7 %
+[DE-129] E
+[DE-130] 0,0 %
+[DE-131] 0,3 %
+[DE-132] 0,7 %
+[DE-133] 0,3 %
+[DE-134] 1,2 %
+[DE-135] 2,4 %
+[DE-136] 2,2 %
+[DE-137] 5,3 %
+[DE-138] 39,6 %
+[DE-139] 49,8 %
+[DE-140] 3,2 %
+[DE-141] C1
+[DE-142] Rollwiderstand
+[DE-143] 2024
+[DE-144] A
+[DE-145] B
+[DE-146] C
+[DE-147] D
+[DE-148] E
+[DE-149] Nasshaftung
+[DE-150] A
+[DE-151] 1,1 %
+[DE-152] 5,1 %
+[DE-153] 9,5 %
+[DE-154] 3,6 %
+[DE-155] 0,0 %
+[DE-156] 19,4 %
+[DE-157] B
+[DE-158] 2,2 %
+[DE-159] 6,6 %
+[DE-160] 24,9 %
+[DE-161] 7,7 %
+[DE-162] 0,6 %
+[DE-163] 42,1 %
+[DE-164] C
+[DE-165] 0,3 %
+[DE-166] 1,3 %
+[DE-167] 17,6 %
+[DE-168] 7,5 %
+[DE-169] 0,4 %
+[DE-170] 27,2 %
+[DE-171] D
+[DE-172] 0,2 %
+[DE-173] 0,6 %
+[DE-174] 3,7 %
+[DE-175] 4,9 %
+[DE-176] 0,5 %
+[DE-177] 9,9 %
+[DE-178] E
+[DE-179] 0,0 %
+[DE-180] 0,1 %
+[DE-181] 1,1 %
+[DE-182] 0,1 %
+[DE-183] 0,1 %
+[DE-184] 1,4 %
+[DE-185] 3,9 %
+[DE-186] 13,8 %
+[DE-187] 56,8 %
+[DE-188] 23,9 %
+[DE-189] 1,6 %
+[DE-190] Abbildung 7 veranschaulicht, wie sich der Rollwiderstand und die Nasshaftung in den letzten zehn Jahren entwickelt haben. Die Tabellen zeigen den relativen Anteil der Reifenmodelle in den Jahren 2015, 2020 und 2024 für jede Kombination der Parameter.
+[DE-191] Im betrachteten Zeitraum verschieben sich die in Verkehr gebrachten Modelle in Richtung der oberen linken Ecke, was auf eine gleichzeitige Verbesserung von Rollwiderstand und Nasshaftung hinweist. Das größte Segment verschiebt sich von der Kombination aus Klasse D beim Rollwiderstand und Klasse C bei der Nasshaftung in den Jahren 2015 und 2020 auf die Klassen C bzw. B im Jahr 2024.
+[DE-192] (heading) 5.Delegierte Rechtsakte
+[DE-193] Gemäß Artikel 13 der Reifenkennzeichnungsverordnung wird der Kommission die Befugnis übertragen, delegierte Rechtsakte zu erlassen, um
+[DE-194] (heading) 5.1.Runderneuerte Reifen
+[DE-195] Runderneuerte Reifen sind abgefahrene Reifen, die durch das Aufbringen eines neuen Laufstreifens anstelle des abgenutzten Profils wiederaufbereitet werden und dadurch ein zweites oder sogar drittes Reifenleben erhalten. Durch die Runderneuerung lassen sich der Material- und Energieverbrauch sowie die damit verbundenen Treibhausgasemissionen um fast zwei Drittel senken. Im Jahr 2022 legten drei Branchenverbände – ETRMA, ETRTO und BIPAVER – der Kommission einen Vorschlag zur Kennzeichnung runderneuerter Reifen der Klasse C3 vor. Die Kommission führte eine technische Vorstudie durch und begann mit der Erarbeitung der analytischen Grundlage für einen Vorschlag. Die Interessenträger wurden konsultiert, und die Arbeiten sind im Gange.
+[DE-196] (heading) 5.2.Abrieb und Laufleistung
+[DE-197] Wie in Kapitel 3 erwähnt und wie aus zwei Verbraucherumfragen in mehreren Ländern hervorgeht, würde ein Indikator für die potenzielle Nutzungsdauer (oder „Laufleistung“) von Reifen das Interesse der Verbraucher an der Reifenkennzeichnung steigern: Zusammen mit dem Rollwiderstand ist dies ein Indikator für wirtschaftliche Einsparungen, die möglicherweise die höheren Anschaffungskosten für Ersatzreifen ausgleichen können. Bis vor kurzem gab es kein geeignetes Prüfverfahren zur Messung des Reifenabriebs und der Laufleistung, weshalb die Kommission keine Maßnahmen zur Einführung von Informationsanforderungen (gemäß Artikel 13 Absatz 3) ergreifen konnte.
+[DE-198] Derzeit arbeitet die eigens eingerichtete UNECE-Taskforce für Reifenabrieb (Task Force on Tyre Abrasion, TF-TA) an der Festlegung von Verfahren zur Prüfung des Abriebs von Reifen der Klassen C1, C2 und C3. Die UNECE-Abriebprüfung C1 umfasst zwei Methoden: ein Verfahren mit einem Fahrzeugkonvoi auf der Straße, das unter eingeschränkten Witterungs- und Klimabedingungen durchgeführt wird, sowie ein Prüfverfahren auf einem Trommelprüfstand in einer Prüfhalle. Das erstgenannte Prüfverfahren umfasst eine Fahrstrecke von 8 000 km auf öffentlichen Straßen. Die Arbeiten für Reifen der Klassen C2 und C3 dauern an; Ergebnisse werden für Reifen der Klasse C2 im Jahr 2027 erwartet, für Reifen der Klasse C3 hingegen erst zu einem späteren Zeitpunkt.
+[DE-199] Die Kommission hat die TA-TF nachdrücklich aufgefordert, eine auf die Reifenabnutzung bezogene Messgröße zur Beurteilung der möglichen Laufleistung zu entwickeln, da der Schwerpunkt der bisherigen Arbeiten ausschließlich auf der Festlegung von Mindestgrenzwerten für den Abrieb lag. Inzwischen wurde in der Euro-7-Verordnung ein Grenzwert für Reifen der Klasse C1 festgelegt.
+[DE-200] Anwendbare Anforderung
+[DE-201] Reifen der Klasse C1
+[DE-202] Reifen der Klasse C2
+[DE-203] Reifen der Klasse C3
+[DE-204] Neue Reifenmodelle ab:
+[DE-205] 1. Juli 2028
+[DE-206] 1. April 2030
+[DE-207] 1. April 2032
+[DE-208] Alle Reifenmodelle ab:
+[DE-209] 1. Juli 2030
+[DE-210] 1. April 2032
+[DE-211] 1. April 2034
+[DE-212] Nichtkonforme Modelle dürfen auf dem Markt bereitgestellt werden bis:
+[DE-213] 30. Juni 2032
+[DE-214] 31. März 2034
+[DE-215] 31. März 2036
+[DE-216] (heading) 5.3.Weitere Aspekte
+[DE-217] Die Kennzeichnung runderneuerter Reifen würde eine Änderung mehrerer Anhänge der Reifenkennzeichnungsverordnung erfordern. Darüber hinaus mangelt es der Reifenkennzeichnungsverordnung in einigen Punkten an Klarheit bzw. detaillierten Anforderungen, etwa hinsichtlich verschachtelter Kennzeichnungen, öffentlich zugänglicher Parameter und Konformitätsunterlagen. Dies führt zu Unsicherheit bei Lieferanten sowie bei Reifen- und Fahrzeughändlern und erschwert die Einhaltung der Vorschriften. Eine Angleichung an die Rechtsvorschriften für gekennzeichnete energieverbrauchsrelevante Produkte würde die meisten Probleme lösen.
+[DE-218] (heading) 6.Marktüberwachung und Durchsetzung
+[DE-219] In der Verordnung (EG) Nr. 765/2008 ist das Verfahren festgelegt, nach dem die nationalen Marktüberwachungsbehörden die Konformität der Reifenkennzeichnung überprüfen und die grenzüberschreitende Marktüberwachung durchführen. Mit der Verordnung (EU) 2019/1020 über Marktüberwachung und die Konformität von Produkten wurde die Verordnung (EG) Nr. 765/2008 geändert und ihr Anwendungsbereich erweitert und die Begriffsbestimmungen und Akkreditierungsvorschriften für Prüfeinrichtungen wurden angeglichen.
+[DE-220] Darüber hinaus werden mit der Reifenkennzeichnungsverordnung bestimmte Verpflichtungen für Lieferanten (Hersteller, Importeure und Bevollmächtigte) sowie Vertrags- oder Vertriebshändler eingeführt, einschließlich der Verpflichtung, mit den Marktüberwachungsbehörden zusammenzuarbeiten und bei Nichtkonformität unverzüglich Maßnahmen zu ergreifen. Für Anbieter von Internet-Hostingdiensten gelten besondere Anforderungen.
+[DE-221] Reifen sind komplexe, sicherheitsrelevante Produkte. Die Bewertung der Reifenqualität und -konformität erfordert besondere Fähigkeiten und Fachkenntnisse. Zur Überprüfung der Leistungsmerkmale benötigen die Marktüberwachungsbehörden spezialisierte, kostenintensive Prüfeinrichtungen sowie eigens dafür vorgesehene Prüfgelände oder Teststrecken.
+[DE-222] Die meisten Leistungs- und Konformitätsprüfungen durch die Marktüberwachungsbehörden werden derzeit an Haushaltsgeräten (Kühlschränke, Waschmaschinen, Glühlampen) durchgeführt, und nur sehr wenige verfügen über spezifische Fachkenntnisse und Erfahrung im Bereich Reifen. In vielen Ländern stehen für die Konformitätskontrolle nur begrenzte personelle und finanzielle Ressourcen zur Verfügung, sodass sich die meisten Kontrollen auf formale Aspekte beschränken. Darüber hinaus sind in etwa der Hälfte der Mitgliedstaaten die Zuständigkeiten für die Kennzeichnung und Typgenehmigung auf verschiedene Behörden aufgeteilt, die sich kaum oder gar nicht untereinander abstimmen, obwohl die Prüfgeräte und -verfahren gleich sind.
+[DE-223] Mehrere Mitgliedstaaten führen jedoch echte Kontrollen durch, und dabei werden hohe Nichtkonformitätsquoten festgestellt. Irland gab im ICSMS Prüfergebnisse für 36 Reifenmodelle ein; demnach waren im Jahr 2024 nur 33 % und im Jahr 2025 nur 51 % konform. Deutschland gab Ergebnisse für 60 geprüfte Reifenmodelle ein; demnach waren im Jahr 2023 37 % und im Jahr 2024 58 % konform. Die nationalen Marktüberwachungsbehörden führen die Marktüberwachung in der Regel risikobasiert durch; daher sind die festgestellten Nichtkonformitätsquoten nicht zwangsläufig repräsentativ für den Marktdurchschnitt. Die Ergebnisse der von der Gemeinsamen Forschungsstelle (JRC) durchgeführten Prüfungen weisen jedoch ebenfalls sehr hohe Nichtkonformitätsquoten auf. Bei Reifen, die auf den EU-Markt gelangen, blieben die Zollkontrollen an den Außengrenzen der EU begrenzt; entsprechend gering war die Zahl der festgestellten Nichtkonformitätsfälle.
+[DE-224] Gemäß der Reifenkennzeichnungsverordnung sind die Mitgliedstaaten verpflichtet, Vorschriften über wirksame, verhältnismäßige und abschreckende Sanktionen festzulegen und Durchsetzungsmechanismen für Verstöße gegen die Verordnung einzurichten, und mussten der Kommission diese Vorschriften bis zum 1. Mai 2021 mitzuteilen. Die Auflistung der gemeldeten Sanktionen wurde im Portal für energieeffiziente Produkte veröffentlicht.
+[DE-225] (heading) 6.1.Gegenüberstellung von Typgenehmigung und Reifenkennzeichnung
+[DE-226] Die Typgenehmigung erfolgt nicht für jedes einzelne Reifenmodell, sondern auf Ebene der „Reifenfamilie“, wobei für jeden geregelten Parameter jeweils der ungünstigste Fall („Worst Case“) zugrunde gelegt wird. Beim Rollwiderstand gilt beispielsweise unter Reifen mit demselben Laufflächenprofil, aber unterschiedlichen Querschnittsverhältnissen der Reifen mit dem niedrigsten Tragfähigkeitsindex und dem größten Querschnittsverhältnis als repräsentativer Worst-Case-Reifen. Dies bedeutet, dass von 10 oder 20 Reifen derselben Reifenfamilie mit identischem Laufflächenprofil jeweils nur ein Reifen auf Rollwiderstand, ein anderer auf Nasshaftung und gegebenenfalls ein weiterer auf das externe Rollgeräusch geprüft wird.
+[DE-227] Für die Reifenkennzeichnung wird grundsätzlich jeder einzelne Reifen einer Reifenfamilie nach demselben Prüfverfahren geprüft.
+[DE-228] Dies bedeutet, dass für die Konformitätskontrolle und die Überprüfung der auf der Kennzeichnung angegebenen Klasse eine gesonderte Prüfung des betreffenden Reifens erforderlich ist, sofern nicht die Klasse des ungünstigsten Falls angegeben wird; auf die Prüfergebnisse der Typgenehmigung für die gesamte Reifenfamilie kann dabei nicht zurückgegriffen werden.
+[DE-229] (heading) 6.2.EU-Unterstützung für Marktüberwachungsbehörden
+[DE-230] Die Maßnahme EEPLIANT4 (Energy Efficiency Compliant Products 4) ist eine von der EU kofinanzierte konzertierte Aktion im Rahmen des Programms LIFE, einem Finanzierungsinstrument der EU für Umwelt und Klimapolitik . EEPLIANT4 umfasst ein Arbeitspaket zu Reifen, in dessen Rahmen Kontrollen der Einhaltung der Reifenkennzeichnungsverordnung durchgeführt werden. Nur vier Marktüberwachungsbehörden wirken daran mit: Estland, die Niederlande, Portugal und Zypern, koordiniert von PROSAFE.
+[DE-231] Projekt
+[DE-232] Programm
+[DE-233] Laufzeit
+[DE-234] EU-Beitrag
+[DE-235] MSTyr15
+[DE-236] „Horizont 2020“ der Europäischen Kommission
+[DE-237] 2016-2019
+[DE-238] 1 854 673 EUR
+[DE-239] EEPLIANT4
+[DE-240] LIFE
+[DE-241] 2024-2029
+[DE-242] 7 999 999 EUR
+[DE-243] Darüber hinaus unterstützt die Kommission die Tätigkeiten der Marktüberwachungsbehörden durch
+[DE-244] Gemäß Artikel 34 Absatz 4 der Marktüberwachungsverordnung sind die Mitgliedstaaten verpflichtet, Angaben für Produkte zu machen, für die eine tiefergehende Konformitätsprüfung durchgeführt wurde. Im Herbst 2025 waren in der ICSMS-Datenbank 230 tiefergehende Prüfungen gemäß der Reifenkennzeichnungsverordnung erfasst. In Abbildung 8 sind die Ergebnisse nach Mitgliedstaaten angegeben. Mitgliedstaaten, die nicht in der Tabelle aufgeführt sind, haben keine Angaben in das ICSMS eingegeben.
+[DE-245] Von den eingegebenen Prüfungen gemäß der Reifenkennzeichnungsverordnung ergab sich in 5 Fällen ein ernstes Sicherheitsrisiko und in 16 Fällen ein hohes Sicherheitsrisiko. Zu den Abhilfemaßnahmen zählten Verwarnungen (14), Anordnungen, das Reifenmodell vom Markt zu nehmen (2), sowie Verbote (2). Weitere Maßnahmen umfassten Änderungen in EPREL (1) und eine Änderung der Kennzeichnung (1). Häufig wird die Abhilfemaßnahme nicht gemeldet.
+[DE-246] 2020
+[DE-247] 2021
+[DE-248] 2022
+[DE-249] 2023
+[DE-250] 2024
+[DE-251] 2025
+[DE-252] Spanien
+[DE-253] 30 %
+[DE-254] 84 %
+[DE-255] 68 %
+[DE-256] Deutschland
+[DE-257] 90 %
+[DE-258] 93 %
+[DE-259] 37 %
+[DE-260] 58 %
+[DE-261] Irland
+[DE-262] 33 %
+[DE-263] 51 %
+[DE-264] Luxemburg
+[DE-265] 100 %
+[DE-266] Kroatien
+[DE-267] 100 %
+[DE-268] Europäische Union
+[DE-269] 50 %
+[DE-270] Portugal
+[DE-271] 0 %
+[DE-272] 100 %
+[DE-273] 0 %
+[DE-274] Dänemark
+[DE-275] 0 %
+[DE-276] (heading) 6.3.Rolle der Kommission bei der Marktüberwachung
+[DE-277] Die Prüfung von Reifen ist technisch anspruchsvoll und scheint für die Mitgliedstaaten keine Priorität zu haben. Unzureichende Informationen über die Konformität in EPREL, eine große Zahl von Modellen, hohe Prüfkosten (1 000 EUR bis 10 000 EUR pro Einheit), Schwierigkeiten beim Aufbau von Fachwissen, fehlende Laborkapazitäten, eine unterschiedliche Verteilung der Zuständigkeiten zwischen den nationalen Stellen in den Mitgliedstaaten und mangelnde Koordinierung führen zu unzureichender Kontrolle, hohen Nichtkonformitätsquoten und – möglicherweise damit zusammenhängend – zu Misstrauen bei Kunden und Händlern (siehe die Umfrageergebnisse zur Wahrnehmung von Reifenkennzeichnungen als wenig verlässlich, da sie auf Eigenerklärungen beruhen). In Abbildung 1 sind die Nichtkonformitätsquoten für die von der JRC in den Jahren 2021-2024 geprüften Reifen angegeben, die überraschend hoch sind.
+[DE-278] Eine stärkere Beteiligung der Kommission wäre von Vorteil. Eine solche Strategie wird seit 2020 im Bereich der Fahrzeugsicherheit umgesetzt. Während die Mitgliedstaaten hierbei eine zentrale Rolle übernehmen und Prüfungen im Rahmen der Marktüberwachung durchführen, stellt die Kommission eine zweite Kontrollebene sicher und führt unabhängige Prüfungen durch. Die Kommission ist befugt, Fahrzeuge und Fahrzeugteile zu prüfen, direkt Geldbußen gegen Hersteller zu verhängen und EU-weite Rückrufe anzuordnen. Die Typgenehmigung für Reifen fällt in den Zuständigkeitsbereich der Kommission, die Kennzeichnung von Reifen hingegen nicht. Derzeit werden auf EU-Ebene Prüfkampagnen durchgeführt, um die Konformität der auf dem EU-Markt verkauften Reifen zu überprüfen. Diese ergänzen die nationalen Kontrollen und schließen Lücken, wo die nationalen Kapazitäten möglicherweise begrenzt sind. Ein zentraler, koordinierter Ansatz, der auch die Kennzeichnung umfasst, würde Synergien schaffen und Unparteilichkeit gewährleisten, ohne dass Interessenkonflikte entstehen. Darüber hinaus wären die zusätzlichen Kosten für die Überprüfung der Kennzeichnungskonformität gering, da hierfür dieselben Prüfungen zugrunde gelegt werden, die bereits nach der UNECE-Regelung Nr. 117 vorgeschrieben sind.
+[DE-279] (heading) 7.Mögliche Überprüfung und Prüfung durch Dritte
+[DE-280] Die Kommission hat sich bemüht, die Kosten und den Nutzen der obligatorischen Überprüfung der in der Reifenkennzeichnung bereitgestellten Angaben durch unabhängige Dritte zu bewerten, und dabei die Erfahrungen berücksichtigt, die in Bezug auf den in der Verordnung (EG) Nr. 661/2009 vorgesehenen breiter angelegten Rahmen gewonnen wurden.
+[DE-281] Eine Überprüfung durch unabhängige Dritte kann dazu beitragen, Defizite der Marktüberwachungsbehörden bei Budget, Laborkapazitäten, Personal, Koordinierung und erforderlicher Fachkompetenz auszugleichen. Durch die Einbindung unabhängiger Dritter könnte der Zugang zu modernster Laborausrüstung und spezialisiertem Fachpersonal sichergestellt werden. Mehrere Labore haben bereits Erfahrungen mit dem umfassenderen Typgenehmigungsrahmen gemäß der Verordnung (EU) 2019/2144 gesammelt und sind auch bereits für die Durchführung aller Prüftätigkeiten im Rahmen der Reifenkennzeichnungsverordnung akkreditiert. Die Gebühren für Prüfungen und Zertifizierungen durch Dritte können jedoch erheblich sein. In Table sind Richtpreise für die Prüfung der Parameter von Reifen der Klasse C1 gemäß der Reifenkennzeichnungsverordnung in Laboren angegeben, die für Prüfungen nach den Rechtsvorschriften zur Reifentypgenehmigung akkreditiert sind.
+[DE-282] ECE 117 R. Anhang 3 – Reifengeräusch
+[DE-283] 1 100 EUR
+[DE-284] 2 000 EUR
+[DE-285] ECE 117 R. Anhang 5 – Nasshaftung
+[DE-286] 950 EUR
+[DE-287] 1 500 EUR
+[DE-288] ECE 117 R. Anhang 6 (Rollwiderstandskoeffizient) – Rollwiderstand
+[DE-289] 650 EUR
+[DE-290] 1 250 EUR
+[DE-291] ECE 117 R. Anhang 7 (3PMSF) – Leistung auf Schnee
+[DE-292] 3 200 EUR
+[DE-293] 5 500 EUR
+[DE-294] Insgesamt für das Prüfverfahren:
+[DE-295] 5 900 EUR
+[DE-296] 10 250 EUR
+[DE-297] Es gibt zwei Möglichkeiten, diese hohen Kosten für die Überprüfung durch Dritte zu senken:
+[DE-298] (heading) 8.Abstimmung der Prüfmaschinen
+[DE-299] Der Rollwiderstandskoeffizient (RRC), der zur Bestimmung der Energieeffizienzklasse eines Reifens herangezogen wird, wird im Labor mit einer speziellen Prüfmaschine gemessen. Große Hersteller führen ihre eigenen RRC-Prüfungen durch. Einige unabhängige Prüflabore verfügen ebenfalls über eigene Maschinen. Eine regelmäßige Kalibrierung bzw. Neuabstimmung der Prüfmaschinen ist erforderlich, um wiederholbare und konsistente Messergebnisse zu gewährleisten. Einige Nicht-EU-Länder beauftragen eine zentrale Stelle mit der Durchführung dieser Kalibrierungsdienstleistung. Eine entsprechende zentrale EU-Stelle gibt es nicht. Stattdessen wurden eine „virtuelle Referenzmaschine“ und ein entsprechendes Verfahren eingeführt, die in Anhang V der Reifenkennzeichnungsverordnung beschrieben sind. Alle zwei Jahre führt ein Verbund aus elf teilnehmenden Laboren ein ressourcenintensives Ringvergleichsverfahren durch, um die Prüfmaschinen abzustimmen und einen Referenzwert bereitzustellen.
+[DE-300] Die Kommission könnte eine Alternative zu diesem regelmäßig durchzuführenden und aufwendigen Kalibrierungsverfahren des Laborverbunds entwickeln, indem sie ein einziges physisches Referenzlabor einrichtet, gegebenenfalls ergänzt durch eine zweite Ebene unabhängiger Labore, die Herstellern weltweit entsprechende Dienstleistungen anbieten. Die Kosten eines solchen Labors könnten durch Gebühren für Kalibrierungsdienste gedeckt werden. Es sei darauf hingewiesen, dass für die Prüfung des Rollwiderstandskoeffizienten dieselben Prüfmaschinen verwendet werden wie für die Typgenehmigung. Durch die Verwendung derselben Prüfmaschinen wird eine bessere Übereinstimmung zwischen den Messungen für die Reifenkennzeichnung und den Messungen im Rahmen der Typgenehmigung gewährleistet; zugleich werden Doppelprüfungen vermieden.
+[DE-301] (heading) 9.Im Rahmen der Umsetzung festgestellte Probleme
+[DE-302] Während der Umsetzung wurden einige Probleme im Zusammenhang mit der Reifenkennzeichnungsverordnung festgestellt, von denen die meisten durch eine Änderung der Anhänge dieser Verordnung behoben werden könnten. Die relevantesten Problemstellungen und mögliche Lösungsansätze werden nachstehend dargestellt.
+[DE-303] (heading) 9.1.Werbematerial, Kataloge, Fahrzeugangebote
+[DE-304] Die Reifenkennzeichnungsverordnung enthält keine näheren Vorgaben zu Format, Größe und Modalitäten der Darstellung der Reifenkennzeichnung in Katalogen, Online-Shops, Werbematerialien oder Fahrzeugangeboten. Die einzige Vorgabe ist, dass die Größe mindestens 75 x 100 mm betragen sollte. Das Fehlen entsprechender Detailvorgaben hat einerseits zu Rechtsunsicherheit und andererseits zu weitverbreiteten Verstößen gegen die Konformitätsanforderungen geführt. Eine praktikable Lösung, die in anderen delegierten Rechtsakten zur Energieverbrauchskennzeichnung in einem gesonderten Anhang vorgesehen ist, besteht in der Möglichkeit, eine vereinfachte Kennzeichnung im Kleinformat in Form eines „Klassenpfeils mit Skala“ zu verwenden, gegebenenfalls in Verbindung mit einem „verschachtelten Anzeigemechanismus“ für Online-Seiten. Abbildung 10 zeigt beispielhaft, wie eine solche Kennzeichnung bei Reifen verwendet werden könnte.
+[DE-305] (heading) 9.2.Unzureichende Parameter in EPREL zur Auswahl von Reifen
+[DE-306] Anhang III der Reifenkennzeichnungsverordnung enthält eine Auflistung der in EPREL hochzuladenden Daten: Die Beschreibung ist sehr allgemein gehalten, und einige wesentliche Parameter werden nicht aufgeführt, sodass die öffentlich verfügbaren Informationen für wichtige Anwendungsszenarien unter realen Bedingungen unzureichend sind. Die meisten fehlenden Parameterwerte können in EPREL angegeben werden, allerdings nur auf freiwilliger Basis. Dies schränkt die Nutzbarkeit von EPREL als Entscheidungsgrundlage ein, beispielsweise für Flottenmanager im Güterverkehr oder für Fahrzeughersteller bei der Auswahl von Reifen für die Erstausrüstung. Die verpflichtende Erfassung aller für die Kaufentscheidung relevanten Parameter würde entsprechende Entscheidungen der Kunden erleichtern und das Einsparpotenzial der Reifenkennzeichnung besser ausschöpfen, indem die Möglichkeiten der Digitalisierung und von EPREL umfassend genutzt werden. Darüber hinaus ist nicht ohne Weiteres erkennbar, welche Reifen die Kriterien der EU-Taxonomie erfüllen. Eine spezielle Filterfunktion könnte hier Abhilfe schaffen.
+[DE-307] (heading) 9.3.Unzureichende Informationen zur Durchführung von Konformitätsprüfungen
+[DE-308] Anhang VI der Reifenkennzeichnungsverordnung enthält eine Auflistung der für den Konformitätsteil von EPREL erforderlichen Informationen. Die Auflistung ist allgemein gehalten und stellt in der Praxis ein Hindernis für eine wirksame Konformitätskontrolle dar, insbesondere in den Ländern, in denen die Zuständigkeiten für die Typgenehmigung und die Reifenkennzeichnung voneinander getrennt sind. Eine Angleichung des Formats der in EPREL für die Reifenkennzeichnung anzugebenden Parameter an das für die Energiekennzeichnung verwendete Format würde dieses Problem lösen. Die mangelnde Klarheit führt zudem zu unterschiedlichen Auslegungen und zu einem erheblichen Aufwand für die Marktüberwachungsbehörden, da diese die Unterlagen bei den Lieferanten anfordern müssen, anstatt sie in EPREL abrufen zu können. Da grundsätzlich jeder einzelne Reifen einer Reifenfamilie geprüft werden muss, sofern die auf der Reifenkennzeichnung angegebene Klasse nicht dem „ungünstigsten Fall“ entspricht, würde die Verfügbarkeit der Prüfberichte eine Vereinfachung der Konformitätskontrollen ermöglichen und zugleich die Kosten sowie den Verwaltungsaufwand für die Mitgliedstaaten verringern.
+[DE-309] (heading) 9.4.Begrenzte Differenzierung zwischen den Leistungsklassen
+[DE-310] Die Leistungsgrenzwerte für Reifen sind in den UNECE-Regelungen festgelegt. Diese werden regelmäßig überprüft und aktualisiert. Im Allgemeinen gelten die aktualisierten Anforderungen zunächst für neue Reifentypen, die nach Inkrafttreten der Grenzwerte typgenehmigt werden, und später für bestehende Typen.
+[DE-311] Der technische Fortschritt hat es ermöglicht, in den Typgenehmigungsvorschriften strengere Anforderungen festzulegen, wodurch Reifen der schlechtesten Klassen vom Markt ausgeschlossen wurden. Bei der Überarbeitung der Reifenkennzeichnungsverordnung wurden die Klassen jedoch weder neu skaliert noch angepasst. Infolgedessen werden inzwischen sämtliche Reifen lediglich drei oder vier Klassen für Rollwiderstand und Nasshaftung zugeordnet. Diese eingeschränkte Bandbreite mindert das Interesse der Kunden an der Reifenkennzeichnung und verringert zugleich den Innovationsanreiz für Lieferanten, ihre Produkte von denen der Wettbewerber abzuheben. Bis zu einer künftigen Neuskalierung könnte dieses Problem dadurch abgemildert werden, dass die Lieferanten verpflichtet werden, im öffentlich zugänglichen Teil von EPREL den zur Einstufung gemessenen oder geschätzten Rollwiderstandskoeffizienten (RRC) und den Nasshaftungskennwert (WGI) anzugeben, wie dies für das externe Rollgeräusch bereits vorgeschrieben ist. Dadurch könnten gewerbliche Abnehmer und andere interessierte Nutzer mithilfe von EPREL auch zwischen Produkten innerhalb derselben Klasse differenzieren.
+[DE-312] (heading) 10.Schlussfolgerung
+[DE-313] Die überarbeitete Reifenkennzeichnungsverordnung hat seit 2021 zu messbaren Verbesserungen der Reifenleistung geführt, insbesondere zu einer Verringerung des Rollwiderstands um 5,1 % und einer Verbesserung der Nasshaftung um 2,4 % bei Reifen der Klasse C1 gegenüber dem BaU-Szenario. Bei Reifen der Klassen C2 und C3 wurden ähnliche Trends festgestellt. Bei Letzteren hat sich der Rollwiderstand sogar um 7,3 % verbessert. Der Markt hat sich somit in Richtung leistungsfähigerer Reifen entwickelt; inzwischen sind mehr Modelle verfügbar, die bei sämtlichen Parametern die Bestbewertung A erreichen.
+[DE-314] Das Bewusstsein der Verbraucher für die Kennzeichnung und ihr Vertrauen in deren Aussagekraft sind jedoch weiterhin begrenzt, was unter anderem auf eine uneinheitliche Durchsetzung der Vorschriften und die Abhängigkeit von Eigenerklärungen zurückzuführen ist. Die Marktüberwachung scheint für die Mitgliedstaaten keine Priorität darzustellen. Sie erfordert besondere Fachkenntnisse und spezielle Prüfmittel, ist in der Durchführung aufwendig und weist bei tatsächlicher Durchführung hohe Nichtkonformitätsquoten auf. Dies macht deutlich, dass die Koordinierung, die Ressourcen und das Fachwissen sowohl auf nationaler als auch auf EU-Ebene gestärkt werden müssen. Zwar könnten Überprüfungen und Prüfungen durch Dritte einige der derzeitigen Mängel bei der Marktüberwachung beheben, doch wäre dies mit erheblichen Kosten verbunden. Das derzeitige alle zwei Jahre durchzuführende Verfahren zur Abstimmung der Prüfmaschinen ist umständlich und mit erheblichem Aufwand verbunden. Ein zentrales Referenzlabor, das möglicherweise von der Kommission bzw. der JRC betrieben wird, könnte das Verfahren vereinfachen und eine höhere Stabilität gewährleisten. Die entstehenden Kosten könnten durch die unmittelbare Erbringung von Abstimmungsdienstleistungen gedeckt werden. Die Prüfmaschinen könnten sowohl für Konformitätsprüfungen im Rahmen der Reifenkennzeichnung als auch nach der UNECE-Regelung Nr. 117 eingesetzt werden.
+[DE-315] EPREL ist ein wertvolles Instrument; da jedoch keine Verpflichtung zur Eingabe von Daten in relevante Datenfelder besteht, ist seine Nutzbarkeit für Verbraucher, Flottenmanager und Beschaffungsverantwortliche begrenzt. Unterdessen verzögern sich die Fortschritte bei der Kennzeichnung für Abrieb und Laufleistung, da es keine standardisierten Prüfverfahren gibt. Die laufenden Arbeiten bei der UNECE könnten jedoch bis 2027 zu entsprechenden Lösungen führen.
+[DE-316] Darüber hinaus hat die Umsetzung der Reifenkennzeichnungsverordnung weitere Mängel aufgezeigt, darunter das Fehlen einer Definition für einen Mechanismus für „geschachtelte“ Anzeigen der Reifenkennzeichnung. Die Konzentration der Reifenmodelle in den drei besten Klassen beim Rollwiderstand und insbesondere bei der Nasshaftung sowie in lediglich zwei Leistungsklassen beim externen Rollgeräusch mindert das Interesse der Kunden an der Reifenkennzeichnung.
+[DE-317] Die Änderungen des parallel zu diesem Bericht vorgelegten Omnibusvorschlags zielen darauf ab, einige dieser Mängel wirksamer zu beheben und zugleich die Einhaltung der Vorschriften für Lieferanten und Händler nach Möglichkeit zu vereinfachen. Bestimmte Fragen – etwa im Zusammenhang mit Laufleistung, Abrieb, Runderneuerung, Abstimmung der Prüfmaschinen und Prüfungen zur Konformitätsüberprüfung – können jedoch erst behandelt werden, wenn die zusätzlichen Vorarbeiten weiter vorangeschritten sind.
+
+## FR  http://publications.europa.eu/resource/cellar/31db8a21-6fae-11f1-ae88-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Rapport sur la mise en oeuvre du règlement (UE) 2020/740 sur l’étiquetage des pneumatiques en relation avec l’efficacité en carburant et d’autres paramètres
+[FR-01] (heading) 1.Introduction
+[FR-02] (heading) 1.1.Contexte politique et juridique
+[FR-03] Les pneumatiques constituent un composant essentiel de tout véhicule routier. La résistance au roulement des pneumatiques a une incidence directe sur la consommation d’énergie du véhicule. Encourager la demande, le développement et la production de pneumatiques plus efficaces peut donc réduire les coûts de carburant, les émissions et les importations de combustibles fossiles, ou augmenter l’autonomie des véhicules électriques en limitant l’électricité nécessaire par kilomètre parcouru. Le premier acte officiel de l’Union sur des pneumatiques efficaces a été adopté à la suite de la crise pétrolière de 1973, recommandant aux États membres «d’encourager l’équipement des véhicules, y compris des véhicules lourds, de pneumatiques à carcasse radiale» ().
+[FR-04] Cinquante ans plus tard, si les pneumatiques à carcasse radiale sont devenus la technologie par défaut, le transport routier représente toujours une part importante de la consommation d’énergie finale totale de l’UE (environ un quart) et la grande majorité de cette énergie provient toujours du pétrole. Dans le même temps, l’innovation dans la conception et les matériaux des pneumatiques a rendu possibles de nouveaux gains d’efficacité. Selon les estimations, le remplacement des pneumatiques à haute résistance au roulement par des pneumatiques à faible résistance au roulement pourrait réduire la consommation moyenne d’énergie des voitures particulières d’environ 2 % (). Pour les véhicules utilitaires lourds, la résistance au roulement des pneumatiques est beaucoup plus importante et le potentiel de gains d’efficacité est plus élevé: la résistance au roulement influence jusqu’à un tiers de la consommation d’énergie des camions diesel et plus de la moitié de la consommation d’énergie des modèles électriques plus efficaces ().
+[FR-05] Par ailleurs, un autre paramètre des pneumatiques, à savoir l’adhérence sur sol mouillé, est essentiel pour la sécurité, car il détermine la distance de freinage d’un véhicule. L’adhérence sur sol mouillé et la résistance au roulement sont des paramètres qui se concurrencent et, au moment de choisir un type de pneumatique à acheter, des compromis peuvent s’imposer entre la sécurité et la performance énergétique. Pour pouvoir prendre des décisions d’achat en connaissance de cause, les clients devraient donc disposer d’informations sur les deux paramètres. À cette fin, le premier règlement de l’UE sur l’étiquetage des pneumatiques a été adopté en 2009 et révisé en 2020. Les étiquettes des pneumatiques fournissent des informations faciles à comprendre afin de stimuler la demande et l’offre concurrentielle de pneumatiques de meilleure qualité.
+[FR-06] Les bases juridiques du règlement sur l’étiquetage des pneumatiques sont les articles 114 et 194 du traité sur le fonctionnement de l’Union européenne. Le champ d’application du règlement couvre les pneumatiques pour les véhicules particuliers (C1), les véhicules utilitaires légers (C2) ainsi que les poids lourds et les autobus (C3) (). Le règlement sur l’étiquetage des pneumatiques va de pair avec les exigences minimales de performance fixées dans d’autres actes législatifs. La législation relative à l’homologation de type, en particulier le règlement nº 117 de la CEE-ONU, établit les normes minimales de performance les plus importantes pour les pneumatiques mis sur le marché de l’UE en ce qui concerne la résistance au roulement, l’adhérence sur sol mouillé, le bruit, l’adhérence sur la neige et l’adhérence sur le verglas. Des normes de performance minimales pertinentes sont également fixées dans les règlements CEE-ONU nº 30 (pneumatiques C1), nº 54 (pneumatiques C2 et C3) et nº 172 (pneumatiques rechapés). Bien qu’aucune législation de l’UE en matière d’écoconception n’ait encore été adoptée pour les pneumatiques, ces derniers sont inclus dans le plan de travail 2025-2030 sur l’écoconception et l’étiquetage énergétique ().
+[FR-07] (heading) 1.2.Principales modifications apportées en 2020 par la révision du règlement sur l’étiquetage des pneumatiques
+[FR-08] Les principales modifications introduites par la révision de 2020 visaient:
+[FR-09] (heading) 1.3.Champ d’application du présent rapport
+[FR-10] L’article 15 du règlement de l’UE sur l’étiquetage des pneumatiques impose à la Commission de procéder à une évaluation du règlement et de soumettre un rapport au Parlement européen, au Conseil et au Comité économique et social européen. Le rapport a pour objectif d’évaluer «dans quelle mesure le [...] règlement et les actes délégués adoptés en vertu de celui-ci ont effectivement amené les utilisateurs finaux à choisir des pneumatiques plus performants, en tenant compte de l’incidence [...] sur les entreprises, la consommation de carburant, la sécurité, les émissions de gaz à effet de serre, la sensibilisation des consommateurs et les activités de surveillance du marché. Le rapport examine également les coûts et avantages de la vérification obligatoire par des tiers indépendants des informations fournies sur l’étiquette des pneumatiques, en tenant compte de l’expérience acquise dans le cadre plus large établi par le règlement (CE) nº 661/2009».
+[FR-11] Le présent rapport aborde les thèmes suivants:
+[FR-12] Certains aspects sont étudiés dans le cadre de l’analyse d’impact accompagnant la proposition de simplification omnibus relative à la législation sur les produits efficaces sur le plan énergétique adoptée parallèlement au présent rapport et à l’analyse sous-jacente, sur lesquels elle s’appuie. Un rapport distinct sur la mise en œuvre du règlement sur l’étiquetage énergétique [règlement (UE) 2017/1369] est adopté parallèlement au présent rapport.
+[FR-13] (heading) 1.4.Base analytique
+[FR-14] Le présent rapport s’appuie sur plusieurs sources de données et de contributions, notamment:
+[FR-15] (heading) 2.La nouvelle conception de l’étiquette des pneumatiques
+[FR-16] Une étude à l’appui du réexamen réalisée en 2018 () a révélé que l’étiquette des pneumatiques n’avait pas atteint son plein potentiel parce que les utilisateurs finaux n’étaient pas suffisamment informés de son existence et que son utilisation n’était pas correctement imposée par les autorités de surveillance du marché. L’étude a également montré que certains facteurs intrinsèques entravaient le succès de l’étiquette, tels qu’une subdivision peu claire des classes de performance, des informations inexactes et incomplètes et un manque de confiance dans ce que certains répondants considéraient comme une autodéclaration.
+[FR-17] La législation actualisée sur l’étiquetage des pneumatiques s’applique depuis le 1er mai 2021. La Figure 1 compare l’étiquette initiale et l’étiquette révisée. La nouvelle étiquette comporte plusieurs éléments nouveaux:
+[FR-18] (heading) 3.Connaissance, utilisation et compréhension de l’étiquette des pneumatiques par les consommateurs
+[FR-19] La compréhension de l’étiquette des pneumatiques par les consommateurs a été testée dans le cadre d’une enquête menée auprès de ces derniers. Les principales conclusions sont résumées ci-dessous.
+[FR-20] TYPE
+[FR-21] Classe
+[FR-22] Calibre
+[FR-23] Marque
+[FR-24] Calibre
+[FR-25] Figure 2. Consommateurs estimant comprendre les éléments d’étiquetage des pneumatiques [niveau de référence = tous les répondants (n = 4 590)].
+[FR-26] Comme le montre la figure 2, la plupart des consommateurs estiment que l’étiquette des pneumatiques est facile à comprendre. Seuls 9 à 18 % des répondants font état de difficultés liées à un élément spécifique. Une grande majorité d’entre eux considèrent que tous les éléments actuels de l’étiquette sont pertinents, en particulier l’adhérence sur sol mouillé (94 %). La plupart des répondants (78 %) estiment que la quantité d’informations figurant sur l’étiquette est appropriée. D’autres paramètres qui ne figurent pas actuellement sur l’étiquette, tels que le kilométrage, ont été jugés d’une pertinence égale voire supérieure. Le bruit et les rejets de microplastiques sont considérés comme moins importants ou ayant une faible influence sur le choix des consommateurs ().
+[FR-27] L’enquête confirme les résultats d’une étude de 2019 () et conclut que l’étiquette joue un rôle significatif pour guider les consommateurs et les acheteurs professionnels qui la consultent. Environ 80 % des deux groupes ont déclaré que l’étiquette les aidait à sélectionner des pneumatiques plus efficaces ou plus sûrs.
+[FR-28] Les revendeurs et les distributeurs de pneumatiques connaissent bien l’étiquette et en ont généralement une opinion favorable, ce qui ne se traduit pas systématiquement par un usage proactif lors des ventes. La moitié des vendeurs interrogés déclarent n’évoquer l’étiquette que si le consommateur les y incite. Un vendeur sur six déconseille aux clients de se fier à l’étiquette, en soulignant qu’elle repose uniquement sur une autodéclaration; ils fondent plutôt leurs recommandations sur les marges bénéficiaires, les remises, les incitations, la disponibilité des stocks ou le budget des clients.
+[FR-29] Figure 3. Perception de l’étiquette des pneumatiques par les revendeurs et les distributeurs de pneumatiques [base de référence = tous les répondants (n = 201)].
+[FR-30] Environ la moitié des concessionnaires automobiles voient peu d’intérêt à inclure des étiquettes de pneumatiques pour toutes les options disponibles dans les offres d’achat de véhicules, en raison du faible intérêt du client au moment de la vente ou parce que ce dernier n’a pas la possibilité de choisir (). Par conséquent, ces concessionnaires estiment que les exigences actuelles représentent une charge disproportionnée et suggèrent qu’une version plus succincte ou simplifiée de l’étiquette devrait pouvoir être utilisée dans les offres d’achat ().
+[FR-31] Le site web EPREL est reconnu comme une source précieuse d’informations supplémentaires par les consommateurs, les acheteurs professionnels, les revendeurs et les distributeurs qui en ont connaissance, bien que son utilisation réelle semble limitée. Toutefois, des informations sur certains paramètres importants font actuellement défaut dans la base de données (). Certains revendeurs font observer que le site EPREL simplifie leur travail, car il réduit leur dépendance à l’égard des fournisseurs pour obtenir des informations. Certains revendeurs ont intégré des interfaces de programmation d’applications (API) pour relier directement leurs sites web à EPREL, ce qui permet l’affichage automatique des étiquettes des pneumatiques et des fiches d’information sur le produit dans la langue appropriée.
+[FR-32] (heading) 4.Évolution du marché
+[FR-33] Les progrès technologiques ont permis d’améliorer simultanément la résistance au roulement et l’adhérence sur sol mouillé, tandis que la législation parallèle de la CEE-ONU a interdit les pneumatiques qui auraient appartenu aux classes de résistance au roulement F et G. Cette tendance se poursuit et, en particulier pour les pneumatiques C1, les exigences de la CEE-ONU ne permettront pas la mise sur le marché de nouveaux pneumatiques de classe E et de la plupart des pneumatiques de classe D. En conséquence, l’échelle actuelle offre une différenciation limitée pour les choix d’achat et incite moins les fabricants à innover. De même, en ce qui concerne le bruit, tous les pneumatiques relevaient déjà des classes A et B avant l’entrée en vigueur du règlement.
+[FR-34] Le règlement sur l’étiquetage des pneumatiques impose aux fournisseurs d’enregistrer les pneumatiques dans EPREL avant de les mettre sur le marché. En 2025, EPREL avait répertorié près de 230 000 types de pneumatiques: 81 % de classe C1, 10 % de classe C2 et 9 % de classe C3. Les paramètres de ces enregistrements sont présentés ci-dessous.
+[FR-35] (heading) 4.1.Pneumatiques C1
+[FR-36] (heading) 4.1.1.Résistance au roulement
+[FR-37] La figure 2 montre la résistance au roulement moyenne estimée des pneumatiques C1, sur la base des classes d’étiquettes et de la date de mise sur le marché (). La ligne en pointillés montre le scénario de statu quo extrapolé à 2024 sur la base des modèles enregistrés dans EPREL de 2015 à 2021, avec des progrès modestes pour les nouveaux types de pneumatiques mis sur le marché.
+[FR-38] La résistance moyenne au roulement des nouveaux pneumatiques mis sur le marché depuis 2021 semble s’être considérablement améliorée (). On estime que la résistance au roulement des pneumatiques C1 a diminué de 5,1 % depuis 2021 par rapport au statu quo.
+[FR-39] (heading) 4.1.2.Adhérence sur sol mouillé
+[FR-40] La Figure 5 indique l’adhérence moyenne estimée sur sol mouillé des pneumatiques C1. Bien que l’évolution soit moins prononcée, les performances en matière d’adhérence sur sol mouillé semblent également s’être améliorées par rapport au statu quo pour les pneumatiques mis sur le marché après 2021 ().
+[FR-41] On estime que les performances en matière d’adhérence sur sol mouillé se sont améliorées d’environ 2,4 % par rapport au statu quo. Il en résulte des distances de freinage plus courtes sur route mouillée.
+[FR-42] (heading) 4.1.3.Bruit de roulement externe
+[FR-43] La Figure 6 indique le bruit externe moyen estimé, sur la base de la valeur déclarée. Le bruit n’a légèrement augmenté que jusqu’en 2018, probablement en raison d’un compromis avec l’adhérence sur sol mouillé (qui s’est considérablement améliorée) et d’une tendance à équiper les nouveaux modèles de voitures de pneumatiques présentant un rapport d’aspect plus élevé. Il n’y a pas de divergence perceptible par rapport au statu quo.
+[FR-44] (heading) 4.2.Pneumatiques C2 et C3
+[FR-45] Des tendances similaires à celles observées pour les pneumatiques C1 ont été relevées pour les pneumatiques C2 et C3. Pour les pneumatiques C3, une amélioration de la résistance au roulement d’environ 7,3 % a été constatée par rapport au statu quo. D’autres facteurs peuvent avoir contribué aux progrès démontrés par les données EPREL. L’attention accrue accordée à la sécurité et l’augmentation de la part des véhicules électriques sur les routes pourraient avoir stimulé l’amélioration de la résistance au roulement ().
+[FR-46] Bien que la résistance au roulement, l’adhérence sur sol mouillé et le bruit soient des paramètres interdépendants mais antagonistes, il est possible de les améliorer simultanément. En 2025, plusieurs fabricants proposaient des pneumatiques de classe A pour les trois paramètres.
+[FR-47] Part des nouveaux modèles: 5 - 10 % > 10 %
+[FR-48] C1
+[FR-49] Résistance au roulement
+[FR-50] 2015
+[FR-51] A
+[FR-52] B
+[FR-53] C
+[FR-54] D
+[FR-55] E
+[FR-56] Adhérence sur sol mouillé
+[FR-57] A
+[FR-58] 0,0 %
+[FR-59] 0,5 %
+[FR-60] 2,0 %
+[FR-61] 2,3 %
+[FR-62] 0,0 %
+[FR-63] 4,8 %
+[FR-64] B
+[FR-65] 0,0 %
+[FR-66] 1,9 %
+[FR-67] 19,8 %
+[FR-68] 11,6 %
+[FR-69] 0,7 %
+[FR-70] 34,0 %
+[FR-71] C
+[FR-72] 0,0 %
+[FR-73] 0,5 %
+[FR-74] 21,0 %
+[FR-75] 22,5 %
+[FR-76] 2,5 %
+[FR-77] 46,6 %
+[FR-78] D
+[FR-79] 0,0 %
+[FR-80] 0,1 %
+[FR-81] 2,6 %
+[FR-82] 9,6 %
+[FR-83] 0,7 %
+[FR-84] 12,9 %
+[FR-85] E
+[FR-86] 0,0 %
+[FR-87] 0,0 %
+[FR-88] 0,2 %
+[FR-89] 0,8 %
+[FR-90] 0,7 %
+[FR-91] 1,7 %
+[FR-92] 0,0 %
+[FR-93] 3,0 %
+[FR-94] 45,7 %
+[FR-95] 46,7 %
+[FR-96] 4,6 %
+[FR-97] C1
+[FR-98] Résistance au roulement
+[FR-99] 2020
+[FR-100] A
+[FR-101] B
+[FR-102] C
+[FR-103] D
+[FR-104] E
+[FR-105] Adhérence sur sol mouillé
+[FR-106] A
+[FR-107] 0,7 %
+[FR-108] 1,7 %
+[FR-109] 7,5 %
+[FR-110] 2,9 %
+[FR-111] 0,0 %
+[FR-112] 12,8 %
+[FR-113] B
+[FR-114] 1,4 %
+[FR-115] 2,4 %
+[FR-116] 18,9 %
+[FR-117] 16,4 %
+[FR-118] 0,9 %
+[FR-119] 40,0 %
+[FR-120] C
+[FR-121] 0,1 %
+[FR-122] 0,7 %
+[FR-123] 11,2 %
+[FR-124] 23,6 %
+[FR-125] 0,5 %
+[FR-126] 36,1 %
+[FR-127] D
+[FR-128] 0,0 %
+[FR-129] 0,2 %
+[FR-130] 1,4 %
+[FR-131] 6,6 %
+[FR-132] 0,5 %
+[FR-133] 8,7 %
+[FR-134] E
+[FR-135] 0,0 %
+[FR-136] 0,3 %
+[FR-137] 0,7 %
+[FR-138] 0,3 %
+[FR-139] 1,2 %
+[FR-140] 2,4 %
+[FR-141] 2,2 %
+[FR-142] 5,3 %
+[FR-143] 39,6 %
+[FR-144] 49,8 %
+[FR-145] 3,2 %
+[FR-146] C1
+[FR-147] Résistance au roulement
+[FR-148] 2024
+[FR-149] A
+[FR-150] B
+[FR-151] C
+[FR-152] D
+[FR-153] E
+[FR-154] Adhérence sur sol mouillé
+[FR-155] A
+[FR-156] 1,1 %
+[FR-157] 5,1 %
+[FR-158] 9,5 %
+[FR-159] 3,6 %
+[FR-160] 0,0 %
+[FR-161] 19,4 %
+[FR-162] B
+[FR-163] 2,2 %
+[FR-164] 6,6 %
+[FR-165] 24,9 %
+[FR-166] 7,7 %
+[FR-167] 0,6 %
+[FR-168] 42,1 %
+[FR-169] C
+[FR-170] 0,3 %
+[FR-171] 1,3 %
+[FR-172] 17,6 %
+[FR-173] 7,5 %
+[FR-174] 0,4 %
+[FR-175] 27,2 %
+[FR-176] D
+[FR-177] 0,2 %
+[FR-178] 0,6 %
+[FR-179] 3,7 %
+[FR-180] 4,9 %
+[FR-181] 0,5 %
+[FR-182] 9,9 %
+[FR-183] E
+[FR-184] 0,0 %
+[FR-185] 0,1 %
+[FR-186] 1,1 %
+[FR-187] 0,1 %
+[FR-188] 0,1 %
+[FR-189] 1,4 %
+[FR-190] 3,9 %
+[FR-191] 13,8 %
+[FR-192] 56,8 %
+[FR-193] 23,9 %
+[FR-194] 1,6 %
+[FR-195] La Figure 7 illustre l’évolution de la résistance au roulement et de l’adhérence sur sol mouillé au cours de la dernière décennie. Les tableaux représentent la proportion relative de modèles de pneumatiques en 2015, 2020 et 2024 pour chaque combinaison de paramètres.
+[FR-196] Au cours de cette période, les modèles mis sur le marché se sont déplacés vers le coin supérieur gauche, améliorant à la fois la résistance au roulement et l’adhérence sur sol mouillé. Le segment le plus important passe d’une combinaison constituée d’une résistance au roulement notée D et d’une adhérence sur sol mouillé notée C pour 2015 et 2020 à des paramètres notés respectivement C et B en 2024.
+[FR-197] (heading) 5.Actes délégués
+[FR-198] L’article 13 du règlement sur l’étiquetage des pneumatiques habilite la Commission à adopter des actes délégués en vue:
+[FR-199] (heading) 5.1.Pneumatiques rechapés
+[FR-200] Les pneumatiques rechapés sont des pneumatiques usagés qui sont remanufacturés avec une nouvelle bande de roulement remplaçant celle usée afin de leur donner une deuxième, voire une troisième vie. Le rechapage entraîne une réduction de près des deux tiers des matériaux et de l’énergie utilisés, ainsi que des émissions de GES qui y sont liées. En 2022, trois organisations du secteur, l’ETRMA, l’ETRTO et BIPAVER, ont présenté à la Commission une proposition () pour l'étiquetage des pneumatiques C3 rechapés. La Commission a réalisé une étude technique préliminaire et a commencé à préparer la base analytique d’une proposition. Les parties prenantes ont été consultées et des travaux sont en cours.
+[FR-201] (heading) 5.2.Abrasion et kilométrage
+[FR-202] Comme indiqué au chapitre 3, et à la suite de deux enquêtes menées auprès des consommateurs dans plusieurs pays, un indicateur de la durée de vie utile potentielle (ou «kilométrage») des pneumatiques renforcerait l’intérêt des clients pour l’étiquette des pneumatiques: tout comme la résistance au roulement, il s’agit d’un indicateur d’économies, qui pourrait compenser un coût d’achat initial plus élevé des pneumatiques de remplacement. Aucune méthode d’essai appropriée pour mesurer l’abrasion des pneumatiques et le kilométrage n’était disponible jusqu’à récemment, de sorte que la Commission n’a pas pu prendre de mesures pour introduire des exigences en matière d’information (au titre de l’article 13, paragraphe 3).
+[FR-203] Des travaux sont en cours au sein de l’équipe spéciale de la CEE-ONU sur l’abrasion des pneumatiques (TF-TA) () afin de définir des méthodes d’essai d’abrasion pour les pneumatiques C1, C2 et C3. L’essai d’abrasion C1 de la CEE-ONU () comprend deux méthodes: une méthode d’essai en convoi de véhicules sur route, appliquée dans des conditions météorologiques et climatiques limitées, et une méthode sur tambour en laboratoire (). La première méthode couvre 8 000 km sur la voie publique ouverte (). Les travaux relatifs aux pneumatiques C2 et C3 sont en cours et des conclusions sont attendues en 2027 pour les pneumatiques C2, puis plus tard pour les pneumatiques C3.
+[FR-204] La Commission a encouragé l’équipe TA-TF à mettre au point un indicateur lié à l’usure des pneumatiques afin d’évaluer le potentiel kilométrique (), étant donné que l’activité s’est concentrée, jusqu’à présent, uniquement sur la fixation d’exigences minimales en matière d’abrasion. Entre-temps, un seuil limite pour les pneumatiques C1 a été fixé dans le règlement Euro 7.
+[FR-205] Exigences applicables
+[FR-206] Pneumatiques C1
+[FR-207] Pneumatiques C2
+[FR-208] Pneumatiques C3
+[FR-209] Nouveaux modèles de pneumatiques à partir du:
+[FR-210] 1er juillet 2028
+[FR-211] 1er avril 2030
+[FR-212] 1er avril 2032
+[FR-213] Tous les modèles de pneumatiques à partir du:
+[FR-214] 1er juillet 2030
+[FR-215] 1er avril 2032
+[FR-216] 1er avril 2034
+[FR-217] Modèles non conformes sur le marché jusqu’au:
+[FR-218] 30 juin 2032
+[FR-219] 31 mars 2034
+[FR-220] 31 mars 2036
+[FR-221] (heading) 5.3.Autres aspects
+[FR-222] L’étiquetage des pneumatiques rechapés nécessiterait de modifier plusieurs annexes du règlement sur l’étiquetage des pneumatiques. En outre, le règlement sur l’étiquetage des pneumatiques manque également de clarté ou d’exigences détaillées à certains égards (étiquettes imbriquées, paramètres publics, documentation de conformité). Cette situation est source d’incertitude pour les fournisseurs et les revendeurs de pneumatiques et de véhicules et complique la mise en conformité (). L’alignement sur la législation relative aux produits liés à l’énergie étiquetés résoudrait la plupart des problèmes.
+[FR-223] (heading) 6.Surveillance du marché et contrôle de l’application de la législation
+[FR-224] Le règlement (CE) nº 765/2008 () définit la procédure de vérification de la conformité par les autorités nationales de surveillance du marché pour l’étiquetage des pneumatiques et pour la surveillance transfrontière du marché. Le règlement (UE) 2019/1020 () sur la surveillance du marché et la conformité des produits a modifié le règlement (CE) nº 765/2008, en élargissant son champ d’application et en alignant les définitions et les règles d’accréditation pour les installations d’essai.
+[FR-225] En outre, le règlement sur l’étiquetage des pneumatiques impose certaines obligations aux fournisseurs (fabricants, importateurs et mandataires) et aux revendeurs ou distributeurs, y compris l’obligation de coopérer avec les autorités de surveillance du marché et de prendre des mesures immédiates en cas de non-conformité. Des exigences spécifiques sont fixées pour les fournisseurs de services d’hébergement sur l’internet.
+[FR-226] Les pneumatiques sont des produits complexes, essentiels à la sécurité. L’évaluation de la qualité et de la conformité des pneumatiques nécessite des compétences et une expertise spécifiques. Pour vérifier les performances, les autorités de surveillance du marché ont besoin d’équipements spécialisés et coûteux ainsi que de terrains ou de pistes d’essai spécifiques.
+[FR-227] La plupart des tests de performance et de conformité effectués par les autorités de surveillance du marché portent actuellement sur des appareils (réfrigérateurs, lave-linge, ampoules électriques), et très peu de ces autorités disposent d’une expertise et d’une expérience spécifiques dans le domaine des pneumatiques. De nombreux pays ne consacrent que des ressources humaines et financières limitées au contrôle de la conformité, de sorte que la plupart n’effectuent que des contrôles sur des aspects formels. En outre, dans environ la moitié des États membres, les compétences en matière d’étiquetage et d’homologation sont réparties entre différentes autorités, qui ne coordonnent que très peu, voire pas du tout, leurs activités, bien que les équipements et les procédures d’essai utilisés soient les mêmes.
+[FR-228] Plusieurs États membres qui, eux, procèdent à des contrôles, font état de taux de non-conformité élevés. L’Irlande a communiqué des résultats pour 36 modèles de pneumatiques dans l’ICSMS (); elle a constaté que seuls 33 % étaient conformes en 2024 et 51 % en 2025. L’Allemagne a communiqué des résultats pour 60 modèles de pneumatiques testés; elle a constaté que 37 % étaient conformes en 2023 et 58 % en 2024. Les autorités nationales de surveillance du marché procèdent généralement selon une approche fondée sur les risques, ce qui signifie que les taux de non-conformité constatés ne sont pas nécessairement représentatifs des moyennes du marché. Toutefois, les données issues des essais effectués par le JRC font également apparaître des taux de non-conformité très élevés. En ce qui concerne les pneumatiques entrant sur le marché de l’UE, les contrôles douaniers aux frontières extérieures de l’UE restent limités et, par conséquent, le nombre de cas de non-conformité détectés est faible.
+[FR-229] En vertu du règlement sur l’étiquetage des pneumatiques, les États membres sont tenus d’établir des règles relatives à des sanctions effectives, proportionnées et dissuasives, ainsi que de mettre en place des mécanismes d’exécution applicables aux violations du règlement, et d’informer la Commission de ces règles au plus tard le 1er mai 2021. La liste des sanctions notifiées a été publiée sur le portail des produits économes en énergie ().
+[FR-230] (heading) 6.1.Homologation et étiquetage des pneumatiques
+[FR-231] L’homologation n’est pas effectuée sur chaque modèle de pneumatique, mais uniquement au niveau de la «famille de pneumatiques» et sur la base du scénario le plus défavorable, pour chacun des paramètres réglementés. Par exemple, pour la résistance au roulement, parmi les pneumatiques ayant la même sculpture de bande de roulement, mais des rapports d’aspect différents, celui présentant l’indice de charge le plus faible et le rapport d’aspect le plus élevé est considéré comme le pneu représentatif du scénario le plus défavorable. En d’autres termes, sur 10 ou 20 pneumatiques de la même famille et présentant la même sculpture de bande de roulement, un seul est soumis à des essais de résistance au roulement, un autre pour l’adhérence sur sol mouillé et éventuellement un autre pour le bruit.
+[FR-232] En ce qui concerne l’étiquetage des pneumatiques, tous les modèles d’une famille de pneumatiques sont en principe testés selon la même méthode d’essai.
+[FR-233] Cela signifie que le contrôle de la conformité et la vérification de la classe revendiquée sur l’étiquette, à moins que la classe indiquée sur l’étiquette ne corresponde au «cas le plus défavorable», nécessitent un essai spécifique sur chaque pneumatique et ne peuvent pas s’appuyer sur les résultats d’essais de l’homologation de l’ensemble de la famille.
+[FR-234] (heading) 6.2.Soutien de l’UE aux autorités de surveillance du marché
+[FR-235] EEPLIANT4 (action pour les produits conformes en matière d’efficacité énergétique) est une action concertée cofinancée par l’UE dans le cadre du programme LIFE, l’instrument de financement de l’UE pour l’environnement et l’action pour le climat . EEPLIANT4 comprend un module de travail sur les pneumatiques dans le cadre duquel des contrôles de conformité des pneumatiques avec le règlement sur l’étiquetage des pneumatiques seront effectués. Seules quatre autorités de surveillance du marché y participent: Chypre, l’Estonie, les Pays-Bas et le Portugal, coordonnés par PROSAFE ().
+[FR-236] Projet
+[FR-237] Programme
+[FR-238] Période d’exécution
+[FR-239] Contribution de l’Union
+[FR-240] MSTyr15
+[FR-241] Horizon 2020 de la Commission européenne
+[FR-242] 2016-2019
+[FR-243] 1 854 673 EUR
+[FR-244] EEPLIANT4
+[FR-245] LIFE
+[FR-246] 2024-2029
+[FR-247] 7 999 999 EUR
+[FR-248] La Commission soutient également les activités des autorités de surveillance du marché par les moyens suivants:
+[FR-249] L’article 34, paragraphe 4, du règlement sur la surveillance du marché oblige les États membres à faire rapport sur des contrôles approfondis de conformité. À l’automne 2025, la base de données de l’ICSMS recensait 230 contrôles approfondis du règlement sur l’étiquetage des pneumatiques. La Figure 8 affiche les résultats par État membre. Les États membres qui ne figurent pas dans le tableau n’ont signalé aucun contrôle dans l’ICSMS.
+[FR-250] Parmi les contrôles signalés du règlement sur l’étiquetage des pneumatiques, 5 ont révélé que les pneumatiques présentaient un risque grave et 16 un risque élevé. Les mesures correctives comprennent des avertissements (14), des injonctions de retirer le modèle du marché (2) et des interdictions du modèle (2). Parmi les autres mesures figurent des changements dans EPREL (1) et une modification de l’étiquette (1). Souvent, la mesure corrective n’est pas déclarée.
+[FR-251] 2020
+[FR-252] 2021
+[FR-253] 2022
+[FR-254] 2023
+[FR-255] 2024
+[FR-256] 2025
+[FR-257] Espagne
+[FR-258] 30 %
+[FR-259] 84 %
+[FR-260] 68 %
+[FR-261] Allemagne
+[FR-262] 90 %
+[FR-263] 93 %
+[FR-264] 37 %
+[FR-265] 58 %
+[FR-266] Irlande
+[FR-267] 33 %
+[FR-268] 51 %
+[FR-269] Luxembourg
+[FR-270] 100 %
+[FR-271] Croatie
+[FR-272] 100 %
+[FR-273] Union européenne
+[FR-274] 50 %
+[FR-275] Portugal
+[FR-276] 0 %
+[FR-277] 100 %
+[FR-278] 0 %
+[FR-279] Danemark
+[FR-280] 0 %
+[FR-281] (heading) 6.3.Rôle de la Commission dans la surveillance du marché
+[FR-282] L’essai des pneumatiques est exigeant sur le plan technique et ne semble pas être une priorité pour les États membres. Le manque d’informations sur la conformité dans EPREL, le grand nombre de modèles, les coûts élevés des essais (de 1 000 à 10 000 EUR par unité), la difficulté de développer une expertise, les capacités insuffisantes des laboratoires, la diversité de répartition des responsabilités entre les organismes nationaux dans les États membres et le manque de coordination contribuent à un contrôle insuffisant, à des taux de non-conformité élevés et, conséquence possible, à la méfiance des clients et des distributeurs (voir les conclusions de l’enquête indiquant que les étiquettes des pneumatiques sont perçues comme non fiables car elles reposent sur une autodéclaration). La Figure 1 montre des taux surprenants de non-conformité pour les pneumatiques testés par le JRC au cours des années 2021-2024.
+[FR-283] Une participation renforcée de la Commission serait bénéfique. Une stratégie de ce type est mise en œuvre pour la sécurité des véhicules depuis 2020. Dans ce cas de figure, alors que les États membres jouent un rôle central et procèdent à des tests de surveillance, la Commission fournit un deuxième niveau de contrôle et effectue des tests indépendants. La Commission est habilitée () à tester les véhicules et leurs pièces, à infliger des amendes administratives directement aux fabricants et à ordonner des rappels à l’échelle de l’UE (). L’homologation des pneumatiques relève de sa compétence, mais ce n’est pas le cas de l’étiquetage des pneumatiques. Actuellement, des campagnes d’essai sont organisées au niveau de l’UE pour évaluer la conformité des pneumatiques vendus sur le marché de l’UE, en complément des contrôles nationaux et pour combler les lacunes lorsque les capacités nationales sont limitées (). Une approche centralisée et coordonnée, couvrant également l’étiquetage, créerait des synergies et garantirait l’impartialité, sans conflit d’intérêts (). En outre, le coût supplémentaire des contrôles de conformité de l’étiquetage serait minime, étant donné qu’ils sont fondés sur les mêmes essais que ceux requis par le règlement nº 117 de la CEE-ONU.
+[FR-284] (heading) 7.Vérification et essais éventuels par des tiers
+[FR-285] La Commission a cherché à évaluer les coûts et avantages de la vérification obligatoire par des tiers indépendants des informations fournies sur l’étiquette des pneumatiques, en tenant compte de l’expérience acquise dans le cadre plus large établi par le règlement (CE) nº 661/2009.
+[FR-286] La vérification par des tiers peut contribuer à pallier les faiblesses des autorités de surveillance du marché en matière de budget, de laboratoires, de personnel, de coordination et de compétences nécessaires. Le recours à des tiers pourrait garantir l’accès à des équipements de laboratoire de pointe et à du personnel spécialisé. Plusieurs laboratoires ont déjà acquis de l’expérience dans le cadre plus large de la réception par type prévu par le règlement (UE) 2019/2144 et sont également déjà accrédités pour mener toutes les activités d’essai prévues par le règlement sur l’étiquetage des pneumatiques. Toutefois, les frais liés aux essais et à la certification par des tiers peuvent être importants. Le tableau 4 présente les prix indicatifs pour les essais des paramètres des pneumatiques C1 en vertu du règlement sur l’étiquetage des pneumatiques dans les laboratoires accrédités pour la législation relative à l’homologation.
+[FR-287] Règlement nº 117 de la CEE-ONU Annexe 3 – Bruit
+[FR-288] 1 100 EUR
+[FR-289] 2 000 EUR
+[FR-290] Règlement nº 117 de la CEE-ONU Annexe 5 – Adhérence sur sol mouillé
+[FR-291] 950 EUR
+[FR-292] 1 500 EUR
+[FR-293] Règlement nº 117 de la CEE-ONU Annexe 6 (CR) – Résistance au roulement
+[FR-294] 650 EUR
+[FR-295] 1 250 EUR
+[FR-296] Règlement nº 117 de la CEE-ONU Annexe 7 (3PMSF) – Performance sur la neige
+[FR-297] 3 200 EUR
+[FR-298] 5 500 EUR
+[FR-299] Total pour la procédure d’essai:
+[FR-300] 5 900 EUR
+[FR-301] 10 250 EUR
+[FR-302] Deux options existent pour atténuer ces coûts élevés de vérification par des tiers:
+[FR-303] (heading) 8.Alignement des machines d’essai
+[FR-304] Le coefficient de résistance au roulement (RRC) utilisé pour évaluer la classe d’efficacité énergétique d’un pneumatique est mesuré dans un laboratoire à l’aide d’une machine spécifique. Les principaux fabricants effectuent leurs propres essais de coefficient de résistance au roulement. Certains laboratoires d’essais indépendants disposent également de leurs propres machines. Un étalonnage ou un réalignement réguliers des machines est nécessaire pour garantir des mesures reproductibles et cohérentes. Certains pays tiers s’appuient sur un organisme central pour fournir ce service d’étalonnage (). Il n’existe pas d’organisme central de ce type au niveau de l’UE. Au lieu de cela, une «machine de référence virtuelle» et une procédure décrites à l’annexe V du règlement sur l’étiquetage des pneumatiques ont été mises en place. Tous les deux ans, un groupe auquel participent 11 laboratoires procède à des essais comparatifs interlaboratoires nécessitant des ressources importantes pour aligner leurs machines et fournir une référence ().
+[FR-305] La Commission pourrait mettre au point une solution alternative à cet exercice d’étalonnage périodique et fastidieux de ce groupe de différents laboratoires en établissant un laboratoire physique de référence unique, éventuellement accompagné d’un réseau de laboratoires indépendants chargés de fournir ce service aux fabricants dans le monde entier. Le coût d’un tel laboratoire pourrait être couvert par des redevances pour les services d’étalonnage. Il convient de noter que les machines utilisées pour les essais concernant le coefficient de résistance au roulement sont les mêmes que celles utilisées pour l’homologation. L’utilisation des mêmes machines garantit que les mesures effectuées à des fins d’étiquetage sont mieux alignées sur les mesures effectuées à des fins d’homologation et réduit les doubles essais.
+[FR-306] (heading) 9.Problèmes recensés dans le cadre de la mise en œuvre
+[FR-307] Des problèmes liés au règlement sur l’étiquetage des pneumatiques ont été recensés au cours de la mise en œuvre, la plupart d’entre eux pouvant être résolus par la modification des annexes dudit règlement. Les plus importants, ainsi que des solutions possibles, sont présentés ci-dessous.
+[FR-308] (heading) 9.1.Matériel promotionnel, catalogues, offres de véhicules
+[FR-309] Le règlement sur l’étiquetage des pneumatiques ne fournit aucun détail quant au format, à la taille et aux modalités d’affichage des étiquettes dans les catalogues, les boutiques en ligne, le matériel promotionnel ou les offres de véhicules. Il est uniquement disposé que la taille minimale de l’étiquette doit être de 75x100 mm. Ce manque de précision a entraîné une insécurité juridique, d’une part, et une non-conformité généralisée, de l’autre. Une solution pratique, que d’autres actes délégués relatifs à l’étiquetage énergétique ont prévue dans une annexe spécifique, est la possibilité d’utiliser une étiquette simplifiée de petit format, sous la forme d’une «flèche de classe avec fourchette», éventuellement combinée à un «mécanisme d’affichage imbriqué» pour les pages en ligne. La Figure 10 donne un exemple de la manière dont une telle indication pourrait être utilisée pour les pneumatiques.
+[FR-310] (heading) 9.2.Paramètres insuffisants dans EPREL pour choisir les pneumatiques
+[FR-311] L’annexe III du règlement sur l’étiquetage des pneumatiques énumère les données à charger dans EPREL: la description est très générique et certains paramètres essentiels ne sont pas mentionnés, ce qui rend les informations accessibles au public insuffisantes pour des scénarios d’utilisation réelle importants (). La plupart des valeurs des paramètres manquants peuvent être fournies dans EPREL, mais sur une base volontaire. Cela limite les possibilités d’utilisation d’EPREL pour déterminer les choix, par exemple par les gestionnaires de flotte du secteur du transport de marchandises () ou, encore une fois, par les constructeurs automobiles en matière de première monte (). L’enregistrement obligatoire de tous les paramètres pertinents pour le choix d’achat permettrait aux clients de choisir en conséquence et de mieux bénéficier du potentiel d’économies découlant des étiquettes, en tirant pleinement parti de la numérisation et d’EPREL. En outre, l’identification des pneumatiques répondant aux critères de la taxinomie de l’UE n’est pas intuitive. Une fonction de filtre spécifique pourrait remédier à cette situation.
+[FR-312] (heading) 9.3.Informations insuffisantes pour effectuer les contrôles de conformité
+[FR-313] L’annexe VI du règlement sur l’étiquetage des pneumatiques énumère les informations du volet «conformité» d’EPREL. La liste est générique et, dans la pratique, constitue un obstacle à une vérification efficace de la conformité, en particulier dans les pays où les responsabilités de l’homologation et de l’étiquetage des pneumatiques sont séparées. L’alignement du format des paramètres à fournir dans EPREL pour l’étiquetage des pneumatiques sur celui utilisé pour l’étiquetage énergétique permettrait de résoudre ce problème. Le manque de clarté entraîne également des interprétations divergentes et une charge considérable pour les autorités de surveillance du marché, qui doivent demander des documents au fournisseur, au lieu de les trouver directement dans EPREL. Étant donné que chaque membre d’une famille de pneumatiques doit en principe être soumis à des essais, à moins que la classe indiquée sur l’étiquette ne corresponde au «cas le plus défavorable», la disponibilité de rapports d’essais permettrait de simplifier l’activité de contrôle de la conformité, en réduisant les coûts et la charge administrative pesant sur les États membres.
+[FR-314] (heading) 9.4.Séparation limitée en classes de performance
+[FR-315] Les seuils de performance des pneumatiques sont fixés dans les règlements de la CEE-ONU. Ces derniers sont périodiquement réexaminés et mis à jour. D’une manière générale, les exigences actualisées s’appliquent d’abord aux nouveaux types de pneumatiques, homologués après l’entrée en vigueur des limites, puis aux types existants.
+[FR-316] Le progrès technologique a permis de fixer des exigences plus strictes dans la législation en matière d’homologation de type, qui a interdit les pneumatiques appartenant aux classes les plus défavorables. Toutefois, la révision du règlement sur l’étiquetage des pneumatiques n’a pas prévu de remaniement ou d’ajustement des classes. Par conséquent, l’ensemble des pneumatiques relèvent seulement de trois ou quatre classes de résistance au roulement et d’adhérence sur sol mouillé. Cette gamme réduite fait baisser l’intérêt des clients pour l’étiquette des pneumatiques et limite l’incitation du fournisseur à innover afin de différencier ses produits de ceux de ses concurrents. Dans l’attente d’un futur remaniement, ce problème pourrait être atténué en exigeant des fournisseurs qu’ils introduisent dans la partie publique d’EPREL le coefficient de résistance au roulement et l’indice d’adhérence sur sol mouillé mesurés ou estimés pour noter la classe, comme cela est déjà requis pour le bruit (), ce qui permettrait aux acheteurs professionnels et aux autres utilisateurs intéressés de différencier les produits au sein d’une classe à l’aide d’EPREL.
+[FR-317] (heading) 10.Conclusion
+[FR-318] La révision du règlement sur l’étiquetage des pneumatiques a entraîné des améliorations mesurables des performances des pneumatiques, notamment une réduction de 5,1 % de la résistance au roulement et une amélioration de 2,4 % de l’adhérence sur sol mouillé des pneumatiques C1 depuis 2021, par rapport au scénario de statu quo. Des tendances similaires ont été observées pour les pneumatiques C2 et C3. Pour ces derniers, l’amélioration de la résistance au roulement a même été de 7,3 %. Le marché a ainsi évolué pour proposer des pneumatiques plus performants, un plus grand nombre de modèles disponibles affichant désormais la classe la plus élevée (A) pour tous les paramètres.
+[FR-319] Toutefois, la sensibilisation des consommateurs et leur confiance dans l’étiquette restent limitées, en partie en raison d’un contrôle incohérent de l’application des règles et du recours à l’autodéclaration. La surveillance du marché ne semble pas être une priorité pour les États membres; elle nécessite une expertise et des outils spécialisés, est difficile à mettre en œuvre et, lorsqu’elle est effectuée, révèle des taux de non-conformité élevés. Cela met en évidence la nécessité de renforcer la coordination, les ressources et l’expertise tant au niveau national qu’au niveau de l’UE. Si la vérification et les essais par des tiers pourraient pallier certaines des lacunes actuelles en matière de surveillance du marché, cela représenterait un coût important. L’exercice actuel d’alignement des machines d’essai est fastidieux et l’exercice semestriel représente une charge importante: un laboratoire de référence unique, éventuellement géré par la Commission (JRC), pourrait simplifier le processus et garantir une plus grande stabilité, les coûts étant récupérés grâce à la fourniture directe des services d’alignement. Les machines pourraient être utilisées pour tester à la fois l’étiquetage et la conformité au règlement nº 117.
+[FR-320] EPREL est un outil précieux, mais l’absence d’exigences obligatoires pour remplir les champs de données pertinents limite ses possibilités d’utilisation pour les consommateurs, les gestionnaires de flotte et les acheteurs. Dans le même temps, les progrès en matière d’étiquetage sur l’abrasion et le kilométrage sont retardés par l’absence de méthodes d’essai normalisées, bien que les travaux en cours au sein de la CEE-ONU puissent déboucher sur des solutions d’ici à 2027.
+[FR-321] Enfin, la mise en œuvre du règlement sur l’étiquetage des pneumatiques a révélé d’autres lacunes, notamment l’absence de définition du mécanisme d’étiquetage «imbriqué». La surreprésentation des modèles de pneus dans les trois meilleures classes, pour la résistance au roulement et en particulier pour l’adhérence sur sol mouillé, ainsi que dans deux classes de performance pour les émissions sonores, sape l’intérêt des clients pour l’étiquette des pneumatiques.
+[FR-322] Les modifications apportées par la proposition omnibus présentée parallèlement au présent rapport visent à mieux remédier à certaines des diverses lacunes tout en simplifiant le respect des règles, dans la mesure du possible, pour les fournisseurs et les détaillants. Dans le même temps, certaines questions (telles que celles liées au kilométrage, à l’abrasion, au rechapage, à l’alignement des machines d’essai et aux essais de vérification de la conformité) ne pourront être traitées que lorsque des travaux préparatoires supplémentaires auront progressé.

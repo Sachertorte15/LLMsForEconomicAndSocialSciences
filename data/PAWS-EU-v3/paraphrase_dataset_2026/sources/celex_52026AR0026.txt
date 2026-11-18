@@ -1,0 +1,1179 @@
+# RELEASE celex_52026AR0026
+
+## EN  http://publications.europa.eu/resource/cellar/c1b83003-86fc-11f1-bf5e-01aa75ed71a1
+TITLE: Opinion of the European Committee of the Regions – Horizon Europe – The 10th Framework Programme for Research and Innovation
+[EN-00] (heading) Opinion of the European Committee of the Regions – Horizon Europe – The 10th Framework Programme for Research and Innovation
+[EN-01] Rapporteur
+[EN-02] Anne BESNIER (FR/PSE), Vice-President of the Region of Centre-Val de Loire
+[EN-03] Reference documents
+[EN-04] Proposal for a Regulation of the European Parliament and of the Council establishing Horizon Europe, the Framework Programme for Research and Innovation, for the period 2028-2034 laying down its rules for participation and dissemination, and repealing Regulation (EU) 2021/695
+[EN-05] COM (2025) 543
+[EN-06] Proposal for a Council Decision on establishing the Specific Programme implementing Horizon Europe – the Framework Programme for Research and Innovation for the period 2028-2034, laying down the rules for participation and dissemination under that Programme, and repealing Decision (EU) 2021/764
+[EN-07] COM (2025) 544
+[EN-08] (heading) I. RECOMMENDATIONS FOR AMENDMENTS
+[EN-09] (heading) Amendment 1
+[EN-10] (heading) Recital (11)
+[EN-11] (heading) Reason
+[EN-12] All specific regional situations must be taken into account, not only cross-border regions but also other regions, including maritime and mountain areas. Ensuring explicit cross-regional collaboration prevents innovation investments from concentrating only in already strong hubs and better addresses brain drain and structural disadvantages in peripheral regions.
+[EN-13] (heading) Amendment 2
+[EN-14] (heading) Recital (14)
+[EN-15] (heading) Reason
+[EN-16] Linking up regional ecosystems will promote the rapid development of innovation, and the Framework Programme should facilitate these connections.
+[EN-17] (heading) Amendment 3
+[EN-18] (heading) Recital (15)
+[EN-19] (heading) Reason
+[EN-20] The research excellence developed through the ERC must lead to innovation. Before the ERC research programme comes to an end, it must be linked up with the opportunities offered by the EIC.
+[EN-21] (heading) Amendment 4
+[EN-22] (heading) Recital (16)
+[EN-23] (heading) Reason
+[EN-24] The various territorial levels must be represented in a balanced way, and the specific nature of the outermost regions, as recognised in Article 349 TFEU, must also be acknowledged.
+[EN-25] (heading) Amendment 5
+[EN-26] (heading) Recital (17)
+[EN-27] (heading) Reason
+[EN-28] The work of the Joint Research Centre is very important for the regions. A common work, via the CoR, must continue. Strengthening the link from research to market deployment improves impact, supports regional innovation and helps scale solutions across Europe.
+[EN-29] (heading) Amendment 6
+[EN-30] (heading) Recital (19)
+[EN-31] (heading) Reason
+[EN-32] Reinforces the CoR’s proposal by providing territorial monitoring mechanisms.
+[EN-33] (heading) Amendment 7
+[EN-34] (heading) Recital (20)
+[EN-35] (heading) Reason
+[EN-36] At the risk of widening the gap between regions, closing the innovation gap in the EU cannot be tackled at national level alone. Recognising the role of cities as innovation hubs helps to strengthen the efficiency of the European research and innovation system and accelerate the spread of innovation.
+[EN-37] (heading) Amendment 8
+[EN-38] (heading) Recital (22)
+[EN-39] [1]
+[EN-40] Joint Communication to the European Parliament, the European Council and the Council on ‘European Economic Security Strategy’, JOIN(2023) 20 final, Brussels, 20.06.2023.
+[EN-41] [1]
+[EN-42] Joint Communication to the European Parliament, the European Council and the Council on ‘European Economic Security Strategy’, JOIN(2023) 20 final, Brussels, 20.06.2023.
+[EN-43] [2]
+[EN-44] Council Recommendation of 23 May 2024 on enhancing research security, C/2024/3510.
+[EN-45] [2]
+[EN-46] Council Recommendation of 23 May 2024 on enhancing research security, C/2024/3510.
+[EN-47] (heading) Reason
+[EN-48] Cities and regions are key to implementation and innovation uptake. They mobilise industrial and academic collaboration towards EU targets. Recognising their role strengthens ecosystems and contributes to competitiveness, resilience and economic security throughout Europe.
+[EN-49] (heading) Amendment 9
+[EN-50] (heading) Recital (25)
+[EN-51] (heading) Reason
+[EN-52] EU Missions aim to achieve systemic impact across all parts of Europe. New RDI-based knowledge is essential. Cities and regions already play a key role in implementation. Strengthening links to deployment and investment ensures real results and supports competitiveness and societal outcomes.
+[EN-53] (heading) Amendment 10
+[EN-54] (heading) Recital (29)
+[EN-55] (heading) Reason
+[EN-56] Reinforces the CoR amendment and highlights the unique case of regions with less structural connectivity in European knowledge and innovation networks.
+[EN-57] (heading) Amendment 11
+[EN-58] (heading) Article 2, Definitions
+[EN-59] (23) ‘innovation ecosystem’ means an ecosystem which brings together at Union level organisations whose functional goal is to enable technology development and innovation and which encompasses relations between material resources (such as funds, equipment, and facilities, including research and technology infrastructures), institutional entities (such as higher education institutions and support services, research and technology organisations, companies, investors – including venture capitalists – and financial intermediaries) and national, regional and local policy-making and funding entities.
+[EN-60] (23) ‘innovation ecosystem’ means an ecosystem which brings together at local, regional, national and Union level organisations whose functional goal is to enable technology development and innovation and which encompasses relations between material resources (such as funds, equipment, and facilities, including research and technology infrastructures), institutional entities (such as higher education institutions and support services, research and technology organisations, healthcare systems as privileged environments for the generation of knowledge and the validation and uptake of innovations, companies, investors –including venture capitalists – and financial intermediaries) and national, regional and local policy-making and funding entities.
+[EN-61] (24) ‘knowledge triangle’ means the creation of networks between education institutions, research organisations and business with the aim to create innovation ecosystems that cater for the creation of an innovation pipeline from the inception of innovation through entrepreneurial education to the creation of startups and the growth of scale-ups.
+[EN-62] (24) ‘knowledge triangle’ means the creation of networks between education institutions, research organisations and business with the aim to create innovation ecosystems that cater for the creation of an innovation pipeline from the inception of innovation through entrepreneurial education to the creation of startups and the growth of scale-ups.
+[EN-63] (25) ‘quadruple helix’ means a series of interactions of four major actors in the innovation system: science, public authorities, industry and society.
+[EN-64] (heading) Reason
+[EN-65] Innovation ecosystems complement each other, so they must all be taken into account in Horizon Europe. While the knowledge triangle is important, we should not overlook the quadruple helix which enables society to be included in science. In addition, the role of healthcare systems in innovation ecosystems – as real-life environments for research and innovation, where evidence is generated, solutions are validated and their uptake is accelerated – is strengthened, thereby improving the connection between technological development and practical application in line with the EU’s objectives.
+[EN-66] (heading) Amendment 12
+[EN-67] (heading) Article 3, Programme objectives
+[EN-68] —
+[EN-69] Create high-quality knowledge, skills and attractive careers for researchers and support the realization of the European Research Area (ERA)
+[EN-70] —
+[EN-71] Create high-quality knowledge, skills and attractive careers for researchers and support the realization of the European Research Area (ERA)
+[EN-72] —
+[EN-73] Increase EU-wide and international collaborative research, knowledge sharing and valorisation.
+[EN-74] —
+[EN-75] Increase EU-wide and international collaborative research, knowledge sharing and valorisation.
+[EN-76] —
+[EN-77] Align EU, national and regional priorities to create a pan-European research and innovation ecosystem.
+[EN-78] —
+[EN-79] Align EU, national and regional research and innovation priorities to create a strong pan-European research and innovation ecosystem , including by strengthening access to research and technology infrastructures for industry, SMEs and start-ups, to support innovation, testing, demonstration and scaling of solutions.
+[EN-80] —
+[EN-81] Help grow regional and local innovation ecosystems bottom-up by also strengthening the connections between them.
+[EN-82] —
+[EN-83] Foster the development of European innovative entrepreneurship ecosystems, supporting the creation, growth and scale-up of start-ups and their integration into local, regional and European ecosystems.
+[EN-84] —
+[EN-85] Reduce national and regional disparities in research and innovation capacity, skills, and talent to strengthen innovation ecosystems.
+[EN-86] —
+[EN-87] Reduce national and regional disparities in research and innovation capacity, skills, and talent to strengthen innovation ecosystems and effectively support ‘pockets of excellence’ especially in less developed rural and peripheral regions, using the Regional Innovation Scoreboard as a benchmark for widening decisions .
+[EN-88] —
+[EN-89] Improve the Union’s position in innovation, with a specific focus on strategic technologies and disruptive innovation, facilitate the diffusion of innovative solutions to foster competitiveness and address key societal challenges.
+[EN-90] —
+[EN-91] Strengthen the scaling and deployment of EU Missions by enhancing their role in mobilising innovation, investment and coordinated implementation across sectors and levels of governance, contributing to transformative ‘moonshot’-level impact.
+[EN-92] —
+[EN-93] De-risk and mobilise more private research and innovation financing, particularly for supporting deep tech and the scaling up of innovative startups and SMEs.
+[EN-94] —
+[EN-95] De-risk and mobilise more private research and innovation financing, particularly for supporting deep tech and the scaling up of innovative startups and SMEs.
+[EN-96] —
+[EN-97] Contribute to increasing public and private investment in research and innovation in Member States, thereby contributing to reach an overall expenditure of at least 3 % of Union Gross Domestic Product (‘GDP’) in research and development.
+[EN-98] —
+[EN-99] Foster the replication, adaptation and inter-territorial transfer of innovative solutions that have been tested successfully, in particular between European cities and regions, with a view to maximising the impact and scalability of Union investments.
+[EN-100] —
+[EN-101] Promote monitoring based on regional indicators to measure the participation, return and territorial impact of the Programme.
+[EN-102] (heading) Reason
+[EN-103] To achieve its goals, the EU must strengthen implementation on the ground. This requires emphasising the role of research and technology infrastructures in regional innovation. Better access for companies supports SMEs, strengthens ecosystems and enhances innovation capacity across all EU regions. The proposal is to provide for territorial monitoring mechanisms. The Regional Innovation Scoreboard is a proven, data-driven tool that better reflects sub-national disparities than national-level indicators alone and should therefore serve as a benchmark for widening participation decisions.
+[EN-104] (heading) Amendment 13
+[EN-105] (heading) Article 4, Programme structure
+[EN-106] (c)
+[EN-107] Part III ‘Innovation’, with the following components, in particular: (i) the European Innovation Council (EIC); (ii) Innovation ecosystems including activities to foster the integration of the knowledge triangle – higher education, research and innovation, and business – across the Union.
+[EN-108] (c)
+[EN-109] Part III ‘Innovation’, with the following components, in particular: (i) the European Innovation Council (EIC); (ii) Innovation ecosystems including activities to foster the integration of the knowledge triangle – higher education, research and innovation, and business – across the Union , regions and localities .
+[EN-110] (d)
+[EN-111] Part IV ‘European Research Area’, with the following components, in particular: (i) reforming and enhancing the European R&I system; (ii) research and technology infrastructures; (iii) widening participation and spreading excellence.
+[EN-112] (d)
+[EN-113] Part IV ‘European Research Area’, with the following components, in particular: (i) reforming and enhancing the European R&I system with the involvement of local and regional authorities (LRAs) and the application of a Multilevel Governance (MLG) approach ; (ii) research and technology infrastructures; (iii) widening participation and spreading excellence at all levels of governance .
+[EN-114] (heading) Reason
+[EN-115] Research and innovation are rooted in regional ecosystems. Supporting the development of these ecosystems and encouraging links between them will enable the most competitive innovation to develop rapidly.
+[EN-116] (heading) Amendment 14
+[EN-117] (heading) Article 8, Alternative, combined and cumulative funding
+[EN-118] (heading) Reason
+[EN-119] The generic reference to ‘local and regional authorities’ does not distinguish between very different institutional realities.
+[EN-120] (heading) Amendment 15
+[EN-121] (heading) Article 12, European Research Council
+[EN-122] (heading) Reason
+[EN-123] Research excellence must be developed across Europe. A European Researcher Status, guaranteeing the path of excellence and fostering ties between researchers, will allow research results to be scaled up and will help prevent brain drain.
+[EN-124] (heading) Amendment 16
+[EN-125] (heading) Article 14, Joint Research Centre
+[EN-126] (heading) Reason
+[EN-127] The work of the Joint Research Centre is very important for the regions. A common work, via the CoR, must continue.
+[EN-128] (heading) Amendment 17
+[EN-129] (heading) Article 15, Collaborative research
+[EN-130] 4. The Programme shall support activities to tackle global societal challenges in the areas of strengthening democratic values and tackling disinformation, including rule of law and fundamental rights; promoting socio-economic transformations that contribute to inclusion and growth, addressing demographic and intergenerational challenges, including from a youth perspective and including migration management and integration of migrants.
+[EN-131] 4. The Programme shall support activities to tackle global societal challenges in the areas of strengthening democratic values and tackling disinformation, including rule of law and fundamental rights; promoting socio-economic transformations that contribute to inclusion and growth, addressing demographic and intergenerational challenges, including from a youth perspective and including migration management and integration of migrants. To this end, Social and Human Sciences (SHS), including cultural and creative sectors, shall be explicitly and adequately supported throughout the Programme, including in the design, implementation and deployment of research and innovation actions addressing major societal challenges.
+[EN-132] 5. The Programme shall contribute to EU Missions notably through the identification of priority actions for R&I funding for the development of new knowledge, technologies, services, and products in view of their goals. Funding for the EU Missions established under Article 8 of the Regulation (EU) 2021/695 shall be awarded on the basis of work programmes covering up to the budgetary year 2030.
+[EN-133] 5. The Programme shall contribute to EU Missions notably through the identification of priority actions for R&I funding for the development of new knowledge, technologies, services, and products in view of their goals. Funding for the EU Missions established under Article 8 of the Regulation (EU) 2021/695 shall be awarded on the basis of work programmes covering up to the budgetary year 2030 , with strengthened involvement of local and regional authorities in the governance of EU Missions.
+[EN-134] (heading) Reason
+[EN-135] Many innovative entrepreneurship projects face difficulties in gaining access to an initial source of solvent demand and in achieving operational validation of their solutions.
+[EN-136] (heading) Amendment 18
+[EN-137] (heading) Article 17, Innovation Ecosystems
+[EN-138] 1. The Programme shall support organisations to create competitive, robust and connected innovation ecosystems and framework conditions. Synergies with Union, national and regional programmes shall be pursued to this end.
+[EN-139] 1. The Programme shall support organisations to create competitive, robust and connected innovation ecosystems and framework conditions , such as Regional Innovation Valleys (RIVs) . Synergies with Union, national and regional programmes shall be pursued to this end. Moreover, place-based innovation aims to drive economic growth, improve quality of life, and contribute to sustainable development at regional and local level, and therefore must also be supported. The Programme shall also support social innovation as an essential driver of inclusive growth, territorial cohesion and societal resilience.
+[EN-140] 2. The Programme shall support activities to foster the integration of the knowledge triangle – higher education, research and innovation, and business – across the Union.
+[EN-141] 2. The Programme shall support activities to foster the integration of the knowledge triangle and the quadruple helix – higher education, research and innovation, business and society – across the Union.
+[EN-142] 3. This Programme shall be carried out in a balance policy and financial manner across priority areas and relevant activity streams.
+[EN-143] 4. The Programme shall promote the strategic use of innovation procurement as a key tool for the deployment of innovative solutions by local and regional authorities.
+[EN-144] 5. The Programme shall support the development of large-scale pilot and demonstration projects led by cities and regions, as well as the strengthening of innovative entrepreneurship ecosystems, by facilitating access for start-ups and scale-ups to finance, experimentation infrastructure, international networks and first customers, in particular through the strategic use of innovation procurement.
+[EN-145] 6. The Programme shall also promote the development of open-innovation instruments that facilitate collaboration between public administrations, businesses, universities, research centres, start-ups and civil society, in particular through collaborative platforms, experimentation environments and open-innovation programmes driven by cities and regions.
+[EN-146] 7. The Programme shall also promote the active integration of regions with lower structural connectivity into European and international knowledge and innovation networks, facilitating their participation in consortia and their positioning in emerging strategic areas.
+[EN-147] (heading) Reason
+[EN-148] Regional innovation ecosystems represent, at their level, what innovation should look like at European level. These ecosystems must be able to count on Europe’s support in order to grow, form connections and create European ecosystems. Public procurement represents a key tool for generating demand for innovation and facilitating the market entry of new solutions. Open innovation makes it possible to accelerate knowledge transfer and the uptake of innovative solutions. Improving regional participation in the Programme requires simultaneous action on two complementary dimensions: on the one hand, strengthening internal capacities for access, management, optimisation and scientific entrepreneurship; on the other hand, better integration of less connected regions into the European Knowledge and Innovation Networks, on which collaborations, consortia and spillover effects rely heavily.
+[EN-149] (heading) Amendment 19
+[EN-150] (heading) Article 18, European Research Area and infrastructures
+[EN-151] 2. The Programme shall ensure the effective promotion and protection of values and principles of the ERA and the Pact for research and innovation, notably ethics and integrity in research and innovation, freedom of scientific research and gender equality and equal opportunities, and the promotion of attractive research careers and mobility. The funding of the Research and Technology Infrastructures shall contribute to equip the Union with a strong and coherent ecosystem of world-class sustainable facilities and services, building on prioritised pan-European infrastructures and complementary state-of-the-art national capacities and using funding instruments, including European partnerships. The Programme shall contribute up to 20 % of the building costs of critical new world-class capacities of European research and technology infrastructures.
+[EN-152] 2. The Programme shall ensure the effective promotion and protection of values and principles of the ERA and the Pact for research and innovation, notably ethics and integrity in research and innovation, freedom of scientific research and gender equality and equal opportunities, and the promotion of attractive research and innovation careers and mobility. The funding of the Research and Technology Infrastructures shall contribute to equip the Union and its Member States with a strong and coherent ecosystem of world-class sustainable facilities and services, building on prioritised pan-European infrastructures across the Union and accessible to all stakeholders, including SMEs and startups, health systems and their spin-offs. This infrastructure will be complementary to state-of-the-art national and regional capacities and using funding instruments, including European partnerships. The Programme shall contribute up to 20 % of the building costs of critical new world-class capacities of European research and technology infrastructures.
+[EN-153] (heading) Reason
+[EN-154] Cities and regions fund research infrastructure and foster the development of new, high-value infrastructure at national and European level. Moreover, these infrastructure must remain accessible to SMEs and start-ups, as well as to health systems and their spin-offs, as real life environments for research and innovation in which disruptive innovations are developed.
+[EN-155] (heading) Amendment 20
+[EN-156] (heading) Article 19, Widening
+[EN-157] 1. ‘Widening countries’ are Bulgaria, Croatia, Czechia, Hungary, Latvia, Lithuania, Poland, Romania and Slovakia for the purposes of funding the actions under paragraph 5, points a) and b).
+[EN-158] 1. ‘Widening countries’ are Bulgaria, Croatia, Czechia, Hungary, Latvia, Lithuania, Poland, Romania and Slovakia for the purposes of funding the actions under paragraph 5, points a) and b).
+[EN-159] 3. Only legal entities established in widening countries or transition countries shall be eligible as coordinators under the ‘widening participation and spreading excellence’ component of the ‘Strengthening the ERA’ part of the Programme.
+[EN-160] 3. Only legal entities , including local and regional authorities, established in widening countries or transition countries and the outermost regions referred to in Article 355(1) TFEU, shall be eligible as coordinators under the ‘widening participation and spreading excellence’ component of the ‘Strengthening the ERA’ part of the Programme.
+[EN-161] 4. For associated countries, legal entities from the list of eligible countries as defined based on an indicator and published in the work programme shall be fully eligible as coordinators under this component. Legal entities from outermost regions as defined in Article 349 TFEU shall be also eligible as coordinators under this component and shall be subject to the same rules applying to widening countries under this Article, with the exception of paragraph 7.
+[EN-162] 4. For associated countries, legal entities from the list of eligible countries as defined based on an indicator and published in the work programme shall be fully eligible as coordinators under this component.
+[EN-163] 5. ‘Widening’ includes the following: (a) capacity building measures; (b) measures supporting networking, knowledge valorisation, countering brain drain and dedicated National Contact Points (NCP) support.
+[EN-164] 5. ‘Widening’ includes the following: (a) capacity building measures; (b) measures supporting networking, knowledge valorisation, countering brain drain and dedicated National Contact Points (NCP) support.
+[EN-165] 6. The Programme shall assist widening and transition countries to increase their participation and to promote a broad geographical coverage in excellent collaborative projects. Those efforts shall be mirrored by proportional measures by Member States.
+[EN-166] 6. The Programme shall assist widening and transition countries to increase their participation and to promote a broad geographical coverage in excellent collaborative projects. Those efforts shall be mirrored by proportional measures by Member States and regions and shall also contribute to countering brain drain and supporting talent retention and circulation, especially in less-developed, rural, remote and outermost regions.
+[EN-167] 7. From 2030 onwards access to capacity building measures is restricted to those widening countries that have increased their real expenditure of public investment in research and development in the latest known year compared to the year prior to it.
+[EN-168] 7. From 2030 onwards access to capacity building measures shall be assessed not only on the basis of efforts at national level, but also by taking into account developments in regional and local research and innovation ecosystems, based on relevant territorial indicators, including regional innovation scoreboards, where appropriate .
+[EN-169] (heading) Reason
+[EN-170] Since the 2021-2027 period, the outermost regions have been eligible under this chapter on the same footing as countries eligible at national level. However, as currently worded in the European Commission’s proposal, this recognition is not made clear. The amendment merely seeks to clarify this point.
+[EN-171] (heading) Amendment 21
+[EN-172] (heading) Article 2, Operational objectives
+[EN-173] 2. The Specific Programme has the following operational objectives: (f) connect and develop research and technology infrastructures across the European Research Area (ERA) to provide transnational access; (g) support the creation and scale-up of deep tech and innovative start-ups; (i) increasing the participation of research organisation from the widening countries and transition countries referred to in Article 19 of Regulation XXX [reference to the Horizon Europe Regulation]; (j) foster open science and ensure visibility to the public and open access to results where possible.
+[EN-174] 2. The Specific Programme has the following operational objectives: (f) connect and develop research and technology infrastructures across the European Research Area (ERA) to provide transnational , inter-regional and cross-border access; (g) support the creation and scale-up of deep tech and innovative start-ups; (i) increasing the participation of research organisation from the widening countries and transition countries referred to in Article 19 of Regulation XXX [reference to the Horizon Europe Regulation]; (j) foster open science and ensure visibility to the public and open access to results where possible , including through media promotion actions as part of Science with and for Society at the local and regional level.
+[EN-175] (heading) Reason
+[EN-176] The development of a world-class research and innovation system cannot be achieved without the local and regional level, and this must be taken into account when meeting these objectives.
+[EN-177] (heading) Amendment 22
+[EN-178] (heading) Article 4, Work programmes
+[EN-179] 2. The Commission shall adopt separate work programmes, by means of implementing acts, for the implementation of actions under the following components, as set out in Article 1(3): (a) the European Research Council (ERC), for which the draft work programme shall be established by the ERC Scientific Council under Article 7(9)(a)(ii), in accordance with Article 18(3). The Commission shall depart from the draft work programme established by the ERC Scientific Council only in accordance with Article 7(4), second subparagraph; in that case, the Commission shall adopt the work programme by means of an implementing act in accordance with Article 18(4); the Commission shall duly motivate that; (b) the European Innovation Council (EIC), for which the work programme shall be prepared following the advice of the EIC Board under Article 12(1)(b), in accordance with Article 18(4); (c) Marie Sklodowska-Curie Actions (MSCA), global societal challenges, EU Missions, New European Bauhaus Facility, innovation ecosystems, reforming and enhancing the European R&I system, research and technology infrastructures, widening participation and spreading excellence, in accordance with Article 18(4); (d) the JRC, for which the multi-annual work programme shall take into account the opinion provided by the Board of Governors of the JRC referred to in Commission Decision 96/282/Euratom.
+[EN-180] 2. The Commission shall adopt separate work programmes, by means of implementing acts, for the implementation of actions under the following components, as set out in Article 1(3) , and the CoR should be informed of these work programmes : (a) the European Research Council (ERC), for which the draft work programme shall be established by the ERC Scientific Council under Article 7(9)(a)(ii), in accordance with Article 18(3). The Commission shall depart from the draft work programme established by the ERC Scientific Council only in accordance with Article 7(4), second subparagraph; in that case, the Commission shall adopt the work programme by means of an implementing act in accordance with Article 18(4); the Commission shall duly motivate that; (b) the European Innovation Council (EIC), for which the work programme shall be prepared following the advice of the EIC Board under Article 12(1)(b), in accordance with Article 18(4); (c) Marie Sklodowska-Curie Actions (MSCA), global societal challenges, EU Missions, New European Bauhaus Facility, innovation ecosystems, reforming and enhancing the European R&I system, research and technology infrastructures, widening participation and spreading excellence, in accordance with Article 18(4) . For these components, the European Parliament, the European Economic and Social Committee and the Committee of the Regions shall be included in the relevant programming committees and Boards; representatives of local authorities, in particular large cities where appropriate, shall also be included ; (d) the JRC, for which the multi-annual work programme shall take into account the opinion provided by the Board of Governors of the JRC referred to in Commission Decision 96/282/Euratom.
+[EN-181] (heading) Reason
+[EN-182] Research and innovation are carried out at local and regional level. Thanks to its close ties and knowledge of innovation ecosystems, the European Committee of the Regions, through its members, is well qualified to give its opinion on the Framework Programme plan.
+[EN-183] (heading) Amendment 23
+[EN-184] (heading) Article 5, European Partnerships
+[EN-185] 1. (a)
+[EN-186] 1. (a)
+[EN-187] iii.
+[EN-188] partners’ composition: unless duly justified, the participation of public entities from at least five Member States and private entities representing substantial segments of their respective ecosystems is required, ensuring a broad and balanced involvement of key stakeholders;
+[EN-189] iii.
+[EN-190] partners’ composition: unless duly justified and irrespective of their size , the participation of public entities from at least five Member States and private entities representing substantial segments of their respective ecosystems is required, guaranteeing a broad and balanced involvement of key stakeholders;
+[EN-191] xiii:
+[EN-192] continuous monitoring shall include tracking progress towards a set of partnership-specific common indicators including partner contributions, cost efficiency, and openness to new partners. Partnership-specific common indicators shall build on the common indicators as defined under Regulation XXX [reference to Performance Regulation] and set out in the biennial monitoring reports on the performance of European partnerships under Horizon Europe 2021-2027;
+[EN-193] xiii:
+[EN-194] continuous monitoring shall include tracking progress towards a set of partnership-specific common indicators including partner contributions, cost efficiency, and openness to new partners. Partnership-specific common indicators shall build on the common indicators as defined under Regulation XXX [reference to Performance Regulation] and set out in the biennial monitoring reports on the performance of European partnerships under Horizon Europe 2021-2027; an annual presentation on the state of play and follow-up of partnerships must be provided to the EU institutions, including the CoR.
+[EN-195] (heading) Reason
+[EN-196] The members of these partnerships form part of the regions’ economic and innovation ecosystems. The Committee must therefore be kept informed of these partnerships, how they develop and results they achieve.
+[EN-197] (heading) Amendment 24
+[EN-198] (heading) Article 6, European Research Council
+[EN-199] 4. The ERC President shall be appointed by the Commission following a transparent recruitment process involving an independent dedicated search committee. The recruitment process and the candidate selected shall have the approval of the ERC Scientific Council. The term of office of the ERC President shall be limited to two years, extendable once for up to two years.
+[EN-200] 4. The ERC President shall be appointed by the Commission , together with the European Parliament, the Council and other relevant institutions, following a transparent recruitment process involving an independent dedicated search committee. The recruitment process and the candidate selected shall have the approval of the ERC Scientific Council. The term of office of the ERC President shall be limited to two years, extendable once for up to two years.
+[EN-201] (heading) Reason
+[EN-202] Research and innovation are carried out at local and regional level. Thanks to its close ties and knowledge of innovation ecosystems, the European Committee of the Regions, through its members, is well qualified to give its opinion on this governance.
+[EN-203] (heading) Amendment 25
+[EN-204] (heading) Article 7, ERC Scientific Council
+[EN-205] c iii.
+[EN-206] regularly report to the Commission on its own activities
+[EN-207] c iii.
+[EN-208] regularly report to the Commission and the European Parliament, as well as to the EESC and the CoR, on its own activities
+[EN-209] (heading) Reason
+[EN-210] For these reasons, the Committee needs to be kept informed about the development of the ERC Scientific Council and the outcome of its work.
+[EN-211] (heading) Amendment 26
+[EN-212] (heading) Article 9, Marie Sklodowska-Curie Actions
+[EN-213] 3. The implementation of the MSCA shall:
+[EN-214] 3. The implementation of the MSCA shall:
+[EN-215] (b)
+[EN-216] ensure strategic synergies with the European Research Council (ERC) but also with Union instruments that foster innovation, such as the European Innovation Council (EIC) and the activities to foster the integration of the knowledge triangle – higher education, research and innovation, and business – across the Union as well as other Union programmes such as Erasmus+;
+[EN-217] (b)
+[EN-218] ensure strategic synergies with the European Research Council (ERC) but also with Union instruments that foster innovation, such as the European Innovation Council (EIC) and the activities to foster the integration of the knowledge triangle – higher education, research and innovation, and business – across the Union , with the involvement of local and regional authorities, as well as other Union programmes such as Erasmus+;
+[EN-219] (c)
+[EN-220] promote work-life balance, diversity, and inclusion, setting high standards for working conditions across the European Research Area.
+[EN-221] (c)
+[EN-222] promote work-life balance, gender equality, diversity, inclusion, and adequate social protection, setting high standards for working conditions across the European Research Area.
+[EN-223] (heading) Reason
+[EN-224] Cities and regions regularly develop programmes to support laureates of the Marie Skłodowska-Curie Actions and seals of excellence. They support what the EU can put in place to support these researchers.
+[EN-225] (heading) Amendment 27
+[EN-226] (heading) Article 10, Joint Research Centre
+[EN-227] 1. The activities of the Joint Research Centre (JRC) shall be complementary to indirect actions supporting longer-term policy objectives. To achieve this, the JRC works with international, national, regional, and local stakeholders, including through scientific collaboration agreements.
+[EN-228] 1. The activities of the Joint Research Centre (JRC) shall be complementary to indirect actions supporting longer-term policy objectives. To achieve this, the JRC works with international, national, regional, and local stakeholders, including through scientific collaboration agreements.
+[EN-229] The JRC activities shall:
+[EN-230] The JRC activities shall:
+[EN-231] —
+[EN-232] be flexible and responsive to evolving policy needs.
+[EN-233] —
+[EN-234] be flexible and responsive to evolving policy needs.
+[EN-235] —
+[EN-236] ensure synergy with other EU investments.
+[EN-237] —
+[EN-238] ensure synergy with other EU investments.
+[EN-239] —
+[EN-240] focus on the following areas:
+[EN-241] —
+[EN-242] focus on the following areas:
+[EN-243] i.
+[EN-244] scientific and technical support to Union policy priorities, in particular (but not limited to) those defined within the framework of the European Competitiveness Fund and those defined for parts I, II, III and IV of the Horizon Europe Programme;
+[EN-245] i.
+[EN-246] scientific and technical support to Union policy priorities, in particular (but not limited to) those defined within the framework of the European Competitiveness Fund and those defined for parts I, II, III and IV of the Horizon Europe Programme;
+[EN-247] ii.
+[EN-248] knowledge integration and policy impact;
+[EN-249] ii.
+[EN-250] knowledge integration and policy impact;
+[EN-251] iii.
+[EN-252] territorial development and Member State support;
+[EN-253] iii.
+[EN-254] territorial development place-based innovation, including renewed Smart Specialisation (S3/S4) and Member State support;
+[EN-255] iv.
+[EN-256] scientific excellence and international collaboration;
+[EN-257] iv.
+[EN-258] scientific excellence and international collaboration;
+[EN-259] v.
+[EN-260] open science, knowledge sharing and capacity building.
+[EN-261] v.
+[EN-262] open science, knowledge sharing and capacity building at all levels of governance and across borders.
+[EN-263] (heading) Reason
+[EN-264] Smart Specialisation Strategies (S3/S4) are a key tool for excellence in local and regional innovation. The joint work between the Committee and the JRC should continue and allow the regions to further refine their area of specialisation.
+[EN-265] (heading) Amendment 28
+[EN-266] (heading) Article 11, Collaborative research
+[EN-267] (heading) Reason
+[EN-268] Gender equality must be a priority in Horizon Europe, both in terms of supporting leading researchers and in research topics. It also strengthens the reference to health through a holistic approach, explicitly including mental health as an essential component of well-being and social cohesion.
+[EN-269] (heading) Amendment 29
+[EN-270] (heading) Article 12, The European Innovation Council Board
+[EN-271] 2. The EIC Board may upon request from the Commission address recommendations to the Commission on: (a) any matter which, from an innovation perspective, may enhance and foster innovation eco-systems across the Union, the achievements and impact of the objectives of the EIC, and the capacity of innovative firms to roll out their solutions; (b) identifying in cooperation with relevant Commission services, national and regional authorities and other relevant entities, possible regulatory barriers faced by entrepreneurs, in particular those awarded support under the EIC; (c) programming in other parts of the Specific Programme.
+[EN-272] 2. The EIC Board may upon request from the Commission address recommendations to the Commission on: (a) any matter which, from an innovation perspective, may enhance and foster innovation eco-systems across the Union, in line with renewed Smart Specialisation (S3/S4) and the objectives of the European Research Area (ERA), the achievements and impact of the objectives of the EIC, and the capacity of innovative firms to roll out their solutions; (b) identifying in cooperation with relevant Commission services, national and regional authorities and other relevant entities, including the CoR , possible regulatory barriers faced by entrepreneurs, in particular those awarded support under the EIC; (c) programming in other parts of the Specific Programme.
+[EN-273] (heading) Reason
+[EN-274] Owing to its close ties and knowledge of innovation ecosystems, the European Committee of the Regions, through its members, is well qualified to give useful opinions on the EIC Board’s recommendations.
+[EN-275] (heading) Amendment 30
+[EN-276] (heading) Article 13, Innovation Ecosystems
+[EN-277] (a)
+[EN-278] the establishment and support of connected hubs across the Union, providing innovators, start-ups and scale-ups access to resources, services and partners, including investment opportunities, first buyers of R&I and innovative solutions, corporates, experimentation facilities, research and technology infrastructures, entrepreneurial talent, coaching and mentoring;
+[EN-279] (a)
+[EN-280] the establishment and support of connected hubs across the Union, providing innovators, start-ups and scale-ups access to resources, services and partners, including investment opportunities, first buyers of R&I and innovative solutions, corporates, experimentation facilities, research and technology infrastructures, entrepreneurial talent, coaching and mentoring;
+[EN-281] (b)
+[EN-282] activities to develop pan-European innovation ecosystems in key thematic areas, support the development of innovation skills and early-stage venture building, fostering the integration of the knowledge triangle – higher education, research and innovation, and business – across the Union;
+[EN-283] (b)
+[EN-284] activities to develop pan-European innovation ecosystems in key thematic areas, support the development of innovation skills and early-stage venture building, fostering the integration of the knowledge triangle and quadruple helix – higher education, research and innovation, and business and society – across the Union , as well as local and regional authorities ;
+[EN-285] (c)
+[EN-286] programmes to support innovative SMEs, start-ups and scale-ups to expand and access international markets through market viability studies, place-based innovation tools, collaborative research and innovation, exchange of talents, tailored mentorship, access to global investor networks, regulatory guidance, localized marketing support, and soft-landing services in target countries;
+[EN-287] (c)
+[EN-288] programmes to support innovative SMEs, start-ups and scale-ups to expand and access international markets through market viability studies, place-based innovation tools, collaborative research and innovation, exchange of talents, tailored mentorship, access to global investor networks, regulatory guidance, localized marketing support, and soft-landing services in target countries , as well as by strengthening local innovative entrepreneurship ecosystems, which provide incubation and acceleration services, access to finance and links to public and private customers;
+[EN-289] (d)
+[EN-290] other actions to support the development of innovation ecosystems and connectivity including studies, benchmarking, mutual learning between innovation actors and coordination of innovation policies.
+[EN-291] (d)
+[EN-292] other actions to support the development of innovation ecosystems by fostering the creation of local and regional ecosystems of excellence in key thematic areas and connectivity including studies, benchmarking, mutual learning between innovation actors and coordination of innovation policies.
+[EN-293] (e)
+[EN-294] instruments for creating real-world experimentation environments, including living labs, test beds and regulatory sandboxes, with a view to reducing time to market and facilitating the uptake of innovative solutions by public authorities, businesses and citizens ;
+[EN-295] (heading) Reason
+[EN-296] For the reasons above, the ecosystem approach based on the quadruple helix should be included. This approach enables society to be included in science, and the regional and local level to be taken into account in how the programme is implemented. Open-innovation instruments are essential for connecting technological supply with real demand, shortening time to market and strengthening the competitiveness of European innovation ecosystems. The transition from research to deployment requires real-world spaces for technical, regulatory and operational validation.
+[EN-297] (heading) Amendment 31
+[EN-298] (heading) Article 15, Widening participation and spreading excellence
+[EN-299] (heading) Reason
+[EN-300] While the national programme allows research to be carried out in all European countries, we should not overlook the fact that there are differences between regions within the same country. Moreover, enabling this programme to be carried out at that level (e.g. using the Regional Innovation Scoreboard as a benchmark) would be a useful contribution to its success.
+[EN-301] (heading) Amendment 32
+[EN-302] (heading) Article 16, Research infrastructures
+[EN-303] 2. Research infrastructures activities shall focus on: (a) developing, consolidating and streamlining the Union landscape of research infrastructures, including coordination between the Union and national capacities and contributing up to 20 % of the building costs of critical new world-class capacities; (b) reinforcing transnational access to research infrastructures across domains and sectors, and adapting to new emerging user communities; (c) making research infrastructures more resilient and sustainable while keeping pace with rapid technological advancements; (d) developing a web of findable, accessible, interoperable, reusable (FAIR) and machine-actionable research data, including through expanding and consolidating the European Open Science Cloud as Europe’s research data space; (e) reinforcing European research infrastructure policy and international cooperation.
+[EN-304] 2. Research infrastructures activities shall focus on: (a) developing, consolidating and streamlining the Union landscape of research infrastructures, including coordination between the Union, national and regional capacities and contributing up to 20 % of the building costs of critical new world-class capacities , while also recognising the role of certain areas, including the outermost regions, as environments that are particularly well suited to the testing, demonstration, validation and prototyping of innovative solutions under real-world conditions ; (b) reinforcing transnational access to research infrastructures across domains and sectors, and adapting to new emerging user communities; (c) making research infrastructures more resilient and sustainable while keeping pace with rapid technological advancements; (d) developing a web of findable, accessible, interoperable, reusable (FAIR) and machine-actionable research data, including through expanding and consolidating the European Open Science Cloud as Europe’s research data space , in order to ensure the use and valorisation of public data, including from local and regional authorities and cities and ensuring fair territorial access to the benefits of this infrastructure across the Union ; (e) reinforcing European research infrastructure policy and international cooperation.
+[EN-305] (heading) Reason
+[EN-306] Society must not only be the beneficiary of scientific discoveries, it must also be involved in research that has an impact on people living in Europe. Research infrastructure should not be conceived solely in terms of physical facilities, but also as local and regional ecosystems capable of accelerating the validation and demonstration of innovative solutions. In this context, outermost regions offer distinctive conditions that make them particularly well suited to act as test beds in strategic fields such as energy, water, climate change adaptation, biodiversity and the blue economy.
+[EN-307] (heading) Amendment 33
+[EN-308] (heading) Article 18, Committee procedure
+[EN-309] 2. The committee may convene in the following configurations, having regard to the subject matter to be discussed:
+[EN-310] 2. The committee , also involving the European Parliament, the European Economic and Social Committee and the Committee of the Regions, may convene in the following configurations, having regard to the subject matter to be discussed:
+[EN-311] —
+[EN-312] General configuration: overview of the implementation of the Specific Programme;
+[EN-313] —
+[EN-314] General configuration: overview of the implementation of the Specific Programme;
+[EN-315] —
+[EN-316] ERC;
+[EN-317] —
+[EN-318] ERC;
+[EN-319] —
+[EN-320] MSCA;
+[EN-321] —
+[EN-322] MSCA;
+[EN-323] —
+[EN-324] Global societal challenges, EU Missions, New European Bauhaus Facility;
+[EN-325] —
+[EN-326] Global societal challenges, EU Missions, New European Bauhaus Facility;
+[EN-327] —
+[EN-328] EIC and innovation ecosystems;
+[EN-329] —
+[EN-330] EIC and innovation ecosystems;
+[EN-331] —
+[EN-332] Research and technology infrastructures;
+[EN-333] —
+[EN-334] Research and technology infrastructures;
+[EN-335] —
+[EN-336] Reforming and enhancing the European R&I system and widening participation and spreading excellence.
+[EN-337] —
+[EN-338] Reforming and enhancing the European R&I system and widening participation and spreading excellence.
+[EN-339] (heading) Reason
+[EN-340] The CoR, which is very well informed about the research carried out at local and regional level, must be involved in this committee so that it can contribute its knowledge of the field.
+[EN-341] (heading) II. POLICY RECOMMENDATIONS
+[EN-342] THE EUROPEAN COMMITTEE OF THE REGIONS (CoR)
+[EN-343] (heading) Ensuring a stable and ambitious budget for leading and competitive R&I
+[EN-344] 1.
+[EN-345] 2.
+[EN-346] 3.
+[EN-347] (heading) Towards a more inclusive Framework Programme structure
+[EN-348] 4.
+[EN-349] 5.
+[EN-350] 6.
+[EN-351] 7.
+[EN-352] 8.
+[EN-353] (heading) Implementing the Framework Programme with strong support from its local and regional innovation ecosystems
+[EN-354] 9.
+[EN-355] 10.
+[EN-356] 11.
+[EN-357] 12.
+[EN-358] 13.
+[EN-359] 14.
+[EN-360] 15.
+[EN-361] 16.
+[EN-362] 17.
+[EN-363] (heading) Linking the implementation of the Framework Programme with smart specialisation strategies
+[EN-364] 18.
+[EN-365] 19.
+[EN-366] 20.
+[EN-367] 21.
+[EN-368] (heading) Bringing about ongoing practical synergies between the pillars of the Framework Programme and other funds
+[EN-369] (heading) For better links between pillars, favouring a ‘place-based’ approach
+[EN-370] 22.
+[EN-371] 23.
+[EN-372] (heading) Cities, regions and their innovation ecosystems as key connectors for successful synergies with the Framework Programme
+[EN-373] 24.
+[EN-374] 25.
+[EN-375] 26.
+[EN-376] 27.
+[EN-377] 28.
+[EN-378] 29.
+[EN-379] (heading) In favour of a European Research Area Framework Programme and a European Researcher Status
+[EN-380] 30.
+[EN-381] 31.
+[EN-382] 32.
+[EN-383] 33.
+[EN-384] 34.
+[EN-385] 35.
+[EN-386] Brussels, 7 May 2026.
+[EN-387] ELI: http://data.europa.eu/eli/C/2026/3467/oj
+[EN-388] ISSN 1977-091X (electronic edition)
+
+## DE  http://publications.europa.eu/resource/cellar/c1b83003-86fc-11f1-bf5e-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Stellungnahme des Europäischen Ausschusses der Regionen — „Horizont Europa“ — 10. Rahmenprogramm für Forschung und Innovation
+[DE-01] Berichterstatterin
+[DE-02] Anne BESNIER (FR/SPE), Vizepräsidentin der Region Centre-Val-de-Loire
+[DE-03] Referenzdokumente
+[DE-04] Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates zur Einrichtung von „Horizont Europa“, dem Rahmenprogramm für Forschung und Innovation, für den Zeitraum 2028-2034 sowie über dessen Regeln für die Beteiligung und die Verbreitung der Ergebnisse und zur Aufhebung der Verordnung (EU) 2021/695
+[DE-05] COM(2025) 543 final
+[DE-06] Vorschlag für einen Beschluss des Rates zur Einrichtung des spezifischen Programms zur Durchführung von „Horizont Europa“, dem Rahmenprogramm für Forschung und Innovation, für den Zeitraum 2028-2034 sowie über die Regeln für die Beteiligung und die Verbreitung der Ergebnisse im Rahmen des Programms und zur Aufhebung des Beschlusses (EU) 2021/764
+[DE-07] COM(2025) 544 final
+[DE-08] (heading) I. EMPFEHLUNGEN FÜR ÄNDERUNGEN
+[DE-09] (heading) Änderung 1
+[DE-10] (heading) Erwägungsgrund 11
+[DE-11] (heading) Begründung
+[DE-12] Alle regionalen Besonderheiten müssen berücksichtigt werden, d. h. die grenzübergreifenden Regionen, aber auch die Meeres- und Bergregionen usw. Durch die Gewährleistung einer expliziten regionenübergreifenden Zusammenarbeit wird eine ausschließliche Konzentration von Innovationsinvestitionen auf bereits starke Hubs verhindert und das Problem der Abwanderung hochqualifizierter Kräfte und struktureller Nachteile in Randgebieten besser angegangen.
+[DE-13] (heading) Änderung 2
+[DE-14] (heading) Erwägungsgrund 14
+[DE-15] (heading) Begründung
+[DE-16] Die Vernetzung regionaler Ökosysteme untereinander wird die rasche Entwicklung von Innovationen fördern, und das Rahmenprogramm muss diese Vernetzung erleichtern.
+[DE-17] (heading) Änderung 3
+[DE-18] (heading) Erwägungsgrund 15
+[DE-19] (heading) Begründung
+[DE-20] Die dank der Europäischen Forschungsräte erzielten Spitzenleistungen in der Forschung müssen zu Innovationen führen. Es gilt, noch vor Ende des ERC-Forschungsprogramms eine Verbindung zu den durch den EIC gebotenen Möglichkeiten herzustellen.
+[DE-21] (heading) Änderung 4
+[DE-22] (heading) Erwägungsgrund 16
+[DE-23] (heading) Begründung
+[DE-24] Die verschiedenen territorialen Ebenen müssen ausgewogen vertreten sein, wobei es auch die Besonderheiten der Gebiete in äußerster Randlage gemäß Artikel 349 AEUV anzuerkennen gilt.
+[DE-25] (heading) Änderung 5
+[DE-26] (heading) Erwägungsgrund 17
+[DE-27] (heading) Begründung
+[DE-28] Die Arbeit der Gemeinsamen Forschungsstelle ist für die Regionen sehr wichtig. Es gilt, die gemeinsame Arbeit über den AdR fortzusetzen. Eine stärkere Verknüpfung von Forschung und Markteinführung erhöht die Wirkung, unterstützt regionale Innovationen und fördert die Umsetzung von Lösungen in größerem Maßstab in ganz Europa.
+[DE-29] (heading) Änderung 6
+[DE-30] (heading) Erwägungsgrund 19
+[DE-31] (heading) Begründung
+[DE-32] Die Aussagekraft der Änderung des AdR wird durch das Vorsehen territorialer Überwachungsmechanismen gestärkt.
+[DE-33] (heading) Änderung 7
+[DE-34] (heading) Erwägungsgrund 20
+[DE-35] (heading) Begründung
+[DE-36] Die Verringerung der Innovationskluft in der EU kann nicht allein auf nationaler Ebene angegangen werden, da sonst die Gefahr besteht, dass sich diese Kluft zwischen den Regionen vergrößert. Wenn die Rolle der Städte als Innovationszentren anerkannt wird, kann die Effizienz des europäischen FuI-Systems erhöht und die Verbreitung von Innovationen beschleunigt werden.
+[DE-37] (heading) Änderung 8
+[DE-38] (heading) Erwägungsgrund 22
+[DE-39] [1]
+[DE-40] Gemeinsame Mitteilung an das Europäische Parlament, den Europäischen Rat und den Rat über eine „Europäische Strategie für wirtschaftliche Sicherheit“, JOIN(2023) 20 final, Brüssel, 20.6.2023.
+[DE-41] [1]
+[DE-42] Gemeinsame Mitteilung an das Europäische Parlament, den Europäischen Rat und den Rat über eine „Europäische Strategie für wirtschaftliche Sicherheit“, JOIN(2023) 20 final, Brüssel, 20.6.2023.
+[DE-43] [2]
+[DE-44] Empfehlung des Rates vom 23. Mai 2024 zur Stärkung der Forschungssicherheit, C/2024/3510.
+[DE-45] [2]
+[DE-46] Empfehlung des Rates vom 23. Mai 2024 zur Stärkung der Forschungssicherheit, C/2024/3510.
+[DE-47] (heading) Begründung
+[DE-48] Städte und Regionen sind für die Umsetzung und die Übernahme von Innovationen von entscheidender Bedeutung. Sie fördern die industrielle und akademische Zusammenarbeit zur Verwirklichung der EU-Ziele. Die Anerkennung ihrer Rolle stärkt die wirtschaftlichen Ökosysteme und trägt zu Wettbewerbsfähigkeit, Resilienz und wirtschaftlicher Sicherheit in ganz Europa bei.
+[DE-49] (heading) Änderung 9
+[DE-50] (heading) Erwägungsgrund 25
+[DE-51] (heading) Begründung
+[DE-52] Mit den EU-Missionen soll eine systemische Wirkung in allen Teilen Europas erzielt werden. Dafür ist neues, FEI-gestütztes Wissen unabdingbar. Städte und Regionen spielen bereits eine Schlüsselrolle bei der Umsetzung. Die Stärkung der Verbindungen zur Einführung und zu Investitionen gewährleistet greifbare Ergebnisse und fördert die Wettbewerbsfähigkeit und die gesellschaftliche Wirkung.
+[DE-53] (heading) Änderung 10
+[DE-54] (heading) Erwägungsgrund 29
+[DE-55] (heading) Begründung
+[DE-56] Die Aussagekraft der Änderung des AdR wird gestärkt und der besondere Fall der Integration der Regionen mit geringerer struktureller Anbindung in europäische Wissens- und Innovationsnetze hervorgehoben.
+[DE-57] (heading) Änderung 11
+[DE-58] (heading) Artikel 2 Begriffsbestimmungen
+[DE-59] 23. „Innovationsökosystem“ ein Ökosystem, das auf Unionsebene Organisationen zusammenbringt, deren funktionelles Ziel darin besteht, technologische Entwicklung und Innovation zu fördern, und Verbindungen zwischen materiellen Ressourcen (wie Geldmittel, Ausrüstung und Anlagen einschließlich Forschungs- und Technologieinfrastrukturen), institutionellen Einrichtungen (beispielsweise Hochschuleinrichtungen und Unterstützungsdienste, Forschungs- und Technologieorganisationen, Unternehmen, Investoren einschließlich Risikokapitalgeber, und Finanzintermediäre) sowie nationale, regionale und lokale politikgestaltende Stellen und Fördereinrichtungen umfasst.
+[DE-60] 23. „Innovationsökosystem“ ein Ökosystem, das auf lokaler, regionaler, nationaler und Unionsebene Organisationen zusammenbringt, deren funktionelles Ziel darin besteht, technologische Entwicklung und Innovation zu fördern, und Verbindungen zwischen materiellen Ressourcen (wie Geldmittel, Ausrüstung und Anlagen einschließlich Forschungs- und Technologieinfrastrukturen), institutionellen Einrichtungen (beispielsweise Hochschuleinrichtungen und Unterstützungsdienste, Forschungs- und Technologieorganisationen und Gesundheitssysteme) als besonders geeignetes Umfeld für den Wissensaufbau sowie die Validierung und Einführung von Innovationen , Unternehmen, Investoren einschließlich Risikokapitalgeber, und Finanzintermediäre sowie nationale, regionale und lokale politikgestaltende Stellen und Fördereinrichtungen umfasst.
+[DE-61] 24. „Wissensdreieck“ die Schaffung von Netzen zwischen Bildungseinrichtungen, Forschungsorganisationen und Unternehmen, die darauf ausgerichtet sind, Innovationsökosysteme einzurichten, die für die Schaffung einer Innovationspipeline von den Anfängen der Innovation über unternehmerische Bildung bis zur Gründung von Start-ups und dem Wachstum von Scale-ups sorgen.
+[DE-62] 24. „Wissensdreieck“ die Schaffung von Netzen zwischen Bildungseinrichtungen, Forschungsorganisationen und Unternehmen, die darauf ausgerichtet sind, Innovationsökosysteme einzurichten, die für die Schaffung einer Innovationspipeline von den Anfängen der Innovation über unternehmerische Bildung bis zur Gründung von Start-ups und dem Wachstum von Scale-ups sorgen.
+[DE-63] 25. „Vierfach-Helix“ eine Reihe von Interaktionen zwischen vier Hauptakteuren des Innovationssystems: Wissenschaft, Behörden, Industrie und Gesellschaft.
+[DE-64] (heading) Begründung
+[DE-65] Da Innovationsökosysteme einander ergänzen, gilt es, ihnen allen in „Horizont Europa“ Rechnung zu tragen. Das Wissensdreieck ist zwar wichtig, aber es darf nicht die Vierfach-Helix vergessen werden, die die Einbeziehung der Gesellschaft in die Wissenschaft ermöglicht. Darüber hinaus wird die Rolle hervorgehoben, die den Gesundheitssystemen in den Innovationsökosystemen als reales Forschungs- und Innovationsumfeld zukommt, in dem Erkenntnisse gewonnen sowie Lösungen validiert und rascher eingeführt werden, wodurch im Einklang mit den Zielen der EU die technologische Entwicklung und die praktische Umsetzung besser miteinander verknüpft werden.
+[DE-66] (heading) Änderung 12
+[DE-67] (heading) Artikel 3 — Ziele des Programms
+[DE-68] —
+[DE-69] Schaffung hochwertiger Kenntnisse, Kompetenzen und attraktiver Laufbahnen für Forschende sowie Unterstützung der Verwirklichung des Europäischen Forschungsraums (EFR).
+[DE-70] —
+[DE-71] Schaffung hochwertiger Kenntnisse, Kompetenzen und attraktiver Laufbahnen für Forschende sowie Unterstützung der Verwirklichung des Europäischen Forschungsraums (EFR).
+[DE-72] —
+[DE-73] Intensivierung von EU-weiter und internationaler Verbundforschung, Wissensaustausch und Valorisierung.
+[DE-74] —
+[DE-75] Intensivierung von EU-weiter und internationaler Verbundforschung, Wissensaustausch und Valorisierung.
+[DE-76] —
+[DE-77] Abstimmung der Prioritäten auf EU-, nationaler und regionaler Ebene mit Blick auf die Schaffung eines gesamteuropäischen Forschungs- und Innovationsökosystems.
+[DE-78] —
+[DE-79] Abstimmung der Prioritäten für Forschung und Innovation auf EU-, nationaler und regionaler Ebene mit Blick auf die Schaffung eines soliden gesamteuropäischen Forschungs- und Innovationsökosystems, u. a. durch die Stärkung des Zugangs von Industrie, KMU und Start-ups zu Forschungs- und Technologieinfrastrukturen, um Innovation, Erprobung, Demonstration und Entwicklung von Lösungen in größerem Maßstab zu unterstützen .
+[DE-80] —
+[DE-81] Unterstützung des Wachstums regionaler und lokaler Innovationsökosysteme nach dem Bottom-up-Prinzip, auch durch die Stärkung der Verbindungen zwischen ihnen.
+[DE-82] —
+[DE-83] Förderung der Entwicklung europäischer Ökosysteme für innovatives Unternehmertum, indem Gründung, Wachstum und Skalierung von Start-ups und ihre Integration in die lokalen, regionalen und europäischen Ökosysteme unterstützt werden.
+[DE-84] —
+[DE-85] Verringerung der nationalen und regionalen Unterschiede bei den Forschungs- und Innovationskapazitäten, -kompetenzen und -talenten, um Innovationsökosysteme zu stärken.
+[DE-86] —
+[DE-87] Verringerung der nationalen und regionalen Unterschiede bei den Forschungs- und Innovationskapazitäten, -kompetenzen und -talenten, um Innovationsökosysteme zu stärken und „Exzellenzzentren“ vor allem in weniger entwickelten, ländlichen und abgelegenen Regionen wirksam zu unterstützen, wobei der regionale Innovationsanzeiger als Maßstab für Entscheidungen zur Ausweitung der Beteiligung herangezogen wird .
+[DE-88] —
+[DE-89] Verbesserung der Position der Union im Bereich Innovation mit besonderem Schwerpunkt auf strategischen Technologien und disruptiven Innovationen, Erleichterung der Verbreitung innovativer Lösungen zur Förderung der Wettbewerbsfähigkeit und zur Bewältigung zentraler gesellschaftlicher Herausforderungen.
+[DE-90] —
+[DE-91] Stärkung der Ausweitung und Verbreitung von EU-Missionen, indem ihre Rolle bei der Mobilisierung von Innovationen, Investitionen und einer koordinierten Umsetzung über Sektoren und Regierungs- und Verwaltungsebenen hinweg ausgebaut und so zu einer den „Moonshot“-Projekten vergleichbaren transformativen Wirkung beigetragen wird.
+[DE-92] —
+[DE-93] Risikominderung und Mobilisierung umfangreicherer privater Finanzmittel für Forschung und Innovation, insbesondere zur Unterstützung von Deep Tech und der Expansion innovativer Start-up-Unternehmen und KMU.
+[DE-94] —
+[DE-95] Risikominderung und Mobilisierung umfangreicherer privater Finanzmittel für Forschung und Innovation, insbesondere zur Unterstützung von Deep Tech und der Expansion innovativer Start-up-Unternehmen und KMU.
+[DE-96] —
+[DE-97] Beitrag zur Steigerung der öffentlichen und privaten Investitionen in Forschung und Innovation in den Mitgliedstaaten und somit zur Einhaltung der Zielvorgabe von Gesamtausgaben in Höhe von mindestens 3 % des Bruttoinlandsprodukts (BIP) der Union für Forschung und Entwicklung.
+[DE-98] —
+[DE-99] Förderung der Nachbildung, der Anpassung und eines interterritorialen Transfers bewährter innovativer Lösungen, insbesondere unter europäischen Städten und Regionen, für eine größtmögliche Wirkung und Skalierbarkeit der Investitionen der Union.
+[DE-100] —
+[DE-101] Förderung einer Überwachung auf der Grundlage regionaler Indikatoren zur Messung der Beteiligung am Programm sowie von dessen Ergebnissen und territorialen Auswirkungen.
+[DE-102] (heading) Begründung
+[DE-103] Um ihre Ziele zu erreichen, muss die EU die Umsetzung vor Ort ausbauen. Dazu gilt es, den Schwerpunkt auf die Rolle der Forschungs- und Technologieinfrastrukturen für regionale Innovationen zu legen. Durch die Verbesserung des Zugangs für Unternehmen werden KMU unterstützt, wirtschaftliche Ökosysteme gestärkt und die Innovationskapazitäten in allen Regionen der EU ausgebaut. Es wird vorgeschlagen, territoriale Überwachungsmechanismen vorzusehen. Der regionale Innovationsanzeiger ist ein bewährtes, datengesteuertes Instrument, das subnationale Unterschiede besser widerspiegelt als nur nationale Indikatoren und sollte daher als Maßstab für Entscheidungen zur Ausweitung der Beteiligung dienen.
+[DE-104] (heading) Änderung 13
+[DE-105] (heading) Artikel 4 — Programmstruktur
+[DE-106] c)
+[DE-107] Teil III „Innovation“ mit folgenden Komponenten, insbesondere: i) Europäischer Innovationsrat (EIC); ii) Innovationsökosysteme, einschließlich Tätigkeiten zur Förderung der Integration des Wissensdreiecks — Hochschulbildung, Forschung und Innovation sowie Unternehmen — in der gesamten Union.
+[DE-108] c)
+[DE-109] Teil III „Innovation“ mit folgenden Komponenten, insbesondere: i) Europäischer Innovationsrat (EIC); ii) Innovationsökosysteme, einschließlich Tätigkeiten zur Förderung der Integration des Wissensdreiecks — Hochschulbildung, Forschung und Innovation sowie Unternehmen — in der gesamten Union und in den Regionen und Gemeinden .
+[DE-110] d)
+[DE-111] Teil IV „Europäischer Forschungsraum“ mit den folgenden Komponenten: i) Reformierung und Stärkung des europäischen FuI-Systems; ii) Forschungs- und Technologieinfrastrukturen; iii) Ausweitung der Beteiligung und Verbreitung von Exzellenz.
+[DE-112] d)
+[DE-113] Teil IV „Europäischer Forschungsraum“ mit den folgenden Komponenten: i) Reformierung und Stärkung des europäischen FuI-Systems unter Einbeziehung der lokalen und regionalen Gebietskörperschaften und Anwendung eines Multi-Level-Governance-Ansatzes ; ii) Forschungs- und Technologieinfrastrukturen; iii) Ausweitung der Beteiligung und Verbreitung von Exzellenz auf allen Regierungs- und Verwaltungsebenen.
+[DE-114] (heading) Begründung
+[DE-115] Forschung und Innovation fußen auf regionalen Ökosystemen. Die Unterstützung der Entwicklung dieser Ökosysteme und die Förderung ihrer Vernetzung wird eine rasche Entwicklung der wettbewerbsfähigsten Innovationen ermöglichen.
+[DE-116] (heading) Änderung 14
+[DE-117] (heading) Artikel 8 — Alternative, kombinierte und kumulative Finanzierung
+[DE-118] (heading) Begründung
+[DE-119] Mit dem allgemeinen Verweis auf lokale und regionale Gebietskörperschaften wird nicht zwischen sehr verschiedenartigen institutionellen Gegebenheiten unterschieden.
+[DE-120] (heading) Änderung 15
+[DE-121] (heading) Artikel 12 — Europäischer Forschungsrat
+[DE-122] (heading) Begründung
+[DE-123] Die Exzellenz in der Forschung muss in ganz Europa ausgebaut werden. Der Status „europäischer Forschender“, der den Weg zur Exzellenz sichert und Verbindungen zwischen Forschenden fördert, wird mehr Forschungsergebnisse ermöglichen und kann die Abwanderung hochqualifizierter Kräfte verhindern.
+[DE-124] (heading) Änderung 16
+[DE-125] (heading) Artikel 14 — Gemeinsame Forschungsstelle
+[DE-126] (heading) Begründung
+[DE-127] Die Arbeit der Gemeinsamen Forschungsstelle ist für die Regionen sehr wichtig. Es gilt, die gemeinsame Arbeit über den AdR fortzusetzen.
+[DE-128] (heading) Änderung 17
+[DE-129] (heading) Artikel 15 — Verbundforschung
+[DE-130] (4) Das Programm unterstützt Tätigkeiten zur Bewältigung globaler gesellschaftlicher Herausforderungen in den Bereichen Stärkung der demokratischen Werte und Bekämpfung von Desinformation, auch mit Blick auf Rechtsstaatlichkeit und Grundrechte; fördert einen sozioökonomischen Wandel, der zu Inklusion und Wachstum beiträgt, und gleichzeitig eine Antwort auf demografische und intergenerationelle Herausforderungen bietet, wobei auch die Perspektive der Jugend berücksichtigt und die Migrationssteuerung und Integration von Migranten einbezogen wird.
+[DE-131] (4) Das Programm unterstützt Tätigkeiten zur Bewältigung globaler gesellschaftlicher Herausforderungen in den Bereichen Stärkung der demokratischen Werte und Bekämpfung von Desinformation, auch mit Blick auf Rechtsstaatlichkeit und Grundrechte; fördert einen sozioökonomischen Wandel, der zu Inklusion und Wachstum beiträgt, und gleichzeitig eine Antwort auf demografische und intergenerationelle Herausforderungen bietet, wobei auch die Perspektive der Jugend berücksichtigt und die Migrationssteuerung und Integration von Migranten einbezogen wird. Zu diesem Zweck werden die Sozial- und Geisteswissenschaften, einschließlich der Kultur- und Kreativbranche, im gesamten Programm ausdrücklich und angemessen unterstützt, auch bei der Konzipierung, der Einführung und der Durchführung von Forschungs- und Innovationsmaßnahmen zur Bewältigung großer gesellschaftlicher Herausforderungen.
+[DE-132] (5) Das Programm leistet insbesondere durch die Ermittlung vorrangiger Maßnahmen für die Finanzierung von FuI mit Blick auf die Entwicklung neuer Kenntnisse, Technologien, Dienstleistungen und Produkte einen Beitrag zu den EU-Missionen im Hinblick auf deren Ziele. Die Finanzierung der EU-Missionen nach Artikel 8 der Verordnung (EU) 2021/695 wird auf der Grundlage von Arbeitsprogrammen bis einschließlich für das Haushaltsjahr 2030 gewährt.
+[DE-133] (5) Das Programm leistet insbesondere durch die Ermittlung vorrangiger Maßnahmen für die Finanzierung von FuI mit Blick auf die Entwicklung neuer Kenntnisse, Technologien, Dienstleistungen und Produkte einen Beitrag zu den EU-Missionen im Hinblick auf deren Ziele. Die Finanzierung der EU-Missionen nach Artikel 8 der Verordnung (EU) 2021/695 wird auf der Grundlage von Arbeitsprogrammen bis einschließlich für das Haushaltsjahr 2030 unter verstärkter Einbeziehung der lokalen und regionalen Gebietskörperschaften in die Verwaltung der EU-Missionen gewährt.
+[DE-134] (heading) Begründung
+[DE-135] Bei vielen Projekten für innovatives Unternehmertum gibt es Schwierigkeiten, zu Beginn solvente Käufer zu finden und die entsprechenden Lösungen in die Praxis umzusetzen.
+[DE-136] (heading) Änderung 18
+[DE-137] (heading) Artikel 17 — Innovationsökosysteme
+[DE-138] (1) Das Programm unterstützt Organisationen bei der Schaffung wettbewerbsfähiger, robuster und vernetzter Innovationsökosysteme und diesbezüglicher Rahmenbedingungen. Zu diesem Zweck werden Synergien mit Unionsprogrammen sowie mit nationalen und regionalen Programmen angestrebt.
+[DE-139] (1) Das Programm unterstützt Organisationen bei der Schaffung wettbewerbsfähiger, robuster und vernetzter Innovationsökosysteme und diesbezüglicher Rahmenbedingungen , wie z. B. regionaler Innovationstäler . Zu diesem Zweck werden Synergien mit Unionsprogrammen sowie mit nationalen und regionalen Programmen angestrebt. Darüber hinaus sind ortsbezogene Innovationen darauf ausgerichtet, das Wirtschaftswachstum anzukurbeln, die Lebensqualität zu verbessern und zur nachhaltigen Entwicklung auf regionaler und lokaler Ebene beizutragen, weshalb sie ebenfalls unterstützt werden müssen. Ferner werden mit dem Programm soziale Innovationen als wesentliche Triebkraft für integratives Wachstum, territorialen Zusammenhalt und gesellschaftliche Resilienz gefördert.
+[DE-140] (2) Über das Programm werden Tätigkeiten zur Förderung der Integration des Wissensdreiecks — Hochschulbildung, Forschung und Innovation sowie Unternehmen — in der gesamten Union unterstützt.
+[DE-141] (2) Über das Programm werden Tätigkeiten zur Förderung der Integration des Wissensdreiecks und der Vierfach-Helix — Hochschulbildung, Forschung und Innovation , Unternehmen sowie Gesellschaft — in der gesamten Union unterstützt.
+[DE-142] (3) Dieses Programm wird auf allen vorrangigen Gebieten und in allen relevanten Maßnahmenbereichen politisch und finanziell ausgewogen umgesetzt.
+[DE-143] (4) Mit dem Programm wird eine strategische Nutzung der innovationsfördernden Auftragsvergabe als Schlüsselinstrument für die Einführung innovativer Lösungen in den lokalen und regionalen Gebietskörperschaften gefördert.
+[DE-144] (5) Mit dem Programm werden die Entwicklung groß angelegter, von Städten und Regionen geleiteter Pilot- und Demonstrationsprojekte sowie die Stärkung von Ökosystemen für innovatives Unternehmertum unterstützt, indem Start-ups und Scale-ups der Zugang zu Finanzmitteln, Versuchsinfrastrukturen, internationalen Netzen und Erstkunden erleichtert wird, insbesondere durch die strategische Nutzung der innovationsfördernden Auftragsvergabe.
+[DE-145] (6) Das Programm dient zudem zur Förderung der Entwicklung von Instrumenten der offenen Innovation, die die Zusammenarbeit zwischen öffentlichen Verwaltungen, Unternehmen, Hochschulen, Forschungsinstituten, Start-ups und der Zivilgesellschaft erleichtern, insbesondere durch Kooperationsplattformen, Versuchsumgebungen und Programme für offene Innovation, die von Städten und Regionen geleitet werden.
+[DE-146] (7) Mit dem Programm wird zudem die aktive Integration von Regionen mit geringerer struktureller Anbindung in europäische und internationale Wissens- und Innovationsnetze gefördert, indem ihre Beteiligung an Konsortien und ihre Positionierung in strategischen neu entstehenden Bereichen erleichtert wird.
+[DE-147] (heading) Begründung
+[DE-148] Regionale Innovationsökosysteme entsprechen in kleinerem Maßstab dem, was Innovation auf europäischer Ebene sein sollte. Diese Ökosysteme müssen von der EU unterstützt werden, um wachsen, sich vernetzen und zu europäischen Ökosystemen werden zu können. Die öffentliche Auftragsvergabe ist ein wichtiges Instrument für die Generierung einer Nachfrage nach Innovationen und die Erleichterung der Markteinführung neuer Lösungen. Die offene Innovation ermöglicht es, den Wissenstransfer und die Einführung innovativer Lösungen zu beschleunigen. Für eine stärkere Programmbeteiligung der Regionen muss gleichzeitig in zwei einander ergänzenden Bereichen agiert werden. Zum einen müssen die internen Kapazitäten für den Zugang, die Verwaltung, die Valorisierung und das wissenschaftliche Unternehmertum gestärkt werden. Zum anderen müssen Regionen mit geringerer struktureller Anbindung besser in die europäischen Wissens- und Innovationsnetze integriert werden, auf denen in hohem Maße die Kooperationen, die Konsortien und die Spillover-Effekte beruhen.
+[DE-149] (heading) Änderung 19
+[DE-150] (heading) Artikel 18 — Europäischer Forschungsraum und Infrastrukturen
+[DE-151] (2) Das Programm gewährleistet die wirksame Förderung und den Schutz der Werte und Grundsätze des EFR und des Pakts für Forschung und Innovation, insbesondere in Bezug auf Ethik und Integrität in Forschung und Innovation, Freiheit der wissenschaftlichen Forschung, Geschlechtergleichstellung und Chancengleichheit sowie die Förderung attraktiver Forschungslaufbahnen und der Mobilität. Die Finanzierung der Forschungs- und Technologieinfrastrukturen trägt dazu bei, die Union mit einem starken und kohärenten Ökosystem nachhaltiger Einrichtungen und Dienste von Weltrang auszustatten, das vorrangig auf gesamteuropäischen Infrastrukturen und komplementären modernsten nationalen Kapazitäten aufbaut und Finanzierungsinstrumente, einschließlich europäischer Partnerschaften, nutzt. Aus dem Programm wird ein Beitrag von bis zu 20 % zu den Kosten für den Aufbau kritischer neuer Kapazitäten von Weltrang in europäischen Forschungs- und Technologieinfrastrukturen geleistet.
+[DE-152] (2) Das Programm gewährleistet die wirksame Förderung und den Schutz der Werte und Grundsätze des EFR und des Pakts für Forschung und Innovation, insbesondere in Bezug auf Ethik und Integrität in Forschung und Innovation, Freiheit der wissenschaftlichen Forschung, Geschlechtergleichstellung und Chancengleichheit sowie die Förderung attraktiver Forschungs- und Innovationslaufbahnen und der Mobilität. Die Finanzierung der Forschungs- und Technologieinfrastrukturen trägt dazu bei, die Union und ihre Mitgliedstaaten mit einem starken und kohärenten Ökosystem nachhaltiger Einrichtungen und Dienste von Weltrang auszustatten, das vorrangig auf gesamteuropäischen Infrastrukturen in der gesamten Union aufbaut und allen Interessenträgern, einschließlich KMU, Start-ups sowie Gesundheitssystemen und ihrer Spin-offs, zugänglich ist . Diese Infrastrukturen werden modernste nationale und regionale Kapazitäten ergänzen und Finanzierungsinstrumente, einschließlich europäischer Partnerschaften, nutzen . Aus dem Programm wird ein Beitrag von bis zu 20 % zu den Kosten für den Aufbau kritischer neuer Kapazitäten von Weltrang in europäischen Forschungs- und Technologieinfrastrukturen geleistet.
+[DE-153] (heading) Begründung
+[DE-154] Städte und Regionen finanzieren Forschungsinfrastrukturen und fördern die Entwicklung neuer kritischer Infrastrukturen auf nationaler und europäischer Ebene. Darüber hinaus müssen diese Infrastrukturen für KMU und Start-ups zugänglich bleiben sowie für Gesundheitssysteme und ihre Spin-offs als reales Forschungs- und Innovationsumfeld, in dem bahnbrechende Innovationen entwickelt werden.
+[DE-155] (heading) Änderung 20
+[DE-156] (heading) Artikel 19 — Ausweitung
+[DE-157] (1) „Ausweitungsländer“ für die Zwecke der Finanzierung der Maßnahmen nach Absatz 5 Buchstaben a und b sind Bulgarien, Kroatien, Lettland, Litauen, Polen, Rumänien, die Slowakei, Tschechien und Ungarn.
+[DE-158] [...]
+[DE-159] (1) „Ausweitungsländer“ für die Zwecke der Finanzierung der Maßnahmen nach Absatz 5 Buchstaben a und b sind Bulgarien, Kroatien, Lettland, Litauen, Polen, Rumänien, die Slowakei, Tschechien und Ungarn.
+[DE-160] [...]
+[DE-161] (3) Ausschließlich Rechtsträger, die in Erweiterungsländern oder in Übergangsländern niedergelassen sind, sind als Koordinatoren im Rahmen der Komponente „Ausweitung der Beteiligung und Verbreitung von Exzellenz“ des Teils „Stärkung des EFR“ des Programms förderfähig.
+[DE-162] (3) Ausschließlich Rechtsträger, darunter auch lokale und regionale Gebietskörperschaften, die in Erweiterungsländern oder in Übergangsländern niedergelassen sind, und die Regionen in äußerster Randlage gemäß Artikel 355 Absatz 1 AEUV sind als Koordinatoren im Rahmen der Komponente „Ausweitung der Beteiligung und Verbreitung von Exzellenz“ des Teils „Stärkung des EFR“ des Programms förderfähig.
+[DE-163] (4) Was assoziierte Länder betrifft, so sind Rechtsträger aus der Liste der förderfähigen Länder, die auf der Grundlage eines Indikators definiert und im Arbeitsprogramm veröffentlicht ist, vollumfänglich als Koordinatoren im Rahmen dieser Komponente förderfähig. Rechtsträger aus Gebieten in äußerster Randlage im Sinne des Artikels 349 AEUV sind ebenfalls als Koordinatoren im Rahmen dieser Komponente förderfähig und unterliegen denselben Regeln, die für Ausweitungsländer gemäß diesem Artikel gelten, mit Ausnahme von Absatz 7.
+[DE-164] (4) Was assoziierte Länder betrifft, so sind Rechtsträger aus der Liste der förderfähigen Länder, die auf der Grundlage eines Indikators definiert und im Arbeitsprogramm veröffentlicht ist, vollumfänglich als Koordinatoren im Rahmen dieser Komponente förderfähig.
+[DE-165] (5) „Ausweitung“ schließt Folgendes ein: a) Maßnahmen zum Kapazitätsaufbau; b) Maßnahmen zur Unterstützung von Vernetzung, Valorisierung von Wissen, Bekämpfung der Abwanderung Hochqualifizierter und Unterstützung der nationalen Kontaktstellen.
+[DE-166] (5) „Ausweitung“ schließt Folgendes ein: a) Maßnahmen zum Kapazitätsaufbau; b) Maßnahmen zur Unterstützung von Vernetzung, Valorisierung von Wissen, Bekämpfung der Abwanderung Hochqualifizierter und Unterstützung der nationalen Kontaktstellen.
+[DE-167] (6) Mit dem Programm werden Ausweitungs- und Übergangsländer dabei unterstützt, ihre Beteiligung zu erhöhen und eine breite geografische Abdeckung hervorragender Kooperationsprojekte zu fördern. Diese Anstrengungen spiegeln sich in verhältnismäßigen Maßnahmen der Mitgliedstaaten wider.
+[DE-168] (6) Mit dem Programm werden Ausweitungs- und Übergangsländer dabei unterstützt, ihre Beteiligung zu erhöhen und eine breite geografische Abdeckung hervorragender Kooperationsprojekte zu fördern. Diese Bemühungen spiegeln sich in verhältnismäßigen Maßnahmen der Mitgliedstaaten und Regionen wider und tragen auch dazu bei, der Abwanderung hochqualifizierter Kräfte entgegenzuwirken sowie die Bindung und den Austausch von Talenten, insbesondere in weniger entwickelten, ländlichen und abgelegenen Gebieten und Gebieten in äußerster Randlage, zu unterstützen .
+[DE-169] (7) Von 2030 an ist der Zugang zu Maßnahmen zum Kapazitätsaufbau auf diejenigen Ausweitungsländer beschränkt, die ihre tatsächlichen Ausgaben für öffentliche Investitionen in Forschung und Entwicklung im letzten bekannten Jahr im Vergleich zum Vorjahr erhöht haben .
+[DE-170] (7) Von 2030 an wird der Zugang zu Maßnahmen zum Kapazitätsaufbau auf der Grundlage einschlägiger territorialer Indikatoren, ggf. auch regionaler Innovationsanzeiger, bewertet, wobei nicht nur den auf nationaler Ebene unternommenen Anstrengungen Rechnung getragen wird, sondern auch der Entwicklung regionaler und lokaler Forschungs- und Innovationsökosystem e.
+[DE-171] (heading) Begründung
+[DE-172] Seit dem aktuellen Programmplanungszeitraum 2021–2027 sind die Regionen in äußerster Randlage im Rahmen dieses Kapitels genauso förderfähig wie die auf nationaler Ebene förderfähigen Länder. Mit der Formulierung des Vorschlags der Europäischen Kommission wird dies nicht klar anerkannt. Der Änderungsantrag dient lediglich dazu, dies klarzustellen.
+[DE-173] (heading) Änderung 21
+[DE-174] (heading) Artikel 2 — Operative Ziele
+[DE-175] (2) Mit dem spezifischen Programm werden die folgenden operativen Ziele verfolgt: [...] f) Forschungs- und Technologieinfrastrukturen im gesamten Europäischen Forschungsraum (EFR) zu verknüpfen und auszubauen sowie den transnationalen Zugang dazu zu ermöglichen; g) die Gründung und Expansion von Deep-Tech-Unternehmen und innovativen Start-ups zu unterstützen; [...] i) die Beteiligung von Forschungseinrichtungen aus den in Artikel 19 der Verordnung XXX [Verweis auf die Verordnung über „Horizont Europa“] genannten Ausweitungs- und Übergangsländern zu erhöhen; j) offene Wissenschaft zu fördern, die Sichtbarkeit in der Öffentlichkeit und nach Möglichkeit einen offenen Zugang zu Ergebnissen zu gewährleisten.
+[DE-176] (2) Mit dem spezifischen Programm werden die folgenden operativen Ziele verfolgt: [...] f) Forschungs- und Technologieinfrastrukturen im gesamten Europäischen Forschungsraum (EFR) zu verknüpfen und auszubauen sowie den transnationalen , interregionalen und grenzübergreifenden Zugang dazu zu ermöglichen; g) die Gründung und Expansion von Deep-Tech-Unternehmen und innovativen Start-ups zu unterstützen; i) die Beteiligung von Forschungseinrichtungen aus den in Artikel 19 der Verordnung XXX [Verweis auf die Verordnung über „Horizont Europa“] genannten Ausweitungs- und Übergangsländern zu erhöhen; [...] j) offene Wissenschaft zu fördern, die Sichtbarkeit in der Öffentlichkeit und nach Möglichkeit einen offenen Zugang zu Ergebnissen zu gewährleisten , auch durch Werbemaßnahmen in den Medien auf lokaler und regionaler Ebene als Teil von „Wissenschaft mit der und für die Gesellschaft“ .
+[DE-177] (heading) Begründung
+[DE-178] Die Entwicklung eines weltweit herausragenden Forschungs- und Innovationssystems ist nicht ohne die lokale und regionale Ebene möglich, die bei der Umsetzung dieser Ziele berücksichtigt werden muss.
+[DE-179] (heading) Änderung 22
+[DE-180] (heading) Artikel 4 — Arbeitsprogramme
+[DE-181] (2) Die Kommission verabschiedet im Wege von Durchführungsrechtsakten gesonderte Arbeitsprogramme für die Durchführung von Maßnahmen im Rahmen der folgenden in Artikel 1 Absatz 3 bestimmten Komponenten: a) Europäischer Forschungsrat (ERC), für welchen der Entwurf des Arbeitsprogramms vom Wissenschaftlichen Rat des ERC gemäß Artikel 7 Absatz 9 Buchstabe a Ziffer ii im Einklang mit Artikel 18 Absatz 3 festgelegt wird. Die Kommission weicht nur gemäß Artikel 7 Absatz 4 Unterabsatz 2 von dem vom Wissenschaftlichen Rat des ERC erstellten Entwurf des Arbeitsprogramms ab; in diesem Fall nimmt die Kommission das Arbeitsprogramm im Wege eines Durchführungsrechtsakts gemäß Artikel 18 Absatz 4 an; die Kommission begründet diese Maßnahme ordnungsgemäß; b) für den Europäischen Innovationsrat (EIC), für welchen das Arbeitsprogramm vom EIC-Beirat gemäß Artikel 12 Absatz 1 Buchstabe b im Einklang mit Artikel 18 Absatz 4 ausgearbeitet wird; c) für Marie-Skłodowska-Curie-Maßnahmen (MSCA), globale gesellschaftliche Herausforderungen, EU-Missionen, die Fazilität für das Neue Europäische Bauhaus, Innovationsökosysteme, Reformierung und Stärkung des europäischen FuI-Systems, Forschungs- und Technologieinfrastrukturen sowie Ausweitung der Beteiligung und Verbreitung von Exzellenz gemäß Artikel 18 Absatz 4; d) für die JRC, wobei in dem mehrjährigen Arbeitsprogramm die Stellungnahme des Verwaltungsrats der JRC gemäß dem Beschluss 96/282/Euratom der Kommission berücksichtigt wird.
+[DE-182] (2) Die Kommission verabschiedet im Wege von Durchführungsrechtsakten gesonderte Arbeitsprogramme für die Durchführung von Maßnahmen im Rahmen der folgenden in Artikel 1 Absatz 3 bestimmten Komponenten , und der AdR wird über diese Arbeitsprogramme in Kenntnis gesetzt : a) Europäischer Forschungsrat (ERC), für welchen der Entwurf des Arbeitsprogramms vom Wissenschaftlichen Rat des ERC gemäß Artikel 7 Absatz 9 Buchstabe a Ziffer ii im Einklang mit Artikel 18 Absatz 3 festgelegt wird. Die Kommission weicht nur gemäß Artikel 7 Absatz 4 Unterabsatz 2 von dem vom Wissenschaftlichen Rat des ERC erstellten Entwurf des Arbeitsprogramms ab; in diesem Fall nimmt die Kommission das Arbeitsprogramm im Wege eines Durchführungsrechtsakts gemäß Artikel 18 Absatz 4 an; die Kommission begründet diese Maßnahme ordnungsgemäß; b) für den Europäischen Innovationsrat (EIC), für welchen das Arbeitsprogramm vom EIC-Beirat gemäß Artikel 12 Absatz 1 Buchstabe b im Einklang mit Artikel 18 Absatz 4 ausgearbeitet wird; c) für Marie-Skłodowska-Curie-Maßnahmen (MSCA), globale gesellschaftliche Herausforderungen, EU-Missionen, die Fazilität für das Neue Europäische Bauhaus, Innovationsökosysteme, Reformierung und Stärkung des europäischen FuI-Systems, Forschungs- und Technologieinfrastrukturen sowie Ausweitung der Beteiligung und Verbreitung von Exzellenz gemäß Artikel 18 Absatz 4 . Für diese Komponenten werden das Europäische Parlament, der Europäische Wirtschafts- und Sozialausschuss und der Ausschuss der Regionen sowie Vertreter der lokalen Gebietskörperschaften, insbesondere ggf. der Großstädte, in die entsprechenden Programmplanungsausschüsse und Beiräte einbezogen ; d) für die JRC, wobei in dem mehrjährigen Arbeitsprogramm die Stellungnahme des Verwaltungsrats der JRC gemäß dem Beschluss 96/282/Euratom der Kommission berücksichtigt wird.
+[DE-183] (heading) Begründung
+[DE-184] Forschung und Innovation finden auf lokaler und regionaler Ebene statt. Aufgrund seiner engen Verbindung zu Innovationsökosystemen und seines Wissens darüber verfügt der Europäische Ausschuss der Regionen dank seiner Mitglieder über die erforderliche Legitimität, um seinen Standpunkt zur Programmplanung des Rahmenprogramms äußern zu können.
+[DE-185] (heading) Änderung 23
+[DE-186] (heading) Artikel 5 — Europäische Partnerschaften
+[DE-187] (1) a)
+[DE-188] (1) a)
+[DE-189] iii)
+[DE-190] Zusammensetzung der Partner: sofern nicht hinreichend begründet, ist die Beteiligung öffentlicher Einrichtungen aus mindestens fünf Mitgliedstaaten sowie privater Einrichtungen, die wesentliche Segmente ihrer jeweiligen Ökosysteme repräsentieren, erforderlich, um eine breite und ausgewogene Einbeziehung der wichtigsten Interessenträger sicherzustellen ;
+[DE-191] iii)
+[DE-192] Zusammensetzung der Partner: sofern nicht hinreichend begründet, ist , unabhängig von ihrer Größe, die Beteiligung öffentlicher Einrichtungen aus mindestens fünf Mitgliedstaaten sowie privater Einrichtungen, die wesentliche Segmente ihrer jeweiligen Ökosysteme repräsentieren, erforderlich, um eine breite und ausgewogene Einbeziehung der wichtigsten Interessenträger zu garantieren ;
+[DE-193] xiii)
+[DE-194] kontinuierliche Überwachung, welche die Verfolgung der Fortschritte auf dem Weg zu einer Reihe partnerschaftsspezifischer gemeinsamer Indikatoren, einschließlich der Beiträge der Partner, der Kosteneffizienz und der Offenheit für neue Partner umfasst. Partnerschaftsspezifische gemeinsame Indikatoren stützen sich auf die gemeinsamen Indikatoren, wie sie in der Verordnung XXX [Verweis auf die Leistungsverordnung] festgelegt und in den zweijährlichen Überwachungsberichten über die Leistung europäischer Partnerschaften im Rahmen von „Horizont Europa“ (2021-2027) dargelegt sind;
+[DE-195] xiii)
+[DE-196] kontinuierliche Überwachung, welche die Verfolgung der Fortschritte auf dem Weg zu einer Reihe partnerschaftsspezifischer gemeinsamer Indikatoren, einschließlich der Beiträge der Partner, der Kosteneffizienz und der Offenheit für neue Partner umfasst. Partnerschaftsspezifische gemeinsame Indikatoren stützen sich auf die gemeinsamen Indikatoren, wie sie in der Verordnung XXX [Verweis auf die Leistungsverordnung] festgelegt und in den zweijährlichen Überwachungsberichten über die Leistung europäischer Partnerschaften im Rahmen von „Horizont Europa“ (2021-2027) dargelegt sind . Ein Mal pro Jahr muss den EU-Institutionen, einschließlich des AdR, eine Erläuterung des Sachstands und der Folgemaßnahmen zu den Partnerschaften übermittelt werden ;
+[DE-197] (heading) Begründung
+[DE-198] Die Mitglieder dieser Partnerschaften sind Teil der Wirtschafts- und Innovationsökosysteme der Regionen. Deshalb muss der Ausschuss über diese Partnerschaften, ihre Entwicklung und ihre Ergebnisse informiert werden.
+[DE-199] (heading) Änderung 24
+[DE-200] (heading) Artikel 6 — Europäischer Forschungsrat
+[DE-201] (4) Der ERC-Präsident wird von der Kommission nach Abschluss eines transparenten Einstellungsverfahrens ernannt, das unter Beteiligung eines unabhängigen diesbezüglichen Auswahlausschusses durchgeführt wird. Das Einstellungsverfahren und der ausgewählte Bewerber bedürfen der Zustimmung des Wissenschaftlichen Rates des ERC. Die Amtszeit des ERC-Präsidenten ist auf zwei Jahre begrenzt und kann einmal um bis zu zwei Jahre verlängert werden.
+[DE-202] (4) Der ERC-Präsident wird von der Kommission gemeinsam mit dem Europäischen Parlament, dem Rat und anderen maßgeblichen Institutionen nach Abschluss eines transparenten Einstellungsverfahrens ernannt, das unter Beteiligung eines unabhängigen diesbezüglichen Auswahlausschusses durchgeführt wird. Das Einstellungsverfahren und der ausgewählte Bewerber bedürfen der Zustimmung des Wissenschaftlichen Rates des ERC. Die Amtszeit des ERC-Präsidenten ist auf zwei Jahre begrenzt und kann einmal um bis zu zwei Jahre verlängert werden.
+[DE-203] (heading) Begründung
+[DE-204] Forschung und Innovation finden auf lokaler und regionaler Ebene statt. Aufgrund seiner engen Verbindung zu Innovationsökosystemen und seines Wissens darüber verfügt der Europäische Ausschuss der Regionen dank seiner Mitglieder über die erforderliche Legitimität, um seinen Standpunkt zu dieser Governance äußern zu können.
+[DE-205] (heading) Änderung 25
+[DE-206] (heading) Artikel 7 — Wissenschaftlicher Rat des ERC
+[DE-207] c) iii)
+[DE-208] regelmäßige Berichterstattung an die Kommission über seine Tätigkeiten.
+[DE-209] c) iii)
+[DE-210] regelmäßige Berichterstattung an die Kommission und das Europäische Parlament sowie an den EWSA und den AdR über seine Tätigkeiten.
+[DE-211] (heading) Begründung
+[DE-212] Aus den vorstehenden Gründen muss der AdR über die Entwicklung und die Ergebnisse der Tätigkeiten des Wissenschaftlichen Rates des ERC unterrichtet werden.
+[DE-213] (heading) Änderung 26
+[DE-214] (heading) Artikel 9 –Marie-Skłodowska-Curie-Maßnahmen
+[DE-215] (3) Ziel der Umsetzung der MSCA ist es,
+[DE-216] (3) Ziel der Umsetzung der MSCA ist es,
+[DE-217] b)
+[DE-218] strategische Synergien mit dem Europäischen Forschungsrat (ERC), aber auch mit Instrumenten der Union, die Innovationen fördern, etwa dem Europäischen Innovationsrat (EIC) und den Tätigkeiten zur Förderung der Integration des Wissensdreiecks — Hochschulbildung, Forschung und Innovation sowie Unternehmen — in der gesamten Union sowie mit anderen Unionsprogrammen wie Erasmus+ zu gewährleisten;
+[DE-219] b)
+[DE-220] strategische Synergien mit dem Europäischen Forschungsrat (ERC), aber auch mit Instrumenten der Union, die Innovationen fördern, etwa dem Europäischen Innovationsrat (EIC) und den Tätigkeiten zur Förderung der Integration des Wissensdreiecks — Hochschulbildung, Forschung und Innovation sowie Unternehmen — in der gesamten Union unter Einbeziehung der lokalen und regionalen Gebietskörperschaften sowie mit anderen Unionsprogrammen wie Erasmus+ zu gewährleisten;
+[DE-221] c)
+[DE-222] die Vereinbarkeit von Beruf und Privatleben, sowie Vielfalt und Inklusion gefördert , indem hohe Standards für die Arbeitsbedingungen im gesamten Europäischen Forschungsraum festgelegt werden.
+[DE-223] c)
+[DE-224] die Vereinbarkeit von Beruf und Privatleben, Gleichstellung der Geschlechter, Vielfalt und Inklusion sowie einen angemessenen Sozialschutz zu fördern , indem hohe Standards für die Arbeitsbedingungen im gesamten Europäischen Forschungsraum festgelegt werden.
+[DE-225] (heading) Begründung
+[DE-226] Die Städte und Regionen entwickeln regelmäßig Mentoring-Programme für die Gewinner von Marie-Skłodowska-Curie-Maßnahmen und des Exzellenzsiegels. So leisten sie einen Beitrag zu dem, was Europa für die Unterstützung dieser Forschenden tun kann.
+[DE-227] (heading) Änderung 27
+[DE-228] (heading) Artikel 10 — Gemeinsame Forschungsstelle
+[DE-229] (1) Die Tätigkeiten der Gemeinsamen Forschungsstelle (JRC) ergänzen indirekte Maßnahmen zur Unterstützung längerfristiger politischer Ziele. Im Hinblick darauf arbeitet die JRC unter anderem im Rahmen von Vereinbarungen über wissenschaftliche Zusammenarbeit mit internationalen, nationalen, regionalen und lokalen Interessenträgern zusammen.
+[DE-230] (1) Die Tätigkeiten der Gemeinsamen Forschungsstelle (JRC) ergänzen indirekte Maßnahmen zur Unterstützung längerfristiger politischer Ziele. Im Hinblick darauf arbeitet die JRC unter anderem im Rahmen von Vereinbarungen über wissenschaftliche Zusammenarbeit mit internationalen, nationalen, regionalen und lokalen Interessenträgern zusammen.
+[DE-231] Bei ihren Tätigkeiten achtet die JRC auf Folgendes:
+[DE-232] Bei ihren Tätigkeiten achtet die JRC auf Folgendes:
+[DE-233] —
+[DE-234] Sie agiert flexibel und passt sich an sich wandelnde politische Erfordernisse an.
+[DE-235] —
+[DE-236] Sie agiert flexibel und passt sich an sich wandelnde politische Erfordernisse an.
+[DE-237] —
+[DE-238] Sie gewährleistet Synergien mit anderen Investitionen der EU.
+[DE-239] —
+[DE-240] Sie gewährleistet Synergien mit anderen Investitionen der EU.
+[DE-241] —
+[DE-242] Sie legt einen Schwerpunkt auf folgende Bereiche:
+[DE-243] —
+[DE-244] Sie legt einen Schwerpunkt auf folgende Bereiche:
+[DE-245] i)
+[DE-246] wissenschaftliche und technische Unterstützung der politischen Prioritäten der Union, insbesondere (aber nicht beschränkt auf) die im Rahmen des Europäischen Fonds für Wettbewerbsfähigkeit sowie für die Teile I, II, III und IV des Programms „Horizont Europa“ festgelegten Prioritäten;
+[DE-247] i)
+[DE-248] wissenschaftliche und technische Unterstützung der politischen Prioritäten der Union, insbesondere (aber nicht beschränkt auf) die im Rahmen des Europäischen Fonds für Wettbewerbsfähigkeit sowie für die Teile I, II, III und IV des Programms „Horizont Europa“ festgelegten Prioritäten;
+[DE-249] ii)
+[DE-250] Integration von Kenntnissen und Wirkung auf die Politik;
+[DE-251] ii)
+[DE-252] Integration von Kenntnissen und Wirkung auf die Politik;
+[DE-253] iii)
+[DE-254] territoriale Entwicklung und Unterstützung der Mitgliedstaaten;
+[DE-255] iii)
+[DE-256] territoriale Entwicklung , ortsbezogene Innovation, einschließlich einer erneuerten intelligenten Spezialisierung (S3/S4), und Unterstützung der Mitgliedstaaten;
+[DE-257] iv)
+[DE-258] wissenschaftliche Exzellenz und internationale Zusammenarbeit;
+[DE-259] iv
+[DE-260] wissenschaftliche Exzellenz und internationale Zusammenarbeit;
+[DE-261] v)
+[DE-262] offene Wissenschaft, Wissensaustausch und Kapazitätsaufbau.
+[DE-263] v)
+[DE-264] offene Wissenschaft, Wissensaustausch und Kapazitätsaufbau auf allen Regierungs- und Verwaltungsebenen und über Grenzen hinweg .
+[DE-265] (heading) Begründung
+[DE-266] Die Strategien für intelligente Spezialisierung (S3/S4) sind ein entscheidendes Instrument für Exzellenz im Bereich der lokalen und regionalen Innovation. Die gemeinsame Arbeit des AdR und der JRC muss fortgesetzt werden und es den Regionen ermöglichen, ihren Spezialisierungsbereich genauer zu bestimmen.
+[DE-267] (heading) Änderung 28
+[DE-268] (heading) Artikel 11 — Verbundforschung
+[DE-269] (heading) Begründung
+[DE-270] Die Gleichstellung der Geschlechter muss im Rahmen von „Horizont Europa“ eine Priorität sein, und zwar sowohl bei der Unterstützung von Spitzenforschenden als auch bei Forschungsthemen. Darüber hinaus wird stärker auf die Gesundheit im Rahmen eines umfassenden Ansatzes Bezug genommen, indem die psychische Gesundheit ausdrücklich als wesentlicher Bestandteil des Wohlbefindens und des sozialen Zusammenhalts eingeschlossen wird.
+[DE-271] (heading) Änderung 29
+[DE-272] (heading) Artikel 12 — Der Beirat des Europäischen Innovationsrats
+[DE-273] (2) Der EIC-Beirat kann auf Ersuchen der Kommission Empfehlungen an die Kommission über Folgendes richten: a) jede Angelegenheit, die aus einer Innovationsperspektive Innovationsökosysteme in der gesamten Union, die Ergebnisse und die Wirkung der Ziele des EIC und die Kapazität innovativer Unternehmen, ihre Lösungen umzusetzen, fördert und verbessert; b) Ermittlung — in Zusammenarbeit mit den zuständigen Kommissionsdienststellen sowie mit nationalen und regionalen Behörden und anderen relevanten Stellen — etwaiger regulatorischer Hindernisse, mit denen Unternehmer konfrontiert sind, insbesondere jene, denen eine Unterstützung im Rahmen des EIC zuteilwurde; c) Programmplanung in Bezug auf andere Teile des spezifischen Programms.
+[DE-274] (2) Der EIC-Beirat kann auf Ersuchen der Kommission Empfehlungen an die Kommission über Folgendes richten: a) jede Angelegenheit, die aus einer Innovationsperspektive Innovationsökosysteme in der gesamten Union im Einklang mit der erneuerten intelligenten Spezialisierung (S3/S4) und den Zielen des Europäischen Forschungsraums (EFR) , die Ergebnisse und die Wirkung der Ziele des EIC und die Kapazität innovativer Unternehmen, ihre Lösungen umzusetzen, fördert und verbessert; b) Ermittlung — in Zusammenarbeit mit den zuständigen Kommissionsdienststellen sowie mit nationalen und regionalen Behörden und anderen relevanten Stellen , darunter dem AdR, — etwaiger regulatorischer Hindernisse, mit denen Unternehmer konfrontiert sind, insbesondere jene, denen eine Unterstützung im Rahmen des EIC zuteilwurde; c) Programmplanung in Bezug auf andere Teile des spezifischen Programms.
+[DE-275] (heading) Begründung
+[DE-276] Aufgrund seiner engen Verbindung zu Innovationsökosystemen und seines Wissens darüber verfügt der Europäische Ausschuss der Regionen dank seiner Mitglieder über die erforderliche Legitimität, damit sein Standpunkt zu den Empfehlungen des EIC-Beirats von Nutzen ist.
+[DE-277] (heading) Änderung 30
+[DE-278] (heading) Artikel 13 — Innovationsökosysteme
+[DE-279] a)
+[DE-280] die Einrichtung und Unterstützung vernetzter Hubs in der gesamten Union, über die Innovatoren, Start-ups und Scale-ups Zugang zu Ressourcen, Dienstleistungen und Partnern erhalten, einschließlich Investitionsmöglichkeiten, Erstkäufern für FuI und innovative Lösungen, Unternehmen, Versuchseinrichtungen, Forschungs- und Technologieinfrastrukturen, unternehmerischen Talenten, Coaching und Mentoring;
+[DE-281] a)
+[DE-282] die Einrichtung und Unterstützung vernetzter Hubs in der gesamten Union, über die Innovatoren, Start-ups und Scale-ups Zugang zu Ressourcen, Dienstleistungen und Partnern erhalten, einschließlich Investitionsmöglichkeiten, Erstkäufern für FuI und innovative Lösungen, Unternehmen, Versuchseinrichtungen, Forschungs- und Technologieinfrastrukturen, unternehmerischen Talenten, Coaching und Mentoring;
+[DE-283] b)
+[DE-284] Tätigkeiten mit Blick auf die Schaffung europaweiter Innovationsökosysteme in zentralen Themenbereichen, die Entwicklung von Innovationskompetenzen und die Gründung von Unternehmen in der Frühphase sowie die Förderung der Integration des Wissensdreiecks — Hochschulbildung, Forschung und Innovation sowie Unternehmen — in der gesamten Union;
+[DE-285] b)
+[DE-286] Tätigkeiten mit Blick auf die Schaffung europaweiter Innovationsökosysteme in zentralen Themenbereichen, die Entwicklung von Innovationskompetenzen und die Gründung von Unternehmen in der Frühphase sowie die Förderung der Integration des Wissensdreiecks und der Vierfach-Helix — Hochschulbildung, Forschung und Innovation , Unternehmen sowie Gesellschaft — in der gesamten Union und in den lokalen und regionalen Gebietskörperschaften ;
+[DE-287] c)
+[DE-288] Programme zur Unterstützung innovativer KMU, Start-ups und Scale-ups bei der Expansion und beim Zugang zu internationalen Märkten durch Marktfähigkeitsstudien, ortsbezogene Innovationsinstrumente, Verbundforschung und Innovation, Austausch von Talenten, maßgeschneidertes Mentoring, Zugang zu globalen Investorennetzen, Regulierungsleitlinien, lokale Marketingunterstützung und Dienste für eine sanfte Landung in den Zielländern;
+[DE-289] c)
+[DE-290] Programme zur Unterstützung innovativer KMU, Start-ups und Scale-ups bei der Expansion und beim Zugang zu internationalen Märkten durch Marktfähigkeitsstudien, ortsbezogene Innovationsinstrumente, Verbundforschung und Innovation, Austausch von Talenten, maßgeschneidertes Mentoring, Zugang zu globalen Investorennetzen, Regulierungsleitlinien, lokale Marketingunterstützung und Dienste für eine sanfte Landung in den Zielländern sowie durch die Stärkung lokaler Ökosysteme für innovatives Unternehmertum, die Dienstleistungen für die Unternehmensgründung, die Beschleunigung, den Zugang zu Finanzmitteln und die Kontaktaufnahme zu öffentlichen und privaten Kunden bieten ;
+[DE-291] d)
+[DE-292] weitere Maßnahmen zur Unterstützung der Entwicklung von Innovationsökosystemen und Konnektivität, einschließlich Studien, Benchmarking, wechselseitigem Lernen unter Innovationsakteuren und einer Koordinierung der Innovationspolitik.
+[DE-293] d)
+[DE-294] weitere Maßnahmen zur Unterstützung der Entwicklung von Innovationsökosystemen durch Förderung lokaler und regionaler Exzellenzökosysteme in wichtigen Themenbereichen und von Konnektivität, einschließlich Studien, Benchmarking, wechselseitigem Lernen unter Innovationsakteuren und einer Koordinierung der Innovationspolitik.
+[DE-295] e)
+[DE-296] Instrumente zur Schaffung realer Versuchsumgebungen, einschließlich städtischer Reallabore, Testumgebungen und regulatorischer Sandkästen zur Verkürzung der Zeit bis zur Marktreife und zur Förderung der Einführung innovativer Lösungen durch öffentliche Verwaltungen, Unternehmen und die Bürgerinnen und Bürger.
+[DE-297] (heading) Begründung
+[DE-298] In Anbetracht der vorstehenden Gründe sollte der Ökosystemansatz auf der Grundlage der Vierfach-Helix einbezogen werden, der die Einbindung der Gesellschaft in die Wissenschaft und die Berücksichtigung der regionalen und lokalen Ebene bei der Umsetzung dieses Programms ermöglicht. Zur Abstimmung des technologischen Angebots auf die tatsächliche Nachfrage, zur Verkürzung der Markteinführungszeiten und zur Stärkung der Wettbewerbsfähigkeit der europäischen Innovationsökosysteme sind Instrumente der offenen Innovation erforderlich. Der Übergang von der Forschung zur Einführung erfordert Reallabore für die technische, regulatorische und operative Validierung.
+[DE-299] (heading) Änderung 31
+[DE-300] (heading) Artikel 15 — Ausweitung der Beteiligung und Verbreitung von Exzellenz
+[DE-301] (heading) Begründung
+[DE-302] Auch wenn das Programm auf nationaler Ebene die Entwicklung der Forschung in allen europäischen Ländern ermöglicht, darf nicht vergessen werden, dass es innerhalb eines Landes Unterschiede zwischen den Regionen gibt. Darüber hinaus wäre seine Umsetzung auf regionaler Ebene (z. B. durch die Verwendung des regionalen Innovationsanzeigers als Benchmark) ein nützlicher Beitrag zu seinem Erfolg.
+[DE-303] (heading) Änderung 32
+[DE-304] (heading) Artikel 16 — Forschungsinfrastrukturen
+[DE-305] (2) Die Tätigkeiten im Bereich der Forschungsinfrastrukturen sind ausgerichtet auf a) die Entwicklung, Konsolidierung und Straffung der Unionslandschaft der Forschungsinfrastrukturen, einschließlich der Koordinierung zwischen Unions- und nationalen Kapazitäten und eines Beitrags von bis zu 20 % zu den Kosten für den Aufbau kritischer neuer Kapazitäten von Weltrang; b) die Stärkung des transnationalen Zugangs zu Forschungsinfrastrukturen über Bereiche und Sektoren hinweg sowie die Anpassung an neu entstehende Nutzergemeinschaften; c) eine resilientere und nachhaltigere Gestaltung von Forschungsinfrastrukturen, die gleichzeitig mit dem raschen technologischen Fortschritt Schritt halten; d) die Entwicklung eines Netzes mit auffindbaren, zugänglichen, interoperablen, wiederverwendbaren (FAIR) und maschinenlesbaren Forschungsdaten, unter anderem durch die Erweiterung und Konsolidierung der Europäischen Cloud für offene Wissenschaft als Europas Forschungsdatenraum; e) Stärkung der europäischen Forschungsinfrastrukturpolitik und der internationalen Zusammenarbeit.
+[DE-306] (2) Die Tätigkeiten im Bereich der Forschungsinfrastrukturen sind ausgerichtet auf a) die Entwicklung, Konsolidierung und Straffung der Unionslandschaft der Forschungsinfrastrukturen, einschließlich der Koordinierung zwischen Unions- , nationalen und regionalen Kapazitäten und eines Beitrags von bis zu 20 % zu den Kosten für den Aufbau kritischer neuer Kapazitäten von Weltrang , wobei die Rolle anerkannt wird, die bestimmte Gebiete, darunter die Gebiete in äußerster Randlage, als besonders geeignete Umgebungen für die Erprobung, Demonstration, Validierung und Entwicklung von Prototypen innovativer Lösungen unter realen Bedingungen spielen ; b) die Stärkung des transnationalen Zugangs zu Forschungsinfrastrukturen über Bereiche und Sektoren hinweg sowie die Anpassung an neu entstehende Nutzergemeinschaften; c) eine resilientere und nachhaltigere Gestaltung von Forschungsinfrastrukturen, die gleichzeitig mit dem raschen technologischen Fortschritt Schritt halten; d) die Entwicklung eines Netzes mit auffindbaren, zugänglichen, interoperablen, wiederverwendbaren (FAIR) und maschinenlesbaren Forschungsdaten, unter anderem durch die Erweiterung und Konsolidierung der Europäischen Cloud für offene Wissenschaft als Europas Forschungsdatenraum, um die Nutzung und Valorisierung öffentlicher Daten, auch von lokalen und regionalen Gebietskörperschaften und Städten, sicherzustellen und in der gesamten Union für einen fairen territorialen Zugang zu den Vorteilen dieser Infrastrukturen zu sorgen ; e) Stärkung der europäischen Forschungsinfrastrukturpolitik und der internationalen Zusammenarbeit.
+[DE-307] (heading) Begründung
+[DE-308] Die Gesellschaft darf nicht nur bloßer Nutznießer wissenschaftlicher Entdeckungen sein, sondern muss in die Forschung, die Auswirkungen auf die Menschen in Europa hat, auch einbezogen werden. Forschungsinfrastrukturen sollten nicht nur als physische Einrichtungen, sondern auch als territoriale Ökosysteme verstanden werden, die in der Lage sind, die Validierung und Demonstration innovativer Lösungen zu beschleunigen. In diesem Zusammenhang bieten die Gebiete in äußerster Randlage einzigartige Bedingungen, die sie besonders als Testumgebungen in strategischen Bereichen wie Energie, Wasser, Klimaschutz, biologische Vielfalt oder blaue Wirtschaft geeignet machen.
+[DE-309] (heading) Änderung 33
+[DE-310] (heading) Artikel 18 — Ausschussverfahren
+[DE-311] (2) Der Ausschuss kann, abhängig von dem zu erörterndem Gegenstand, in folgenden Zusammensetzungen zusammentreten:
+[DE-312] (2) Der Ausschuss kann unter Einbeziehung des Europäischen Parlaments, des Europäischen Wirtschafts- und Sozialausschusses und des Ausschusses der Regionen , abhängig von dem zu erörterndem Gegenstand, in folgenden Zusammensetzungen zusammentreten:
+[DE-313] —
+[DE-314] allgemeine Zusammensetzung: Überblick über die Durchführung des spezifischen Programms;
+[DE-315] —
+[DE-316] allgemeine Zusammensetzung: Überblick über die Durchführung des spezifischen Programms;
+[DE-317] —
+[DE-318] ERC;
+[DE-319] —
+[DE-320] ERC;
+[DE-321] —
+[DE-322] MSCA;
+[DE-323] —
+[DE-324] MSCA;
+[DE-325] —
+[DE-326] globale gesellschaftliche Herausforderungen, EU-Missionen, Fazilität für das Neue Europäische Bauhaus;
+[DE-327] —
+[DE-328] globale gesellschaftliche Herausforderungen, EU-Missionen, Fazilität für das Neue Europäische Bauhaus;
+[DE-329] —
+[DE-330] EIC und Innovationsökosysteme;
+[DE-331] —
+[DE-332] EIC und Innovationsökosysteme;
+[DE-333] —
+[DE-334] Forschungs- und Technologieinfrastrukturen;
+[DE-335] —
+[DE-336] Forschungs- und Technologieinfrastrukturen;
+[DE-337] —
+[DE-338] Reformierung und Stärkung des europäischen FuI-Systems sowie Ausweitung der Beteiligung und Verbreitung von Exzellenz.
+[DE-339] —
+[DE-340] Reformierung und Stärkung des europäischen FuI-Systems sowie Ausweitung der Beteiligung und Verbreitung von Exzellenz.
+[DE-341] (heading) Begründung
+[DE-342] Der AdR, der sehr gut über die Forschung auf lokaler und regionaler Ebene informiert ist, muss in diesen Ausschuss einbezogen werden, um sein Wissen über die Gegebenheiten vor Ort einbringen zu können.
+[DE-343] (heading) II. POLITISCHE EMPFEHLUNGEN
+[DE-344] DER EUROPÄISCHE AUSSCHUSS DER REGIONEN (AdR)
+[DE-345] (heading) Gewährleistung eines stabilen und ehrgeizigen Haushalts für wettbewerbsfähige Spitzen-FuI
+[DE-346] 1.
+[DE-347] 2.
+[DE-348] 3.
+[DE-349] (heading) Für eine inklusivere Struktur des Rahmenprogramms
+[DE-350] 4.
+[DE-351] 5.
+[DE-352] 6.
+[DE-353] 7.
+[DE-354] 8.
+[DE-355] (heading) Durchführung des Rahmenprogramms mit massiver Unterstützung der lokalen und regionalen Innovationsökosysteme
+[DE-356] 9.
+[DE-357] 10.
+[DE-358] 11.
+[DE-359] 12.
+[DE-360] 13.
+[DE-361] 14.
+[DE-362] 15.
+[DE-363] 16.
+[DE-364] 17.
+[DE-365] (heading) Verknüpfung der Durchführung des Rahmenprogramms mit der Umsetzung der Strategien für intelligente Spezialisierung
+[DE-366] 18.
+[DE-367] 19.
+[DE-368] 20.
+[DE-369] 21.
+[DE-370] (heading) Praktische und kontinuierliche Synergien zwischen den Säulen des Rahmenprogramms und anderen Fonds
+[DE-371] (heading) Bessere säulenübergreifende Vernetzung mit Schwerpunkt auf einem „ortsbezogenen“ Ansatz
+[DE-372] 22.
+[DE-373] 23.
+[DE-374] (heading) Städte, Regionen und ihre Innovationsökosysteme als unverzichtbare Knotenpunkte für erfolgreiche Synergien mit dem Rahmenprogramm
+[DE-375] 24.
+[DE-376] 25.
+[DE-377] 26.
+[DE-378] 27.
+[DE-379] 28.
+[DE-380] 29.
+[DE-381] (heading) Für ein Rahmenprogramm zugunsten eines Europäischen Forschungsraums und eines Status „europäischer Forschender“
+[DE-382] 30.
+[DE-383] 31.
+[DE-384] 32.
+[DE-385] 33.
+[DE-386] 34.
+[DE-387] 35.
+[DE-388] Brüssel, den 7. Mai 2026
+[DE-389] ELI: http://data.europa.eu/eli/C/2026/3467/oj
+[DE-390] ISSN 1977-088X (electronic edition)
+
+## FR  http://publications.europa.eu/resource/cellar/c1b83003-86fc-11f1-bf5e-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Avis du Comité européen des régions — Horizon Europe: le dixième programme-cadre pour la recherche et l’innovation
+[FR-01] Rapporteure
+[FR-02] Anne BESNIER (FR/PSE), vice-présidente du conseil régional du Centre-Val de Loire
+[FR-03] Textes de référence
+[FR-04] Proposition de règlement du Parlement européen et du Conseil portant établissement du programme-cadre pour la recherche et l’innovation «Horizon Europe» pour la période 2028-2034 et définissant ses règles de participation et de diffusion, et abrogeant la décision (UE) 2021/695
+[FR-05] COM(2025) 543 final
+[FR-06] Proposition de décision du Conseil établissant le programme spécifique d’exécution du programme-cadre pour la recherche et l’innovation «Horizon Europe» pour la période 2028-2034 et définissant ses règles de participation et de diffusion, et abrogeant la décision (UE) 2021/764
+[FR-07] COM(2025) 544 final
+[FR-08] (heading) I. RECOMMANDATIONS D’AMENDEMENT
+[FR-09] (heading) Amendement 1
+[FR-10] (heading) Considérant 11
+[FR-11] (heading) Exposé des motifs
+[FR-12] L’ensemble des spécificités régionales doivent être prise en compte, les régions transfrontalières mais également les régions maritimes, de montagne, etc. Le fait de garantir explicitement une coopération transrégionale permet de faire en sorte que les investissements dans l’innovation ne se concentrent pas uniquement sur des pôles déjà solides, mais aussi de mieux lutter contre la fuite des cerveaux et les désavantages structurels dans les régions périphériques.
+[FR-13] (heading) Amendement 2
+[FR-14] (heading) Considérant 14
+[FR-15] (heading) Exposé des motifs
+[FR-16] La connexion des écosystèmes régionaux entre eux favorisera le développement rapide des innovations et le programme-cadre doit faciliter ces connexions.
+[FR-17] (heading) Amendement 3
+[FR-18] (heading) Considérant 15
+[FR-19] (heading) Exposé des motifs
+[FR-20] L’excellence de la recherche développée grâce aux CER doit aboutir à l’innovation. La mise en relation, avant la fin du programme de recherche du CER avec les possibilités offertes par le CEI doit être mise en place.
+[FR-21] (heading) Amendement 4
+[FR-22] (heading) Considérant 16
+[FR-23] (heading) Exposé des motifs
+[FR-24] Les différents niveaux territoriaux doivent être représentés de manière équilibrée, et la spécificité des régions ultrapériphériques, telle qu’elle est reconnue à l’article 349 du TFUE, doit également être prise en compte.
+[FR-25] (heading) Amendement 5
+[FR-26] (heading) Considérant 17
+[FR-27] (heading) Exposé des motifs
+[FR-28] Les travaux du Centre commun de recherche sont très importants pour les régions. Il convient de poursuivre la coopération, par l’intermédiaire du CdR. Renforcer le lien entre la recherche et le déploiement sur le marché améliore l’impact, soutient l’innovation régionale et aide à développer des solutions dans toute l’Europe.
+[FR-29] (heading) Amendement 6
+[FR-30] (heading) Considérant 19
+[FR-31] (heading) Exposé des motifs
+[FR-32] Le présent amendement renforce la proposition du CdR en prévoyant des mécanismes de suivi territorial.
+[FR-33] (heading) Amendement 7
+[FR-34] (heading) Considérant 20
+[FR-35] (heading) Exposé des motifs
+[FR-36] La réduction du fossé en matière d’innovation au sein de l’UE ne peut être abordée au seul niveau national, au risque d’accroître ce fossé entre les régions. Reconnaître le rôle des villes en tant que pôles d’innovation permet de renforcer l’efficacité du système européen de R&I et d’accélérer la diffusion des innovations.
+[FR-37] (heading) Amendement 8
+[FR-38] (heading) Considérant 22
+[FR-39] [1]
+[FR-40] Communication conjointe au Parlement européen et au Conseil relative à la «stratégie européenne en matière de sécurité économique», JOIN(2023) 20 final, Bruxelles, le 20.6.2023.
+[FR-41] [1]
+[FR-42] Communication conjointe au Parlement européen et au Conseil relative à la «stratégie européenne en matière de sécurité économique», JOIN(2023) 20 final, Bruxelles, le 20.6.2023.
+[FR-43] [2]
+[FR-44] Recommandation du Conseil du 23 mai 2024 sur le renforcement de la sécurité de la recherche, C/2024/3510.
+[FR-45] [2]
+[FR-46] Recommandation du Conseil du 23 mai 2024 sur le renforcement de la sécurité de la recherche, C/2024/3510.
+[FR-47] (heading) Exposé des motifs
+[FR-48] Les villes et les régions sont essentielles à la réussite de la mise en œuvre et de l’innovation. Elles mobilisent la collaboration du secteur industriel et du monde universitaire pour atteindre les objectifs de l’Union. Le fait de reconnaître leur rôle renforce les écosystèmes et contribue à la compétitivité, à la résilience et à la sécurité économique dans toute l’Europe.
+[FR-49] (heading) Amendement 9
+[FR-50] (heading) Considérant 25
+[FR-51] (heading) Exposé des motifs
+[FR-52] Les missions de l’Union cherchent à avoir une incidence systémique dans toutes les régions d’Europe. Il est essentiel de disposer de connaissances fondées sur les nouveautés en matière de recherche, de développement et d’innovation. Les villes et les régions jouent déjà un rôle clé dans la mise en œuvre. Le fait de renforcer les liens avec le déploiement et les investissements permet de garantir de véritables résultats et soutient la compétitivité et les retombées pour la société.
+[FR-53] (heading) Amendement 10
+[FR-54] (heading) Considérant 29
+[FR-55] (heading) Exposé des motifs
+[FR-56] La présente proposition renforce l’amendement du CdR et souligne le cas unique des régions disposant d’une connectivité structurelle plus faible dans les réseaux européens de la connaissance et de l’innovation.
+[FR-57] (heading) Amendement 11
+[FR-58] (heading) Article 2, Définitions
+[FR-59] (23) «écosystème d’innovation», un écosystème qui réunit, au niveau de l’Union , des organismes dont l’objectif fonctionnel est de faciliter le développement technologique et l’innovation. Cela englobe les relations entre les ressources matérielles (telles que fonds, équipements et installations, y compris les infrastructures de recherche et de technologie), les entités institutionnelles (comme des établissements d’enseignement supérieur et des services de soutien, des organismes de recherche et de technologie, des entreprises, notamment des investisseurs de capital-risque, et des intermédiaires financiers) ainsi que des entités nationales, régionales et locales responsables de l’élaboration des politiques et du financement;
+[FR-60] (23) «écosystème d’innovation», un écosystème qui réunit, au niveau local, régional, national et européen , des organismes dont l’objectif fonctionnel est de faciliter le développement technologique et l’innovation. Cela englobe les relations entre les ressources matérielles (telles que fonds, équipements et installations, y compris les infrastructures de recherche et de technologie), les entités institutionnelles (comme des établissements d’enseignement supérieur et des services de soutien, des organismes de recherche et de technologie, des systèmes de santé) en tant qu’environnements privilégiés pour la production de connaissances, la validation et l’adoption d’innovations, des entreprises, notamment des investisseurs de capital-risque, et des intermédiaires financiers) ainsi que des entités nationales, régionales et locales responsables de l’élaboration des politiques et du financement;
+[FR-61] (24) «triangle de la connaissance», la création de réseaux entre les établissements d’enseignement, les organismes de recherche et les entreprises dans le but de créer des écosystèmes d’innovation qui assurent la création d’un vivier d’innovation depuis la naissance de l’innovation jusqu’à la création de jeunes pousses et la croissance d’entreprises en expansion, en passant par l’éducation à l’entrepreneuriat .
+[FR-62] (24) «triangle de la connaissance», la création de réseaux entre les établissements d’enseignement, les organismes de recherche et les entreprises dans le but de créer des écosystèmes d’innovation qui assurent la création d’un vivier d’innovation depuis la naissance de l’innovation jusqu’à la création de jeunes pousses et la croissance d’entreprises en expansion, en passant par l’éducation à l’entrepreneuriat ;
+[FR-63] (25) «quadruple hélice», une série d’interactions entre quatre acteurs clés du système d’innovation: la science, les pouvoirs publics, l’industrie et la société.
+[FR-64] (heading) Exposé des motifs
+[FR-65] Les écosystèmes d’innovation se complètent, ils doivent tous être pris en compte dans Horizon Europe. Si le triangle de la connaissance est important, il ne faut pas oublier la quadruple hélice qui permet l’inclusion de la société dans la science. En outre, l’amendement entend renforcer le rôle des systèmes de santé dans les écosystèmes d’innovation en tant que véritables environnements de recherche et d’innovation, dans lesquels des données probantes sont produites, des solutions validées et leur adoption accélérée, ce qui améliore le lien entre le développement technologique et l’application pratique, conformément aux objectifs de l’UE.
+[FR-66] (heading) Amendement 12
+[FR-67] (heading) Article 3, Objectifs du programme
+[FR-68] —
+[FR-69] Créer des connaissances et des compétences de haute qualité, offrir des carrières attrayantes pour les chercheurs et soutenir la réalisation de l’espace européen de la recherche (EER).
+[FR-70] —
+[FR-71] Créer des connaissances et des compétences de haute qualité, offrir des carrières attrayantes pour les chercheurs et soutenir la réalisation de l’espace européen de la recherche (EER).
+[FR-72] —
+[FR-73] Accroître la recherche collaborative, le partage et la valorisation des connaissances au niveau européen et international.
+[FR-74] —
+[FR-75] Accroître la recherche collaborative, le partage et la valorisation des connaissances au niveau européen et international.
+[FR-76] —
+[FR-77] Aligner les priorités de l’Union, des États membres et des régions afin de créer un écosystème paneuropéen de recherche et d’innovation.
+[FR-78] —
+[FR-79] Aligner les priorités de l’Union, des États membres et des régions en matière de recherche et d’innovation afin de créer un solide écosystème paneuropéen de recherche et d’innovation , notamment en renforçant l’accès aux infrastructures de recherche et de technologie pour l’industrie, les PME et les start-ups, de sorte à soutenir l’innovation, les tests, la démonstration et le développement à grande échelle des solutions .
+[FR-80] —
+[FR-81] Aider les écosystèmes d’innovation locaux et régionaux à mener une croissance ascendante, notamment en renforçant les connexions entre eux.
+[FR-82] —
+[FR-83] Favoriser le développement d’écosystèmes européens d’entrepreneuriat innovant, en soutenant la création, la croissance et l’expansion des jeunes pousses et leur intégration dans les écosystèmes locaux, régionaux et européens.
+[FR-84] —
+[FR-85] Réduire les disparités nationales et régionales en matière de capacités, de compétences et de talents dans le domaine de la recherche et de l’innovation, afin de renforcer les écosystèmes d’innovation.
+[FR-86] —
+[FR-87] Réduire les disparités nationales et régionales en matière de capacités, de compétences et de talents dans le domaine de la recherche et de l’innovation, afin de renforcer les écosystèmes d’innovation et de soutenir efficacement les «poches d’excellence» surtout dans les régions moins développées, rurales et périphériques, en utilisant le tableau de bord de l’innovation régionale comme référentiel pour les décisions d’élargissement .
+[FR-88] —
+[FR-89] Améliorer la position de l’Union en matière d’innovation, en mettant particulièrement l’accent sur les technologies stratégiques et les innovations disruptives; faciliter la diffusion de solutions innovantes afin de stimuler la compétitivité et de remédier aux principaux problèmes sociétaux.
+[FR-90] —
+[FR-91] Améliorer la mise à grande échelle et le déploiement des missions de l’Union en renforçant leur rôle dans la mobilisation de l’innovation, les investissements et la mise en œuvre coordonnée entre les secteurs et les niveaux de gouvernance, contribuant ainsi à un impact transformateur d’un niveau équivalent à celui des projets «moonshot».
+[FR-92] —
+[FR-93] Réduire les risques et mobiliser davantage les financements privés pour la recherche et l’innovation, en particulier pour soutenir les «deep tech» et l’expansion des jeunes pousses et des petites et moyennes entreprises innovantes.
+[FR-94] —
+[FR-95] Réduire les risques et mobiliser davantage les financements privés pour la recherche et l’innovation, en particulier pour soutenir les «deep tech» et l’expansion des jeunes pousses et des petites et moyennes entreprises innovantes.
+[FR-96] —
+[FR-97] Contribuer à accroître les investissements publics et privés dans la R&I au sein des États membres, contribuant ainsi à atteindre une dépense globale d’au moins 3 % du produit intérieur brut («PIB») de l’Union dans la recherche et le développement.
+[FR-98] —
+[FR-99] Favoriser la reproduction, l’adaptation et le transfert interterritorial de solutions innovantes éprouvées, en particulier entre les villes et les régions européennes, afin de maximiser l’incidence et l’évolutivité des investissements de l’Union.
+[FR-100] —
+[FR-101] Promouvoir un suivi fondé sur des indicateurs régionaux afin de mesurer la participation, les retombées et l’impact territorial du programme.
+[FR-102] (heading) Exposé des motifs
+[FR-103] Si elle veut atteindre ses objectifs, l’Union doit renforcer la mise en œuvre sur le terrain. Pour cela, il convient de mettre l’accent sur le rôle des infrastructures de recherche et de technologie dans l’innovation régionale. L’amélioration de l’accès pour les entreprises soutient les PME, renforce les écosystèmes et accroît la capacité d’innovation dans toutes les régions de l’Union. On propose de prévoir des mécanismes de suivi territorial. Le tableau de bord de l’innovation régionale est un outil fondé sur des données qui a fait ses preuves; il reflète mieux les disparités infranationales que les seuls indicateurs au niveau national et devrait donc servir de référentiel pour les décisions d’élargissement de la participation.
+[FR-104] (heading) Amendement 13
+[FR-105] (heading) Article 4, Structure du programme
+[FR-106] (c)
+[FR-107] Partie III «Innovation», comprenant notamment les éléments suivants: i) le Conseil européen de l’innovation (CEI); ii) les écosystèmes d’innovation, y compris les activités visant à encourager l’intégration du triangle de la connaissance (enseignement supérieur, recherche et innovation, et entreprises) dans l’ensemble de l’Union.
+[FR-108] (c)
+[FR-109] Partie III «Innovation», comprenant notamment les éléments suivants: i) le Conseil européen de l’innovation (CEI); ii) les écosystèmes d’innovation, y compris les activités visant à encourager l’intégration du triangle de la connaissance (enseignement supérieur, recherche et innovation, et entreprises) dans l’ensemble de l’Union , ainsi qu’au sein des collectivités locales et régionales .
+[FR-110] (d)
+[FR-111] Partie IV «Espace européen de la recherche», comprenant notamment les éléments suivants: i) la réforme et la consolidation du système européen de recherche et d’innovation (R&I); ii) les infrastructures de recherche et de technologie; iii) l’élargissement de la participation et la propagation de l’excellence.
+[FR-112] (d)
+[FR-113] Partie IV «Espace européen de la recherche», comprenant notamment les éléments suivants: i) la réforme et la consolidation du système européen de recherche et d’innovation (R&I) , avec la participation des collectivités locales et selon l’approche de gouvernance à plusieurs niveaux ; ii) les infrastructures de recherche et de technologie; iii) l’élargissement de la participation et la propagation de l’excellence à tous les niveaux de gouvernance .
+[FR-114] (heading) Exposé des motifs
+[FR-115] La recherche et l’innovation prennent leur source dans les écosystèmes régionaux. Accompagner le développement de ces écosystèmes et favoriser leur interconnexion permettra un développement rapide de l’innovation la plus compétitive.
+[FR-116] (heading) Amendement 14
+[FR-117] (heading) Article 8, Financement alternatif, combiné et cumulé
+[FR-118] (heading) Exposé des motifs
+[FR-119] La référence générique aux «collectivités locales et régionales» n’opère pas de distinction entre des réalités institutionnelles très différentes.
+[FR-120] (heading) Amendement 15
+[FR-121] (heading) Article 12, Conseil européen de la recherche
+[FR-122] (heading) Exposé des motifs
+[FR-123] L’excellence de la recherche doit se développer à travers toute l’Europe. Un statut de chercheur européen, sécurisant le parcours d’excellence et favorisant les connexions entre chercheurs, permettra une montée en puissance des résultats de la recherche et pourra éviter la fuite des cerveaux.
+[FR-124] (heading) Amendement 16
+[FR-125] (heading) Article 14, Centre commun de recherche
+[FR-126] (heading) Exposé des motifs
+[FR-127] Les travaux du Centre commun de recherche sont très importants pour les régions. Il convient de poursuivre la coopération, par l’intermédiaire du CdR.
+[FR-128] (heading) Amendement 17
+[FR-129] (heading) Article 15, Recherche collaborative
+[FR-130] 4. Le programme soutient des activités pour faire face aux problèmes sociétaux mondiaux dans les domaines suivants: le renforcement des valeurs démocratiques, notamment l’État de droit et les droits fondamentaux, et la lutte contre la désinformation; la promotion de transformations socio-économiques contribuant à l’inclusion et à la croissance, en répondant aux défis démographiques et intergénérationnels, notamment du point de vue de la jeunesse, y compris la gestion des migrations et l’intégration des migrants.
+[FR-131] 4. Le programme soutient des activités pour faire face aux problèmes sociétaux mondiaux dans les domaines suivants: le renforcement des valeurs démocratiques, notamment l’État de droit et les droits fondamentaux, et la lutte contre la désinformation; la promotion de transformations socio-économiques contribuant à l’inclusion et à la croissance, en répondant aux défis démographiques et intergénérationnels, notamment du point de vue de la jeunesse, y compris la gestion des migrations et l’intégration des migrants. À cette fin, les sciences humaines et sociales (SHS), y compris les secteurs de la culture et de la création, bénéficient d’un soutien explicite et adéquat tout au long du programme, notamment en ce qui concerne la conception, la mise en œuvre et le déploiement d’actions de recherche et d’innovation répondant à des défis sociétaux majeurs.
+[FR-132] 5. Le programme contribue aux missions de l’Union européenne, notamment en recensant des actions prioritaires en matière de financement de la recherche et de l’innovation, afin de développer de nouveaux services, connaissances, technologies et produits en vue de la réalisation de leurs objectifs. Le financement des missions de l’Union établies en vertu de l’article 8 du règlement (UE) 2021/695 est accordé sur la base de programmes de travail jusqu’à l’exercice budgétaire 2030.
+[FR-133] 5. Le programme contribue aux missions de l’Union européenne, notamment en recensant des actions prioritaires en matière de financement de la recherche et de l’innovation, afin de développer de nouveaux services, connaissances, technologies et produits en vue de la réalisation de leurs objectifs. Le financement des missions de l’Union établies en vertu de l’article 8 du règlement (UE) 2021/695 est accordé sur la base de programmes de travail jusqu’à l’exercice budgétaire 2030 , en renforçant la participation des collectivités locales et régionales à la gouvernance des missions de l’Union .
+[FR-134] (heading) Exposé des motifs
+[FR-135] De nombreux projets d’entrepreneuriat innovant rencontrent des difficultés pour accéder à une première demande sérieuse et pour valider leurs solutions sur le plan opérationnel.
+[FR-136] (heading) Amendement 18
+[FR-137] (heading) Article 17, Écosystèmes d’innovation
+[FR-138] 1. Le programme soutient les organisations pour créer des écosystèmes d’innovation et des conditions-cadres concurrentiels, robustes et connectés. À cette fin, il favorise des synergies avec les programmes européens, nationaux et régionaux.
+[FR-139] 1. Le programme soutient les organisations pour créer des écosystèmes d’innovation et des conditions-cadres concurrentiels, robustes et connectés , comme les vallées régionales de l’innovation (VRI) . À cette fin, il favorise des synergies avec les programmes européens, nationaux et régionaux. D’autre part, l’innovation territorialisée vise à stimuler la croissance économique, à améliorer la qualité de vie et à contribuer au développement durable aux niveaux régional et local. Il convient donc de la soutenir. Le programme favorise également l’innovation sociale en tant que moteur essentiel de croissance inclusive, de cohésion territoriale et de résilience de la société.
+[FR-140] 2. Le programme soutient des activités visant à favoriser l’intégration du triangle de la connaissance (enseignement supérieur, recherche et innovation, et entreprises) dans toute l’Union européenne.
+[FR-141] 2. Le programme soutient des activités visant à favoriser l’intégration du triangle de la connaissance et de la quadruple hélice (enseignement supérieur, recherche et innovation, entreprises et société ) dans toute l’Union européenne.
+[FR-142] 3. Le programme est mis en œuvre au moyen de politiques et de finances équilibrées, dans les domaines prioritaires et les flux d’activité pertinents.
+[FR-143] 4. Le programme encourage l’utilisation stratégique des marchés publics de l’innovation en tant qu’outil essentiel pour le déploiement de solutions innovantes dans les collectivités locales et régionales.
+[FR-144] 5. Le programme soutient le développement de projets pilotes et de démonstration à grande échelle menés par les villes et les régions, ainsi que le renforcement des écosystèmes d’entrepreneuriat innovant, en facilitant l’accès au financement, aux infrastructures d’expérimentation, aux réseaux internationaux et aux premiers clients pour les start-ups et les entreprises en expansion, en particulier grâce à une utilisation stratégique des marchés publics de l’innovation.
+[FR-145] 6. Le programme encourage également le développement d’instruments d’innovation ouverte qui facilitent la collaboration entre les administrations publiques, les entreprises, les universités, les centres de recherche, les jeunes pousses et la société civile, notamment au moyen de plateformes collaboratives, d’environnements d’expérimentation et de programmes d’innovation ouverte menés par les villes et les régions.
+[FR-146] 7. Le programme promeut également l’intégration active des régions présentant une connectivité structurelle plus faible dans les réseaux européens et internationaux de la connaissance et de l’innovation, en facilitant leur participation à des consortiums et leur positionnement dans des domaines stratégiques émergents.
+[FR-147] (heading) Exposé des motifs
+[FR-148] Les écosystèmes d’innovation régionaux représentent, à leur échelle, ce que doit être l’innovation au niveau européen. Ces écosystèmes doivent pouvoir compter sur un accompagnement de l’Europe afin de se développer, de se connecter et de créer des écosystèmes européens. Les marchés publics constituent un outil essentiel pour générer une demande d’innovation et faciliter l’entrée sur le marché de nouvelles solutions. L’innovation ouverte permet d’accélérer le transfert de connaissances et l’adoption de solutions innovantes. L’amélioration de la participation régionale au programme nécessite une action simultanée sur deux dimensions complémentaires: d’une part, le renforcement des capacités internes d’accès, de gestion, de valorisation et d’entrepreneuriat scientifique; d’autre part, une meilleure intégration des régions moins connectées dans les réseaux européens de la connaissance et de l’innovation, sur lesquels reposent fortement les collaborations, les consortiums et les retombées.
+[FR-149] (heading) Amendement 19
+[FR-150] (heading) Article 18, Espace européen de la recherche et infrastructures
+[FR-151] 2. Le programme veille à promouvoir et protéger efficacement les valeurs et les principes de l’EER et du Pacte pour la recherche et l’innovation, notamment l’éthique et l’intégrité dans la recherche et l’innovation, la liberté de la recherche scientifique, l’égalité entre femmes et hommes et l’égalité des chances, ainsi que la promotion de carrières de recherche attractives et de la mobilité. Le financement des infrastructures de recherche et de technologie contribue à doter l’Union d’un écosystème solide et cohérent d’installations et de services durables de rang mondial, en s’appuyant sur des infrastructures paneuropéennes prioritaires et sur des capacités nationales de pointe complémentaires , tout en recourant à des instruments de financement, y compris des partenariats européens. Le programme contribue à hauteur de 20 % maximum des coûts de construction de nouvelles capacités critiques de rang mondial des infrastructures européennes de recherche et de technologie.
+[FR-152] 2. Le programme veille à promouvoir et protéger efficacement les valeurs et les principes de l’EER et du Pacte pour la recherche et l’innovation, notamment l’éthique et l’intégrité dans la recherche et l’innovation, la liberté de la recherche scientifique, l’égalité entre femmes et hommes et l’égalité des chances, ainsi que la promotion de carrières de recherche et d’innovation attractives et de la mobilité. Le financement des infrastructures de recherche et de technologie contribue à doter l’Union et ses États membres d’un écosystème solide et cohérent d’installations et de services durables de rang mondial, en s’appuyant sur des infrastructures paneuropéennes prioritaires dans toute l’Union, accessibles à toutes les parties prenantes, y compris aux PME, aux start-ups, aux systèmes de santé et à leurs entreprises dérivées. Cette infrastructure complète les capacités nationales et régionales de pointe, tout en recourant à des instruments de financement, y compris des partenariats européens. Le programme contribue à hauteur de 20 % maximum des coûts de construction de nouvelles capacités critiques de rang mondial des infrastructures européennes de recherche et de technologie.
+[FR-153] (heading) Exposé des motifs
+[FR-154] Les villes et les régions financent les infrastructures de recherche et encouragent le développement de nouvelles infrastructures de valeur au niveau national et européen. De plus, ces infrastructures doivent rester accessibles aux PME et aux jeunes pousses, ainsi qu’aux systèmes de santé et à leurs entreprises dérivées, en tant que véritables environnements de recherche et d’innovation dans lesquelles se développent les innovations de rupture.
+[FR-155] (heading) Amendement 20
+[FR-156] (heading) Article 19, Élargir la participation
+[FR-157] 1. Les «pays de l’élargissement» sont, aux fins du financement des actions visées au paragraphe 5, points a) et b): la Bulgarie, la Croatie, la Hongrie, la Lettonie, la Lituanie, la Pologne, la Roumanie, la Slovaquie et la Tchéquie.
+[FR-158] 1. Les «pays de l’élargissement» sont, aux fins du financement des actions visées au paragraphe 5, points a) et b): la Bulgarie, la Croatie, la Hongrie, la Lettonie, la Lituanie, la Pologne, la Roumanie, la Slovaquie et la Tchéquie.
+[FR-159] 3. Seules les entités juridiques établies dans des pays de l’élargissement ou des pays en transition sont éligibles en tant que coordinateurs dans le cadre de la composante «élargir la participation et propager l’excellence» de la partie «Renforcement de l’EER» du programme.
+[FR-160] 3. Seules les entités juridiques établies dans des pays de l’élargissement ou des pays en transition , dont font partie les collectivités locales et régionales, ainsi que les régions ultrapériphériques visées à l’article 355, paragraphe 1, du TFUE, sont éligibles en tant que coordinateurs dans le cadre de la composante «élargir la participation et propager l’excellence» de la partie «Renforcement de l’EER» du programme.
+[FR-161] 4. Pour les pays associés, les entités juridiques issues de la liste des pays éligibles, définies sur la base d’un indicateur et publiées dans le programme de travail, sont pleinement éligibles en tant que coordinatrices au titre de cette composante. Les entités juridiques issues des régions ultrapériphériques, telles que définies à l’article 349 du TFUE, sont également éligibles en tant que coordinatrices dans le cadre de cette composante, et sont soumises aux mêmes règles applicables aux pays de l’élargissement au titre du présent article, à l’exception du paragraphe 7.
+[FR-162] 4. Pour les pays associés, les entités juridiques issues de la liste des pays éligibles, définies sur la base d’un indicateur et publiées dans le programme de travail, sont pleinement éligibles en tant que coordinatrices au titre de cette composante.
+[FR-163] 5. L’élargissement de la participation comprend: (a) des mesures de renforcement des capacités; (b) des mesures qui soutiennent la mise en réseau, la valorisation des connaissances, la lutte contre la fuite des cerveaux et les points de contact nationaux (PCN).
+[FR-164] 5. L’élargissement de la participation comprend: (a) des mesures de renforcement des capacités; (b) des mesures qui soutiennent la mise en réseau, la valorisation des connaissances, la lutte contre la fuite des cerveaux et les points de contact nationaux (PCN).
+[FR-165] 6. Le programme aide les pays de l’élargissement et les pays en transition à accroître leur participation et à promouvoir une large couverture géographique dans des projets collaboratifs d’excellence. Ces efforts doivent se refléter par des mesures proportionnelles de la part des États membres.
+[FR-166] 6. Le programme aide les pays de l’élargissement et les pays en transition à accroître leur participation et à promouvoir une large couverture géographique dans des projets collaboratifs d’excellence. Ces efforts doivent se refléter par des mesures proportionnelles de la part des États membres et des régions, et doivent aussi contribuer à lutter contre la fuite des cerveaux et à soutenir la rétention et la circulation des talents, surtout dans les zones moins développées, rurales, reculées et ultrapériphériques .
+[FR-167] 7. À partir de 2030, l’accès aux mesures de renforcement des capacités est limité aux seuls pays de l’élargissement dont les dépenses publiques réelles en matière d’investissements dans la recherche et le développement, pour la dernière année connue, sont supérieures à celle de l’année précédente .
+[FR-168] 7. À partir de 2030, l’accès aux mesures de renforcement des capacités est évalué en tenant compte non seulement de l’effort au niveau national, mais aussi de l’évolution des écosystèmes régionaux et locaux de recherche et d’innovation, sur la base d’indicateurs territoriaux pertinents, y compris des tableaux de bord régionaux de l’innovation, le cas échéant .
+[FR-169] (heading) Exposé des motifs
+[FR-170] Les régions ultrapériphériques sont éligibles à partir de la période 2021-2027 au présent chapitre, au même niveau que les pays éligibles au niveau national. Cette reconnaissance ne ressort pas clairement du libellé de la proposition de la Commission européenne. L’amendement vise uniquement à clarifier ce point.
+[FR-171] (heading) Amendement 21
+[FR-172] (heading) Article 2, Objectifs opérationnels
+[FR-173] 2. Le programme spécifique poursuit les objectifs opérationnels suivants: [...] (f) connecter et développer des infrastructures de recherche et technologiques au sein de l’espace européen de la recherche (EER), et fournir un accès transnational à ces infrastructures; (g) soutenir la création et l’expansion de jeunes pousses innovantes et «deep tech»; (h) encourager l’adoption des technologies et la démonstration d’innovations de rupture; (i) accroître la participation des organismes de recherche des pays de l’élargissement et des pays en transition visés à l’article 19 du règlement XXX [référence au règlement Horizon Europe]; (j) promouvoir la science ouverte et garantir la visibilité à l’égard du grand public et le libre accès aux résultats.
+[FR-174] 2. Le programme spécifique poursuit les objectifs opérationnels suivants: [...] (f) connecter et développer des infrastructures de recherche et technologiques au sein de l’espace européen de la recherche (EER), et fournir un accès transnational , interrégional et transfrontière à ces infrastructures; (g) soutenir la création et l’expansion de jeunes pousses innovantes et «deep tech»; (h) encourager l’adoption des technologies et la démonstration d’innovations de rupture; (i) accroître la participation des organismes de recherche des pays de l’élargissement et des pays en transition visés à l’article 19 du règlement XXX [référence au règlement Horizon Europe]; (j) promouvoir la science ouverte et garantir la visibilité à l’égard du grand public et le libre accès aux résultats , y compris au moyen d’actions de promotion dans les médias au niveau local et régional, qui s’inscrivent dans le volet «La science avec et pour la société» .
+[FR-175] (heading) Exposé des motifs
+[FR-176] Le développement d’un système de recherche & innovation d’excellence mondiale ne peut se faire sans le niveau local et régional, et ce niveau doit être pris en compte dans la mise en œuvre de ces objectifs.
+[FR-177] (heading) Amendement 22
+[FR-178] (heading) Article 4, Programmes de travail
+[FR-179] 2. La Commission adopte des programmes de travail distincts, au moyen d’actes d’exécution, pour mettre en œuvre des actions relevant des volets suivants visés à l’article 1er, paragraphe 3: (a) le Conseil européen de la recherche (CER), dont le projet de programme de travail est établi par le Conseil scientifique du CER en vertu de l’article 7, paragraphe 9, point a) ii), conformément à l’article 18, paragraphe 3. La Commission s’écarte du projet de programme de travail établi par le Conseil scientifique du CER uniquement selon les termes de l’article 7, paragraphe 4, deuxième alinéa: dans ce cas, elle adopte le programme de travail par voie d’un acte d’exécution conformément à l’article 18, paragraphe 4, décision qu’elle motive dûment; (b) le Conseil européen de l’innovation (CEI), dont le programme de travail est préparé sur la base des avis du Comité CEI en vertu de l’article 12, paragraphe 1, point b), conformément à l’article 18, paragraphe 4; (c) les actions Marie Sklodowska-Curie (MSCA), les défis sociétaux mondiaux, les missions de l’Union européenne, la facilité du nouveau Bauhaus européen, les écosystèmes d’innovation, la réforme et le renforcement du système européen de R&I, les infrastructures de recherche et de technologie, l’élargissement de la participation et la propagation de l’excellence, conformément à l’article 18, paragraphe 4; (d) le JRC, pour lequel le programme de travail pluriannuel tient compte de l’avis rendu par le conseil d’administration du JRC visé à la décision 96/282/Euratom de la Commission.
+[FR-180] 2. La Commission adopte des programmes de travail distincts, au moyen d’actes d’exécution, pour mettre en œuvre des actions relevant des volets suivants visés à l’article 1er, paragraphe 3 , et en informe le CdR : (a) le Conseil européen de la recherche (CER), dont le projet de programme de travail est établi par le Conseil scientifique du CER en vertu de l’article 7, paragraphe 9, point a) ii), conformément à l’article 18, paragraphe 3. La Commission s’écarte du projet de programme de travail établi par le Conseil scientifique du CER uniquement selon les termes de l’article 7, paragraphe 4, deuxième alinéa: dans ce cas, elle adopte le programme de travail par voie d’un acte d’exécution conformément à l’article 18, paragraphe 4, décision qu’elle motive dûment; (b) le Conseil européen de l’innovation (CEI), dont le programme de travail est préparé sur la base des avis du Comité CEI en vertu de l’article 12, paragraphe 1, point b), conformément à l’article 18, paragraphe 4; (c) les actions Marie Sklodowska-Curie (MSCA), les défis sociétaux mondiaux, les missions de l’Union européenne, la facilité du nouveau Bauhaus européen, les écosystèmes d’innovation, la réforme et le renforcement du système européen de R&I, les infrastructures de recherche et de technologie, l’élargissement de la participation et la propagation de l’excellence, conformément à l’article 18, paragraphe 4 . Le Parlement européen, le Comité économique et social européen et le Comité des régions, ainsi que des représentants des collectivités locales, en particulier des grandes villes, le cas échéant, sont associés aux comités et commissions de programmation les concernant ; (d) le JRC, pour lequel le programme de travail pluriannuel tient compte de l’avis rendu par le conseil d’administration du JRC visé à la décision 96/282/Euratom de la Commission.
+[FR-181] (heading) Exposé des motifs
+[FR-182] La recherche et l’innovation se développent au niveau local et régional. De par son lien étroit et sa connaissance des écosystèmes d’innovation, le Comité européen des régions, par la voix de ses membres, a toute la légitimité nécessaire pour pouvoir donner son avis sur la programmation du programme-cadre.
+[FR-183] (heading) Amendement 23
+[FR-184] (heading) Article 5, Partenariats européens
+[FR-185] 1. (a)
+[FR-186] 1. (a)
+[FR-187] iii.
+[FR-188] sauf exception dûment justifiée, la participation d’entités publiques d’au moins cinq États membres et d’entités privées représentant des segments importants de leurs écosystèmes respectifs est requise, ce qui garantit une participation large et équilibrée des principales parties prenantes; [...]
+[FR-189] iii.
+[FR-190] sauf exception dûment justifiée et quelle que soit leur taille , la participation d’entités publiques d’au moins cinq États membres et d’entités privées représentant des segments importants de leurs écosystèmes respectifs est requise, ce qui garantit une participation large et équilibrée des principales parties prenantes; [...]
+[FR-191] xiii.
+[FR-192] le suivi continu doit comprendre le suivi des progrès réalisés selon un ensemble d’indicateurs communs spécifiques au partenariat, notamment les contributions des partenaires, le rapport coût-efficacité et l’ouverture à de nouveaux partenaires. Les indicateurs communs spécifiques aux partenariats s’appuient sur les indicateurs communs définis dans le règlement XXX [référence au règlement sur les performances] et présentés dans les rapports de suivi bisannuels sur les performances des partenariats européens dans le cadre d’Horizon Europe 2021-2027;
+[FR-193] xiii.
+[FR-194] le suivi continu doit comprendre le suivi des progrès réalisés selon un ensemble d’indicateurs communs spécifiques au partenariat, notamment les contributions des partenaires, le rapport coût-efficacité et l’ouverture à de nouveaux partenaires. Les indicateurs communs spécifiques aux partenariats s’appuient sur les indicateurs communs définis dans le règlement XXX [référence au règlement sur les performances] et présentés dans les rapports de suivi bisannuels sur les performances des partenariats européens dans le cadre d’Horizon Europe 2021-2027 . L’état d’avancement et le suivi des partenariats font l’objet d’une présentation annuelle aux institutions de l’Union, dont le CdR ;
+[FR-195] (heading) Exposé des motifs
+[FR-196] Les membres de ces partenariats font partie des écosystèmes économiques et d’innovation des régions. Pour cela, le Comité doit être informé de ces partenariats, de leur développement et de leur résultat.
+[FR-197] (heading) Amendement 24
+[FR-198] (heading) Article 6, Conseil européen de la recherche
+[FR-199] 4. Le président du CER est nommé par la Commission à l’issue d’un processus de recrutement transparent faisant appel à un comité spécial de sélection indépendant. Le processus de recrutement et le candidat sélectionné sont approuvés par le Conseil scientifique du CER. Le mandat du président du CER est limité à deux ans, renouvelable une fois pour une durée maximale de deux ans supplémentaires.
+[FR-200] 4. Le président du CER est nommé par la Commission , conjointement avec le Parlement européen, le Conseil et d’autres institutions concernées, à l’issue d’un processus de recrutement transparent faisant appel à un comité spécial de sélection indépendant. Le processus de recrutement et le candidat sélectionné sont approuvés par le Conseil scientifique du CER. Le mandat du président du CER est limité à deux ans, renouvelable une fois pour une durée maximale de deux ans supplémentaires.
+[FR-201] (heading) Exposé des motifs
+[FR-202] La recherche et l’innovation se développent au niveau local et régional. De par son lien étroit et sa connaissance des écosystèmes d’innovation, le Comité européen des régions par la voix de ses membres a toute la légitimité nécessaire pour pouvoir donner son avis sur cette gouvernance.
+[FR-203] (heading) Amendement 25
+[FR-204] (heading) Article 7, Conseil scientifique du CER
+[FR-205] (c) iii.
+[FR-206] faire régulièrement rapport à la Commission sur ses propres activités.
+[FR-207] (c) iii.
+[FR-208] faire régulièrement rapport sur ses propres activités à la Commission et au Parlement européen, ainsi qu’au CESE et au CdR .
+[FR-209] (heading) Exposé des motifs
+[FR-210] En raison des motifs qui précèdent, le Comité doit être informé du développement et du résultat des activités du Conseil scientifique du CER.
+[FR-211] (heading) Amendement 26
+[FR-212] (heading) Article 9, Les actions Marie Skłodowska-Curie
+[FR-213] 3. La mise en œuvre des MSCA:
+[FR-214] 3. La mise en œuvre des MSCA:
+[FR-215] (b)
+[FR-216] assure des synergies stratégiques avec le Conseil européen de la recherche (CER), mais aussi avec les instruments de l’Union qui favorisent l’innovation, tels que le Conseil européen de l’innovation (CEI) et les activités d’intégration du triangle de la connaissance (enseignement supérieur, recherche et innovation, et entreprises) dans l’ensemble de l’Union, ainsi qu’avec d’autres programmes de l’Union comme Erasmus+;
+[FR-217] (b)
+[FR-218] assure des synergies stratégiques avec le Conseil européen de la recherche (CER), mais aussi avec les instruments de l’Union qui favorisent l’innovation, tels que le Conseil européen de l’innovation (CEI) et les activités d’intégration du triangle de la connaissance (enseignement supérieur, recherche et innovation, et entreprises) dans l’ensemble de l’Union , en associant les collectivités locales et régionales , ainsi qu’avec d’autres programmes de l’Union comme Erasmus+;
+[FR-219] (c)
+[FR-220] promeut l’équilibre entre vie professionnelle et vie privée, la diversité et l’inclusion, en fixant des normes élevées en matière de conditions de travail dans l’ensemble de l’espace européen de la recherche.
+[FR-221] (c)
+[FR-222] promeut l’équilibre entre vie professionnelle et vie privée, la diversité , l’inclusion et une protection sociale adéquate , en fixant des normes élevées en matière de conditions de travail dans l’ensemble de l’espace européen de la recherche.
+[FR-223] (heading) Exposé des motifs
+[FR-224] Les villes et régions développent régulièrement des programmes d’accompagnement des lauréats des actions Marie Skłodowska-Curie et des labels d’excellence. Elles soutiennent ce que l’Europe peut mettre en place pour l’accompagnement de ces chercheurs.
+[FR-225] (heading) Amendement 27
+[FR-226] (heading) Article 10, Centre commun de recherche
+[FR-227] 1. Les activités du Centre commun de recherche (JRC) sont complémentaires des actions indirectes soutenant des objectifs politiques à plus long terme. Pour ce faire, le JRC collabore avec des parties prenantes internationales, nationales, régionales et locales, notamment via des accords de collaboration scientifique.
+[FR-228] 1. Les activités du Centre commun de recherche (JRC) sont complémentaires des actions indirectes soutenant des objectifs politiques à plus long terme. Pour ce faire, le JRC collabore avec des parties prenantes internationales, nationales, régionales et locales, notamment via des accords de collaboration scientifique.
+[FR-229] Les activités du JRC doivent:
+[FR-230] Les activités du JRC doivent:
+[FR-231] —
+[FR-232] être flexibles et s’adapter à l’évolution des besoins politiques;
+[FR-233] —
+[FR-234] être flexibles et s’adapter à l’évolution des besoins politiques;
+[FR-235] —
+[FR-236] assurer une synergie avec les autres investissements de l’Union;
+[FR-237] —
+[FR-238] assurer une synergie avec les autres investissements de l’Union;
+[FR-239] —
+[FR-240] se concentrer sur les domaines suivants:
+[FR-241] —
+[FR-242] se concentrer sur les domaines suivants:
+[FR-243] i.
+[FR-244] le soutien scientifique et technique aux priorités politiques de l’Union, en particulier (mais pas exclusivement) celles définies dans le cadre du Fonds européen pour la compétitivité et celles visées aux parties I, II, III et IV du programme Horizon Europe;
+[FR-245] i.
+[FR-246] le soutien scientifique et technique aux priorités politiques de l’Union, en particulier (mais pas exclusivement) celles définies dans le cadre du Fonds européen pour la compétitivité et celles visées aux parties I, II, III et IV du programme Horizon Europe;
+[FR-247] ii.
+[FR-248] l’intégration des connaissances et l’impact des politiques;
+[FR-249] ii.
+[FR-250] l’intégration des connaissances et l’impact des politiques;
+[FR-251] iii.
+[FR-252] développement territorial et l’appui aux États membres;
+[FR-253] iii.
+[FR-254] le développement territorial , l’innovation territorialisée, y compris les nouvelles stratégies de spécialisation intelligente (S3/S4), et l’appui aux États membres;
+[FR-255] iv.
+[FR-256] l’excellence scientifique et la collaboration internationale;
+[FR-257] iv.
+[FR-258] l’excellence scientifique et la collaboration internationale;
+[FR-259] v.
+[FR-260] la science ouverte, le partage des connaissances et le renforcement des capacités.
+[FR-261] v.
+[FR-262] la science ouverte, le partage des connaissances et le renforcement des capacités à tous les niveaux de gouvernance et par-delà les frontières .
+[FR-263] (heading) Exposé des motifs
+[FR-264] Les stratégies de spécialisation intelligentes (S3/S4) sont un outil déterminant pour l’excellence de l’innovation locale et régionale. Le travail conjoint entre le Comité et le JRC doit continuer et permettre aux régions de préciser plus finement leur domaine de spécialisation.
+[FR-265] (heading) Amendement 28
+[FR-266] (heading) Article 11, Recherche collaborative
+[FR-267] (heading) Exposé des motifs
+[FR-268] L’égalité des genres doit être une priorité dans Horizon Europe, aussi bien pour ce qui est de l’aide aux chercheurs d’excellence mais également dans les sujets de recherche. En outre, le présent amendement renforce la référence à la santé dans une approche globale, en incluant explicitement la santé mentale en tant que composante essentielle du bien-être et de la cohésion sociale.
+[FR-269] (heading) Amendement 29
+[FR-270] (heading) Article 12, Le comité du Conseil européen de l’innovation
+[FR-271] 2. Le comité du CEI peut, sur demande de la Commission, lui adresser des recommandations concernant: (a) toute question qui, du point de vue de l’innovation, peut permettre de renforcer et de promouvoir les écosystèmes d’innovation dans toute l’Europe, les réalisations et l’impact des objectifs du volet CEI, ainsi que la capacité des entreprises innovantes à déployer leurs solutions; (b) préciser, en coopération avec les services compétents de la Commission et, le cas échéant, les autorités nationales et régionales et autres entités concernées, d’éventuels obstacles réglementaires rencontrés par les entrepreneurs, en particulier ceux bénéficiant d’un soutien du CEI; (c) la programmation relevant d’autres parties du programme spécifique.
+[FR-272] 2. Le comité du CEI peut, sur demande de la Commission, lui adresser des recommandations concernant: (a) toute question qui, du point de vue de l’innovation, peut permettre de renforcer et de promouvoir les écosystèmes d’innovation dans toute l’Europe , dans le droit fil des nouvelles stratégies de spécialisation intelligente (S3/S4) et des objectifs de l’Espace européen de la recherche (EER) , les réalisations et l’impact des objectifs du volet CEI, ainsi que la capacité des entreprises innovantes à déployer leurs solutions; (b) préciser, en coopération avec les services compétents de la Commission et, le cas échéant, les autorités nationales et régionales et autres entités concernées , dont fait partie le CdR , d’éventuels obstacles réglementaires rencontrés par les entrepreneurs, en particulier ceux bénéficiant d’un soutien du CEI; (c) la programmation relevant d’autres parties du programme spécifique.
+[FR-273] (heading) Exposé des motifs
+[FR-274] De par son lien étroit et sa connaissance des écosystèmes d’innovation, le Comité européen des régions, par la voix de ses membres, a toute la légitimité nécessaire pour pouvoir utilement donner son avis sur les recommandations formulées par le comité CEI.
+[FR-275] (heading) Amendement 30
+[FR-276] (heading) Article 13, Écosystèmes d’innovation
+[FR-277] (a)
+[FR-278] la création et l’accompagnement de pôles connectés dans l’ensemble de l’Union, offrant aux innovateurs, aux jeunes pousses et aux entreprises en expansion un accès aux ressources, services et partenaires, notamment aux possibilités d’investissement, aux premiers acheteurs de R&I et de solutions innovantes, aux entreprises, aux laboratoires, aux infrastructures de recherche et de technologie, aux talents entrepreneuriaux, aux services de coaching et de mentorat;
+[FR-279] (a)
+[FR-280] la création et l’accompagnement de pôles connectés dans l’ensemble de l’Union, offrant aux innovateurs, aux jeunes pousses et aux entreprises en expansion un accès aux ressources, services et partenaires, notamment aux possibilités d’investissement, aux premiers acheteurs de R&I et de solutions innovantes, aux entreprises, aux laboratoires, aux infrastructures de recherche et de technologie, aux talents entrepreneuriaux, aux services de coaching et de mentorat;
+[FR-281] (b)
+[FR-282] des activités visant à développer des écosystèmes d’innovation paneuropéens dans des domaines thématiques clés, à soutenir le développement de compétences en matière d’innovation et la création d’entreprises en phase de démarrage, à favoriser l’intégration du triangle de la connaissance et de la quadruple hélice (enseignement supérieur, recherche et innovation, entreprises et société ) dans l’ensemble de l’Union et des collectivités locales et régionales ;
+[FR-283] (b)
+[FR-284] des activités visant à développer des écosystèmes d’innovation paneuropéens dans des domaines thématiques clés, à soutenir le développement de compétences en matière d’innovation et la création d’entreprises en phase de démarrage, à favoriser l’intégration du triangle de la connaissance (enseignement supérieur, recherche et innovation, et entreprises) dans l’ensemble de l’Union;
+[FR-285] (c)
+[FR-286] des programmes visant à aider les petites et moyennes entreprises innovantes, les jeunes pousses et les entreprises en expansion dans leur croissance et leur accès aux marchés internationaux via des études de viabilité commerciale, des outils d’innovation basés sur le territoire, des recherches et des innovations collaboratives, des échanges de talents, du mentorat sur mesure, un accès à des réseaux mondiaux des investisseurs, des conseils en matière de réglementation, des aides en marketing localisées et des services d’atterrissage en douceur dans les pays cibles;
+[FR-287] (c)
+[FR-288] des programmes visant à aider les petites et moyennes entreprises innovantes, les jeunes pousses et les entreprises en expansion dans leur croissance et leur accès aux marchés internationaux via des études de viabilité commerciale, des outils d’innovation basés sur le territoire, des recherches et des innovations collaboratives, des échanges de talents, du mentorat sur mesure, un accès à des réseaux mondiaux des investisseurs, des conseils en matière de réglementation, des aides en marketing localisées et des services d’atterrissage en douceur dans les pays cibles , ainsi que le renforcement des écosystèmes locaux d’entrepreneuriat innovant, qui fournissent des services d’incubation, d’accélération, d’accès au financement et de mise en relation avec des clients publics et privés ;
+[FR-289] (d)
+[FR-290] d’autres actions visant à soutenir le développement d’écosystèmes d’innovation et la connectivité, notamment des études, des analyses comparatives, des exercices d’apprentissage mutuel entre acteurs de l’innovation et la coordination des politiques d’innovation.
+[FR-291] (d)
+[FR-292] d’autres actions visant à soutenir le développement d’écosystèmes d’innovation en favorisant la création d’écosystèmes d’excellence locaux et régionaux dans des domaines thématiques clés et la connectivité, notamment des études, des analyses comparatives, des exercices d’apprentissage mutuel entre acteurs de l’innovation et la coordination des politiques d’innovation.
+[FR-293] (e)
+[FR-294] des instruments visant à créer des environnements d’expérimentation en conditions réelles, notamment des laboratoires vivants, des bancs d’essai et des bacs à sable d’expérimentation réglementaire, afin de réduire le délai de mise sur le marché et de faciliter l’adoption de solutions innovantes par les administrations publiques, les entreprises et les citoyens;
+[FR-295] (heading) Exposé des motifs
+[FR-296] Au vu des motifs précédents, il convient d’inclure l’approche écosystémique fondée sur la quadruple hélice qui permet l’inclusion de la société dans la science, et la prise en compte du niveau régional et local dans la perspective de la mise en œuvre de ce programme. Les instruments d’innovation ouverte sont essentiels pour relier l’offre technologique à la demande réelle, réduire les délais d’arrivée sur le marché et renforcer la compétitivité des écosystèmes européens d’innovation. Le passage de la recherche au déploiement nécessite de véritables espaces de validation technique, réglementaire et opérationnelle.
+[FR-297] (heading) Amendement 31
+[FR-298] (heading) Article 15, Élargir la participation et propager l’excellence
+[FR-299] (heading) Exposé des motifs
+[FR-300] Si le programme au niveau national permet le développement de la recherche dans tous les pays européens, il ne faut pas oublier qu’au sein d’un même pays, des différences existent entre les régions. Par ailleurs, permettre à ce programme d’être mis en œuvre à ce niveau (en utilisant par exemple le tableau de bord de l’innovation régionale comme référentiel) contribuerait utilement à sa réussite.
+[FR-301] (heading) Amendement 32
+[FR-302] (heading) Article 16, Infrastructures de recherche
+[FR-303] 2. Les activités en matière d’infrastructures de recherche visent en priorité les objectifs suivants: (a) développer, consolider et rationaliser le paysage des infrastructures de recherche de l’Union, y compris par la coordination entre les capacités européennes et nationales, et contribuer à concurrence de 20 % aux coûts de construction de nouvelles capacités critiques de classe mondiale; (b) renforcer l’accès transnational aux infrastructures de recherche dans tous les domaines et secteurs, et s’adapter aux nouvelles communautés d’utilisateurs émergentes; (c) rendre les infrastructures de recherche plus résilientes et durables tout en s’adaptant aux progrès technologiques rapides; (d) développer un réseau de données de recherche faciles à trouver, accessibles, interopérables, réutilisables (FAIR) et exploitables par machine, notamment en développant et en consolidant le nuage européen pour la science ouverte en tant qu’espace européen de données de recherche; (e) renforcer la politique européenne relative aux infrastructures de recherche ainsi que la coopération internationale.
+[FR-304] 2. Les activités en matière d’infrastructures de recherche visent en priorité les objectifs suivants: (a) développer, consolider et rationaliser le paysage des infrastructures de recherche de l’Union, y compris par la coordination entre les capacités européennes , nationales et régionales , et contribuer à concurrence de 20 % aux coûts de construction de nouvelles capacités critiques de classe mondiale , en reconnaissant également le rôle de certains territoires, dont les régions ultrapériphériques, en tant qu’environnements particulièrement adaptés pour tester, démontrer, valider et prototyper des solutions innovantes en conditions réelles ; (b) renforcer l’accès transnational aux infrastructures de recherche dans tous les domaines et secteurs, et s’adapter aux nouvelles communautés d’utilisateurs émergentes; (c) rendre les infrastructures de recherche plus résilientes et durables tout en s’adaptant aux progrès technologiques rapides; (d) développer un réseau de données de recherche faciles à trouver, accessibles, interopérables, réutilisables (FAIR) et exploitables par machine, notamment en développant et en consolidant le nuage européen pour la science ouverte en tant qu’espace européen de données de recherche , afin de s’assurer que les données publiques soient utilisées et valorisées, notamment par les collectivités locales et régionales et les villes, ainsi qu’en faisant en sorte qu’il existe un accès territorial équitable, dans toute l’Union, aux avantages offerts par ces infrastructures ; (e) renforcer la politique européenne relative aux infrastructures de recherche ainsi que la coopération internationale.
+[FR-305] (heading) Exposé des motifs
+[FR-306] La société ne doit pas être qu’un réceptacle des découvertes scientifiques mais doit être partie prenante dans les recherches qui ont un impact sur les habitants de l’Europe. Les infrastructures de recherche devraient être conçues non seulement comme des installations physiques, mais aussi comme des écosystèmes territoriaux capables d’accélérer la validation et la démonstration de solutions innovantes. Dans ce contexte, les régions ultrapériphériques offrent des conditions uniques qui les rendent particulièrement adaptées pour servir de bancs d’essai dans des domaines stratégiques tels que l’énergie, l’eau, l’adaptation au changement climatique, la biodiversité ou l’économie bleue.
+[FR-307] (heading) Amendement 33
+[FR-308] (heading) Article 18, Procédure de comité
+[FR-309] 2. Le comité peut se réunir dans les configurations suivantes, en fonction du sujet à traiter:
+[FR-310] 2. Le comité peut se réunir dans les configurations suivantes, en fonction du sujet à traiter , en associant également le Parlement européen, le Comité économique et social européen et le Comité des régions :
+[FR-311] —
+[FR-312] Configuration générale: pour une vue d’ensemble de la mise en œuvre du programme spécifique;
+[FR-313] —
+[FR-314] Configuration générale: pour une vue d’ensemble de la mise en œuvre du programme spécifique;
+[FR-315] —
+[FR-316] Conseil européen de la recherche (CER);
+[FR-317] —
+[FR-318] Conseil européen de la recherche (CER);
+[FR-319] —
+[FR-320] Actions Marie Sklodowska-Curie (AMSC);
+[FR-321] —
+[FR-322] Actions Marie Sklodowska-Curie (AMSC);
+[FR-323] —
+[FR-324] Défis sociétaux mondiaux, missions de l’Union européenne, facilité du nouveau Bauhaus européen;
+[FR-325] —
+[FR-326] Défis sociétaux mondiaux, missions de l’Union européenne, facilité du nouveau Bauhaus européen;
+[FR-327] —
+[FR-328] Conseil européen de l’innovation (CEI) et écosystèmes d’innovation;
+[FR-329] —
+[FR-330] Conseil européen de l’innovation (CEI) et écosystèmes d’innovation;
+[FR-331] —
+[FR-332] Infrastructures de recherche et de technologie;
+[FR-333] —
+[FR-334] Infrastructures de recherche et de technologie;
+[FR-335] —
+[FR-336] Réformer et renforcer le système européen de R&I, élargir la participation et propager l’excellence.
+[FR-337] —
+[FR-338] Réformer et renforcer le système européen de R&I, élargir la participation et propager l’excellence.
+[FR-339] (heading) Exposé des motifs
+[FR-340] Le CdR, très informé des recherches qui se développent au niveau local et régional, doit être associé à ce comité pour y apporter sa connaissance du terrain.
+[FR-341] (heading) II. RECOMMANDATIONS POLITIQUES
+[FR-342] LE COMITÉ EUROPÉEN DES RÉGIONS (CdR)
+[FR-343] (heading) Garantir un budget stable et ambitieux pour une R&I excellente et compétitive
+[FR-344] 1.
+[FR-345] 2.
+[FR-346] 3.
+[FR-347] (heading) Pour une structuration plus inclusive du programme-cadre
+[FR-348] 4.
+[FR-349] 5.
+[FR-350] 6.
+[FR-351] 7.
+[FR-352] 8.
+[FR-353] (heading) Mettre en œuvre le programme-cadre en s’appuyant solidement sur ses écosystèmes locaux et régionaux d’innovation
+[FR-354] 9.
+[FR-355] 10.
+[FR-356] 11.
+[FR-357] 12.
+[FR-358] 13.
+[FR-359] 14.
+[FR-360] 15.
+[FR-361] 16.
+[FR-362] 17.
+[FR-363] (heading) Articuler la mise en œuvre du programme-cadre avec celle des stratégies de spécialisation intelligente
+[FR-364] 18.
+[FR-365] 19.
+[FR-366] 20.
+[FR-367] 21.
+[FR-368] (heading) Rendre opérationnelles des synergies concrètes et continues entre piliers du programme-cadre et autres fonds
+[FR-369] (heading) Pour une meilleure interconnexion inter-piliers, en privilégiant une approche «territorialisée»
+[FR-370] 22.
+[FR-371] 23.
+[FR-372] (heading) Les villes, les régions et leurs écosystèmes d’innovation, connecteurs indispensables pour des synergies réussies avec le programme-cadre
+[FR-373] 24.
+[FR-374] 25.
+[FR-375] 26.
+[FR-376] 27.
+[FR-377] 28.
+[FR-378] 29.
+[FR-379] (heading) Pour un programme-cadre au service d’un espace européen de la recherche et en faveur d’un statut des chercheurs européens
+[FR-380] 30.
+[FR-381] 31.
+[FR-382] 32.
+[FR-383] 33.
+[FR-384] 34.
+[FR-385] 35.
+[FR-386] Bruxelles, le 7 mai 2026.
+[FR-387] ELI: http://data.europa.eu/eli/C/2026/3467/oj
+[FR-388] ISSN 1977-0936 (electronic edition)

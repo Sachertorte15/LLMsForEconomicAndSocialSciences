@@ -1,0 +1,2692 @@
+# RELEASE celex_52025PC0524
+
+## EN  http://publications.europa.eu/resource/celex/52025PC0524
+TITLE: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2021/1119 establishing the framework for achieving climate neutrality
+[EN-00] (heading) amending Regulation (EU) 2021/1119 establishing the framework for achieving climate neutrality
+[EN-01] (heading) 1.CONTEXT OF THE PROPOSAL
+[EN-02] (heading) •Reasons for and objectives of the proposal
+[EN-03] As confirmed in the Competitiveness Compass, Europe has set out an ambitious framework to become a decarbonised economy by 2050. It will stay the course, with a Clean Industrial Deal, aimed at securing the EU as an attractive location for manufacturing, including for energy intensive industries, and promoting clean tech and new circular business models, in order to meet its agreed decarbonisation objectives. Their implementation will also strengthen the EU’s energy independence from imported fossil fuels. As highlighted in the Draghi Report on the Future of European Competitiveness, decarbonisation is not only crucial for the planet, but also a key driver of economic growth when integrated with industrial, competition, and trade policies.
+[EN-04] The EU has set its climate targets for 2030 and 2050 in Regulation (EU) 2021/1119 establishing the framework for achieving climate neutrality (the European Climate Law).
+[EN-05] Article 4(3) of the European Climate Law requires an intermediate 2040 climate target to set the pace for EU-wide reductions of net GHG emissions. Setting a 2040 target will provide investors and EU businesses with predictability and a clear indication of the transition pathway needed, to drive business decisions and unlock private investment.
+[EN-06] On 6 February 2024, the Commission published a Communication on the Union’s climate target for 2040, setting a path from the already-agreed intermediate 2030 target to climate neutrality by 2050. Taking into account the scientific advice by the European Scientific Advisory Board on Climate Change and based on a detailed impact assessment and report on the carbon budget, the Communication presented a 90% net GHG emission reduction compared to 1990 levels as the recommended target for 2040.
+[EN-07] A 90% target puts the EU on the pathway which provides the greatest overall benefits in terms of competitiveness, resilience, independence, autonomy, a just transition and ensuring that the EU meets its commitments under the Paris Agreement.
+[EN-08] The EU recognises climate change as an existential threat closely linked to global security, peace and sustainable development. With the 2040 target the EU stays the course on its climate action while continuing to diplomatically engage partner countries to reduce global emissions and reach climate neutrality.
+[EN-09] (heading) •Consistency with existing policy provisions in the policy area
+[EN-10] The EU has been pursuing an ambitious decarbonisation agenda. The ‘Fit for 55’ package of legislation set the EU on a path to reach its climate targets in a fair, cost-effective and competitive way. Full implementation of the legislative framework in place for meeting the 2030 climate and energy targets is a precondition for the EU to stay on course to the 2040 target on the way to climate neutrality in 2050.
+[EN-11] The impact assessment accompanying the 2040 climate target communication shows that achieving a 2040 climate target would imply greenhouse gas emission reduction efforts by all sectors, and enhancement of removals, which need to be enabled by various policies. All zero and low carbon energy solutions (including renewables, nuclear, energy efficiency, storage, CCS, CCU, carbon removals, geothermal and hydro-energy, and all other current and future net-zero energy technologies) are necessary to decarbonise the energy system by 2040. Following the setting of the target for 2040, and in line with the foreseen reviews, the Commission will prepare a policy architecture beyond 2030 taking into account fairness, technological neutrality and cost-efficiency, strengthening EU competitiveness, ensuring a just transition and enhancing environmental sustainability.
+[EN-12] In designing such future architecture, the Commission will examine how simplification and flexibilities across sectors could facilitate the achievement of the 2040 target, fostering convergence while taking into account Member States specificities. New technological developments, including space technology, should also be taken into account. The future architecture should also reflect the necessary investment needs and opportunities, in order to address social, economic and environmental impacts of the transition. Policies to implement the 2040 climate target will be guided by solidarity and fairness to ensure a just transition for all Member States and their citizens.
+[EN-13] In designing the policy architecture beyond 2030, the Commission envisages to include a role for the limited use of high-quality international credits under Article 6 of the Paris Agreement in the second part of the 2030-2040 decade. Their specific role and deployment would need to be based on a thorough impact assessment and subject to the development of Union law setting robust and high integrity criteria and standards, and conditions on origin, timing and use of such credits. The Commission should analyse in the impact assessments on the post-2030 framework the possible limited use of international credits, so that 3% of 1990 EU net emissions could be counted towards the 2040 target. Should the post-2030 package, as adopted by the co-legislators, include a different percentage of credits, the Commission could propose to amend the Climate Law in the context of the review set out in Article 11. These international credits should not play a role for compliance in the EU carbon market. These international credits should be accounted on the basis of a linear trajectory and they should come from credible and transformative activities, and support third countries with net emission reduction trajectories that are compatible with the Paris Agreement objective to hold the increase in the global average temperature to well below 2 °C and pursue efforts to limit the temperature increase to 1,5 °C above pre-industrial levels while enabling and supporting the creation of net-zero supply chains. In line with Article 6 of the Paris Agreement, the EU should agree with the concerned third countries on the sharing of the mitigation benefits.
+[EN-14] The future architecture should also include incentives, e.g. on the occasion of the review of the ETS Directive in 2026, to build a business case for domestic permanent carbon removals (for example Biogenic emissions Capture with Carbon Storage (BioCCS) and Direct Air Capture with Carbon Storage (DACCS)) to compensate for residual emissions from hard to abate sectors.
+[EN-15] As a next step, the Commission will work with the Council Presidency to finalise the communication of the NDC, which will also include an indicative figure for 2035, to the UNFCCC ahead of COP 30.
+[EN-16] The Commission has also assessed the consistency of the initiative with the European Climate Law’s objectives, as required by Article 6(4) of the European Climate Law, in the impact assessment accompanying the 2040 climate target Communication.
+[EN-17] (heading) •Consistency with other Union policies
+[EN-18] The initiative is linked to many other policy areas, as all EU actions and policies should foster EU competitiveness, and a just transition towards climate neutrality and a sustainable future. With the Competitiveness Compass and the Clean Industrial Deal, the Commission has set the course to reignite economic dynamism in the EU with a growth and prosperity strategy bringing together climate and competitiveness. The Clean Industrial Deal for competitive industries and quality jobs sets out the workplan to support and create the right conditions for companies to reach common decarbonisation goals and to benefit from the rapidly expanding global market for net-zero technologies, which is projected to triple to an annual worth of around EUR 600 billion globally by 2030. To achieve the long-term competitiveness of EU industry as it transitions to climate neutrality, the Clean Industrial Deal envisages several measures, including a new Clean Industrial Deal State Aid Framework, the establishment of an Industrial Decarbonisation Bank aiming to mobilise up to €100 billion in funding for innovative decarbonisation projects, a revised public procurement framework to support the development of lead markets for clean technologies and products. The Clean Industrial Deal also envisages initiatives to improve access to critical materials, to promote circular production methods and to ensure a level playing field for the EU industry. Innovation plays a central role across all these efforts, driving the development and deployment of breakthrough technologies, accelerating industrial transformation, and enabling EU companies to lead in the global net-zero economy. The Union aims to increase sustainable and resilient production in Europe and should create the right conditions to crowd in private and public investment across the value chain. These efforts will help the EU’s industrial renewal while reducing its environmental footprint and strengthening the resilience of its supply chains.
+[EN-19] The new Clean Industrial Deal State Aid framework was published on 25 June and further simplifies the process for Member States to grant aid to energy-intensive industries and clean-tech sectors, without creating undue competitive distortions. Moreover, the Commission is on track to launch a pilot for the upcoming Industrial Decarbonisation Bank already in 2025. This pilot will be an auction with a budget of EUR 1 billion aimed at decarbonising industrial process heat and will benefit companies across various industrial sectors.
+[EN-20] Securing affordable energy is a key condition for the competitiveness of our industry. As highlighted in the Draghi Report and the Clean Industrial Deal, Europe’s dependence on imported fossil fuels is one of the main causes of high and volatile energy prices. The implementation of the Affordable Energy Action Plan, which envisages immediate concerted action to lower energy costs, has advanced, notably with the establishment of the Energy Union Task Force . Grids and interconnections are crucial for the well-functioning of the EU electricity market and accelerating the roll-out of clean energy. The European Investment Bank (EIB), in collaboration with the Commission, developed new products to offer counter-guarantees to scale up manufacturing of grid components and to boost Power Purchase Agreements. In 2025, the Commission will also put forward a legislative proposal for an Industrial Decarbonisation Accelerator Act (IDAA), with the aim to foster competitive, sustainable and resilient production in energy-intensive industries in the EU.
+[EN-21] Achieving the 2040 climate target will require a number of enablers, such as ensuring the competitiveness of the European industry, including through simplification; a greater focus on a just transition that leaves no one behind; and a level playing field with international partners, as shown in the 2040 climate target Communication. On the basis of active engagement with business leaders, social partners and civil society, since the beginning of 2025 the Commission launched a number of sectorial strategic dialogues with industry. As one of the outcomes of the Strategic Dialogue on the Future of the European Automotive Industry, the co-legislators have reached an agreement on a targeted amendment to the regulation on CO2 standards for new passenger cars and vans, that aims to provide car manufacturers with flexibility to meet their emissions target for 2025 and preserve their investment capacity on the path to zero-emission mobility. The Commission will also put forward a proposal for clean corporate fleets at the end of 2025. To support the decarbonisation of transport while fostering industrial development in Europe, the Commission will also put forward a Sustainable Transport Investment Plan later this year, which will notably aim at de-risking investment for the production and uptake of sustainable alternative fuels in hard-to-abate sectors, including aviation and waterborne transport. In order to preserve the competitiveness of the EU’s steel and metals industry, the Commission has adopted the European Steel and Metals Action Plan with measures aimed at ensuring access to clean and affordable energy, preventing carbon leakage, protecting European industrial capacities, and promoting circularity for metals.
+[EN-22] The clean transition has to be accompanied by appropriate funding opportunities, that will combine existing supporting mechanisms with new and innovative sources of funding. The new Clean Industrial Deal State Aid Framework will reduce investment risks for decarbonization projects and crowd in private finance. The Recovery and Resilience Facility, with a total of EUR 648 billion, continues to be an important tool for financing the transition with an average of 42% of the total budget dedicated to green measures across all Member States. Since 2013, the EU’s Emissions Trading System generated more than EUR 230 billion of revenues to be reinvested in climate and energy measures, including to address social aspects in lower- and middle-income households. From 2026 onwards, the newly established Social Climate Fund (SCF) will make available EUR 86.7 billion to support vulnerable individuals and micro-enterprises in the energy and transport transitions. The upcoming proposal on the Multiannual Financial Framework will provide further clarity on the public financing available for the transition, as well as necessary synergies with private investments and innovative financial tools.
+[EN-23] A true level playing field for businesses in Europe and globally is created when other countries adopt carbon pricing of their own, which would also contribute to an increase of global climate ambition. The Commission’s Task Force for International Carbon Pricing and Markets Diplomacy continues to engage with and support partner countries to set up carbon markets and develop a global approach to carbon pricing. After the current transitional phase, the Carbon Border Adjustment Mechanism (CBAM) will apply in its definitive regime from 2026. By confirming that a price has been paid for the embedded carbon emissions generated in the production of certain goods imported into the EU, the CBAM will ensure the carbon price of imports is equivalent to the carbon price of domestic production, and that the EU's climate objectives are not undermined. Moreover, the Communication “Delivering on the Clean Industrial Deal” of 2 July announced additional measures which will reduce the risk of carbon leakage for European exporters of CBAM goods.
+[EN-24] The objectives of the Clean Industrial Deal to strengthen EU’s resilience and competitiveness are further reinforced by four Simplification Omnibus packages aimed at reducing the administrative burden for companies, especially SMEs. In particular, the agreement between the European Parliament and Council on the CBAM simplification proposal includes a new de minimis threshold which will exempt 90% of importers from CBAM rules, while maintaining environmental ambition, with 99% of total CO2 emissions still covered by the CBAM.
+[EN-25] (heading) 2.LEGAL BASIS, SUBSIDIARITY AND PROPORTIONALITY
+[EN-26] (heading) •Legal basis
+[EN-27] The legal basis for the proposal is Article 192(1) of the Treaty on the Functioning of the European Union (TFEU). In accordance with Articles 191 and 192(1) TFEU, the European Union shall contribute to the pursuit, inter alia, of the following objectives: preserving, protecting and improving the quality of the environment, promoting measures at international level to deal with regional or worldwide environmental problems, and in particular combating climate change.
+[EN-28] (heading) •Subsidiarity (for non-exclusive competence)
+[EN-29] Climate change is a trans-boundary problem. For trans-boundary problems, individual action by Member States is unlikely to lead to optimal outcomes. Instead, coordinated EU action can effectively supplement and reinforce national and local action. Coordination at the European level enhances the effectiveness of climate action.
+[EN-30] A Union-wide climate target for 2040 will have implications across the entire EU economy. It is needed to guide a wide range of EU policies and will require EU level policy responses, beyond climate policy. Through coordinated action it will be possible to take into account the different capabilities of Member States and regions to act and to use the power of the EU single market as a driver for cost-efficient change. Moreover, coordinated climate action at EU level is of importance for international climate action, in particular in view of determining the EU’s Nationally Determined Contribution under the Paris Agreement to be communicated in autumn 2025.
+[EN-31] (heading) •Proportionality
+[EN-32] The proposal aims to provide a direction by further defining the path to climate neutrality. It does not prescribe specific policies, technologies or measures, leaving Member States flexibility, taking into account the regulatory framework to achieve greenhouse gas emission reduction targets. The impact assessment report accompanying the 2040 climate target Communication found that a reduction of 90-95% (option 3) was the most proportionate to bring the EU economy to climate neutrality by 2050 and for the EU to contribute to global climate action in accordance with the Paris Agreement temperature goals of limiting the temperature increase to well below 2°C above pre-industrial levels and pursuing efforts to limit the temperature increase to 1,5°C above pre-industrial levels.
+[EN-33] (heading) •Choice of the instrument
+[EN-34] The aim of this initiative is to set an intermediate Union-wide climate target for 2040 with a view to achieving the climate-neutrality objective by 2050, as required by Article 4(3) of the European Climate Law. Therefore, the objective of the proposal is best pursued through a Regulation, following the form of the existing legislative instrument.
+[EN-35] (heading) 3.RESULTS OF EX-POST EVALUATIONS, STAKEHOLDER CONSULTATIONS AND IMPACT ASSESSMENTS
+[EN-36] (heading) •Stakeholder consultations
+[EN-37] The initiative is informed by the broad debate following the 2040 climate target Communication. Both in the European Parliament and in the Council, discussions have taken place on the Communication. In preparation for the 2040 climate target Communication and the accompanying impact assessment, the Commission carried out a public consultation, running from 31 March 2023 to 23 June 2023. The initiative is also informed by the advice of the European Scientific Advisory Board on Climate Change (ESABCC). In June 2023, the Advisory Board published advice recommending a 2040 target for the EU to reduce net GHG emissions in the range of 90-95% compared to 1990. The Advisory Board also adopted a report in which it assessed progress and policy consistency. In June 2025, the Advisory Board adopted a report revisiting its 2023 recommendation in light of the evolving context, reaffirming its earlier recommendation.
+[EN-38] (heading) •Impact assessment
+[EN-39] In the context of the 2040 climate target Communication, the Commission carried out a detailed impact assessment, providing a detailed analysis of different levels of net GHG emissions in 2040 and the associated sectoral pathways bridging 2030 to climate neutrality by 2050. The Commission also published a report on the projected indicative Union greenhouse gas budget for the 2030-2050 period, as required under the European Climate Law.
+[EN-40] The analysis in the impact assessment covers all sectors in which action is needed for the EU to reach its 2050 climate-neutrality objective. It is based on the Green Deal legislation and the REPowerEU actions to address the energy crisis.
+[EN-41] The impact assessment looked in detail at the implications of three target options for 2040.
+[EN-42] The main difference among the options is in the pace of the transition. The impact assessment found that option 3 is the most effective in bringing the EU to climate neutrality by 2050, with a greater reduction in net greenhouse gas emissions ahead of 2040. As a consequence, it will imply less additional effort after 2040 to reach net zero emissions by 2050. Option 3 also leads to the lowest GHG cumulative emissions (the ‘GHG budget’) for the EU, making it the best option in terms of the EU’s contribution to limiting climate change and providing the most credible push to the EU’s partners worldwide to accelerate climate action. The Commission’s recommended target of 90% is the lower end of option 3 and the upper end of option 2.
+[EN-43] The Regulatory Scrutiny Board issued a positive opinion with reservations on 22 December 2023, with recommendations for improvement. The impact assessment was amended accordingly.
+[EN-44] In addition, in May 2024, the Commission published a report on the operation of the European Climate Law. It details the actions taken since the European Climate Law’s entry into force to speed up the transition to climate neutrality.
+[EN-45] (heading) •Fundamental rights
+[EN-46] The proposal respects the fundamental rights and observes the principles recognised in particular by the Charter of Fundamental Rights of the European Union. In particular, it contributes to the objective of a high level of environmental protection in accordance with the principle of sustainable development as laid down in Article 37 of the Charter of Fundamental Rights of the European Union.
+[EN-47] (heading) 4.BUDGETARY IMPLICATIONS
+[EN-48] The indirect impacts on Member States’ budgets will depend on their choice of national policies and measures for greenhouse gas emission reductions and other mitigation action, and will follow mostly from the possible complementary proposals to revise related instruments or propose new ones to deliver the additional greenhouse gas emission reductions necessary.
+[EN-49] The implementation of this proposal will not require an increase in capacity from the services of the Commission, as set out in the attached legislative financial and digital statement.
+[EN-50] (heading) 5.OTHER ELEMENTS
+[EN-51] (heading) •Implementation plans and monitoring, evaluation and reporting arrangements
+[EN-52] Transparent and regular reporting by Member States coupled with robust assessments by the Commission and mechanisms to ensure that progress is assessed are essential to ensure that the EU remains on track towards achieving the EU 2050 climate-neutrality objective. The initiative does not alter the arrangements for tracking progress towards achieving the European Climate Law’s objectives.
+[EN-53] (heading) •Detailed explanation of the specific provisions of the proposal
+[EN-54] Article 1 contains all the proposed amendments to the European Climate Law, namely:
+[EN-55] Article 1 on subject matter and scope: to include a reference to the 2040 climate target in relation to the scope of the European Climate Law.
+[EN-56] Article 4 on intermediate Union climate targets: to set the Union-wide target for 2040, based on the detailed impact assessment accompanying the 2040 climate target Communication, and taking into account the scientific advice of the ESABCC. The Commission’s EU-wide assessment of the final updated national energy and climate plans (NECPs) shows that the EU is currently on course to reduce net greenhouse gas emissions by around 54% by 2030, compared to 1990 levels, if Member States implement fully existing and planned national measures and EU policies. The EU is thus well on track to reach the EU 2030 target of reducing net greenhouse gas emissions by at least 55% compared to 1990. The Commission also took into account the conclusions of the progress assessments made in the 2023 Climate Action Progress Report, the outcomes of the global stocktake, and considered the elements set out in Article 4(5) and the report on the projected indicative Union greenhouse gas budget for the 2030-2050 period. The net greenhouse gas emissions covered by the target correspond to the Union-wide greenhouse gas emissions and removals regulated in Union law. The amended provision replaces Article 4(3)-(5) which set out the process leading up to this amendment. Consistently with the EU 2030 climate target of at least 55% reduction of net greenhouse gases and its associated policy framework, with climate neutrality in 2050 and with the proposed 2040 target of a 90% reduction, the resulting indicative “GHG budget” for the EU over the 2030-2050 period is estimated at 16 GtCO2-eq, as explained in Annex 14 to the impact assessment accompanying the 2040 climate target Communication. This GHG budget falls within the range analysed by the ESABCC from feasible scenarios compatible with a 1,5°C global warming.
+[EN-57] (heading) amending Regulation (EU) 2021/1119 establishing the framework for achieving climate neutrality
+[EN-58] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,
+[EN-59] Having regard to the proposal from the European Commission,
+[EN-60] After transmission of the draft legislative act to the national parliaments,
+[EN-61] Having regard to the opinion of the European Economic and Social Committee,
+[EN-62] Having regard to the opinion of the Committee of the Regions,
+[EN-63] Acting in accordance with the ordinary legislative procedure,
+[EN-64] Whereas:
+[EN-65] (heading) Article 1
+[EN-66] Amendments to Regulation (EU) 2021/1119
+[EN-67] Regulation (EU) 2021/1119 is amended as follows:
+[EN-68] (1) in Article 1, second paragraph, the following sentence is added:
+[EN-69] ‘This Regulation also sets out a binding Union target for 2040.’;
+[EN-70] (2) in Article 4, paragraphs 3, 4 and 5 are replaced by the following:
+[EN-71] ‘3. In order to reach the climate-neutrality objective set out in Article 2(1), the binding Union 2040 climate target shall be a reduction of net greenhouse gas emissions (emissions after deduction of removals) by 90 % compared to 1990 levels by 2040.
+[EN-72] 4. With a view to the period after 2030, the Commission shall review relevant Union legislation in order to enable the achievement of the target set out in paragraph 3 of this Article and the climate-neutrality objective set out in Article 2(1) and consider taking the necessary measures as appropriate and based on detailed impact assessment, in accordance with the Treaties.
+[EN-73] While some enabling policies have already been implemented and their impact is already visible, this is not yet the case for all. The Commission shall aim to accelerate and strengthen the enabling framework to ensure that conditions are in place to support European industry and citizens throughout the transition, in full respect of EU law.
+[EN-74] Within the framework of the review referred to in the first subparagraph, in order to facilitate the achievement of the target set out in paragraph 3 of this Article, the Commission shall ensure that the following elements are appropriately reflected in the legislative proposals:
+[EN-75] (a)Starting from 2036, a possible limited contribution towards the 2040 target of high-quality international credits under Article 6 of the Paris Agreement of 3% of 1990 EU net emissions supporting the EU and third countries in achieving net greenhouse gas reduction trajectories compatible with the Paris Agreement objective to hold the increase in the global average temperature to well below 2 °C and pursue efforts to limit the temperature increase to 1,5 °C above pre-industrial levels - the origin, quality criteria and other conditions concerning the acquisition and use of any such credits shall be regulated in Union law;
+[EN-76] (b)the role of domestic permanent removals under the greenhouse gas emission allowance trading system within the Union (‘EU ETS’) to compensate for residual emissions from hard to abate sectors;
+[EN-77] (c)enhanced flexibility across sectors, to support the achievement of targets in a cost-effective way;
+[EN-78] (d)Member States post-2030 targets and efforts should reflect cost-efficiency and solidarity, in light of national circumstances;
+[EN-79] (e)the best available and most recent scientific evidence, including the latest reports of the IPCC and the Advisory Board;
+[EN-80] (f)the social, economic and environmental impacts;
+[EN-81] (g)the costs of inaction and the benefits of action over mid-term to long-term;
+[EN-82] (h)the need to ensure a just and socially fair transition for all;
+[EN-83] (i)simplification, technology neutrality, cost-effectiveness, economic efficiency, and economic security;
+[EN-84] (j)climate action as a driver for investment and innovation;
+[EN-85] (k)the need to strengthen the global competitiveness of the Union’s economy, in particular small and medium-sized enterprises and industrial sectors most exposed to carbon leakage so as to ensure fair competition;
+[EN-86] (l)best available cost-effective, safe and scalable technologies;
+[EN-87] (m)energy affordability, security of supply, energy efficiency and the ‘energy efficiency first’ principle;
+[EN-88] (n)fairness and solidarity between and within Member States;
+[EN-89] (o)the need to ensure environmental effectiveness and progression over time;
+[EN-90] (p)the need to maintain, manage and enhance natural sinks in the long term and protect and restore biodiversity, as well as take into account uncertainties notably those linked to the impacts of climate change in the land use sector;
+[EN-91] (q)investment needs and opportunities, including access to public and private finance;
+[EN-92] (r)international developments and efforts undertaken to achieve the long-term objectives of the Paris Agreement and the ultimate objective of the UNFCCC, as well as the support of the Union to its partners in addressing climate change and its impacts.’.
+[EN-93] (heading) Article 2
+[EN-94] Entry into force
+[EN-95] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-96] (heading) 1.FRAMEWORK OF THE PROPOSAL/INITIATIVE
+[EN-97] (heading) 1.1.Title of the proposal/initiative
+[EN-98] Proposal for a Regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1119 establishing the framework for achieving climate neutrality
+[EN-99] (heading) 1.2.Policy area(s) concerned
+[EN-100] Climate Action
+[EN-101] Heading 3 Natural resources and Environment
+[EN-102] Title 9 – Environment and Climate Action
+[EN-103] (heading) 1.3.Objective(s)
+[EN-104] (heading) 1.3.1.General objective(s)
+[EN-105] The proposal delivers on the Commission’s obligation, set in Article 4(3) of the European Climate Law, to make a legislative proposal to amend the European Climate Law to include the Union 2040 climate target.
+[EN-106] (heading) 1.3.2.Specific objective(s)
+[EN-107] Set the Union 2040 climate target
+[EN-108] (heading) 1.3.3.Expected result(s) and impact
+[EN-109] Specify the effects which the proposal/initiative should have on the beneficiaries/groups targeted.
+[EN-110] The proposal sets a Union 2040 climate target, on the way to climate-neutrality by 2050. It will inform the preparation of the post-2030 framework. It does not propose new policy measures or set new sector-specific targets. The post-2030 framework will determine which stakeholders are affected.
+[EN-111] (heading) 1.3.4.Indicators of performance
+[EN-112] Specify the indicators for monitoring progress and achievements.
+[EN-113] Level of reduction of greenhouse gas emissions in the EU (as reported under Regulation (EU) 2018/1999)
+[EN-114] (heading) 1.4.The proposal/initiative relates to:
+[EN-115]  a new action
+[EN-116]  a new action following a pilot project / preparatory action
+[EN-117] ✓ the extension of an existing action
+[EN-118]  a merger or redirection of one or more actions towards another/a new action
+[EN-119] (heading) 1.5.Grounds for the proposal/initiative
+[EN-120] (heading) 1.5.1.Requirement(s) to be met in the short or long term including a detailed timeline for roll-out of the implementation of the initiative
+[EN-121] Following the setting of the climate target for 2040, and in line with reviews foreseen in legislation, a climate policy architecture beyond 2030 will be prepared.
+[EN-122] (heading) 1.5.2.Added value of EU involvement (it may result from different factors, e.g. coordination gains, legal certainty, greater effectiveness or complementarities). For the purposes of this section 'added value of EU involvement' is the value resulting from EU action, that is additional to the value that would have been otherwise created by Member States alone.
+[EN-123] Climate Change is a trans-boundary challenge and cannot be solved by national or local action alone. Coordinated EU action can effectively supplement and reinforce national and local action and enhances climate action.
+[EN-124] (heading) 1.5.3.Lessons learned from similar experiences in the past
+[EN-125] The EU has put in place a comprehensive framework of policies to reduce greenhouse gas emissions. It has already started to modernise and transform the economy with the aim of climate neutrality. In 2023 total net greenhouse gas emissions were 37% below their 1990 level, with GDP growing by 68% over the same period, as shown in the EU Climate Action Progress Report 2024 (COM(2024) 498).
+[EN-126] (heading) 1.5.4.Compatibility with the multiannual financial framework and possible synergies with other appropriate instruments
+[EN-127] The proposal aims to complement the existing policy framework by setting a 2040 climate target.
+[EN-128] It is compatible with the multiannual financial framework 2021-2027.
+[EN-129] (heading) 1.5.5.Assessment of the different available financing options, including scope for redeployment
+[EN-130] -
+[EN-131] (heading) 1.6.Duration of the proposal/initiative and of its financial impact
+[EN-132]  limited duration
+[EN-133] ✓ unlimited duration
+[EN-134] (heading) 1.7.Method(s) of budget implementation planned
+[EN-135] ✓ Direct management by the Commission
+[EN-136]  Shared management with the Member States
+[EN-137]  Indirect management by entrusting budget implementation tasks to:
+[EN-138] Comments
+[EN-139] The current team will continue managing the initiative. No additional staff required.
+[EN-140] (heading) 2.MANAGEMENT MEASURES
+[EN-141] (heading) 2.1.Monitoring and reporting rules
+[EN-142] The proposal continues the European Climate Law with the same assessments to be carried by the Commission as is already the case. The European Climate Law builds on the robust transparency framework for greenhouse gas emissions and other climate information of the Regulation on the Governance of the Energy Union and Climate Action, rather than establishing additional reporting streams by Member States.
+[EN-143] (heading) 2.2.Management and control system(s)
+[EN-144] (heading) 2.2.1.Justification of the budget implementation method(s), the funding implementation mechanism(s), the payment modalities and the control strategy proposed
+[EN-145] Not applicable. The proposal is not implementing a financial programme but designing a long-term policy. Management mode, funding implementation mechanisms, payment modalities and control strategy in relation to error rates are not applicable.
+[EN-146] (heading) 2.2.2.Information concerning the risks identified and the internal control system(s) set up to mitigate them
+[EN-147] Under the Climate Law, the Commission carries out regular assessment of progress with possible recommendations and additional measures.
+[EN-148] Member States may become delayed in their planning and reporting obligations under the Regulation on the Governance of the Energy Union and Climate Action. Thanks to the already existing and well-established reporting systems on climate information (under the Monitoring Mechanism Regulation and integrated in the Governance Regulation), there are procedures in place for ensuring that reports on greenhouse gas emissions arrive on time, are quality controlled, that gaps can be addressed, and that Member States not fulfilling their reporting obligations can be assisted.
+[EN-149] (heading) 2.2.3.Estimation and justification of the cost-effectiveness of the controls (ratio between the control costs and the value of the related funds managed), and assessment of the expected levels of risk of error (at payment & at closure)
+[EN-150] This initiative does not bring about new significant controls/risks that would not be covered be an existing internal control framework. No specific measures beyond the application of the Financial Regulation have been envisaged.
+[EN-151] (heading) 2.3.Measures to prevent fraud and irregularities
+[EN-152] No specific measures beyond the application of the Financial Regulation have been envisaged.
+[EN-153] (heading) 3.ESTIMATED FINANCIAL IMPACT OF THE PROPOSAL/INITIATIVE
+[EN-154] (heading) 3.1.Heading(s) of the multiannual financial framework and expenditure budget line(s) affected
+[EN-155] In order of multiannual financial framework headings and budget lines.
+[EN-156] Heading of multiannual financial framework
+[EN-157] Budget line
+[EN-158] Type of expenditure
+[EN-159] Contribution
+[EN-160] Number
+[EN-161] Diff./Non-diff.
+[EN-162] from EFTA countries
+[EN-163] from candidate countries and potential candidates
+[EN-164] From other third countries
+[EN-165] other assigned revenue
+[EN-166] 3
+[EN-167] 09 02 03 00
+[EN-168] Diff.
+[EN-169] YES
+[EN-170] YES
+[EN-171] NO
+[EN-172] YES
+[EN-173] In order of multiannual financial framework headings and budget lines.
+[EN-174] Heading of multiannual financial framework
+[EN-175] Budget line
+[EN-176] Type of expenditure
+[EN-177] Contribution
+[EN-178] Number
+[EN-179] Diff./Non-diff.
+[EN-180] from EFTA countries
+[EN-181] from candidate countries and potential candidates
+[EN-182] from other third countries
+[EN-183] other assigned revenue
+[EN-184] [XX.YY.YY.YY]
+[EN-185] Diff./Non-diff.
+[EN-186] YES/NO
+[EN-187] YES/NO
+[EN-188] YES/NO
+[EN-189] YES/NO
+[EN-190] [XX.YY.YY.YY]
+[EN-191] Diff./Non-diff.
+[EN-192] YES/NO
+[EN-193] YES/NO
+[EN-194] YES/NO
+[EN-195] YES/NO
+[EN-196] [XX.YY.YY.YY]
+[EN-197] Diff./Non-diff.
+[EN-198] YES/NO
+[EN-199] YES/NO
+[EN-200] YES/NO
+[EN-201] YES/NO
+[EN-202] (heading) 3.2.Estimated financial impact of the proposal on appropriations
+[EN-203] (heading) 3.2.1.Summary of estimated impact on operational appropriations
+[EN-204] (heading) 3.2.1.1.Appropriations from voted budget
+[EN-205] EUR million (to three decimal places)
+[EN-206] Heading of multiannual financial framework
+[EN-207] Number
+[EN-208] DG: <…….>
+[EN-209] Year
+[EN-210] Year
+[EN-211] Year
+[EN-212] Year
+[EN-213] TOTAL MFF 2021-2027
+[EN-214] 2024
+[EN-215] 2025
+[EN-216] 2026
+[EN-217] 2027
+[EN-218] Operational appropriations
+[EN-219] Budget line
+[EN-220] Commitments
+[EN-221] (1a)
+[EN-222] 0.000
+[EN-223] Payments
+[EN-224] (2a)
+[EN-225] 0.000
+[EN-226] Budget line
+[EN-227] Commitments
+[EN-228] (1b)
+[EN-229] 0.000
+[EN-230] Payments
+[EN-231] (2b)
+[EN-232] 0.000
+[EN-233] Appropriations of an administrative nature financed from the envelope of specific programmes
+[EN-234] Budget line
+[EN-235] (3)
+[EN-236] 0.000
+[EN-237] TOTAL appropriations
+[EN-238] for DG <…….>
+[EN-239] Commitments
+[EN-240] =1a+1b+3
+[EN-241] 0.000
+[EN-242] 0.000
+[EN-243] 0.000
+[EN-244] 0.000
+[EN-245] 0.000
+[EN-246] Payments
+[EN-247] =2a+2b+3
+[EN-248] 0.000
+[EN-249] 0.000
+[EN-250] 0.000
+[EN-251] 0.000
+[EN-252] 0.000
+[EN-253] Year
+[EN-254] Year
+[EN-255] Year
+[EN-256] Year
+[EN-257] TOTAL MFF 2021-2027
+[EN-258] 2024
+[EN-259] 2025
+[EN-260] 2026
+[EN-261] 2027
+[EN-262] TOTAL operational appropriations
+[EN-263] Commitments
+[EN-264] (4)
+[EN-265] 0.000
+[EN-266] 0.000
+[EN-267] 0.000
+[EN-268] 0.000
+[EN-269] 0.000
+[EN-270] Payments
+[EN-271] (5)
+[EN-272] 0.000
+[EN-273] 0.000
+[EN-274] 0.000
+[EN-275] 0.000
+[EN-276] 0.000
+[EN-277] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-278] (6)
+[EN-279] 0.000
+[EN-280] 0.000
+[EN-281] 0.000
+[EN-282] 0.000
+[EN-283] 0.000
+[EN-284] TOTAL appropriations under HEADING <….>
+[EN-285] Commitments
+[EN-286] =4+6
+[EN-287] 0.000
+[EN-288] 0.000
+[EN-289] 0.000
+[EN-290] 0.000
+[EN-291] 0.000
+[EN-292] of the multiannual financial framework
+[EN-293] Payments
+[EN-294] =5+6
+[EN-295] 0.000
+[EN-296] 0.000
+[EN-297] 0.000
+[EN-298] 0.000
+[EN-299] 0.000
+[EN-300] Year
+[EN-301] Year
+[EN-302] Year
+[EN-303] Year
+[EN-304] TOTAL MFF 2021-2027
+[EN-305] 2024
+[EN-306] 2025
+[EN-307] 2026
+[EN-308] 2027
+[EN-309] • TOTAL operational appropriations (all operational headings)
+[EN-310] Commitments
+[EN-311] (4)
+[EN-312] 0.000
+[EN-313] 0.000
+[EN-314] 0.000
+[EN-315] 0.000
+[EN-316] 0.000
+[EN-317] Payments
+[EN-318] (5)
+[EN-319] 0.000
+[EN-320] 0.000
+[EN-321] 0.000
+[EN-322] 0.000
+[EN-323] 0.000
+[EN-324] • TOTAL appropriations of an administrative nature financed from the envelope for specific programmes (all operational headings)
+[EN-325] (6)
+[EN-326] 0.000
+[EN-327] 0.000
+[EN-328] 0.000
+[EN-329] 0.000
+[EN-330] 0.000
+[EN-331] TOTAL appropriations Under Heading 1 to 6
+[EN-332] Commitments
+[EN-333] =4+6
+[EN-334] 0.000
+[EN-335] 0.000
+[EN-336] 0.000
+[EN-337] 0.000
+[EN-338] 0.000
+[EN-339] of the multiannual financial framework (Reference amount)
+[EN-340] Payments
+[EN-341] =5+6
+[EN-342] 0.000
+[EN-343] 0.000
+[EN-344] 0.000
+[EN-345] 0.000
+[EN-346] 0.000
+[EN-347] Heading of multiannual financial framework
+[EN-348] 7
+[EN-349] ‘Administrative expenditure’
+[EN-350] DG: <…….>
+[EN-351] Year
+[EN-352] Year
+[EN-353] Year
+[EN-354] Year
+[EN-355] TOTAL MFF 2021-2027
+[EN-356] 2024
+[EN-357] 2025
+[EN-358] 2026
+[EN-359] 2027
+[EN-360]  Human resources
+[EN-361] 0.000
+[EN-362] 0.000
+[EN-363] 0.000
+[EN-364] 0.000
+[EN-365] 0.000
+[EN-366]  Other administrative expenditure
+[EN-367] 0.000
+[EN-368] 0.000
+[EN-369] 0.000
+[EN-370] 0.000
+[EN-371] 0.000
+[EN-372] TOTAL DG <…….>
+[EN-373] Appropriations
+[EN-374] 0.000
+[EN-375] 0.000
+[EN-376] 0.000
+[EN-377] 0.000
+[EN-378] 0.000
+[EN-379] DG: <…….>
+[EN-380] Year
+[EN-381] Year
+[EN-382] Year
+[EN-383] Year
+[EN-384] TOTAL MFF 2021-2027
+[EN-385] 2024
+[EN-386] 2025
+[EN-387] 2026
+[EN-388] 2027
+[EN-389]  Human resources
+[EN-390] 0.000
+[EN-391] 0.000
+[EN-392] 0.000
+[EN-393] 0.000
+[EN-394] 0.000
+[EN-395]  Other administrative expenditure
+[EN-396] 0.000
+[EN-397] 0.000
+[EN-398] 0.000
+[EN-399] 0.000
+[EN-400] 0.000
+[EN-401] TOTAL DG <…….>
+[EN-402] Appropriations
+[EN-403] 0.000
+[EN-404] 0.000
+[EN-405] 0.000
+[EN-406] 0.000
+[EN-407] 0.000
+[EN-408] TOTAL appropriations under HEADING 7 of the multiannual financial framework
+[EN-409] (Total commitments = Total payments)
+[EN-410] 0.000
+[EN-411] 0.000
+[EN-412] 0.000
+[EN-413] 0.000
+[EN-414] 0.000
+[EN-415] EUR million (to three decimal places)
+[EN-416] Year
+[EN-417] Year
+[EN-418] Year
+[EN-419] Year
+[EN-420] TOTAL MFF 2021-2027
+[EN-421] 2024
+[EN-422] 2025
+[EN-423] 2026
+[EN-424] 2027
+[EN-425] TOTAL appropriations under HEADINGS 1 to 7
+[EN-426] Commitments
+[EN-427] 0.000
+[EN-428] 0.000
+[EN-429] 0.000
+[EN-430] 0.000
+[EN-431] 0.000
+[EN-432] of the multiannual financial framework
+[EN-433] Payments
+[EN-434] 0.000
+[EN-435] 0.000
+[EN-436] 0.000
+[EN-437] 0.000
+[EN-438] 0.000
+[EN-439] Year
+[EN-440] Year
+[EN-441] Year
+[EN-442] Year
+[EN-443] TOTAL MFF 2021-2027
+[EN-444] 2024
+[EN-445] 2025
+[EN-446] 2026
+[EN-447] 2027
+[EN-448] TOTAL operational appropriations
+[EN-449] Commitments
+[EN-450] (4)
+[EN-451] 0.000
+[EN-452] 0.000
+[EN-453] 0.000
+[EN-454] 0.000
+[EN-455] 0.000
+[EN-456] Payments
+[EN-457] (5)
+[EN-458] 0.000
+[EN-459] 0.000
+[EN-460] 0.000
+[EN-461] 0.000
+[EN-462] 0.000
+[EN-463] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-464] (6)
+[EN-465] 0.000
+[EN-466] 0.000
+[EN-467] 0.000
+[EN-468] 0.000
+[EN-469] 0.000
+[EN-470] TOTAL appropriations under HEADING <….>
+[EN-471] Commitments
+[EN-472] =4+6
+[EN-473] 0.000
+[EN-474] 0.000
+[EN-475] 0.000
+[EN-476] 0.000
+[EN-477] 0.000
+[EN-478] of the multiannual financial framework
+[EN-479] Payments
+[EN-480] =5+6
+[EN-481] 0.000
+[EN-482] 0.000
+[EN-483] 0.000
+[EN-484] 0.000
+[EN-485] 0.000
+[EN-486] Year
+[EN-487] Year
+[EN-488] Year
+[EN-489] Year
+[EN-490] TOTAL MFF 2021-2027
+[EN-491] 2024
+[EN-492] 2025
+[EN-493] 2026
+[EN-494] 2027
+[EN-495] TOTAL operational appropriations
+[EN-496] Commitments
+[EN-497] (4)
+[EN-498] 0.000
+[EN-499] 0.000
+[EN-500] 0.000
+[EN-501] 0.000
+[EN-502] 0.000
+[EN-503] Payments
+[EN-504] (5)
+[EN-505] 0.000
+[EN-506] 0.000
+[EN-507] 0.000
+[EN-508] 0.000
+[EN-509] 0.000
+[EN-510] TOTAL appropriations of an administrative nature financed from the envelope for specific programmes
+[EN-511] (6)
+[EN-512] 0.000
+[EN-513] 0.000
+[EN-514] 0.000
+[EN-515] 0.000
+[EN-516] 0.000
+[EN-517] TOTAL appropriations under HEADING <….>
+[EN-518] Commitments
+[EN-519] =4+6
+[EN-520] 0.000
+[EN-521] 0.000
+[EN-522] 0.000
+[EN-523] 0.000
+[EN-524] 0.000
+[EN-525] of the multiannual financial framework
+[EN-526] Payments
+[EN-527] =5+6
+[EN-528] 0.000
+[EN-529] 0.000
+[EN-530] 0.000
+[EN-531] 0.000
+[EN-532] 0.000
+[EN-533] Year
+[EN-534] Year
+[EN-535] Year
+[EN-536] Year
+[EN-537] TOTAL MFF 2021-2027
+[EN-538] 2024
+[EN-539] 2025
+[EN-540] 2026
+[EN-541] 2027
+[EN-542] • TOTAL operational appropriations (all operational headings)
+[EN-543] Commitments
+[EN-544] (4)
+[EN-545] 0.000
+[EN-546] 0.000
+[EN-547] 0.000
+[EN-548] 0.000
+[EN-549] 0.000
+[EN-550] Payments
+[EN-551] (5)
+[EN-552] 0.000
+[EN-553] 0.000
+[EN-554] 0.000
+[EN-555] 0.000
+[EN-556] 0.000
+[EN-557] • TOTAL appropriations of an administrative nature financed from the envelope for specific programmes (all operational headings)
+[EN-558] (6)
+[EN-559] 0.000
+[EN-560] 0.000
+[EN-561] 0.000
+[EN-562] 0.000
+[EN-563] 0.000
+[EN-564] TOTAL appropriations under Headings 1 to 6
+[EN-565] Commitments
+[EN-566] =4+6
+[EN-567] 0.000
+[EN-568] 0.000
+[EN-569] 0.000
+[EN-570] 0.000
+[EN-571] 0.000
+[EN-572] of the multiannual financial framework (Reference amount)
+[EN-573] Payments
+[EN-574] =5+6
+[EN-575] 0.000
+[EN-576] 0.000
+[EN-577] 0.000
+[EN-578] 0.000
+[EN-579] 0.000
+[EN-580] Heading of multiannual financial framework
+[EN-581] 7
+[EN-582] ‘Administrative expenditure’
+[EN-583] EUR million (to three decimal places)
+[EN-584] DG: <…….>
+[EN-585] Year
+[EN-586] Year
+[EN-587] Year
+[EN-588] Year
+[EN-589] TOTAL MFF 2021-2027
+[EN-590] 2024
+[EN-591] 2025
+[EN-592] 2026
+[EN-593] 2027
+[EN-594]  Human resources
+[EN-595] 0.000
+[EN-596] 0.000
+[EN-597] 0.000
+[EN-598] 0.000
+[EN-599] 0.000
+[EN-600]  Other administrative expenditure
+[EN-601] 0.000
+[EN-602] 0.000
+[EN-603] 0.000
+[EN-604] 0.000
+[EN-605] 0.000
+[EN-606] TOTAL DG <…….>
+[EN-607] Appropriations
+[EN-608] 0.000
+[EN-609] 0.000
+[EN-610] 0.000
+[EN-611] 0.000
+[EN-612] 0.000
+[EN-613] DG: <…….>
+[EN-614] Year
+[EN-615] Year
+[EN-616] Year
+[EN-617] Year
+[EN-618] TOTAL MFF 2021-2027
+[EN-619] 2024
+[EN-620] 2025
+[EN-621] 2026
+[EN-622] 2027
+[EN-623]  Human resources
+[EN-624] 0.000
+[EN-625] 0.000
+[EN-626] 0.000
+[EN-627] 0.000
+[EN-628] 0.000
+[EN-629]  Other administrative expenditure
+[EN-630] 0.000
+[EN-631] 0.000
+[EN-632] 0.000
+[EN-633] 0.000
+[EN-634] 0.000
+[EN-635] TOTAL DG <…….>
+[EN-636] Appropriations
+[EN-637] 0.000
+[EN-638] 0.000
+[EN-639] 0.000
+[EN-640] 0.000
+[EN-641] 0.000
+[EN-642] TOTAL appropriations under HEADING 7 of the multiannual financial framework
+[EN-643] (Total commitments = Total payments)
+[EN-644] 0.000
+[EN-645] 0.000
+[EN-646] 0.000
+[EN-647] 0.000
+[EN-648] 0.000
+[EN-649] EUR million (to three decimal places)
+[EN-650] Year
+[EN-651] Year
+[EN-652] Year
+[EN-653] Year
+[EN-654] TOTAL MFF 2021-2027
+[EN-655] 2024
+[EN-656] 2025
+[EN-657] 2026
+[EN-658] 2027
+[EN-659] TOTAL appropriations under HEADINGS 1 to 7
+[EN-660] Commitments
+[EN-661] 0.000
+[EN-662] 0.000
+[EN-663] 0.000
+[EN-664] 0.000
+[EN-665] 0.000
+[EN-666] of the multiannual financial framework
+[EN-667] Payments
+[EN-668] 0.000
+[EN-669] 0.000
+[EN-670] 0.000
+[EN-671] 0.000
+[EN-672] 0.000
+[EN-673] (heading) 3.2.3.Summary of estimated impact on administrative appropriations
+[EN-674] (heading) 3.2.3.1. Appropriations from voted budget
+[EN-675] VOTED APPROPRIATIONS
+[EN-676] Year
+[EN-677] Year
+[EN-678] Year
+[EN-679] Year
+[EN-680] TOTAL 2021 - 2027
+[EN-681] 2024
+[EN-682] 2025
+[EN-683] 2026
+[EN-684] 2027
+[EN-685] HEADING 7
+[EN-686] Human resources
+[EN-687] 0.000
+[EN-688] 0.000
+[EN-689] 0.000
+[EN-690] 0.000
+[EN-691] 0.000
+[EN-692] Other administrative expenditure
+[EN-693] 0.000
+[EN-694] 0.000
+[EN-695] 0.000
+[EN-696] 0.000
+[EN-697] 0.000
+[EN-698] Subtotal HEADING 7
+[EN-699] 0.000
+[EN-700] 0.000
+[EN-701] 0.000
+[EN-702] 0.000
+[EN-703] 0.000
+[EN-704] Outside HEADING 7
+[EN-705] Human resources
+[EN-706] 0.000
+[EN-707] 0.000
+[EN-708] 0.000
+[EN-709] 0.000
+[EN-710] 0.000
+[EN-711] Other expenditure of an administrative nature
+[EN-712] 0.000
+[EN-713] 0.000
+[EN-714] 0.000
+[EN-715] 0.000
+[EN-716] 0.000
+[EN-717] Subtotal outside HEADING 7
+[EN-718] 0.000
+[EN-719] 0.000
+[EN-720] 0.000
+[EN-721] 0.000
+[EN-722] 0.000
+[EN-723] TOTAL
+[EN-724] 0.000
+[EN-725] 0.000
+[EN-726] 0.000
+[EN-727] 0.000
+[EN-728] 0.000
+[EN-729] (heading) 3.2.4.Estimated requirements of human resources
+[EN-730] (heading) 3.2.4.1.Financed from voted budget
+[EN-731] Estimate to be expressed in full-time equivalent units (FTEs)
+[EN-732] VOTED APPROPRIATIONS
+[EN-733] Year
+[EN-734] Year
+[EN-735] Year
+[EN-736] Year
+[EN-737] 2024
+[EN-738] 2025
+[EN-739] 2026
+[EN-740] 2027
+[EN-741]  Establishment plan posts (officials and temporary staff)
+[EN-742] 20 01 02 01 (Headquarters and Commission’s Representation Offices)
+[EN-743] 0
+[EN-744] 0
+[EN-745] 0
+[EN-746] 0
+[EN-747] 20 01 02 03 (EU Delegations)
+[EN-748] 0
+[EN-749] 0
+[EN-750] 0
+[EN-751] 0
+[EN-752] 01 01 01 01 (Indirect research)
+[EN-753] 0
+[EN-754] 0
+[EN-755] 0
+[EN-756] 0
+[EN-757] 01 01 01 11 (Direct research)
+[EN-758] 0
+[EN-759] 0
+[EN-760] 0
+[EN-761] 0
+[EN-762] Other budget lines (specify)
+[EN-763] 0
+[EN-764] 0
+[EN-765] 0
+[EN-766] 0
+[EN-767] • External staff (inFTEs)
+[EN-768] 20 02 01 (AC, END from the ‘global envelope’)
+[EN-769] 0
+[EN-770] 0
+[EN-771] 0
+[EN-772] 0
+[EN-773] 20 02 03 (AC, AL, END and JPD in the EU Delegations)
+[EN-774] 0
+[EN-775] 0
+[EN-776] 0
+[EN-777] 0
+[EN-778] Admin. Support line [XX.01.YY.YY]
+[EN-779] - at Headquarters
+[EN-780] 0
+[EN-781] 0
+[EN-782] 0
+[EN-783] 0
+[EN-784] - in EU Delegations
+[EN-785] 0
+[EN-786] 0
+[EN-787] 0
+[EN-788] 0
+[EN-789] 01 01 01 02 (AC, END - Indirect research)
+[EN-790] 0
+[EN-791] 0
+[EN-792] 0
+[EN-793] 0
+[EN-794] 01 01 01 12 (AC, END - Direct research)
+[EN-795] 0
+[EN-796] 0
+[EN-797] 0
+[EN-798] 0
+[EN-799] Other budget lines (specify) - Heading 7
+[EN-800] 0
+[EN-801] 0
+[EN-802] 0
+[EN-803] 0
+[EN-804] Other budget lines (specify) - Outside Heading 7
+[EN-805] 0
+[EN-806] 0
+[EN-807] 0
+[EN-808] 0
+[EN-809] TOTAL
+[EN-810] 0
+[EN-811] 0
+[EN-812] 0
+[EN-813] 0
+[EN-814] No additional resources required. The current team will continue managing the initiative. No additional staff required.
+[EN-815] (heading) 3.2.5.Overview of estimated impact on digital technology-related investments
+[EN-816] TOTAL Digital and IT appropriations
+[EN-817] Year
+[EN-818] Year
+[EN-819] Year
+[EN-820] Year
+[EN-821] TOTAL MFF 2021 - 2027
+[EN-822] 2024
+[EN-823] 2025
+[EN-824] 2026
+[EN-825] 2027
+[EN-826] HEADING 7
+[EN-827] IT expenditure (corporate)
+[EN-828] 0.000
+[EN-829] 0.000
+[EN-830] 0.000
+[EN-831] 0.000
+[EN-832] 0.000
+[EN-833] Subtotal HEADING 7
+[EN-834] 0.000
+[EN-835] 0.000
+[EN-836] 0.000
+[EN-837] 0.000
+[EN-838] 0.000
+[EN-839] Outside HEADING 7
+[EN-840] Policy IT expenditure on operational programmes
+[EN-841] 0.000
+[EN-842] 0.000
+[EN-843] 0.000
+[EN-844] 0.000
+[EN-845] 0.000
+[EN-846] Subtotal outside HEADING 7
+[EN-847] 0.000
+[EN-848] 0.000
+[EN-849] 0.000
+[EN-850] 0.000
+[EN-851] 0.000
+[EN-852] TOTAL
+[EN-853] 0.000
+[EN-854] 0.000
+[EN-855] 0.000
+[EN-856] 0.000
+[EN-857] 0.000
+[EN-858] (heading) 3.2.6.Compatibility with the current multiannual financial framework
+[EN-859] The proposal/initiative:
+[EN-860] No additional resources required. The current team will continue managing the initiative.
+[EN-861] (heading) 3.2.7.Third-party contributions
+[EN-862] The proposal/initiative:
+[EN-863] Appropriations in EUR million (to three decimal places)
+[EN-864] Year 2024
+[EN-865] Year 2025
+[EN-866] Year 2026
+[EN-867] Year 2027
+[EN-868] Total
+[EN-869] Specify the co-financing body
+[EN-870] TOTAL appropriations co-financed
+[EN-871] 3.3. Estimated impact on revenue
+[EN-872] EUR million (to three decimal places)
+[EN-873] Budget revenue line:
+[EN-874] Appropriations available for the current financial year
+[EN-875] Impact of the proposal/initiative
+[EN-876] Year 2024
+[EN-877] Year 2025
+[EN-878] Year 2026
+[EN-879] Year 2027
+[EN-880] Article ………….
+[EN-881] For assigned revenue, specify the budget expenditure line(s) affected.
+[EN-882] Other remarks (e.g. method/formula used for calculating the impact on revenue or any other information).
+[EN-883] (heading) 4.Digital dimensions
+[EN-884] (heading) 4.1.Requirements of digital relevance
+[EN-885] No requirements of digital relevance. The proposal is setting the 2040 climate target in legislation, providing predictability and a clear indication of the transition pathway needed. It does not prescribe specific policies or measures, nor does it include reporting requirements or any other requirements. Digital means cannot be utilised to set the 2040 climate target. The possible complementary proposals to revise related instruments or possible new ones to deliver the additional greenhouse gas emission reductions necessary may have requirements of digital relevance, which will then be assessed in the context of these proposals if relevant.
+[EN-886] (heading) 4.2.Data
+[EN-887] No requirements of digital relevance identified.
+[EN-888] (heading) 4.3.Digital solutions
+[EN-889] No requirements of digital relevance identified.
+[EN-890] (heading) 4.4.Interoperability assessment
+[EN-891] No requirements of digital relevance identified.
+[EN-892] (heading) 4.5.Measures to support digital implementation
+[EN-893] No requirements of digital relevance identified.
+
+## DE  http://publications.europa.eu/resource/celex/52025PC0524
+TITLE: 
+[DE-00] (heading) zur Änderung der Verordnung (EU) 2021/1119 zur Schaffung des Rahmens für die Verwirklichung der Klimaneutralität
+[DE-01] (heading) 1.KONTEXT DES VORSCHLAGS
+[DE-02] (heading) •Gründe und Ziele des Vorschlags
+[DE-03] Wie im Kompass für Wettbewerbsfähigkeit bestätigt wurde, hat Europa einen ambitionierten Rahmen für sein Vorhaben geschaffen, seine Wirtschaft bis 2050 zu dekarbonisieren. Europa wird mit dem Deal für eine saubere Industrie auf Kurs bleiben, der darauf abzielt, die EU – auch für energieintensive Industrien – als attraktiven Fertigungsstandort zu erhalten und saubere Technologien und neue kreislauforientierte Geschäftsmodelle zu fördern, um die vereinbarten Dekarbonisierungsziele zu erreichen. Mit ihrer Umsetzung wird auch die Energieunabhängigkeit der EU von importierten fossilen Brennstoffen gestärkt. Wie im Draghi-Bericht über die Zukunft der europäischen Wettbewerbsfähigkeit hervorgehoben wurde, ist die Dekarbonisierung nicht nur für den Planeten von entscheidender Bedeutung, sondern auch eine wichtige Triebkraft für das Wirtschaftswachstum, wenn sie in die Industrie-, Wettbewerbs- und Handelspolitik integriert wird.
+[DE-04] Die EU hat ihre Klimaziele für 2030 und 2050 in der Verordnung (EU) 2021/1119 zur Schaffung des Rahmens für die Verwirklichung der Klimaneutralität (im Folgenden „Europäisches Klimagesetz“) festgelegt.
+[DE-05] Artikel 4 Absatz 3 des Europäischen Klimagesetzes sieht die Festlegung eines Klimazwischenziels für 2040 vor, um das Tempo für die EU-weite Verringerung der Netto-Treibhausgasemissionen vorzugeben. Die Festlegung eines Ziels für 2040 bietet Investoren und Unternehmen in der EU Vorhersehbarkeit und ein klares Signal für den erforderlichen Übergangspfad, um unternehmerische Entscheidungen voranzutreiben und private Investitionen zu mobilisieren.
+[DE-06] Am 6. Februar 2024 hat die Kommission eine Mitteilung über das Klimaziel der Union für 2040 veröffentlicht, in der ein Weg von dem bereits vereinbarten Zwischenziel für 2030 zur Klimaneutralität bis 2050 festgelegt wird. Unter Berücksichtigung des wissenschaftlichen Gutachtens des Europäischen Wissenschaftlichen Beirats für Klimawandel und auf der Grundlage einer ausführlichen Folgenabschätzung sowie eines Berichts über das CO2-Budget wurde in der Mitteilung eine Verringerung der Netto-Treibhausgasemissionen um 90 % gegenüber dem Stand von 1990 als empfohlenes Ziel für 2040 vorgeschlagen.
+[DE-07] Das 90 %-Ziel bringt die EU auf einen Weg, der insgesamt die stärksten positiven Effekte in Bezug auf Wettbewerbsfähigkeit, Resilienz, Unabhängigkeit, Autonomie, einen gerechten Übergang und die Einhaltung der EU-Verpflichtungen aus dem Übereinkommen von Paris bietet.
+[DE-08] Die EU erkennt den Klimawandel als existenzielle Bedrohung an, die eng mit globaler Sicherheit, Frieden und nachhaltiger Entwicklung verbunden ist. Mit dem Ziel für 2040 bleibt die EU mit ihren Klimaschutzmaßnahmen auf Kurs und bemüht sich gleichzeitig weiterhin darum, ihre Partnerländer auf diplomatischem Wege dazu zu bewegen, die globalen Emissionen zu verringern und Klimaneutralität zu erreichen.
+[DE-09] (heading) •Kohärenz mit den bestehenden Vorschriften in diesem Bereich
+[DE-10] Die EU verfolgt eine ehrgeizige Dekarbonisierungsagenda. Das Legislativpaket „Fit für 55“ hat die EU auf den richtigen Weg gebracht, um ihre Klimaziele auf gerechte, kosteneffiziente und wettbewerbsfähige Weise zu verwirklichen. Die vollständige Umsetzung des bestehenden Rechtsrahmens für die Verwirklichung der Klima- und Energieziele für 2030 ist eine Voraussetzung dafür, dass die EU auf Kurs bleibt, um das Ziel für 2040 auf dem Weg zur Klimaneutralität bis 2050 zu erreichen.
+[DE-11] Aus der Folgenabschätzung zur Mitteilung über das Klimaziel für 2040 geht hervor, dass die Erreichung eines Klimaziels für 2040 Anstrengungen zur Verringerung der Treibhausgasemissionen in allen Sektoren und eine Verbesserung der Entnahmen erfordern würde, die durch verschiedene politische Maßnahmen ermöglicht werden müssen. Alle CO2-freien und CO2-armen Energielösungen (einschließlich erneuerbarer Energie, Kernenergie, Energieeffizienz, Energiespeicherung, CO2-Abscheidung und -Speicherung (CCS), CO2-Abscheidung und ‑Nutzung (CCU), CO2-Entnahme, Geothermie und Wasserkraft sowie alle anderen derzeitigen und künftigen Netto-Null-Energietechnologien) werden benötigt, um das Energiesystem bis 2040 zu dekarbonisieren. Im Anschluss an die Festlegung des Ziels für 2040 und im Einklang mit den geplanten Überprüfungen wird die Kommission eine Architektur der Strategie für die Zeit nach 2030 ausarbeiten und dabei den Grundsätzen Fairness, Technologieneutralität und Kosteneffizienz Rechnung tragen, um die Wettbewerbsfähigkeit der EU zu stärken, einen gerechten Übergang sicherzustellen und die ökologische Nachhaltigkeit zu verbessern.
+[DE-12] Bei der Gestaltung einer solchen Architektur für die Zukunft wird die Kommission prüfen, wie Vereinfachungen und flexible Regelungen in allen Sektoren die Erreichung des Ziels für 2040 erleichtern könnten, indem sie die Konvergenz fördern und gleichzeitig den Besonderheiten der Mitgliedstaaten Rechnung tragen. Zudem sollten neue technische Entwicklungen, einschließlich der Weltraumtechnologie, berücksichtigt werden. Die künftige Architektur sollte darüber hinaus den notwendigen Investitionsbedarf und die notwendigen Investitionsmöglichkeiten widerspiegeln, um die sozialen, wirtschaftlichen und ökologischen Auswirkungen des Übergangs zu bewältigen. Die politischen Maßnahmen zur Umsetzung des Klimaziels für 2040 werden auf Solidarität und Fairness beruhen, um einen gerechten Übergang für alle Mitgliedstaaten sowie ihre Bürgerinnen und Bürger zu gewährleisten.
+[DE-13] Bei der Gestaltung der politischen Architektur für die Zeit nach 2030 beabsichtigt die Kommission, in der zweiten Hälfte des Jahrzehnts von 2030 bis 2040 die begrenzte Nutzung hochwertiger internationaler Gutschriften gemäß Artikel 6 des Übereinkommens von Paris einzubeziehen. Ihre spezifische Funktion und ihr Einsatz müssten auf einer gründlichen Folgenabschätzung beruhen und der Entwicklung von Rechtsvorschriften der Union unterliegen, in denen solide und hohe Integritätskriterien und -standards sowie Bedingungen hinsichtlich der Herkunft, des Zeitplans und der Verwendung dieser Gutschriften festgelegt werden. Die Kommission sollte in den Folgenabschätzungen zum Rahmen für die Zeit nach 2030 eine mögliche begrenzte Nutzung internationaler Gutschriften analysieren, sodass 3 % der Nettoemissionen der EU im Jahr 1990 auf das Ziel für 2040 angerechnet werden könnten. Sollte das von den Gesetzgebungsorganen angenommene Paket für die Zeit nach 2030 einen anderen Prozentsatz an Gutschriften vorsehen, könnte die Kommission im Rahmen der Überprüfung gemäß Artikel 11 vorschlagen, das Klimagesetz zu ändern. Diese internationalen Gutschriften sollten für die Einhaltung der Vorschriften auf dem CO2-Markt der EU keine Rolle spielen. Sie sollten auf der Grundlage eines linearen Zielpfads verbucht werden, aus glaubwürdigen und transformativen Tätigkeiten stammen und Drittländer mit Nettoemissionsreduktionspfaden unterstützen, die mit dem Ziel des Übereinkommens von Paris vereinbar sind, den Anstieg der globalen Durchschnittstemperatur deutlich unter 2 °C zu halten und Anstrengungen zu unternehmen, um den Temperaturanstieg auf 1,5 °C über dem vorindustriellen Niveau zu begrenzen, sowie gleichzeitig die Schaffung von Lieferketten für Netto-Null-Technologien ermöglichen und unterstützen. Im Einklang mit Artikel 6 des Übereinkommens von Paris sollte sich die EU mit den betreffenden Drittländern auf die Aufteilung der sich aus der Minderung ergebenden Vorteile einigen.
+[DE-14] Die künftige Architektur sollte auch Anreize umfassen, z. B. im Rahmen der Überarbeitung der EHS-Richtlinie im Jahr 2026, um ein förderliches Geschäftsszenario für die dauerhafte CO2-Entnahme in der EU zu schaffen (z. B. Bioenergie mit CO2-Abscheidung und ‑Speicherung (BioCCS) und die direkte CO2-Abscheidung aus der Luft und ‑Speicherung (DACCS)), um Restemissionen aus schwer zu dekarbonisierenden Sektoren auszugleichen.
+[DE-15] In einem nächsten Schritt wird die Kommission mit dem Ratsvorsitz zusammenarbeiten, um die Mitteilung des national festgelegten Beitrags, einschließlich eines Richtwerts für 2035, an das UNFCCC vor der COP 30 abzuschließen.
+[DE-16] Die Kommission hat in der Folgenabschätzung zur Mitteilung über das Klimaziel für 2040 auch die Vereinbarkeit der Initiative mit den Zielen des Europäischen Klimagesetzes gemäß Artikel 6 Absatz 4 des Gesetzes bewertet.
+[DE-17] (heading) •Kohärenz mit der Politik der Union in anderen Bereichen
+[DE-18] Die Initiative ist mit vielen anderen Politikbereichen verknüpft, da alle Maßnahmen und Strategien der EU die Wettbewerbsfähigkeit der EU sowie einen gerechten Übergang zur Klimaneutralität und zu einer nachhaltigen Zukunft fördern sollten. Mit dem Kompass für Wettbewerbsfähigkeit und dem Deal für eine saubere Industrie hat die Kommission die Weichen gestellt, um die wirtschaftliche Dynamik in der EU mit einer Wachstums- und Wohlstandsstrategie wiederzubeleben, die Klimaschutz und Wettbewerbsfähigkeit zusammenbringt. Der Deal für eine saubere Industrie für wettbewerbsfähige Industrien und hochwertige Arbeitsplätze enthält den Arbeitsplan zur Unterstützung und Schaffung geeigneter Voraussetzungen für Unternehmen, um gemeinsame Dekarbonisierungsziele zu erreichen und vom rasch expandierenden globalen Markt für Netto-Null-Technologien zu profitieren, der sich bis 2030 weltweit auf ein jährliches Volumen von rund 600 Mrd. EUR verdreifachen dürfte. Um die langfristige Wettbewerbsfähigkeit der EU-Industrie beim Übergang zur Klimaneutralität zu erreichen, sind im Deal für eine saubere Industrie mehrere Maßnahmen vorgesehen, darunter ein neuer Rahmen für staatliche Beihilfen für den Deal für eine saubere Industrie, die Einrichtung einer Bank zur Dekarbonisierung der Industrie, mit der bis zu 100 Mrd. EUR an Finanzmitteln für innovative Dekarbonisierungsprojekte mobilisiert werden sollen, sowie ein überarbeiteter Rahmen für die Vergabe öffentlicher Aufträge zur Unterstützung der Entwicklung von Leitmärkten für saubere Technologien und Produkte. Zudem sieht der Deal für eine saubere Industrie Initiativen zur Verbesserung des Zugangs zu kritischen Materialien, zur Förderung kreislauforientierter Produktionsmethoden und zur Gewährleistung gleicher Wettbewerbsbedingungen für die EU-Industrie vor. Innovationen spielen bei all diesen Bemühungen eine zentrale Rolle, da sie die Entwicklung und den Einsatz bahnbrechender Technologien vorantreiben, den industriellen Wandel beschleunigen und EU-Unternehmen in die Lage versetzen, in der globalen klimaneutralen Wirtschaft eine Führungsrolle zu übernehmen. Die Union strebt den Ausbau einer nachhaltigen und resilienten Produktion in Europa an und sollte geeignete Bedingungen schaffen, um private und öffentliche Investitionen entlang der gesamten Wertschöpfungskette zu mobilisieren. Diese Bemühungen werden zur Erneuerung der EU-Industrie beitragen und gleichzeitig ihren ökologischen Fußabdruck verringern sowie die Widerstandsfähigkeit ihrer Lieferketten stärken.
+[DE-19] Der neue Rahmen für staatliche Beihilfen für den Deal für saubere Industrie wurde am 25. Juni veröffentlicht und vereinfacht das Verfahren, über das die Mitgliedstaaten Beihilfen für energieintensive Industriezweige und Sektoren, die saubere Technologien einsetzen, gewähren, ohne übermäßige Wettbewerbsverzerrungen zu verursachen. Darüber hinaus arbeitet die Kommission daran, bereits im Jahr 2025 ein Pilotprojekt für die neue Bank zur Dekarbonisierung der Industrie einzuleiten. Dieses Pilotprojekt wird eine Auktion mit einem Budget von 1 Mrd. EUR zur Dekarbonisierung industrieller Prozesswärme umfassen und Unternehmen in verschiedenen Industriezweigen zugutekommen.
+[DE-20] Die Sicherung erschwinglicher Energie ist eine Grundvoraussetzung für die Wettbewerbsfähigkeit unserer Industrie. Wie im Draghi-Bericht und im Deal für eine saubere Industrie hervorgehoben wurde, ist die Abhängigkeit Europas von importierten fossilen Brennstoffen eine der Hauptursachen für hohe und schwankende Energiepreise. Bei der Umsetzung des Aktionsplans für erschwingliche Energie, der sofortige konzertierte Maßnahmen zur Senkung der Energiekosten vorsieht, wurden Fortschritte erzielt, insbesondere mit der Einrichtung der Taskforce für die Energieunion. Stromnetze und Verbindungsleitungen sind für das reibungslose Funktionieren des EU-Strommarkts und die Beschleunigung des Ausbaus sauberer Energie von entscheidender Bedeutung. Die Europäische Investitionsbank (EIB) hat in Zusammenarbeit mit der Kommission neue Produkte entwickelt, um Rückbürgschaften zu bieten und so die Herstellung von Netzkomponenten zu steigern und Strombezugsverträge zu fördern. Im Jahr 2025 wird die Kommission außerdem einen Legislativvorschlag für einen Rechtsakt zur beschleunigten Dekarbonisierung der Industrie vorlegen, mit dem eine wettbewerbsfähige, nachhaltige und widerstandsfähige Produktion in energieintensiven Industriezweigen in der EU gefördert werden soll.
+[DE-21] Für die Verwirklichung des Klimaziels für 2040 müssen mehrere grundlegende Voraussetzungen gegeben sein, darunter Vereinfachungsmaßnahmen, die Gewährleistung der Wettbewerbsfähigkeit der europäischen Industrie, ein größerer Schwerpunkt auf einen gerechten Übergang, bei dem niemand zurückgelassen wird, und gleiche Wettbewerbsbedingungen mit internationalen Partnern, wie in der Mitteilung über das Klimaziel für 2040 dargelegt. Auf der Grundlage einer aktiven Zusammenarbeit mit führenden Unternehmen, Sozialpartnern und der Zivilgesellschaft hat die Kommission seit Anfang 2025 eine Reihe sektorspezifischer strategischer Dialoge mit der Industrie eingeleitet. Als eines der Ergebnisse des strategischen Dialogs über die Zukunft der europäischen Automobilindustrie haben die beiden gesetzgebenden Organe eine Einigung über eine gezielte Änderung der Verordnung über CO2-Normen für neue Personenkraftwagen und leichte Nutzfahrzeuge erzielt, die darauf abzielt, Automobilherstellern Flexibilität bei der Erreichung ihres Emissionsziels für 2025 zu bieten und ihre Investitionskapazität auf dem Weg zu emissionsfreier Mobilität zu erhalten. Die Kommission wird außerdem Ende 2025 einen Vorschlag für saubere Unternehmensflotten vorlegen. Um die Dekarbonisierung des Verkehrssektors zu unterstützen und gleichzeitig die industrielle Entwicklung in Europa zu fördern, wird die Kommission im Laufe dieses Jahres darüber hinaus einen Investitionsplan für einen nachhaltigen Verkehr vorlegen, der insbesondere darauf abzielt, die Risiken für Investitionen in die Herstellung und Einführung nachhaltiger alternativer Kraftstoffe in schwer zu dekarbonisierenden Sektoren, einschließlich des Luft- und des Schiffsverkehrs, zu senken. Um die Wettbewerbsfähigkeit der Stahl- und Metallindustrie in der EU zu erhalten, hat die Kommission den europäischen Aktionsplan für Stahl und Metalle mit Maßnahmen angenommen, die darauf abzielen, den Zugang zu erschwinglicher sauberer Energie zu gewährleisten, die Verlagerung von CO2-Emissionen zu vermeiden, die industriellen Kapazitäten in Europa zu schützen und die Kreislaufwirtschaft bei Metallen zu fördern.
+[DE-22] Der Übergang zu sauberen Energien muss mit angemessenen Finanzierungsmöglichkeiten einhergehen, die bestehende Unterstützungsmechanismen mit neuen und innovativen Finanzierungsquellen kombinieren. Der neue Rahmen für staatliche Beihilfen für den Deal für eine saubere Industrie wird die Investitionsrisiken für Dekarbonisierungsprojekte verringern und private Finanzmittel mobilisieren. Die mit insgesamt 648 Mrd. EUR ausgestattete Aufbau- und Resilienzfazilität ist nach wie vor ein wichtiges Instrument zur Finanzierung des Übergangs, wobei in allen Mitgliedstaaten durchschnittlich 42 % der Gesamtmittel für ökologische Maßnahmen vorgesehen sind. Seit 2013 wurden mit dem EU-Emissionshandelssystem Einnahmen in Höhe von mehr als 230 Mrd. EUR erwirtschaftet, die in Klima- und Energiemaßnahmen reinvestiert werden sollten, auch um soziale Aspekte in Haushalten mit niedrigem und mittlerem Einkommen anzugehen. Ab 2026 werden aus dem neu eingerichteten Klima-Sozialfonds 86,7 Mrd. EUR bereitgestellt, um finanziell schwächere Personen und Kleinstunternehmen bei der Energie- und Verkehrswende zu unterstützen. Der anstehende Vorschlag zur Festlegung des mehrjährigen Finanzrahmens wird mehr Klarheit über die für den Übergang zur Verfügung stehenden öffentlichen Mittel sowie über die notwendigen Synergien mit privaten Investitionen und innovativen Finanzinstrumenten schaffen.
+[DE-23] Wirklich gleiche Wettbewerbsbedingungen für Unternehmen in Europa und der Welt wird es geben, wenn die anderen Länder ebenfalls eine CO2-Bepreisung einführen. Dies würde auch zu mehr Ehrgeiz beim globalen Klimaschutz beitragen. Die Taskforce der Kommission für internationale CO2-Bepreisung und -märkte arbeitet weiterhin mit Partnerländern zusammen und unterstützt diese bei der Schaffung von CO2-Märkten und der Entwicklung eines globalen Ansatzes für die CO2-Bepreisung. Nach der derzeitigen Übergangsphase wird das CO2-Grenzausgleichssystem (CBAM) ab 2026 in seiner endgültigen Form gelten. Durch die Bestätigung, dass ein Preis für die grauen CO2-Emissionen gezahlt wurde, die bei der Herstellung bestimmter in die EU eingeführter Waren entstehen, sorgt das CBAM dafür, dass der CO2-Preis von eingeführten Produkten dem einheimischer Produkte (die unter das EU-EHS fallen) entspricht und dass die Klimaziele der EU nicht untergraben werden. Darüber hinaus wurden in der Mitteilung über die Umsetzung des Deals für eine saubere Industrie vom 2. Juli zusätzliche Maßnahmen angekündigt, die das Risiko der Verlagerung von CO2-Emissionen für europäische Ausführer von CBAM-Waren verringern sollen.
+[DE-24] Das Ziel des Deals für eine saubere Industrie, die Resilienz und Wettbewerbsfähigkeit der EU zu stärken, wird durch vier Omnibus-Vereinfachungspakete weiter gestärkt, mit denen der Verwaltungsaufwand für Unternehmen, insbesondere KMU, verringert werden soll. Insbesondere enthält die Einigung zwischen dem Europäischen Parlament und dem Rat über den Vorschlag zur Vereinfachung des CBAM eine neue Geringfügigkeitsschwelle, mit der 90 % der Einführer von den CBAM-Vorschriften ausgenommen und gleichzeitig die Umweltziele beibehalten werden, da 99 % der gesamten CO2-Emissionen nach wie vor unter das CBAM fallen.
+[DE-25] (heading) 2.RECHTSGRUNDLAGE, SUBSIDIARITÄT UND VERHÄLTNISMÄẞIGKEIT
+[DE-26] (heading) •Rechtsgrundlage
+[DE-27] Rechtsgrundlage für diesen Vorschlag ist Artikel 192 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union (AEUV). Nach Artikel 191 und Artikel 192 Absatz 1 AEUV muss die Europäische Union zur Verfolgung unter anderem der nachstehenden Ziele beitragen: Erhaltung und Schutz der Umwelt sowie Verbesserung ihrer Qualität, Förderung von Maßnahmen auf internationaler Ebene zur Bewältigung regionaler oder globaler Umweltprobleme und insbesondere zur Bekämpfung des Klimawandels.
+[DE-28] (heading) •Subsidiarität (bei nicht ausschließlicher Zuständigkeit)
+[DE-29] Der Klimawandel ist ein grenzübergreifendes Problem. Bei grenzübergreifenden Problemen ist es unwahrscheinlich, dass Einzelmaßnahmen der Mitgliedstaaten zu optimalen Ergebnissen führen. Koordiniertes Handeln der EU kann daher nationale und lokale Maßnahmen wirksam ergänzen und verstärken. Die Koordinierung auf europäischer Ebene erhöht die Wirksamkeit des Klimaschutzes.
+[DE-30] Ein unionsweites Klimaziel für 2040 wird Auswirkungen auf die gesamte EU-Wirtschaft haben. Es dient als notwendige Richtschnur für ein breites Spektrum politischer Maßnahmen der EU und erfordert politisches Handeln auf EU-Ebene, das über die Klimapolitik hinausgeht. Koordinierte Maßnahmen ermöglichen es, die unterschiedlichen Handlungsfähigkeiten der Mitgliedstaaten und Regionen zu berücksichtigen und die Stärke des EU-Binnenmarkts als Triebkraft für kosteneffiziente Veränderungen zu nutzen. Darüber hinaus ist ein koordiniertes Vorgehen der EU im Klimaschutz für internationale Klimaschutzmaßnahmen von Bedeutung, insbesondere im Hinblick auf den national festgelegten Beitrag der EU im Rahmen des Übereinkommens von Paris, der im Herbst 2025 mitgeteilt werden soll.
+[DE-31] (heading) •Verhältnismäßigkeit
+[DE-32] Mit dem Vorschlag soll eine Richtung vorgegeben werden, indem der Weg zur Klimaneutralität weiter konkretisiert wird. Es werden keine spezifischen Strategien, Technologien oder Maßnahmen vorgeschrieben, wodurch den Mitgliedstaaten Flexibilität eingeräumt wird, sofern der Rechtsrahmen zur Erreichung der Ziele für die Verringerung der Treibhausgasemissionen beachtet wird. In der Folgenabschätzung zur Mitteilung über das Klimaziel für 2040 wurde festgestellt, dass eine Verringerung um 90-95 % (Option 3) am angemessensten ist, um die EU-Wirtschaft bis 2050 klimaneutral zu machen und im Einklang mit den Temperaturzielen des Übereinkommens von Paris einen Beitrag zu globalen Klimaschutzmaßnahmen zu leisten und den Temperaturanstieg auf deutlich unter 2 °C über dem vorindustriellen Niveau zu begrenzen sowie Anstrengungen zur Begrenzung des Temperaturanstiegs auf 1,5 °C über dem vorindustriellen Niveau fortzusetzen.
+[DE-33] (heading) •Wahl des Instruments
+[DE-34] Ziel dieser Initiative ist es, gemäß Artikel 4 Absatz 3 des Europäischen Klimagesetzes ein unionsweites Zwischenziel für 2040 festzulegen, um das Ziel der Klimaneutralität bis 2050 zu verwirklichen. Daher lässt sich das Ziel des Vorschlags im Einklang mit der Form des bestehenden Rechtsinstruments am besten durch eine Verordnung erreichen.
+[DE-35] (heading) 3.ERGEBNISSE DER EX-POST-BEWERTUNG, DER KONSULTATION DER INTERESSENTRÄGER UND DER FOLGENABSCHÄTZUNG
+[DE-36] (heading) •Konsultation der Interessenträger
+[DE-37] Die Initiative stützt sich auf die breit angelegte Debatte im Anschluss an die Mitteilung über das Klimaziel für 2040. Sowohl im Europäischen Parlament als auch im Rat fanden Beratungen über die Mitteilung statt. Zur Vorbereitung der Mitteilung über das Klimaziel für 2040 und der dazugehörigen Folgenabschätzung führte die Kommission vom 31. März 2023 bis zum 23. Juni 2023 eine öffentliche Konsultation durch. Die Initiative stützt sich ebenfalls auf die Stellungnahme des Europäischen Wissenschaftlichen Beirats für Klimawandel (ESABCC). Im Juni 2023 veröffentlichte der Beirat eine Empfehlung, in der er ein EU-Ziel für 2040 zur Verringerung der Netto-Treibhausgasemissionen um 90-95 % gegenüber 1990 empfahl. Zudem nahm der Beirat einen Bericht an, in dem er die Fortschritte und die Kohärenz der politischen Maßnahmen bewertete. Im Juni 2025 nahm der Beirat darüber hinaus einen Bericht an, in dem seine Empfehlung von 2023 angesichts des sich wandelnden Kontexts überprüft und seine frühere Empfehlung bekräftigt wurde.
+[DE-38] (heading) •Folgenabschätzung
+[DE-39] Im Zusammenhang mit der Mitteilung über das Klimaziel für 2040 führte die Kommission eine detaillierte Folgenabschätzung durch, in der sie eine ausführliche Analyse der verschiedenen Niveaus der Netto-Treibhausgasemissionen im Jahr 2040 und der damit verbundenen sektorspezifischen Pfade zur Erreichung der Klimaneutralität im Zeitraum von 2030 bis 2050 vorlegte. Die Kommission veröffentlichte ferner einen Bericht über das projizierte indikative Treibhausgasbudget der Union für den Zeitraum 2030-2050, wie dies im Europäischen Klimagesetz vorgesehen ist.
+[DE-40] Die Analyse in der Folgenabschätzung deckt alle Sektoren ab, in denen Maßnahmen erforderlich sind, damit die EU ihr Ziel der Klimaneutralität bis 2050 erreichen kann. Sie stützt sich auf die Rechtsvorschriften zum Grünen Deal und die REPowerEU-Maßnahmen zur Bewältigung der Energiekrise.
+[DE-41] In der Folgenabschätzung wurden die Auswirkungen von drei Zieloptionen für 2040 eingehend untersucht.
+[DE-42] Der Hauptunterschied zwischen den Optionen besteht in der Geschwindigkeit des Übergangs. In der Folgenabschätzung wurde festgestellt, dass Option 3 – mit der stärksten Verringerung der Nettotreibhausgasemissionen vor dem Jahr 2040 – am wirksamsten dazu beiträgt, die EU bis 2050 klimaneutral zu machen. Folglich werden nach 2040 weniger zusätzliche Bemühungen erforderlich sein, um bis 2050 Netto-Null-Emissionen zu erreichen. Option 3 führt darüber hinaus zu den geringsten kumulierten Treibhausgasemissionen (im Folgenden „Treibhausgasbudget“) für die EU, sodass sie die beste Option im Hinblick auf den Beitrag der EU zur Eindämmung des Klimawandels darstellt und den Partnern der EU weltweit den glaubwürdigsten Impuls gibt, ihre Maßnahmen zum Klimaschutz auszuweiten. Das von der Kommission empfohlene Ziel von 90 % liegt an der unteren Grenze von Option 3 und an der oberen Grenze von Option 2.
+[DE-43] Der Ausschuss für Regulierungskontrolle gab am 22. Dezember 2023 eine befürwortende Stellungnahme mit Vorbehalten ab, die Verbesserungsempfehlungen umfasste. Die Folgenabschätzung wurde entsprechend geändert.
+[DE-44] Darüber hinaus veröffentlichte die Kommission im Mai 2024 einen Bericht über die Anwendung des Europäischen Klimagesetzes. Darin werden die Maßnahmen dargelegt, die seit dem Inkrafttreten des Europäischen Klimagesetzes ergriffen wurden, um den Übergang zur Klimaneutralität zu beschleunigen.
+[DE-45] (heading) •Grundrechte
+[DE-46] Der Vorschlag steht im Einklang mit den Grundrechten und Grundsätzen, die insbesondere mit der Charta der Grundrechte der Europäischen Union anerkannt wurden. Er trägt insbesondere zu dem Ziel eines hohen Umweltschutzniveaus nach dem Grundsatz der nachhaltigen Entwicklung gemäß Artikel 37 der Charta der Grundrechte der Europäischen Union bei.
+[DE-47] (heading) 4.AUSWIRKUNGEN AUF DEN HAUSHALT
+[DE-48] Die indirekten Auswirkungen auf die Haushalte der Mitgliedstaaten hängen von der Wahl der nationalen Strategien und Maßnahmen zur Verringerung der Treibhausgasemissionen und anderer Klimaschutzmaßnahmen ab und werden sich hauptsächlich aus den möglichen ergänzenden Vorschlägen zur Überarbeitung der entsprechenden Instrumente oder aus Vorschlägen für neue Instrumente zur Erreichung der erforderlichen zusätzlichen Treibhausgasemissionsreduktionen ergeben.
+[DE-49] Wie im beigefügten Finanz- und Digitalbogen dargelegt, ist für die Umsetzung dieses Vorschlags keine Kapazitätssteigerung seitens der Dienststellen der Kommission erforderlich.
+[DE-50] (heading) 5.WEITERE ANGABEN
+[DE-51] (heading) •Durchführungspläne sowie Monitoring-, Bewertungs- und Berichterstattungsmodalitäten
+[DE-52] Eine transparente und regelmäßige Berichterstattung der Mitgliedstaaten im Verein mit fundierten Bewertungen der Kommission und Mechanismen zur Beurteilung der Fortschritte sind äußerst wichtig, damit die EU bei der Verwirklichung des Ziels der Klimaneutralität bis 2050 auf Kurs bleibt. Mit der Initiative werden die Modalitäten für die Messung der Fortschritte bei der Verwirklichung der Ziele des Europäischen Klimagesetzes nicht geändert.
+[DE-53] (heading) •Ausführliche Erläuterung einzelner Bestimmungen des Vorschlags
+[DE-54] Artikel 1 enthält alle vorgeschlagenen Änderungen des Europäischen Klimagesetzes, nämlich:
+[DE-55] an Artikel 1 (Gegenstand und Anwendungsbereich), um einen Verweis auf das Klimaziel für 2040 in Bezug auf den Anwendungsbereich des Europäischen Klimagesetzes aufzunehmen, und
+[DE-56] an Artikel 4 (Klimazwischenziele der Union), um das unionsweite Ziel für 2040 auf der Grundlage der ausführlichen Folgenabschätzung zur Mitteilung über das Klimaziel für 2040 und unter Berücksichtigung der wissenschaftlichen Gutachten des ESABCC festzulegen. Wie die EU-weite Bewertung der endgültigen aktualisierten nationalen Energie- und Klimapläne durch die Kommission zeigt, ist die EU auf einem guten Weg, um die Netto-Treibhausgasemissionen bis 2030 um rund 54 % gegenüber dem Stand von 1990 zu senken, wenn die Mitgliedstaaten bestehende und geplante nationale Maßnahmen und EU-Vorgaben vollständig umsetzen. Die EU ist somit auf Kurs, das Ziel der EU für 2030 zu erreichen, die Nettotreibhausgasemissionen gegenüber 1990 um mindestens 55 % zu senken. Die Kommission hat zudem die Schlussfolgerungen der im Fortschrittsbericht über den Klimaschutz 2023 vorgenommenen Bewertungen der Fortschritte, die Ergebnisse der weltweiten Bestandsaufnahme und die in Artikel 4 Absatz 5 genannten Elemente sowie den Bericht über das projizierte indikative Treibhausgasbudget der Union für den Zeitraum 2030-2050 berücksichtigt. Die unter das Ziel fallenden Nettotreibhausgasemissionen entsprechen den unionsweiten Emissionen und der unionsweiten Entnahme von Treibhausgasen, die im Unionsrecht geregelt sind. Die geänderte Bestimmung ersetzt Artikel 4 Absätze 3 bis 5, in denen das Verfahren zur Änderung dieser Bestimmung festgelegt war. Im Einklang mit dem Klimaziel der EU für 2030, die Netto-Treibhausgasemissionen um mindestens 55 % zu verringern, und dem damit verbundenen politischen Rahmen, mit der Klimaneutralität bis 2050 und mit dem vorgeschlagenen Ziel einer Verringerung um 90 % bis 2040 wird das daraus resultierende indikative „Treibhausgasbudget“ für die EU im Zeitraum 2030-2050 auf 16 Gt CO2-Äq geschätzt, wie in Anhang 14 der Folgenabschätzung zur Mitteilung über das Klimaziel für 2040 erläutert. Dieses Treibhausgasbudget liegt innerhalb des vom ESABCC analysierten Bereichs realistischer Szenarien, die mit einer Erderwärmung von 1,5 °C vereinbar sind.
+[DE-57] (heading) zur Änderung der Verordnung (EU) 2021/1119 zur Schaffung des Rahmens für die Verwirklichung der Klimaneutralität
+[DE-58] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 192 Absatz 1,
+[DE-59] auf Vorschlag der Europäischen Kommission,
+[DE-60] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-61] nach Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses,
+[DE-62] nach Stellungnahme des Ausschusses der Regionen,
+[DE-63] gemäß dem ordentlichen Gesetzgebungsverfahren,
+[DE-64] in Erwägung nachstehender Gründe:
+[DE-65] (heading) Artikel 1
+[DE-66] Änderung der Verordnung (EU) 2021/1119
+[DE-67] Die Verordnung (EU) 2021/1119 wird wie folgt geändert:
+[DE-68] 1. In Artikel 1 Absatz 2 wird folgender Satz angefügt:
+[DE-69] „Darüber hinaus enthält diese Verordnung ein verbindliches Unionsziel für 2040.“
+[DE-70] 2. In Artikel 4 erhalten die Absätze 3, 4 und 5 folgende Fassung:
+[DE-71] „(3) Um das in Artikel 2 Absatz 1 vorgegebene Ziel der Klimaneutralität zu erreichen, gilt als verbindliche Klimazielvorgabe der Union für 2040 die Senkung der Nettotreibhausgasemissionen (Emissionen nach Abzug des Abbaus) um 90 % gegenüber dem Stand von 1990 bis 2040.
+[DE-72] (4) Im Hinblick auf den Zeitraum nach 2030 überprüft die Kommission die einschlägigen Rechtsvorschriften der Union, damit die in Absatz 3 dieses Artikels genannte Zielvorgabe und das in Artikel 2 Absatz 1 genannte Ziel der Klimaneutralität erreicht werden können, und sie prüft, welche Maßnahmen gegebenenfalls auf der Grundlage einer detaillierten Folgenabschätzung im Einklang mit den Verträgen zu ergreifen sind.
+[DE-73] Wenngleich einige unterstützende Maßnahmen bereits umgesetzt wurden und ihre Auswirkungen bereits sichtbar sind, ist dies noch nicht bei allen der Fall. Die Kommission bemüht sich darum, den Aufbau günstiger Rahmenbedingungen zu beschleunigen und zu stärken, um sicherzustellen, dass die Voraussetzungen für die Unterstützung der europäischen Industrie und der Bürgerinnen und Bürger während des gesamten Übergangs unter uneingeschränkter Achtung des EU-Rechts gegeben sind.
+[DE-74] Um die Erreichung des in Absatz 3 dieses Artikels genannten Ziels zu erleichtern, stellt die Kommission im Rahmen der in Unterabsatz 1 genannten Überprüfung sicher, dass die folgenden Elemente in den Legislativvorschlägen angemessen berücksichtigt werden:
+[DE-75] a)ab 2036 ein möglicher begrenzter Beitrag hochwertiger internationaler Gutschriften gemäß Artikel 6 des Übereinkommens von Paris zum Ziel für 2040, in Höhe von 3 % der Nettoemissionen der EU im Jahr 1990, zur Unterstützung der EU und von Drittländern bei der Erreichung von Zielpfaden zur Verringerung der Nettotreibhausgasemissionen, die mit dem Ziel des Übereinkommens von Paris vereinbar sind, den Anstieg der globalen Durchschnittstemperatur deutlich unter 2 °C zu halten und Anstrengungen zu unternehmen, um den Temperaturanstieg auf 1,5 °C über dem vorindustriellen Niveau zu begrenzen – die Herkunft, die Qualitätskriterien und andere Bedingungen für den Erwerb und die Verwendung solcher Gutschriften werden im Unionsrecht geregelt,
+[DE-76] b)die Rolle dauerhafter Entnahmen in der EU im Rahmen des Systems für den Handel mit Treibhausgasemissionszertifikaten in der Union („EU-EHS“), um Restemissionen aus schwer zu dekarbonisierenden Sektoren auszugleichen,
+[DE-77] c)eine größere Flexibilität über die verschiedenen Sektoren hinweg, um die Verwirklichung der Ziele auf kosteneffiziente Weise zu unterstützen,
+[DE-78] d)Kosteneffizienz und Solidarität als Teil der Ziele und Anstrengungen der Mitgliedstaaten für die Zeit nach 2030 unter Berücksichtigung der jeweiligen nationalen Gegebenheiten,
+[DE-79] e)die besten verfügbaren und neuesten wissenschaftlichen Erkenntnisse, einschließlich der neuesten Berichte des IPCC und des Beirats,
+[DE-80] f)die sozialen, wirtschaftlichen und ökologischen Auswirkungen,
+[DE-81] g)die Kosten von Untätigkeit und die mittel- bis langfristigen positiven Effekte der Maßnahmen,
+[DE-82] h)die Notwendigkeit einer fairen und sozial gerechten Gestaltung des Übergangs für alle,
+[DE-83] i)Vereinfachung, Technologieneutralität, Kosteneffizienz, wirtschaftliche Effizienz und wirtschaftliche Sicherheit;
+[DE-84] j)Klimaschutz als Triebkraft für Investitionen und Innovation,
+[DE-85] k)die Notwendigkeit, die weltweite Wettbewerbsfähigkeit der Wirtschaft der Union zu stärken, insbesondere im Hinblick auf kleine und mittlere Unternehmen und Wirtschaftszweige, in denen das größte Risiko einer Verlagerung von CO2-Emissionen besteht,
+[DE-86] l)die besten verfügbaren, kostenwirksamen, sicheren und skalierbaren Technologien,
+[DE-87] m)Erschwinglichkeit von Energie, Versorgungssicherheit, Energieeffizienz und der Grundsatz „Energieeffizienz an erster Stelle“,
+[DE-88] n)Fairness und Solidarität zwischen und in den Mitgliedstaaten,
+[DE-89] o)die Notwendigkeit, Umweltwirksamkeit und Fortschritte im Laufe der Zeit sicherzustellen,
+[DE-90] p)die Notwendigkeit, natürliche Senken langfristig zu erhalten, zu bewirtschaften und zu verbessern, die biologische Vielfalt zu schützen und wiederherzustellen sowie Unsicherheiten zu berücksichtigen, insbesondere diejenigen, die mit den Auswirkungen des Klimawandels im Landnutzungssektor im Zusammenhang stehen,
+[DE-91] q)Investitionsbedarf und -möglichkeiten, einschließlich des Zugangs zu öffentlichen und privaten Finanzmitteln;
+[DE-92] r)internationale Entwicklungen und zur Verwirklichung der langfristigen Ziele des Übereinkommens von Paris und des endgültigen Ziels des UNFCCC unternommene internationale Anstrengungen, sowie die Unterstützung der Union für ihre Partner bei der Bekämpfung des Klimawandels und seiner Auswirkungen.“
+[DE-93] (heading) Artikel 2
+[DE-94] Inkrafttreten
+[DE-95] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-96] (heading) 1.RAHMEN DES VORSCHLAGS/DER INITIATIVE
+[DE-97] (heading) 1.1.Bezeichnung des Vorschlags/der Initiative
+[DE-98] Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates zur Änderung der Verordnung (EU) 2021/1119 zur Schaffung des Rahmens für die Verwirklichung der Klimaneutralität
+[DE-99] (heading) 1.2.Politikbereich(e)
+[DE-100] Klimaschutz
+[DE-101] Rubrik 3 Natürliche Ressourcen und Umwelt
+[DE-102] Titel 9 – Umwelt- und Klimaschutz
+[DE-103] (heading) 1.3.Ziel(e)
+[DE-104] (heading) 1.3.1.Allgemeine(s) Ziel(e)
+[DE-105] Mit dem Vorschlag wird der Verpflichtung der Kommission gemäß Artikel 4 Absatz 3 des Europäischen Klimagesetzes nachgekommen, einen Legislativvorschlag vorzulegen, um das Europäische Klimagesetz dahin gehend zu ändern, dass das Klimaziel der Union für 2040 aufgenommen wird.
+[DE-106] (heading) 1.3.2.Einzelziel(e)
+[DE-107] Festlegung des Klimaziels der Union für 2040
+[DE-108] (heading) 1.3.3.Erwartete Ergebnisse und Auswirkungen
+[DE-109] Bitte geben Sie an, wie sich der Vorschlag/die Initiative auf die Begünstigten/Zielgruppen auswirken sollte.
+[DE-110] Mit dem Vorschlag wird ein Klimaziel der Union für 2040 auf dem Weg zur Klimaneutralität bis 2050 festgelegt. Er wird in die Vorbereitung des Rahmens für die Zeit nach 2030 einfließen. Es werden keine neuen politischen Maßnahmen vorgeschlagen und keine neuen sektorspezifischen Ziele festgelegt. Im Rahmen für die Zeit nach 2030 wird festgelegt, welche Interessenträger betroffen sind.
+[DE-111] (heading) 1.3.4.Leistungsindikatoren
+[DE-112] Bitte geben Sie an, anhand welcher Indikatoren die Fortschritte und Ergebnisse verfolgt werden sollen.
+[DE-113] Ausmaß der Verringerung der Treibhausgasemissionen in der EU (laut Berichterstattung nach der Verordnung (EU) 2018/1999)
+[DE-114] (heading) 1.4.Der Vorschlag/Die Initiative betrifft
+[DE-115]  eine neue Maßnahme
+[DE-116]  eine neue Maßnahme im Anschluss an ein Pilotprojekt/eine vorbereitende Maßnahme
+[DE-117] ✓ die Verlängerung einer bestehenden Maßnahme
+[DE-118]  die Zusammenführung mehrerer Maßnahmen oder die Neuausrichtung mindestens einer Maßnahme
+[DE-119] (heading) 1.5.Begründung des Vorschlags/der Initiative
+[DE-120] (heading) 1.5.1.Kurz- oder langfristig zu deckender Bedarf, einschließlich einer detaillierten Zeitleiste für die Durchführung der Initiative
+[DE-121] Im Anschluss an die Festlegung des Klimaziels für 2040 und im Einklang mit den in den Rechtsvorschriften vorgesehenen Überprüfungen wird eine klimapolitische Architektur für die Zeit nach 2030 ausgearbeitet.
+[DE-122] (heading) 1.5.2.Mehrwert aufgrund des Tätigwerdens der EU (kann sich aus unterschiedlichen Faktoren ergeben, z. B. Vorteile durch Koordinierung, Rechtssicherheit, größere Wirksamkeit oder Komplementarität). Für die Zwecke dieses Abschnitts bezeichnet der Ausdruck „Mehrwert aufgrund des Tätigwerdens der EU“ den Wert, der sich aus dem Tätigwerden der EU ergibt und den Wert ergänzt, der andernfalls allein von den Mitgliedstaaten geschaffen worden wäre.
+[DE-123] Der Klimawandel ist eine grenzüberschreitende Herausforderung, die durch nationale oder lokale Maßnahmen allein nicht bewältigt werden kann. Ein koordiniertes Handeln auf EU-Ebene kann nationale und lokale Maßnahmen wirksam ergänzen und verstärken und fördert den Klimaschutz.
+[DE-124] (heading) 1.5.3.Aus früheren ähnlichen Maßnahmen gewonnene Erkenntnisse
+[DE-125] Die EU hat einen umfassenden Rahmen für politische Maßnahmen zur Verringerung der Treibhausgasemissionen geschaffen. Sie hat bereits damit begonnen, ihre Wirtschaft zu modernisieren und umzustrukturieren, um Klimaneutralität zu erreichen. Im Jahr 2023 lagen die Netto-Treibhausgasemissionen insgesamt 37 % unter dem Stand von 1990, während das BIP im selben Zeitraum um 68 % wuchs, wie aus dem EU-Fortschrittsbericht über Klimaschutz und -anpassung 2024 (COM(2024) 498) hervorgeht.
+[DE-126] (heading) 1.5.4.Vereinbarkeit mit dem Mehrjährigen Finanzrahmen sowie mögliche Synergieeffekte mit anderen geeigneten Instrumenten
+[DE-127] Mit dem Vorschlag soll der bestehende politische Rahmen durch die Festlegung eines Klimaziels für 2040 ergänzt werden.
+[DE-128] Er ist mit dem Mehrjährigen Finanzrahmen 2021–2027 vereinbar.
+[DE-129] (heading) 1.5.5.Bewertung der verschiedenen verfügbaren Finanzierungsoptionen, einschließlich der Möglichkeiten für eine Umschichtung
+[DE-130] –
+[DE-131] (heading) 1.6.Laufzeit der vorgeschlagenen Maßnahme/der Initiative und Dauer der finanziellen Auswirkungen
+[DE-132]  Befristete Laufzeit
+[DE-133] ✓ unbefristete Laufzeit
+[DE-134] (heading) 1.7.Vorgeschlagene Haushaltsvollzugsart(en)
+[DE-135] ✓ Direkte Mittelverwaltung durch die Kommission
+[DE-136]  Geteilte Mittelverwaltung mit Mitgliedstaaten
+[DE-137]  Indirekte Mittelverwaltung durch Übertragung von Haushaltsvollzugsaufgaben an:
+[DE-138] Bemerkungen
+[DE-139] Das derzeitige Team wird die Initiative weiterhin verwalten. Kein zusätzliches Personal benötigt.
+[DE-140] (heading) 2.VERWALTUNGSMAẞNAHMEN
+[DE-141] (heading) 2.1.Überwachung und Berichterstattung
+[DE-142] Mit dem Vorschlag wird das Europäische Klimagesetz mit denselben Bewertungen fortgesetzt, die bereits von der Kommission durchgeführt werden müssen. Das Europäische Klimagesetz baut auf dem soliden Transparenzrahmen für Treibhausgasemissionen und sonstigen klimabezogenen Informationen auf, die in der Verordnung über das Governance-System für die Energieunion und für den Klimaschutz vorgesehen sind, anstatt eine zusätzliche Berichterstattung durch die Mitgliedstaaten einzuführen.
+[DE-143] (heading) 2.2.Verwaltungs- und Kontrollsystem(e)
+[DE-144] (heading) 2.2.1.Begründung der Haushaltsvollzugsart(en), des Durchführungsmechanismus/der Durchführungsmechanismen für die Finanzierung, der Zahlungsmodalitäten und der Kontrollstrategie, wie vorgeschlagen
+[DE-145] Entfällt. Der Vorschlag dient nicht der Umsetzung eines Finanzierungsprogramms, sondern der langfristigen Politikgestaltung. Zu der Methode der Mittelverwaltung, den Durchführungsmechanismen für die Finanzierung, den Zahlungsmodalitäten und der Kontrollstrategie je nach Fehlerquoten sind keine Angaben erforderlich.
+[DE-146] (heading) 2.2.2.Angaben zu den ermittelten Risiken und dem/den zu deren Eindämmung eingerichteten System(en) der internen Kontrolle
+[DE-147] Im Rahmen des Klimagesetzes führt die Kommission eine regelmäßige Bewertung der Fortschritte durch und legt gegebenenfalls Empfehlungen und zusätzliche Maßnahmen vor.
+[DE-148] Die Mitgliedstaaten könnten bei ihren Planungs- und Berichterstattungspflichten gemäß der Verordnung über das Governance-System für die Energieunion und für den Klimaschutz in Verzug geraten. Dank der bereits bestehenden und gut etablierten Systeme für die Berichterstattung zum Klimaschutz (die mit der Verordnung über das System für die Überwachung von Treibhausgasemissionen eingeführt und in die Governance-Verordnung aufgenommen wurden) gibt es Verfahren, mit denen sichergestellt wird, dass die Berichte über die Treibhausgasemissionen rechtzeitig eingehen, eine Qualitätskontrolle durchlaufen, Lücken geschlossen werden können und Mitgliedstaaten, die ihren Berichtspflichten nicht nachkommen, unterstützt werden können.
+[DE-149] (heading) 2.2.3.Schätzung und Begründung der Kosteneffizienz der Kontrollen (Verhältnis zwischen den Kontrollkosten und dem Wert der betreffenden verwalteten Mittel) sowie Bewertung des erwarteten Ausmaßes des Fehlerrisikos (bei Zahlung und beim Abschluss)
+[DE-150] Diese Initiative bringt keine neuen erheblichen Kontrollen/Risiken mit sich, die nicht durch einen bestehenden internen Kontrollrahmen abgedeckt wären. Über die Haushaltsordnung hinausgehende Einzelmaßnahmen sind nicht geplant.
+[DE-151] (heading) 2.3.Prävention von Betrug und Unregelmäßigkeiten
+[DE-152] Über die Haushaltsordnung hinausgehende Einzelmaßnahmen sind nicht geplant.
+[DE-153] (heading) 3.GESCHÄTZTE FINANZIELLE AUSWIRKUNGEN DES VORSCHLAGS/DER INITIATIVE
+[DE-154] (heading) 3.1.Betroffene Rubrik(en) des Mehrjährigen Finanzrahmens und Ausgabenlinie(n) im Haushaltsplan
+[DE-155] In der Reihenfolge der Rubriken des Mehrjährigen Finanzrahmens und der Haushaltslinien.
+[DE-156] Rubrik des Mehrjährigen Finanzrahmens
+[DE-157] Haushaltslinie
+[DE-158] Art der Ausgaben
+[DE-159] Beiträge
+[DE-160] Nummer
+[DE-161] GM/NGM
+[DE-162] von EFTA-Ländern
+[DE-163] von Kandidatenländern und potenziellen Kandidaten
+[DE-164] von anderen Drittländern
+[DE-165] andere zweckgebundene Einnahmen
+[DE-166] 3
+[DE-167] 09 02 03 00
+[DE-168] GM/NGM
+[DE-169] JA
+[DE-170] JA
+[DE-171] NEIN
+[DE-172] JA
+[DE-173] In der Reihenfolge der Rubriken des Mehrjährigen Finanzrahmens und der Haushaltslinien.
+[DE-174] Rubrik des Mehrjährigen Finanzrahmens
+[DE-175] Haushaltslinie
+[DE-176] Art der Ausgaben
+[DE-177] Beiträge
+[DE-178] Nummer
+[DE-179] GM/NGM
+[DE-180] von EFTA-Ländern
+[DE-181] von Kandidatenländern und potenziellen Kandidaten
+[DE-182] von anderen Drittländern
+[DE-183] andere zweckgebundene Einnahmen
+[DE-184] [XX.YY.YY.YY]
+[DE-185] GM/NGM
+[DE-186] JA/NEIN
+[DE-187] JA/NEIN
+[DE-188] JA/NEIN
+[DE-189] JA/NEIN
+[DE-190] [XX.YY.YY.YY]
+[DE-191] GM/NGM
+[DE-192] JA/NEIN
+[DE-193] JA/NEIN
+[DE-194] JA/NEIN
+[DE-195] JA/NEIN
+[DE-196] [XX.YY.YY.YY]
+[DE-197] GM/NGM
+[DE-198] JA/NEIN
+[DE-199] JA/NEIN
+[DE-200] JA/NEIN
+[DE-201] JA/NEIN
+[DE-202] (heading) 3.2.Geschätzte finanzielle Auswirkungen des Vorschlags auf die Mittel
+[DE-203] (heading) 3.2.1.Übersicht über die geschätzten Auswirkungen auf die operativen Mittel
+[DE-204] (heading) 3.2.1.1.Mittel aus dem verabschiedeten Haushaltsplan
+[DE-205] in Mio. EUR (3 Dezimalstellen)
+[DE-206] Rubrik des Mehrjährigen Finanzrahmens
+[DE-207] Nummer
+[DE-208] GD <…….>
+[DE-209] Jahr
+[DE-210] Jahr
+[DE-211] Jahr
+[DE-212] Jahr
+[DE-213] MFR 2021-2027 INSGESAMT
+[DE-214] 2024
+[DE-215] 2025
+[DE-216] 2026
+[DE-217] 2027
+[DE-218] Operative Mittel
+[DE-219] Haushaltslinie
+[DE-220] Verpflichtungen
+[DE-221] (1a)
+[DE-222] 0,000
+[DE-223] Zahlungen
+[DE-224] (2a)
+[DE-225] 0,000
+[DE-226] Haushaltslinie
+[DE-227] Verpflichtungen
+[DE-228] (1b)
+[DE-229] 0,000
+[DE-230] Zahlungen
+[DE-231] (2b)
+[DE-232] 0,000
+[DE-233] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel
+[DE-234] Haushaltslinie
+[DE-235] (3)
+[DE-236] 0,000
+[DE-237] Mittel INSGESAMT
+[DE-238] für die GD <….>
+[DE-239] Verpflichtungen
+[DE-240] =1a+1b+3
+[DE-241] 0,000
+[DE-242] 0,000
+[DE-243] 0,000
+[DE-244] 0,000
+[DE-245] 0,000
+[DE-246] Zahlungen
+[DE-247] =2a+2b+3
+[DE-248] 0,000
+[DE-249] 0,000
+[DE-250] 0,000
+[DE-251] 0,000
+[DE-252] 0,000
+[DE-253] Jahr
+[DE-254] Jahr
+[DE-255] Jahr
+[DE-256] Jahr
+[DE-257] MFR 2021-2027 INSGESAMT
+[DE-258] 2024
+[DE-259] 2025
+[DE-260] 2026
+[DE-261] 2027
+[DE-262] Operative Mittel INSGESAMT
+[DE-263] Verpflichtungen
+[DE-264] (4)
+[DE-265] 0,000
+[DE-266] 0,000
+[DE-267] 0,000
+[DE-268] 0,000
+[DE-269] 0,000
+[DE-270] Zahlungen
+[DE-271] (5)
+[DE-272] 0,000
+[DE-273] 0,000
+[DE-274] 0,000
+[DE-275] 0,000
+[DE-276] 0,000
+[DE-277] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-278] (6)
+[DE-279] 0,000
+[DE-280] 0,000
+[DE-281] 0,000
+[DE-282] 0,000
+[DE-283] 0,000
+[DE-284] Mittel INSGESAMT unter der RUBRIK <….>
+[DE-285] Verpflichtungen
+[DE-286] = 4+6
+[DE-287] 0,000
+[DE-288] 0,000
+[DE-289] 0,000
+[DE-290] 0,000
+[DE-291] 0,000
+[DE-292] des Mehrjährigen Finanzrahmens
+[DE-293] Zahlungen
+[DE-294] = 5+6
+[DE-295] 0,000
+[DE-296] 0,000
+[DE-297] 0,000
+[DE-298] 0,000
+[DE-299] 0,000
+[DE-300] Jahr
+[DE-301] Jahr
+[DE-302] Jahr
+[DE-303] Jahr
+[DE-304] MFR 2021-2027 INSGESAMT
+[DE-305] 2024
+[DE-306] 2025
+[DE-307] 2026
+[DE-308] 2027
+[DE-309] • Operative Mittel INSGESAMT (alle operativen Rubriken)
+[DE-310] Verpflichtungen
+[DE-311] (4)
+[DE-312] 0,000
+[DE-313] 0,000
+[DE-314] 0,000
+[DE-315] 0,000
+[DE-316] 0,000
+[DE-317] Zahlungen
+[DE-318] (5)
+[DE-319] 0,000
+[DE-320] 0,000
+[DE-321] 0,000
+[DE-322] 0,000
+[DE-323] 0,000
+[DE-324] • Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT (alle operativen Rubriken)
+[DE-325] (6)
+[DE-326] 0,000
+[DE-327] 0,000
+[DE-328] 0,000
+[DE-329] 0,000
+[DE-330] 0,000
+[DE-331] Mittel INSGESAMT unter den RUBRIKEN 1 bis 6
+[DE-332] Verpflichtungen
+[DE-333] = 4+6
+[DE-334] 0,000
+[DE-335] 0,000
+[DE-336] 0,000
+[DE-337] 0,000
+[DE-338] 0,000
+[DE-339] des Mehrjährigen Finanzrahmens (Referenzbetrag)
+[DE-340] Zahlungen
+[DE-341] = 5+6
+[DE-342] 0,000
+[DE-343] 0,000
+[DE-344] 0,000
+[DE-345] 0,000
+[DE-346] 0,000
+[DE-347] Rubrik des Mehrjährigen Finanzrahmens
+[DE-348] 7
+[DE-349] „Verwaltungsausgaben“
+[DE-350] GD: <…….>
+[DE-351] Jahr
+[DE-352] Jahr
+[DE-353] Jahr
+[DE-354] Jahr
+[DE-355] MFR 2021-2027 INSGESAMT
+[DE-356] 2024
+[DE-357] 2025
+[DE-358] 2026
+[DE-359] 2027
+[DE-360]  Personalausgaben
+[DE-361] 0,000
+[DE-362] 0,000
+[DE-363] 0,000
+[DE-364] 0,000
+[DE-365] 0,000
+[DE-366]  Sonstige Verwaltungsausgaben
+[DE-367] 0,000
+[DE-368] 0,000
+[DE-369] 0,000
+[DE-370] 0,000
+[DE-371] 0,000
+[DE-372] GD <…….> INSGESAMT
+[DE-373] Mittel
+[DE-374] 0,000
+[DE-375] 0,000
+[DE-376] 0,000
+[DE-377] 0,000
+[DE-378] 0,000
+[DE-379] GD <…….>
+[DE-380] Jahr
+[DE-381] Jahr
+[DE-382] Jahr
+[DE-383] Jahr
+[DE-384] MFR 2021-2027 INSGESAMT
+[DE-385] 2024
+[DE-386] 2025
+[DE-387] 2026
+[DE-388] 2027
+[DE-389]  Personalausgaben
+[DE-390] 0,000
+[DE-391] 0,000
+[DE-392] 0,000
+[DE-393] 0,000
+[DE-394] 0,000
+[DE-395]  Sonstige Verwaltungsausgaben
+[DE-396] 0,000
+[DE-397] 0,000
+[DE-398] 0,000
+[DE-399] 0,000
+[DE-400] 0,000
+[DE-401] GD <…….> INSGESAMT
+[DE-402] Mittel
+[DE-403] 0,000
+[DE-404] 0,000
+[DE-405] 0,000
+[DE-406] 0,000
+[DE-407] 0,000
+[DE-408] Mittel INSGESAMT unter der RUBRIK 7 des Mehrjährigen Finanzrahmens
+[DE-409] (Verpflichtungen insges. = Zahlungen insges.)
+[DE-410] 0,000
+[DE-411] 0,000
+[DE-412] 0,000
+[DE-413] 0,000
+[DE-414] 0,000
+[DE-415] in Mio. EUR (3 Dezimalstellen)
+[DE-416] Jahr
+[DE-417] Jahr
+[DE-418] Jahr
+[DE-419] Jahr
+[DE-420] MFR 2021-2027 INSGESAMT
+[DE-421] 2024
+[DE-422] 2025
+[DE-423] 2026
+[DE-424] 2027
+[DE-425] Mittel INSGESAMT unter den RUBRIKEN 1 bis 7
+[DE-426] Verpflichtungen
+[DE-427] 0,000
+[DE-428] 0,000
+[DE-429] 0,000
+[DE-430] 0,000
+[DE-431] 0,000
+[DE-432] des Mehrjährigen Finanzrahmens
+[DE-433] Zahlungen
+[DE-434] 0,000
+[DE-435] 0,000
+[DE-436] 0,000
+[DE-437] 0,000
+[DE-438] 0,000
+[DE-439] Jahr
+[DE-440] Jahr
+[DE-441] Jahr
+[DE-442] Jahr
+[DE-443] MFR 2021-2027 INSGESAMT
+[DE-444] 2024
+[DE-445] 2025
+[DE-446] 2026
+[DE-447] 2027
+[DE-448] Operative Mittel INSGESAMT
+[DE-449] Verpflichtungen
+[DE-450] (4)
+[DE-451] 0,000
+[DE-452] 0,000
+[DE-453] 0,000
+[DE-454] 0,000
+[DE-455] 0,000
+[DE-456] Zahlungen
+[DE-457] (5)
+[DE-458] 0,000
+[DE-459] 0,000
+[DE-460] 0,000
+[DE-461] 0,000
+[DE-462] 0,000
+[DE-463] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-464] (6)
+[DE-465] 0,000
+[DE-466] 0,000
+[DE-467] 0,000
+[DE-468] 0,000
+[DE-469] 0,000
+[DE-470] Mittel INSGESAMT unter der RUBRIK <….>
+[DE-471] Verpflichtungen
+[DE-472] = 4+6
+[DE-473] 0,000
+[DE-474] 0,000
+[DE-475] 0,000
+[DE-476] 0,000
+[DE-477] 0,000
+[DE-478] des Mehrjährigen Finanzrahmens
+[DE-479] Zahlungen
+[DE-480] = 5+6
+[DE-481] 0,000
+[DE-482] 0,000
+[DE-483] 0,000
+[DE-484] 0,000
+[DE-485] 0,000
+[DE-486] Jahr
+[DE-487] Jahr
+[DE-488] Jahr
+[DE-489] Jahr
+[DE-490] MFR 2021-2027 INSGESAMT
+[DE-491] 2024
+[DE-492] 2025
+[DE-493] 2026
+[DE-494] 2027
+[DE-495] Operative Mittel INSGESAMT
+[DE-496] Verpflichtungen
+[DE-497] (4)
+[DE-498] 0,000
+[DE-499] 0,000
+[DE-500] 0,000
+[DE-501] 0,000
+[DE-502] 0,000
+[DE-503] Zahlungen
+[DE-504] (5)
+[DE-505] 0,000
+[DE-506] 0,000
+[DE-507] 0,000
+[DE-508] 0,000
+[DE-509] 0,000
+[DE-510] Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT
+[DE-511] (6)
+[DE-512] 0,000
+[DE-513] 0,000
+[DE-514] 0,000
+[DE-515] 0,000
+[DE-516] 0,000
+[DE-517] Mittel INSGESAMT unter der RUBRIK <….>
+[DE-518] Verpflichtungen
+[DE-519] = 4+6
+[DE-520] 0,000
+[DE-521] 0,000
+[DE-522] 0,000
+[DE-523] 0,000
+[DE-524] 0,000
+[DE-525] des Mehrjährigen Finanzrahmens
+[DE-526] Zahlungen
+[DE-527] = 5+6
+[DE-528] 0,000
+[DE-529] 0,000
+[DE-530] 0,000
+[DE-531] 0,000
+[DE-532] 0,000
+[DE-533] Jahr
+[DE-534] Jahr
+[DE-535] Jahr
+[DE-536] Jahr
+[DE-537] MFR 2021-2027 INSGESAMT
+[DE-538] 2024
+[DE-539] 2025
+[DE-540] 2026
+[DE-541] 2027
+[DE-542] • Operative Mittel INSGESAMT (alle operativen Rubriken)
+[DE-543] Verpflichtungen
+[DE-544] (4)
+[DE-545] 0,000
+[DE-546] 0,000
+[DE-547] 0,000
+[DE-548] 0,000
+[DE-549] 0,000
+[DE-550] Zahlungen
+[DE-551] (5)
+[DE-552] 0,000
+[DE-553] 0,000
+[DE-554] 0,000
+[DE-555] 0,000
+[DE-556] 0,000
+[DE-557] • Aus der Dotation bestimmter spezifischer Programme finanzierte Verwaltungsmittel INSGESAMT (alle operativen Rubriken)
+[DE-558] (6)
+[DE-559] 0,000
+[DE-560] 0,000
+[DE-561] 0,000
+[DE-562] 0,000
+[DE-563] 0,000
+[DE-564] Mittel INSGESAMT unter den RUBRIKEN 1 bis 6
+[DE-565] Verpflichtungen
+[DE-566] = 4+6
+[DE-567] 0,000
+[DE-568] 0,000
+[DE-569] 0,000
+[DE-570] 0,000
+[DE-571] 0,000
+[DE-572] des Mehrjährigen Finanzrahmens (Referenzbetrag)
+[DE-573] Zahlungen
+[DE-574] = 5+6
+[DE-575] 0,000
+[DE-576] 0,000
+[DE-577] 0,000
+[DE-578] 0,000
+[DE-579] 0,000
+[DE-580] Rubrik des Mehrjährigen Finanzrahmens
+[DE-581] 7
+[DE-582] „Verwaltungsausgaben“
+[DE-583] in Mio. EUR (3 Dezimalstellen)
+[DE-584] GD <…….>
+[DE-585] Jahr
+[DE-586] Jahr
+[DE-587] Jahr
+[DE-588] Jahr
+[DE-589] MFR 2021-2027 INSGESAMT
+[DE-590] 2024
+[DE-591] 2025
+[DE-592] 2026
+[DE-593] 2027
+[DE-594]  Personalausgaben
+[DE-595] 0,000
+[DE-596] 0,000
+[DE-597] 0,000
+[DE-598] 0,000
+[DE-599] 0,000
+[DE-600]  Sonstige Verwaltungsausgaben
+[DE-601] 0,000
+[DE-602] 0,000
+[DE-603] 0,000
+[DE-604] 0,000
+[DE-605] 0,000
+[DE-606] GD <…….> INSGESAMT
+[DE-607] Mittel
+[DE-608] 0,000
+[DE-609] 0,000
+[DE-610] 0,000
+[DE-611] 0,000
+[DE-612] 0,000
+[DE-613] GD <…….>
+[DE-614] Jahr
+[DE-615] Jahr
+[DE-616] Jahr
+[DE-617] Jahr
+[DE-618] MFR 2021-2027 INSGESAMT
+[DE-619] 2024
+[DE-620] 2025
+[DE-621] 2026
+[DE-622] 2027
+[DE-623]  Personalausgaben
+[DE-624] 0,000
+[DE-625] 0,000
+[DE-626] 0,000
+[DE-627] 0,000
+[DE-628] 0,000
+[DE-629]  Sonstige Verwaltungsausgaben
+[DE-630] 0,000
+[DE-631] 0,000
+[DE-632] 0,000
+[DE-633] 0,000
+[DE-634] 0,000
+[DE-635] GD <…….> INSGESAMT
+[DE-636] Mittel
+[DE-637] 0,000
+[DE-638] 0,000
+[DE-639] 0,000
+[DE-640] 0,000
+[DE-641] 0,000
+[DE-642] Mittel INSGESAMT unter der RUBRIK 7 des Mehrjährigen Finanzrahmens
+[DE-643] (Verpflichtungen insges. = Zahlungen insges.)
+[DE-644] 0,000
+[DE-645] 0,000
+[DE-646] 0,000
+[DE-647] 0,000
+[DE-648] 0,000
+[DE-649] in Mio. EUR (3 Dezimalstellen)
+[DE-650] Jahr
+[DE-651] Jahr
+[DE-652] Jahr
+[DE-653] Jahr
+[DE-654] MFR 2021-2027 INSGESAMT
+[DE-655] 2024
+[DE-656] 2025
+[DE-657] 2026
+[DE-658] 2027
+[DE-659] Mittel INSGESAMT unter den RUBRIKEN 1 bis 7
+[DE-660] Verpflichtungen
+[DE-661] 0,000
+[DE-662] 0,000
+[DE-663] 0,000
+[DE-664] 0,000
+[DE-665] 0,000
+[DE-666] des Mehrjährigen Finanzrahmens
+[DE-667] Zahlungen
+[DE-668] 0,000
+[DE-669] 0,000
+[DE-670] 0,000
+[DE-671] 0,000
+[DE-672] 0,000
+[DE-673] (heading) 3.2.3.Übersicht über die geschätzten Auswirkungen auf die Verwaltungsmittel
+[DE-674] (heading) 3.2.3.1. Mittel aus dem verabschiedeten Haushaltsplan
+[DE-675] BEWILLIGTE MITTEL
+[DE-676] Jahr
+[DE-677] Jahr
+[DE-678] Jahr
+[DE-679] Jahr
+[DE-680] 2021-2027 INSGESAMT
+[DE-681] 2024
+[DE-682] 2025
+[DE-683] 2026
+[DE-684] 2027
+[DE-685] RUBRIK 7
+[DE-686] Personalausgaben
+[DE-687] 0,000
+[DE-688] 0,000
+[DE-689] 0,000
+[DE-690] 0,000
+[DE-691] 0,000
+[DE-692] Sonstige Verwaltungsausgaben
+[DE-693] 0,000
+[DE-694] 0,000
+[DE-695] 0,000
+[DE-696] 0,000
+[DE-697] 0,000
+[DE-698] Zwischensumme RUBRIK 7
+[DE-699] 0,000
+[DE-700] 0,000
+[DE-701] 0,000
+[DE-702] 0,000
+[DE-703] 0,000
+[DE-704] Außerhalb der RUBRIK 7
+[DE-705] Personalausgaben
+[DE-706] 0,000
+[DE-707] 0,000
+[DE-708] 0,000
+[DE-709] 0,000
+[DE-710] 0,000
+[DE-711] Sonstige Verwaltungsausgaben
+[DE-712] 0,000
+[DE-713] 0,000
+[DE-714] 0,000
+[DE-715] 0,000
+[DE-716] 0,000
+[DE-717] Zwischensumme außerhalb der RUBRIK 7
+[DE-718] 0,000
+[DE-719] 0,000
+[DE-720] 0,000
+[DE-721] 0,000
+[DE-722] 0,000
+[DE-723] INSGESAMT
+[DE-724] 0,000
+[DE-725] 0,000
+[DE-726] 0,000
+[DE-727] 0,000
+[DE-728] 0,000
+[DE-729] (heading) 3.2.4.Geschätzter Personalbedarf
+[DE-730] (heading) 3.2.4.1.Finanziert aus dem verabschiedeten Haushalt
+[DE-731] Schätzung in Vollzeitäquivalenten (VZÄ)
+[DE-732] BEWILLIGTE MITTEL
+[DE-733] Jahr
+[DE-734] Jahr
+[DE-735] Jahr
+[DE-736] Jahr
+[DE-737] 2024
+[DE-738] 2025
+[DE-739] 2026
+[DE-740] 2027
+[DE-741]  Planstellen (Beamte und Bedienstete auf Zeit)
+[DE-742] 20 01 02 01 (Zentrale Dienststellen und Vertretungen der Kommission)
+[DE-743] 0
+[DE-744] 0
+[DE-745] 0
+[DE-746] 0
+[DE-747] 20 01 02 03 (EU-Delegationen)
+[DE-748] 0
+[DE-749] 0
+[DE-750] 0
+[DE-751] 0
+[DE-752] 01 01 01 01 (Indirekte Forschung)
+[DE-753] 0
+[DE-754] 0
+[DE-755] 0
+[DE-756] 0
+[DE-757] 01 01 01 11 (Direkte Forschung)
+[DE-758] 0
+[DE-759] 0
+[DE-760] 0
+[DE-761] 0
+[DE-762] Sonstige Haushaltslinien (bitte angeben)
+[DE-763] 0
+[DE-764] 0
+[DE-765] 0
+[DE-766] 0
+[DE-767] • Externes Personal (in VZÄ)
+[DE-768] 20 02 01 (VB und ANS der Globaldotation)
+[DE-769] 0
+[DE-770] 0
+[DE-771] 0
+[DE-772] 0
+[DE-773] 20 02 03 (VB, ÖB, ANS und JPD in den EU-Delegationen)
+[DE-774] 0
+[DE-775] 0
+[DE-776] 0
+[DE-777] 0
+[DE-778] Haushaltslinie administr. Unterstützung [XX.01.YY.YY]
+[DE-779] - in den zentralen Dienststellen
+[DE-780] 0
+[DE-781] 0
+[DE-782] 0
+[DE-783] 0
+[DE-784] - in den EU-Delegationen
+[DE-785] 0
+[DE-786] 0
+[DE-787] 0
+[DE-788] 0
+[DE-789] 01 01 01 02 (VB und ANS – indirekte Forschung)
+[DE-790] 0
+[DE-791] 0
+[DE-792] 0
+[DE-793] 0
+[DE-794] 01 01 01 12 (VB und ANS – direkte Forschung)
+[DE-795] 0
+[DE-796] 0
+[DE-797] 0
+[DE-798] 0
+[DE-799] Sonstige Haushaltslinien (bitte angeben) – Rubrik 7
+[DE-800] 0
+[DE-801] 0
+[DE-802] 0
+[DE-803] 0
+[DE-804] Sonstige Haushaltslinien (bitte angeben) – außerhalb der Rubrik 7
+[DE-805] 0
+[DE-806] 0
+[DE-807] 0
+[DE-808] 0
+[DE-809] INSGESAMT
+[DE-810] 0
+[DE-811] 0
+[DE-812] 0
+[DE-813] 0
+[DE-814] Keine zusätzlichen Ressourcen benötigt. Das derzeitige Team wird die Initiative weiterhin verwalten. Kein zusätzliches Personal benötigt.
+[DE-815] (heading) 3.2.5.Einschätzung der Auswirkungen auf die Investitionen im Zusammenhang mit digitalen Technologien
+[DE-816] Mittel INSGESAMT für Digitales und IT
+[DE-817] Jahr
+[DE-818] Jahr
+[DE-819] Jahr
+[DE-820] Jahr
+[DE-821] MFR 2021-2027 INSGESAMT
+[DE-822] 2024
+[DE-823] 2025
+[DE-824] 2026
+[DE-825] 2027
+[DE-826] RUBRIK 7
+[DE-827] IT-Ausgaben (intern)
+[DE-828] 0,000
+[DE-829] 0,000
+[DE-830] 0,000
+[DE-831] 0,000
+[DE-832] 0,000
+[DE-833] Zwischensumme RUBRIK 7
+[DE-834] 0,000
+[DE-835] 0,000
+[DE-836] 0,000
+[DE-837] 0,000
+[DE-838] 0,000
+[DE-839] Außerhalb der RUBRIK 7
+[DE-840] IT-Ausgaben zur Politikunterstützung für operationelle Programme
+[DE-841] 0,000
+[DE-842] 0,000
+[DE-843] 0,000
+[DE-844] 0,000
+[DE-845] 0,000
+[DE-846] Zwischensumme außerhalb der RUBRIK 7
+[DE-847] 0,000
+[DE-848] 0,000
+[DE-849] 0,000
+[DE-850] 0,000
+[DE-851] 0,000
+[DE-852] INSGESAMT
+[DE-853] 0,000
+[DE-854] 0,000
+[DE-855] 0,000
+[DE-856] 0,000
+[DE-857] 0,000
+[DE-858] (heading) 3.2.6.Vereinbarkeit mit dem derzeitigen Mehrjährigen Finanzrahmen
+[DE-859] Der Vorschlag/Die Initiative
+[DE-860] Keine zusätzlichen Ressourcen benötigt. Das derzeitige Team wird die Initiative weiterhin verwalten.
+[DE-861] (heading) 3.2.7.Beiträge Dritter
+[DE-862] Der Vorschlag/Die Initiative
+[DE-863] Mittel in Mio. EUR (3 Dezimalstellen)
+[DE-864] Jahr 2024
+[DE-865] Jahr 2025
+[DE-866] Jahr 2026
+[DE-867] Jahr 2027
+[DE-868] Insgesamt
+[DE-869] Kofinanzierende Einrichtung
+[DE-870] Kofinanzierung INSGESAMT
+[DE-871] 3.3. Geschätzte Auswirkungen auf die Einnahmen
+[DE-872] in Mio. EUR (3 Dezimalstellen)
+[DE-873] Einnahmenlinie:
+[DE-874] Für das laufende Haushaltsjahr zur Verfügung stehende Mittel
+[DE-875] Auswirkungen des Vorschlags/der Initiative
+[DE-876] Jahr 2024
+[DE-877] Jahr 2025
+[DE-878] Jahr 2026
+[DE-879] Jahr 2027
+[DE-880] Artikel ….
+[DE-881] Bitte geben Sie für die sonstigen zweckgebundenen Einnahmen die betreffende(n) Ausgabenlinie(n) im Haushaltsplan an.
+[DE-882] Sonstige Anmerkungen (bei der Ermittlung der Auswirkungen auf die Einnahmen verwendete Methode/Formel oder weitere Informationen).
+[DE-883] (heading) 4.Digitale Aspekte
+[DE-884] (heading) 4.1.Anforderungen von digitaler Relevanz
+[DE-885] Keine Anforderungen von digitaler Relevanz. Mit dem Vorschlag wird das Klimaziel für 2040 in Rechtsvorschriften festgelegt, wodurch Vorhersehbarkeit und ein klarer Fahrplan für den erforderlichen Übergang geschaffen werden. Er schreibt weder spezifische Strategien oder Maßnahmen vor, noch enthält er Berichtspflichten oder sonstige Anforderungen. Zur Festlegung des Klimaziels für 2040 können keine digitalen Mittel genutzt werden. Mögliche ergänzende Vorschläge zur Überarbeitung verwandter Instrumente oder mögliche neue Vorschläge zur Erreichung der erforderlichen zusätzlichen Treibhausgasemissionsreduktionen können Anforderungen von digitaler Bedeutung umfassen, die dann gegebenenfalls im Rahmen dieser Vorschläge bewertet werden.
+[DE-886] (heading) 4.2.Daten
+[DE-887] Es wurden keine Anforderungen von digitaler Relevanz ermittelt.
+[DE-888] (heading) 4.3.Digitale Lösungen
+[DE-889] Es wurden keine Anforderungen von digitaler Relevanz ermittelt.
+[DE-890] (heading) 4.4.Interoperabilitätsbewertung
+[DE-891] Es wurden keine Anforderungen von digitaler Relevanz ermittelt.
+[DE-892] (heading) 4.5.Unterstützungsmaßnahmen für die digitale Umsetzung
+[DE-893] Es wurden keine Anforderungen von digitaler Relevanz ermittelt.
+
+## FR  http://publications.europa.eu/resource/celex/52025PC0524
+TITLE: 
+[FR-00] (heading) modifiant le règlement (UE) 2021/1119 établissant le cadre requis pour parvenir à la neutralité climatique
+[FR-01] (heading) 1.CONTEXTE DE LA PROPOSITION
+[FR-02] (heading) •Justification et objectifs de la proposition
+[FR-03] Comme le confirme la boussole pour la compétitivité, l’Europe a défini un cadre ambitieux en vue de devenir une économie décarbonée à l’horizon 2050. Elle maintiendra le cap, grâce à un pacte pour une industrie propre, qui vise à faire de l’Union un espace attractif pour l’industrie manufacturière, y compris pour les industries à forte intensité énergétique, et à promouvoir les technologies propres et les nouveaux modèles économiques circulaires, afin d’atteindre les objectifs de décarbonation que l’Union s’est fixés. La mise en œuvre de ces initiatives renforcera également l’indépendance énergétique de l’Union à l’égard des combustibles fossiles importés. Comme l’a souligné Mario Draghi dans son rapport sur l’avenir de la compétitivité européenne, la décarbonation est non seulement un impératif pour notre planète, mais aussi un moteur essentiel de la croissance économique lorsqu’elle est intégrée aux politiques industrielle, commerciale et de concurrence.
+[FR-04] L’Union a fixé ses objectifs climatiques pour 2030 et 2050 dans le règlement (UE) 2021/1119 établissant le cadre requis pour parvenir à la neutralité climatique («loi européenne sur le climat»).
+[FR-05] L’article 4, paragraphe 3, de la loi européenne sur le climat fixe un objectif climatique intermédiaire à l’horizon 2040 afin d’insuffler la dynamique indispensable à la réduction des émissions nettes de gaz à effet de serre à l’échelle de l’Union. L’établissement d’un objectif à l’horizon 2040 offrira aux investisseurs et aux entreprises de l’Union de la prévisibilité et une indication claire de la trajectoire de transition nécessaire, de manière à aiguiller les décisions des entreprises et à lever les verrous de l’investissement privé.
+[FR-06] Le 6 février 2024, la Commission a publié une communication sur l’objectif climatique de l’Union pour 2040, qui fixe une trajectoire entre l’objectif intermédiaire déjà convenu pour 2030 et la neutralité climatique en 2050. Tenant compte de l’avis scientifique du conseil scientifique consultatif européen sur le changement climatique et sur la base d’une analyse d’impact détaillée et d’un rapport sur le budget carbone, la communication propose un objectif recommandé de réduction des émissions nettes de gaz à effet de serre de 90 % pour 2040 par rapport aux niveaux de 1990.
+[FR-07] Cet objectif de 90 % place l’Union sur la trajectoire qui générera globalement le plus d’avantages sur les plans de la compétitivité, de la résilience, de l’indépendance, de l’autonomie et de la transition juste et permettra de garantir que l’Union respecte ses engagements au titre de l’accord de Paris.
+[FR-08] L’Union reconnaît que le changement climatique est une menace existentielle étroitement liée à la sécurité, à la paix et au développement durable dans le monde. Grâce à l’objectif à l’horizon 2040, l’Union maintient le cap de son action pour le climat, tout en poursuivant ses efforts diplomatiques auprès des pays partenaires en vue de réduire les émissions mondiales et de parvenir à la neutralité climatique.
+[FR-09] (heading) •Cohérence avec les dispositions existantes dans le domaine d’action
+[FR-10] L’Union poursuit un ambitieux programme de décarbonation. Le paquet législatif «Ajustement à l’objectif 55» engage l’Union sur une voie qui lui permettra d’atteindre ses objectifs climatiques d’une manière équitable, efficace au regard des coûts et compétitive. La mise en œuvre intégrale du cadre législatif adopté pour atteindre les objectifs en matière de climat et d’énergie à l’horizon 2030 est une condition préalable au maintien de l’Union sur la bonne voie pour réaliser son objectif à l’horizon 2040 en vue de parvenir à la neutralité climatique en 2050.
+[FR-11] Comme le montre l’analyse d’impact accompagnant la communication sur l’objectif climatique pour 2040, la réalisation d’un tel objectif climatique impliquerait des efforts de réduction des émissions de gaz à effet de serre dans tous les secteurs et un renforcement des absorptions, ce que doivent rendre possible un certain nombre de mesures. Toutes les solutions énergétiques à émissions de carbone faibles ou nulles (y compris les énergies renouvelables, le nucléaire, l’efficacité énergétique, le stockage, les capacités de CSC et de CUC, les absorptions de carbone, la géothermie et l’hydroénergie, ainsi que toutes les autres technologies énergétiques «zéro net» actuelles et futures) sont nécessaires pour décarboner le système énergétique d’ici à 2040. Pour donner suite à la définition de l’objectif à l’horizon 2040, et conformément aux réexamens prévus, la Commission élaborera une architecture stratégique pour l’après-2030 tenant compte des principes d'équipe, de neutralité technologique et d’efficacité par rapport aux coûts, renforçant la compétitivité de l’Union, assurant une transition juste et améliorant la durabilité environnementale.
+[FR-12] En concevant cette future architecture, la Commission examinera comment la simplification et les flexibilités entre les différents secteurs pourraient faciliter la réalisation de l’objectif à l’horizon 2040, en favorisant la convergence tout en tenant compte des particularités des États membres. Les nouvelles évolutions technologiques, y compris la technologie spatiale, devraient également être prises en considération. La future architecture devrait aussi refléter les besoins d’investissement et les possibilités en la matière, afin de faire face aux répercussions sociales, économiques et environnementales de la transition. Les mesures visant à mettre en œuvre l’objectif climatique pour 2040 seront guidées par la solidarité et l’équité en vue de garantir une transition juste pour tous les États membres et leurs citoyens.
+[FR-13] Lors de l’élaboration de l’architecture stratégique pour l’après-2030, la Commission réfléchira à un rôle limité des crédits internationaux de haute qualité visés à l’article 6 de l’accord de Paris pour la seconde partie de la décennie 2030-2040. Le rôle et le déploiement spécifiques de ces crédits devraient reposer sur une analyse d’impact approfondie et être soumis à l’élaboration d’une législation de l’Union fixant des critères et des normes d’intégrité solides et élevés, ainsi que des conditions relatives à l’origine, au calendrier et à l’utilisation des crédits en question. La Commission devrait examiner, dans les analyses d’impact sur le cadre pour l’après-2030, l’éventuelle utilisation limitée des crédits internationaux de manière que 3 % des émissions nettes de l’Union en 1990 puissent être comptabilisées aux fins de la réalisation de l’objectif pour 2040. Si le train de mesures pour l’après-2030, tel qu’adopté par les colégislateurs, comportait un pourcentage de crédits différent, la Commission pourrait proposer de modifier la loi sur le climat dans le cadre du réexamen prévu à l’article 11. Ces crédits internationaux ne devraient pas être pris en compte aux fins de la conformité sur le marché européen du carbone. Ces crédits internationaux devraient être comptabilisés sur la base d’une trajectoire linéaire et devraient provenir d’activités crédibles et transformatrices, et soutenir les pays tiers dont les trajectoires de réduction des émissions nettes sont compatibles avec l’objectif de l’accord de Paris consistant à contenir l’élévation de la température moyenne de la planète bien en deçà de 2 °C et à poursuivre les efforts visant à limiter la hausse des températures à 1,5 °C par rapport aux niveaux préindustriels tout en rendant possible et en soutenant la création de chaînes d’approvisionnement «zéro net». Conformément à l’article 6 de l’accord de Paris, l’Union devrait s’entendre avec les pays tiers concernés au sujet du partage des retombées bénéfiques de l’atténuation.
+[FR-14] La future architecture devrait également prévoir des mesures d’incitation, à inclure par exemple à l'occasion de la révision, en 2026, de la directive SEQE, afin d’établir une justification économique pour les absorptions permanentes de carbone au niveau de l’Union (par exemple les émissions biogéniques avec captage et stockage du carbone, ou bioCSC, et le captage direct dans l’air avec stockage du carbone, ou DACCS) aux fins de la compensation des émissions résiduelles des secteurs où il est difficile de réduire les émissions.
+[FR-15] Dans un deuxième temps, la Commission collaborera avec la présidence du Conseil pour finaliser la communication de la CDN, qui comprendra également un chiffre indicatif pour 2035, à la CCNUCC dans la perspective de la COP 30.
+[FR-16] La Commission a également évalué la cohérence de l’initiative avec les objectifs de la loi européenne sur le climat, comme l’exige l’article 6, paragraphe 4, de ladite loi, dans l’analyse d’impact accompagnant la communication sur l’objectif climatique pour 2040.
+[FR-17] (heading) •Cohérence avec les autres politiques de l’Union
+[FR-18] L’initiative est liée à de nombreux autres domaines d’action, étant donné que toutes les actions et politiques de l’Union devraient favoriser la compétition de l’Union et une transition juste vers la neutralité climatique et un avenir durable. Avec la boussole pour la compétitivité et le pacte pour une industrie propre, la Commission a tracé la voie à suivre pour relancer le dynamisme économique dans l’Union grâce à une stratégie de croissance et de prospérité associant climat et compétitivité. Le pacte pour une industrie propre en faveur d’industries compétitives et d’emplois de qualité définit le plan de travail visant à soutenir et à créer les conditions adéquates pour permettre aux entreprises d’atteindre les objectifs communs de décarbonation et de bénéficier du marché mondial des technologies «zéro net», en expansion rapide, qui devrait tripler pour atteindre une valeur annuelle d’environ 600 milliards d’EUR à l’échelle mondiale d’ici à 2030. Pour assurer la compétitivité à long terme de l’industrie de l’Union lors de sa transition vers la neutralité climatique, le pacte pour une industrie propre prévoit plusieurs mesures, dont un nouvel encadrement des aides d’État dans le cadre dudit pacte, la création d’une banque pour la décarbonation de l’industrie, visant à mobiliser jusqu’à 100 milliards d’EUR de financement pour des projets de décarbonation innovants, ainsi qu’un cadre des marchés publics révisé en vue d’appuyer le développement de marchés pilotes pour les technologies et produits propres. Le pacte pour une industrie propre prévoit également des initiatives visant à améliorer l’accès aux matières critiques, à promouvoir des méthodes de production circulaires et à garantir des conditions de concurrence égales pour l’industrie de l’Union. L’innovation joue un rôle central dans tous les efforts consentis, en stimulant le développement et le déploiement de technologies de pointe, en accélérant la transformation industrielle et en permettant aux entreprises de l’Union de jouer un rôle de premier plan dans l’économie mondiale «zéro net». L’Union vise à accroître la production durable et résiliente en Europe et devrait créer les conditions adéquates pour attirer les investissements privés et publics dans l’ensemble de la chaîne de valeur. Ces efforts contribueront au renouveau industriel de l’Union tout en réduisant son empreinte environnementale et en renforçant la résilience de ses chaînes d’approvisionnement.
+[FR-19] Le nouvel encadrement des aides d’État dans le cadre du pacte pour une industrie propre a été publié le 25 juin et simplifie encore la procédure d’octroi par les États membres d’une aide aux industries à forte intensité énergétique et aux secteurs des technologies propres, sans créer de distorsions de concurrence indues. En outre, la Commission est sur la bonne voie pour lancer un projet pilote concernant la future banque pour la décarbonation de l’industrie dès 2025. Ce projet pilote consistera en une mise aux enchères dotée d’un budget de 1 milliard d’EUR qui visera à décarboner la chaleur des procédés industriels et profitera aux entreprises de différents secteurs industriels.
+[FR-20] Une énergie abordable est une condition essentielle pour la compétitivité de notre industrie. Comme le soulignent le rapport Draghi et le pacte pour une industrie propre, la dépendance de l’Europe à l’égard des combustibles fossiles importés est l’une des principales causes expliquant le niveau élevé et la volatilité des prix de l’énergie. La mise en œuvre du plan d’action pour une énergie abordable, qui prévoit une action concertée immédiate pour réduire les coûts de l’énergie, a progressé, notamment avec la création du groupe de travail sur l’union de l’énergie. Les réseaux et les interconnexions sont essentiels au bon fonctionnement du marché de l’électricité de l’Union et à l’accélération du déploiement de l’énergie propre. La Banque européenne d’investissement (BEI), en collaboration avec la Commission, a mis au point de nouveaux produits pour offrir des contre-garanties afin d’intensifier la fabrication de composants de réseau et de stimuler les accords d’achat d’électricité. En 2025, la Commission présentera également une proposition législative relative à un acte visant à accélérer la décarbonation de l’industrie (IDAA), dans le but de favoriser une production compétitive, durable et résiliente dans les industries à forte intensité énergétique de l’Union.
+[FR-21] La réalisation de l’objectif climatique pour 2040 nécessitera un certain nombre d’éléments facilitants, tels que la garantie de la compétitivité de l’industrie européenne, y compris par la simplification, une attention accrue accordée à une transition juste qui ne laisse personne de côté, et une égalité des conditions de concurrence avec les partenaires internationaux, comme le montre la communication sur l’objectif climatique pour 2040. Sur la base de contacts actifs avec les chefs d’entreprise, les partenaires sociaux et la société civile, la Commission a lancé, depuis le début de l’année 2025, un certain nombre de dialogues stratégiques sectoriels avec l’industrie. Parmi les résultats du dialogue stratégique sur l’avenir de l’industrie automobile européenne, les colégislateurs sont parvenus à un accord sur une modification ciblée du règlement sur les normes de CO2 pour les voitures particulières et les camionnettes neuves, qui vise à offrir aux constructeurs automobiles une certaine souplesse pour atteindre leur objectif d’émissions pour 2025 et à maintenir leur capacité d’investissement sur la voie d’une mobilité à émissions nulles. La Commission présentera également une proposition concernant des flottes d’entreprise propres à la fin de l’année 2025. Afin de soutenir la décarbonation des transports tout en favorisant le développement industriel en Europe, la Commission présentera également un plan d’investissement pour des transports durables dans le courant de l’année, qui visera notamment à réduire les risques d’investissement liés à la production et à l’adoption de carburants de substitution durables dans les secteurs où il est difficile de réduire les émissions, y compris l’aviation et le transport par voie d’eau. Afin de préserver la compétitivité de l’industrie sidérurgique et métallurgique de l’Union, la Commission a adopté le plan d’action européen pour l’acier et les métaux, qui comprend des mesures visant à garantir l’accès à une énergie propre et abordable, à prévenir les fuites de carbone, à protéger les capacités industrielles européennes et à promouvoir la circularité des métaux.
+[FR-22] La transition propre doit s’accompagner des possibilités de financement appropriées, qui combineront les mécanismes de soutien existants et des sources de financement nouvelles et innovantes. Le nouvel encadrement des aides d’État dans le cadre du pacte pour une industrie propre permettra de réduire les risques d’investissement liés aux projets de décarbonation et d'attirer des financements privés. La facilité pour la reprise et la résilience, dotée d’un budget de 648 milliards d’EUR, reste un outil important pour financer la transition, avec une moyenne de 42 % du budget total consacrés aux mesures vertes dans tous les États membres. Depuis 2013, le système d’échange de quotas d’émission de l’Union a généré plus de 230 milliards d’EUR de recettes à réinvestir dans des mesures en faveur du climat et de l’énergie, y compris pour traiter les aspects sociaux touchant les ménages à revenus faibles ou moyens. À partir de 2026, le Fonds social pour le climat (FSC) nouvellement créé mettra à disposition 86,7 milliards d’EUR pour soutenir les personnes vulnérables et les microentreprises dans la transition énergétique et la transition dans le domaine des transports. La proposition à venir sur le cadre financier pluriannuel apportera de plus amples précisions sur les financements publics disponibles pour la transition, ainsi que sur les synergies nécessaires avec les investissements privés et les outils financiers innovants.
+[FR-23] Une véritable égalité des conditions de concurrence pour les entreprises en Europe et dans le monde est possible lorsque d’autres pays adoptent leur propre tarification du carbone, ce qui contribue également à relever le niveau mondial d’ambition en matière d’action pour le climat. La task-force de la Commission «Diplomatie internationale des prix et des marchés du carbone» continue de dialoguer avec les pays partenaires et de les aider à mettre en place des marchés du carbone et à élaborer une approche globale de la tarification du carbone. Après la phase transitoire actuelle, le régime définitif du mécanisme d’ajustement carbone aux frontières (MACF) s’appliquera à partir de 2026. En confirmant qu’un prix a été payé pour les émissions de carbone intrinsèques générées lors de la production de certaines marchandises importées dans l’Union, le MACF garantira que le prix du carbone pour les importations est équivalent au prix du carbone applicable à la production au sein de l’Union et que les objectifs climatiques de l’Union ne sont pas compromis. En outre, la communication du 2 juillet sur la mise en œuvre du pacte pour une industrie propre a annoncé des mesures supplémentaires qui réduiront le risque de fuite de carbone pour les exportateurs européens de marchandises couvertes par le MACF.
+[FR-24] Les objectifs du pacte pour une industrie propre consistant à accroire la résilience et la compétitivité de l’Union sont encore renforcés par quatre trains de mesures omnibus sur la simplification, qui sont destinés à réduire la charge administrative pesant sur les entreprises, en particulier les PME. En particulier, l’accord entre le Parlement européen et le Conseil sur la proposition de simplification du MACF comprend un nouveau seuil de minimis qui exemptera 90 % des importateurs des règles du MACF, tout en maintenant l’ambition environnementale, 99 % des émissions totales de CO2 restant couvertes par le MACF.
+[FR-25] (heading) 2.BASE JURIDIQUE, SUBSIDIARITÉ ET PROPORTIONNALITÉ
+[FR-26] (heading) •Base juridique
+[FR-27] La base juridique de la proposition est l’article 192, paragraphe 1, du traité sur le fonctionnement de l’Union européenne (TFUE). Conformément à l’article 191 et à l’article 192, paragraphe 1, du TFUE, l’Union européenne contribue à la poursuite, entre autres, des objectifs suivants: la préservation, la protection et l’amélioration de la qualité de l’environnement, ainsi que la promotion, sur le plan international, de mesures destinées à faire face aux problèmes régionaux ou planétaires de l’environnement, et en particulier la lutte contre le changement climatique.
+[FR-28] (heading) •Subsidiarité (en cas de compétence non exclusive)
+[FR-29] Le changement climatique est un problème transfrontière. Face aux problèmes transfrontières, l’action individuelle des États membres a peu de chances d’aboutir à des résultats optimaux. En revanche, une action coordonnée de l’Union peut efficacement compléter et renforcer les efforts locaux et nationaux. La coordination au niveau européen renforce l’efficacité de l’action pour le climat.
+[FR-30] L’établissement d’un objectif climatique à l’échelle de l’Union pour 2040 aura des incidences pour l’ensemble de son économie. Cet objectif est nécessaire pour orienter un large éventail de politiques de l’Union et des mesures devront être prises à l’échelle de l’Union, au-delà même de la politique climatique. L’action coordonnée permettra de tenir compte des différentes capacités des États membres et des régions et d’utiliser la puissance du marché unique européen comme moteur d’un changement économiquement efficient. En outre, une action climatique coordonnée au niveau de l’Union est importante pour l’action climatique internationale, notamment en vue de définir la contribution déterminée au niveau national de l’Union au titre de l’accord de Paris, qui doit être communiquée à l’automne 2025.
+[FR-31] (heading) •Proportionnalité
+[FR-32] La proposition vise à servir de boussole en définissant plus précisément la voie à suivre pour parvenir à la neutralité climatique. Elle ne prescrit pas d’initiatives, de technologies ni de mesures particulières, laissant aux États membres une certaine marge de manœuvre, compte tenu du cadre réglementaire visant à atteindre les objectifs de réduction des émissions de gaz à effet de serre. Dans le rapport d’analyse d’impact accompagnant la communication sur l’objectif climatique pour 2040, il est conclu qu’une réduction de 90 à 95 % (option 3) serait la mieux proportionnée pour amener l’économie de l’Union à la neutralité climatique d’ici à 2050 et pour que l’Union contribue à l’action mondiale pour le climat conformément aux objectifs de l’accord de Paris en matière de température, consistant à contenir l’élévation des températures bien en deçà de 2 °C par rapport aux niveaux préindustriels et à poursuivre l’action menée pour limiter la hausse des températures à 1,5 °C par rapport aux niveaux préindustriels.
+[FR-33] (heading) •Choix de l’instrument
+[FR-34] L’objectif de la présente initiative est de fixer un objectif intermédiaire en matière de climat à l’échelle de l’Union pour 2040 en vue d’atteindre l’objectif de neutralité climatique d’ici à 2050, comme l’exige l’article 4, paragraphe 3, de la loi européenne sur le climat. Dès lors, l’instrument le plus approprié pour atteindre l’objectif de la proposition est un règlement, suivant la forme de l’instrument législatif existant.
+[FR-35] (heading) 3.RÉSULTATS DES ÉVALUATIONS EX POST, DES CONSULTATIONS DES PARTIES INTÉRESSÉES ET DES ANALYSES D’IMPACT
+[FR-36] (heading) •Consultation des parties intéressées
+[FR-37] L’initiative s’appuie sur le vaste débat auquel a donné lieu la communication sur l’objectif climatique pour 2040. Tant au Parlement européen qu’au Conseil, cette communication a suscité des discussions. En préparant la communication sur l’objectif climatique pour 2040 et l’analyse d’impact qui l’accompagne, la Commission a mené une consultation publique, qui s’est déroulée du 31 mars 2023 au 23 juin 2023. L’initiative s’appuie également sur l’avis du conseil scientifique consultatif européen sur le changement climatique (ESABCC). En juin 2023, le conseil consultatif a publié un avis recommandant que l’Union se fixe, pour 2040, un objectif de réduction des émissions nettes de gaz à effet de serre de l’ordre de 90 à 95 % par rapport à 1990. Il a également adopté un rapport évaluant les progrès accomplis et la cohérence des mesures. En juin 2025, le conseil consultatif a adopté un rapport dans lequel il a réaffirmé sa recommandation de 2023 après l’avoir réexaminée à la lumière de l’évolution du contexte.
+[FR-38] (heading) •Analyse d’impact
+[FR-39] Dans le cadre de la communication sur l’objectif climatique pour 2040, la Commission a réalisé une analyse d’impact détaillée, fournissant une analyse minutieuse de différents niveaux d’émissions nettes de gaz à effet de serre en 2040 et, à cet égard, des trajectoires sectorielles qui permettraient de parvenir à la neutralité climatique entre 2030 et 2050. La Commission a également publié un rapport sur le budget indicatif prévisionnel de l’Union en matière de gaz à effet de serre pour la période 2030-2050, comme l’exige la loi européenne sur le climat.
+[FR-40] L’analyse d’impact couvre tous les secteurs dans lesquels des mesures sont nécessaires pour que l’Union atteigne son objectif de neutralité climatique à l’horizon 2050. Elle s’appuie sur la législation relative au pacte vert et sur les mesures REPowerEU visant à faire face à la crise énergétique.
+[FR-41] Dans l’analyse d’impact, les conséquences de trois options envisageables pour 2040 ont été examinées en détail.
+[FR-42] La principale différence entre ces trois options réside dans le rythme de la transition. L’analyse d’impact a conclu que l’option 3 est la plus efficace pour amener l’Union à la neutralité climatique d’ici à 2050, car elle permet une réduction plus importante des émissions nettes de gaz à effet de serre avant 2040. Elle nécessitera ainsi moins d’efforts supplémentaires après 2040 pour parvenir à des émissions nettes nulles à l’horizon 2050. De plus, l’option 3 aboutit aux émissions cumulées de gaz à effet de serre (le «budget GES») les plus faibles pour l’Union, ce qui en fait la meilleure option sous l’angle de la contribution de l’Union à la limitation du changement climatique et donne à ses partenaires du monde entier l’exemple le plus crédible pour accélérer l’action pour le climat. L’objectif de 90 % recommandé par la Commission représente le seuil minimal pour l’option 3 et le seuil maximal pour l’option 2.
+[FR-43] Le 22 décembre 2023, le comité d’examen de la réglementation a émis un avis positif assorti de réserves, accompagné de recommandations d’amélioration. L’analyse d’impact a été modifiée en conséquence.
+[FR-44] En outre, en mai 2024, la Commission a publié un rapport concernant l’application de la loi européenne sur le climat. Elle y a détaillé les mesures prises depuis l’entrée en vigueur de la loi européenne sur le climat pour accélérer la transition vers la neutralité climatique.
+[FR-45] (heading) •Droits fondamentaux
+[FR-46] La proposition respecte les droits fondamentaux et observe les principes reconnus, en particulier, par la charte des droits fondamentaux de l’Union européenne. Elle contribue en particulier à l’objectif d’un niveau élevé de protection de l’environnement, conformément au principe de développement durable énoncé à l’article 37 de la charte des droits fondamentaux de l’Union européenne.
+[FR-47] (heading) 4.INCIDENCE BUDGÉTAIRE
+[FR-48] Les incidences indirectes sur les budgets des États membres dépendront du choix des politiques et des mesures nationales de réduction des émissions de gaz à effet de serre et des autres mesures d’atténuation, et découleront principalement d’éventuelles propositions complémentaires visant à réviser les instruments connexes ou à en proposer de nouveaux afin de parvenir aux réductions supplémentaires des émissions de gaz à effet de serre qui s’imposent.
+[FR-49] La mise en œuvre de la présente proposition ne nécessitera pas d’augmentation des capacités des services de la Commission, comme indiqué dans la fiche financière et numérique législative jointe en annexe.
+[FR-50] (heading) 5.AUTRES ÉLÉMENTS
+[FR-51] (heading) •Plans de mise en œuvre et modalités de suivi, d’évaluation et d’information
+[FR-52] Pour faire en sorte que l’Union reste sur la bonne voie pour atteindre son objectif de neutralité climatique à l’horizon 2050, il est essentiel que les États membres transmettent des rapports de façon transparente et régulière, que la Commission procède à des évaluations rigoureuses et que des mécanismes de suivi des progrès accomplis soient mis en place. L’initiative ne modifie pas les modalités de suivi des progrès accomplis dans la réalisation des objectifs établis par la loi européenne sur le climat.
+[FR-53] (heading) •Explication détaillée de certaines dispositions de la proposition
+[FR-54] L’article premier contient toutes les propositions de modification de la loi européenne sur le climat, à savoir:
+[FR-55] Article premier – Objet et champ d’application: inclure une référence à l’objectif climatique pour 2040 eu égard au champ d’application de la loi européenne sur le climat.
+[FR-56] Article 4 – Objectifs intermédiaires de l’Union en matière de climat: fixer l’objectif à l’échelle de l’Union pour 2040, à partir de l’analyse d’impact détaillée accompagnant la communication sur l’objectif climatique pour 2040, et en tenant compte des avis scientifiques de l’ESABCC. D’après l’évaluation, réalisée par la Commission à l’échelle de l’Union, de la version finale des plans nationaux en matière d’énergie et de climat (PNEC) mis à jour, l’Union est en bonne voie pour réduire, d’ici à 2030, ses émissions nettes de gaz à effet de serre d’environ 54 % par rapport aux niveaux de 1990, si les États membres mettent pleinement en œuvre les mesures nationales et politiques de l’Union existantes et planifiées. L’Union est donc bien partie pour atteindre l’objectif qu’elle s’est fixé pour 2030, à savoir réduire ses émissions nettes de gaz à effet de serre d’au moins 55 % par rapport à 1990. La Commission a également pris en considération les conclusions tirées des évaluations des progrès réalisées dans le rapport d’étape 2023 sur l’action climatique, les résultats du bilan mondial et les éléments énoncés à l’article 4, paragraphe 5, ainsi que le rapport sur le budget indicatif prévisionnel de l’Union en matière de gaz à effet de serre pour la période 2030-2050. Les émissions nettes de gaz à effet de serre couvertes par l’objectif correspondent aux émissions et absorptions de gaz à effet de serre à l’échelle de l’Union réglementées par le droit de l’Union. La disposition modifiée remplace l’article 4, paragraphes 3 à 5, qui expose le processus ayant abouti à cet amendement. Conformément à l’objectif climatique de l’Union à l’horizon 2030 consistant à réduire d’au moins 55 % les émissions nettes de gaz à effet de serre et au cadre d’action qui y est associé, à la neutralité climatique visée en 2050 et à l’objectif de réduction de 90 % proposé pour 2040, le «budget GES» indicatif qui en résulte pour l’Union, sur la période 2030-2050, est estimé à 16 Gt de CO2 eq, comme expliqué à l’annexe 14 de l’analyse d’impact accompagnant la communication sur l’objectif climatique pour 2040. Ce budget GES se situe dans la fourchette analysée par l’ESABCC à partir de scénarios réalisables compatibles avec un réchauffement planétaire de 1,5 °C.
+[FR-57] (heading) modifiant le règlement (UE) 2021/1119 établissant le cadre requis pour parvenir à la neutralité climatique
+[FR-58] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 192, paragraphe 1,
+[FR-59] vu la proposition de la Commission européenne,
+[FR-60] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-61] vu l'avis du Comité économique et social européen,
+[FR-62] vu l’avis du Comité des régions,
+[FR-63] statuant conformément à la procédure législative ordinaire,
+[FR-64] considérant ce qui suit:
+[FR-65] (heading) Article premier
+[FR-66] Modifications du règlement (UE) 2021/1119
+[FR-67] Le règlement (UE) 2021/1119 est modifié comme suit:
+[FR-68] 1) À l’article 1er, deuxième alinéa, la phrase suivante est ajoutée:
+[FR-69] «Le présent règlement établit en outre un objectif contraignant de l’Union pour 2040.».
+[FR-70] 2) À l’article 4, les paragraphes 3, 4 et 5 sont remplacés par le texte suivant:
+[FR-71] «3. Afin d’atteindre l’objectif de neutralité climatique énoncé à l’article 2, paragraphe 1, l’objectif contraignant de l’Union en matière de climat pour 2040 consiste en une réduction des émissions nettes de gaz à effet de serre (émissions après déduction des absorptions) de 90 % d’ici à 2040 par rapport aux niveaux de 1990.
+[FR-72] 4. Dans la perspective de l’après-2030, la Commission réexamine la législation pertinente de l’Union afin de rendre possible la réalisation de l’objectif énoncé au paragraphe 3 du présent article et de l’objectif de neutralité climatique énoncé à l’article 2, paragraphe 1, et envisage de prendre les mesures nécessaires, selon qu’il convient et à partir d’une analyse d’impact détaillée, conformément aux traités.
+[FR-73] Certaines mesures créant des conditions favorables sont déjà mises en œuvre et leurs effets sont déjà visibles, mais tel n’est pas encore le cas pour toutes. La Commission s’efforce d’accélérer et de renforcer le cadre facilitateur afin de garantir que les conditions sont réunies pour soutenir l’industrie et les citoyens européens tout au long de la transition, dans le plein respect du droit de l’Union.
+[FR-74] Dans le cadre du réexamen visé au premier alinéa, afin de faciliter la réalisation de l’objectif fixé au paragraphe 3 du présent article, la Commission veille à ce que les éléments suivants soient dûment pris en considération dans les propositions législatives:
+[FR-75] (a)à partir de 2036, une éventuelle contribution limitée des crédits internationaux de haute qualité, visés à l’article 6 de l’accord de Paris, à la réalisation de l’objectif pour 2040, correspondant à 3 % des émissions nettes de l’Union en 1990, en vue d’aider l’Union et les pays tiers à réaliser des trajectoires de réduction des émissions nettes de gaz à effet de serre compatibles avec l’objectif de l’accord de Paris consistant à contenir l’élévation de la température moyenne de la planète bien en deçà de 2 °C et à poursuivre les efforts visant à limiter la hausse des températures à 1,5 °C par rapport aux niveaux préindustriels, l’origine, les critères de qualité et les autres conditions relatives à l’acquisition et à l’utilisation de ces crédits étant régis par le droit de l’Union;
+[FR-76] (b)le rôle des absorptions permanentes à l’échelle de l’Union dans le cadre du système d’échange de quotas d’émission de l’Union («SEQE de l’UE») aux fins de la compensation des émissions résiduelles des secteurs où il est difficile de réduire les émissions;
+[FR-77] (c)une plus grande flexibilité entre les secteurs, afin de favoriser la réalisation des objectifs d’une manière efficace par rapport aux coûts;
+[FR-78] (d)la prise en compte du rapport coût-efficacité et du principe de solidarité dans les objectifs et les efforts des États membres pour l’après-2030, à la lumière des circonstances nationales;
+[FR-79] (e)les meilleures données scientifiques disponibles les plus récentes, y compris les derniers rapports du GIEC et du conseil consultatif;
+[FR-80] (f)les incidences sociales, économiques et environnementales;
+[FR-81] (g)les coûts de l’inaction et les avantages de l’action à moyen et long terme;
+[FR-82] (h)la nécessité de faire en sorte que la transition soit juste et socialement équitable pour tous;
+[FR-83] (i)la simplification, la neutralité technologique, le rapport coût-efficacité, l’efficience économique et la sécurité économique;
+[FR-84] (j)l’action pour le climat en tant que moteur de l’investissement et de l’innovation;
+[FR-85] (k)la nécessité de renforcer la compétitivité de l’économie de l’Union à l’échelle mondiale, en particulier celle des petites et moyennes entreprises et des secteurs industriels les plus exposés aux fuites de carbone, de manière à garantir une concurrence loyale;
+[FR-86] (l)les meilleures technologies présentant un bon rapport coût-efficacité, sûres et évolutives disponibles;
+[FR-87] (m)le coût abordable de l’énergie, la sécurité de l’approvisionnement, l’efficacité énergétique et le principe de primauté de l’efficacité énergétique;
+[FR-88] (n)l’équité et la solidarité entre les États membres et au sein de ceux-ci;
+[FR-89] (o)la nécessité de garantir l’efficacité environnementale et une progression dans le temps;
+[FR-90] (p)la nécessité de maintenir, de gérer et de renforcer les puits naturels à long terme, de protéger et de restaurer la biodiversité, ainsi que de tenir compte des incertitudes, notamment celles liées aux effets du changement climatique dans le secteur de l’utilisation des terres;
+[FR-91] (q)les besoins et les possibilités d’investissement, y compris l’accès aux financements publics et privés;
+[FR-92] (r)l’évolution de la situation et les efforts entrepris au niveau international pour atteindre les objectifs à long terme de l’accord de Paris et l’objectif ultime de la CCNUCC, ainsi que l’appui apporté par l’Union à ses partenaires pour faire face au changement climatique et à ses incidences.».
+[FR-93] (heading) Article 2
+[FR-94] Entrée en vigueur
+[FR-95] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l'Union européenne.
+[FR-96] (heading) 1.CADRE DE LA PROPOSITION/DE L'INITIATIVE
+[FR-97] (heading) 1.1.Dénomination de la proposition/de l'initiative
+[FR-98] Proposition de règlement du Parlement européen et du Conseil modifiant le règlement (UE) 2021/1119 établissant le cadre requis pour parvenir à la neutralité climatique
+[FR-99] (heading) 1.2.Domaine(s) politique(s) concerné(s)
+[FR-100] Action pour le climat
+[FR-101] Rubrique 3 Ressources naturelles et environnement
+[FR-102] Titre 9 – Environnement et action pour le climat
+[FR-103] (heading) 1.3.Objectif(s)
+[FR-104] (heading) 1.3.1.Objectif général / objectifs généraux
+[FR-105] La proposition répond à l’obligation de la Commission, énoncée à l’article 4, paragraphe 3, de la loi européenne sur le climat, de présenter une proposition législative afin de modifier ladite loi pour y intégrer l’objectif climatique de l’Union pour 2040.
+[FR-106] (heading) 1.3.2.Objectif(s) spécifique(s)
+[FR-107] Établir l’objectif climatique de l’Union pour 2040
+[FR-108] (heading) 1.3.3.Résultat(s) et incidence(s) attendus
+[FR-109] Préciser les effets que la proposition/l'initiative devrait avoir sur les bénéficiaires/la population visée.
+[FR-110] La proposition donne à l’Union un objectif en matière de climat pour 2040, en vue d’atteindre la neutralité climatique d’ici à 2050. Elle permettra d’éclairer la préparation du cadre pour l’après-2030. Elle ne propose pas de nouvelles mesures, pas plus qu’elle ne fixe de nouveaux objectifs sectoriels. Le cadre pour l’après-2030 déterminera quelles parties intéressées sont concernées.
+[FR-111] (heading) 1.3.4.Indicateurs de performance
+[FR-112] Préciser les indicateurs permettant de suivre l’avancement et les réalisations.
+[FR-113] Niveau de réduction des émissions de gaz à effet de serre dans l’Union [d’après les données transmises au titre du règlement (UE) 2018/1999]
+[FR-114] (heading) 1.4.La proposition/l’initiative porte sur:
+[FR-115]  une action nouvelle
+[FR-116]  une action nouvelle suite à un projet pilote/une action préparatoire
+[FR-117] ✓ la prolongation d’une action existante
+[FR-118]  une fusion ou une réorientation d’une ou de plusieurs actions vers une autre action/une action nouvelle
+[FR-119] (heading) 1.5.Justification(s) de la proposition/de l'initiative
+[FR-120] (heading) 1.5.1.Besoin(s) à satisfaire à court ou à long terme, assorti(s) d’un calendrier détaillé pour la mise en œuvre de l’initiative
+[FR-121] Après l’établissement de l’objectif climatique pour 2040 et conformément aux réexamens prévus dans la législation, une architecture stratégique en matière de climat pour l’après-2030 sera élaborée.
+[FR-122] (heading) 1.5.2.Valeur ajoutée de l’intervention de l’UE (celle-ci peut résulter de différents facteurs, par exemple gains de coordination, sécurité juridique, efficacité accrue, complémentarités, etc.). Aux fins de la présente section, on entend par «valeur ajoutée de l’intervention de l’UE» la valeur découlant de l’intervention de l’UE qui vient s’ajouter à la valeur qui, sans cela, aurait été générée par la seule action des États membres.
+[FR-123] Le changement climatique ne connaît pas de frontières, et ce problème ne saurait être résolu au seul niveau régional ou local. Une action coordonnée de l’Union peut efficacement compléter et renforcer les efforts locaux et nationaux et ainsi renforcer l’action en faveur du climat.
+[FR-124] (heading) 1.5.3.Leçons tirées d'expériences similaires
+[FR-125] L’Union s’est dotée d’un cadre complet de mesures visant à réduire les émissions de gaz à effet de serre. Elle a déjà entamé la modernisation et la transformation de l’économie dans la perspective de la neutralité climatique. En 2023, les émissions totales nettes de gaz à effet de serre étaient inférieures de 37 % à leur niveau de 1990, le PIB ayant augmenté de 68 % au cours de la même période, comme le montre le rapport d’étape 2024 sur l’action climatique de l’UE [COM(2024) 498].
+[FR-126] (heading) 1.5.4.Compatibilité avec le cadre financier pluriannuel et synergies éventuelles avec d’autres instruments appropriés
+[FR-127] La proposition vise à compléter le cadre d’action existant en établissant un objectif en matière de climat pour 2040.
+[FR-128] Elle est également compatible avec le cadre financier pluriannuel 2021-2027.
+[FR-129] (heading) 1.5.5.Évaluation des différentes possibilités de financement disponibles, y compris des possibilités de redéploiement
+[FR-130] -
+[FR-131] (heading) 1.6.Durée de la proposition/de l’initiative et de son incidence financière
+[FR-132]  durée limitée
+[FR-133] ✓ durée illimitée
+[FR-134] (heading) 1.7.Mode(s) d’exécution budgétaire prévu(s)
+[FR-135] ✓ Gestion directe par la Commission
+[FR-136]  Gestion partagée avec les États membres
+[FR-137]  Gestion indirecte en confiant des tâches d’exécution budgétaire:
+[FR-138] Remarques
+[FR-139] L’équipe actuelle continuera à gérer l’initiative. Il n’est pas nécessaire de prévoir des effectifs supplémentaires.
+[FR-140] (heading) 2.MESURES DE GESTION
+[FR-141] (heading) 2.1.Dispositions en matière de suivi et de compte rendu
+[FR-142] La proposition s’inscrit dans la continuité de la loi européenne sur le climat, reposant sur les mêmes évaluations que celles déjà effectuées par la Commission. La loi européenne sur le climat s’appuie sur le solide cadre de transparence concernant les émissions de gaz à effet de serre et sur d’autres informations relatives au climat prévues par le règlement sur la gouvernance de l’union de l’énergie et de l’action pour le climat, plutôt que d’imposer aux États membres des flux de déclaration supplémentaires.
+[FR-143] (heading) 2.2.Système(s) de gestion et de contrôle
+[FR-144] (heading) 2.2.1.Justification du (des) mode(s) d’exécution budgétaire, du (des) mécanisme(s) de mise en œuvre du financement, des modalités de paiement et de la stratégie de contrôle proposée
+[FR-145] Sans objet. La proposition n’a pas pour objectif de mettre en œuvre un programme financier; elle vise à élaborer une politique à long terme. Le mode de gestion, les mécanismes de mise en œuvre du financement, les modalités de paiement et la stratégie de contrôle en matière de taux d’erreur ne sont pas applicables.
+[FR-146] (heading) 2.2.2.Informations sur les risques recensés et sur le(s) système(s) de contrôle interne mis en place pour les atténuer
+[FR-147] Au titre de la loi sur le climat, la Commission évalue régulièrement les progrès accomplis, formulant d’éventuelles recommandations et mesures supplémentaires.
+[FR-148] Il se pourrait que les États membres prennent du retard dans l’exécution des obligations de planification et de communication d’informations qui leur incombent en vertu du règlement sur la gouvernance de l’union de l’énergie et de l’action pour le climat. Grâce aux systèmes existants et bien établis de communication d’informations sur le climat (prévus par le règlement sur le mécanisme de surveillance et intégrés dans le règlement sur la gouvernance), des procédures sont en place pour faire en sorte que les rapports concernant les émissions de gaz à effet de serre arrivent en temps voulu et fassent l’objet d’un contrôle de qualité, que les lacunes puissent être rectifiées et que les États membres manquant à leurs obligations en matière de communication d’informations puissent bénéficier d’une aide.
+[FR-149] (heading) 2.2.3.Estimation et justification du rapport coût/efficacité des contrôles (rapport entre les coûts du contrôle et la valeur des fonds gérés concernés), et évaluation du niveau attendu de risque d’erreur (lors du paiement et lors de la clôture)
+[FR-150] La présente initiative n’entraîne pas de nouveaux contrôles/risques significatifs qui ne seraient pas couverts par un cadre de contrôle interne existant. Aucune mesure spécifique au-delà de l’application du règlement financier n’a été envisagée.
+[FR-151] (heading) 2.3.Mesures de prévention des fraudes et irrégularités
+[FR-152] Aucune mesure spécifique au-delà de l’application du règlement financier n’a été envisagée.
+[FR-153] (heading) 3.INCIDENCE FINANCIÈRE ESTIMÉE DE LA PROPOSITION/DE L'INITIATIVE
+[FR-154] (heading) 3.1.Rubrique(s) du cadre financier pluriannuel et ligne(s) budgétaire(s) de dépenses concernée(s)
+[FR-155] Dans l'ordre des rubriques du cadre financier pluriannuel et des lignes budgétaires.
+[FR-156] Rubrique du cadre financier pluriannuel
+[FR-157] Ligne budgétaire
+[FR-158] Nature de la dépense
+[FR-159] Participation
+[FR-160] Numéro
+[FR-161] CD/CND
+[FR-162] de pays AELE
+[FR-163] de pays candidats et pays candidats potentiels
+[FR-164] d’autres pays tiers
+[FR-165] autres recettes affectées
+[FR-166] 3
+[FR-167] 09 02 03 00
+[FR-168] CD
+[FR-169] OUI
+[FR-170] OUI
+[FR-171] NON
+[FR-172] OUI
+[FR-173] Dans l'ordre des rubriques du cadre financier pluriannuel et des lignes budgétaires.
+[FR-174] Rubrique du cadre financier pluriannuel
+[FR-175] Ligne budgétaire
+[FR-176] Nature de la dépense
+[FR-177] Participation
+[FR-178] Numéro
+[FR-179] CD/CND
+[FR-180] de pays AELE
+[FR-181] de pays candidats et pays candidats potentiels
+[FR-182] d’autres pays tiers
+[FR-183] autres recettes affectées
+[FR-184] [XX.YY.YY.YY]
+[FR-185] CD/CND
+[FR-186] OUI/NON
+[FR-187] OUI/NON
+[FR-188] OUI/NON
+[FR-189] OUI/NON
+[FR-190] [XX.YY.YY.YY]
+[FR-191] CD/CND
+[FR-192] OUI/NON
+[FR-193] OUI/NON
+[FR-194] OUI/NON
+[FR-195] OUI/NON
+[FR-196] [XX.YY.YY.YY]
+[FR-197] CD/CND
+[FR-198] OUI/NON
+[FR-199] OUI/NON
+[FR-200] OUI/NON
+[FR-201] OUI/NON
+[FR-202] (heading) 3.2.Incidence financière estimée de la proposition sur les crédits
+[FR-203] (heading) 3.2.1.Synthèse de l’incidence estimée sur les crédits opérationnels
+[FR-204] (heading) 3.2.1,1.Crédits issus du budget voté
+[FR-205] En Mio EUR (à la 3e décimale)
+[FR-206] Rubrique du cadre financier pluriannuel
+[FR-207] Numéro
+[FR-208] DG: <…….>
+[FR-209] Année
+[FR-210] Année
+[FR-211] Année
+[FR-212] Année
+[FR-213] TOTAL CFP 2021-2027
+[FR-214] 2024
+[FR-215] 2025
+[FR-216] 2026
+[FR-217] 2027
+[FR-218] Crédits opérationnels
+[FR-219] Ligne budgétaire
+[FR-220] Engagements
+[FR-221] (1a)
+[FR-222] 0,000
+[FR-223] Paiements
+[FR-224] (2a)
+[FR-225] 0,000
+[FR-226] Ligne budgétaire
+[FR-227] Engagements
+[FR-228] (1b)
+[FR-229] 0,000
+[FR-230] Paiements
+[FR-231] (2b)
+[FR-232] 0,000
+[FR-233] Crédits de nature administrative financés par l'enveloppe de certains programmes spécifiques
+[FR-234] Ligne budgétaire
+[FR-235] (3)
+[FR-236] 0,000
+[FR-237] TOTAL des crédits
+[FR-238] pour la DG <…….>
+[FR-239] Engagements
+[FR-240] =1a+1b+3
+[FR-241] 0,000
+[FR-242] 0,000
+[FR-243] 0,000
+[FR-244] 0,000
+[FR-245] 0,000
+[FR-246] Paiements
+[FR-247] =2a+2b+3
+[FR-248] 0,000
+[FR-249] 0,000
+[FR-250] 0,000
+[FR-251] 0,000
+[FR-252] 0,000
+[FR-253] Année
+[FR-254] Année
+[FR-255] Année
+[FR-256] Année
+[FR-257] TOTAL CFP 2021-2027
+[FR-258] 2024
+[FR-259] 2025
+[FR-260] 2026
+[FR-261] 2027
+[FR-262] TOTAL des crédits opérationnels
+[FR-263] Engagements
+[FR-264] (4)
+[FR-265] 0,000
+[FR-266] 0,000
+[FR-267] 0,000
+[FR-268] 0,000
+[FR-269] 0,000
+[FR-270] Paiements
+[FR-271] (5)
+[FR-272] 0,000
+[FR-273] 0,000
+[FR-274] 0,000
+[FR-275] 0,000
+[FR-276] 0,000
+[FR-277] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-278] (6)
+[FR-279] 0,000
+[FR-280] 0,000
+[FR-281] 0,000
+[FR-282] 0,000
+[FR-283] 0,000
+[FR-284] TOTAL des crédits pour la RUBRIQUE <….>
+[FR-285] Engagements
+[FR-286] =4+6
+[FR-287] 0,000
+[FR-288] 0,000
+[FR-289] 0,000
+[FR-290] 0,000
+[FR-291] 0,000
+[FR-292] du cadre financier pluriannuel
+[FR-293] Paiements
+[FR-294] =5+6
+[FR-295] 0,000
+[FR-296] 0,000
+[FR-297] 0,000
+[FR-298] 0,000
+[FR-299] 0,000
+[FR-300] Année
+[FR-301] Année
+[FR-302] Année
+[FR-303] Année
+[FR-304] TOTAL CFP 2021-2027
+[FR-305] 2024
+[FR-306] 2025
+[FR-307] 2026
+[FR-308] 2027
+[FR-309] • TOTAL des crédits opérationnels (toutes les rubriques opérationnelles)
+[FR-310] Engagements
+[FR-311] (4)
+[FR-312] 0,000
+[FR-313] 0,000
+[FR-314] 0,000
+[FR-315] 0,000
+[FR-316] 0,000
+[FR-317] Paiements
+[FR-318] (5)
+[FR-319] 0,000
+[FR-320] 0,000
+[FR-321] 0,000
+[FR-322] 0,000
+[FR-323] 0,000
+[FR-324] • TOTAL des crédits de nature administrative financés par l'enveloppe de certains programmes spécifiques (toutes les rubriques opérationnelles)
+[FR-325] (6)
+[FR-326] 0,000
+[FR-327] 0,000
+[FR-328] 0,000
+[FR-329] 0,000
+[FR-330] 0,000
+[FR-331] TOTAL des crédits pour les rubriques 1 à 6
+[FR-332] Engagements
+[FR-333] =4+6
+[FR-334] 0,000
+[FR-335] 0,000
+[FR-336] 0,000
+[FR-337] 0,000
+[FR-338] 0,000
+[FR-339] du cadre financier pluriannuel (Montant de référence)
+[FR-340] Paiements
+[FR-341] =5+6
+[FR-342] 0,000
+[FR-343] 0,000
+[FR-344] 0,000
+[FR-345] 0,000
+[FR-346] 0,000
+[FR-347] Rubrique du cadre financier pluriannuel
+[FR-348] 7
+[FR-349] «Dépenses administratives»
+[FR-350] DG: <…….>
+[FR-351] Année
+[FR-352] Année
+[FR-353] Année
+[FR-354] Année
+[FR-355] TOTAL CFP 2021-2027
+[FR-356] 2024
+[FR-357] 2025
+[FR-358] 2026
+[FR-359] 2027
+[FR-360]  Ressources humaines
+[FR-361] 0,000
+[FR-362] 0,000
+[FR-363] 0,000
+[FR-364] 0,000
+[FR-365] 0,000
+[FR-366]  Autres dépenses administratives
+[FR-367] 0,000
+[FR-368] 0,000
+[FR-369] 0,000
+[FR-370] 0,000
+[FR-371] 0,000
+[FR-372] TOTAL DG <…….>
+[FR-373] Crédits
+[FR-374] 0,000
+[FR-375] 0,000
+[FR-376] 0,000
+[FR-377] 0,000
+[FR-378] 0,000
+[FR-379] DG: <…….>
+[FR-380] Année
+[FR-381] Année
+[FR-382] Année
+[FR-383] Année
+[FR-384] TOTAL CFP 2021-2027
+[FR-385] 2024
+[FR-386] 2025
+[FR-387] 2026
+[FR-388] 2027
+[FR-389]  Ressources humaines
+[FR-390] 0,000
+[FR-391] 0,000
+[FR-392] 0,000
+[FR-393] 0,000
+[FR-394] 0,000
+[FR-395]  Autres dépenses administratives
+[FR-396] 0,000
+[FR-397] 0,000
+[FR-398] 0,000
+[FR-399] 0,000
+[FR-400] 0,000
+[FR-401] TOTAL DG <…….>
+[FR-402] Crédits
+[FR-403] 0,000
+[FR-404] 0,000
+[FR-405] 0,000
+[FR-406] 0,000
+[FR-407] 0,000
+[FR-408] TOTAL des crédits pour la RUBRIQUE 7 du cadre financier pluriannuel
+[FR-409] (Total engagements = Total paiements)
+[FR-410] 0,000
+[FR-411] 0,000
+[FR-412] 0,000
+[FR-413] 0,000
+[FR-414] 0,000
+[FR-415] En Mio EUR (à la 3e décimale)
+[FR-416] Année
+[FR-417] Année
+[FR-418] Année
+[FR-419] Année
+[FR-420] TOTAL CFP 2021-2027
+[FR-421] 2024
+[FR-422] 2025
+[FR-423] 2026
+[FR-424] 2027
+[FR-425] TOTAL des crédits pour les RUBRIQUES 1 à 7
+[FR-426] Engagements
+[FR-427] 0,000
+[FR-428] 0,000
+[FR-429] 0,000
+[FR-430] 0,000
+[FR-431] 0,000
+[FR-432] du cadre financier pluriannuel
+[FR-433] Paiements
+[FR-434] 0,000
+[FR-435] 0,000
+[FR-436] 0,000
+[FR-437] 0,000
+[FR-438] 0,000
+[FR-439] Année
+[FR-440] Année
+[FR-441] Année
+[FR-442] Année
+[FR-443] TOTAL CFP 2021-2027
+[FR-444] 2024
+[FR-445] 2025
+[FR-446] 2026
+[FR-447] 2027
+[FR-448] TOTAL des crédits opérationnels
+[FR-449] Engagements
+[FR-450] (4)
+[FR-451] 0,000
+[FR-452] 0,000
+[FR-453] 0,000
+[FR-454] 0,000
+[FR-455] 0,000
+[FR-456] Paiements
+[FR-457] (5)
+[FR-458] 0,000
+[FR-459] 0,000
+[FR-460] 0,000
+[FR-461] 0,000
+[FR-462] 0,000
+[FR-463] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-464] (6)
+[FR-465] 0,000
+[FR-466] 0,000
+[FR-467] 0,000
+[FR-468] 0,000
+[FR-469] 0,000
+[FR-470] TOTAL des crédits pour la RUBRIQUE <….>
+[FR-471] Engagements
+[FR-472] =4+6
+[FR-473] 0,000
+[FR-474] 0,000
+[FR-475] 0,000
+[FR-476] 0,000
+[FR-477] 0,000
+[FR-478] du cadre financier pluriannuel
+[FR-479] Paiements
+[FR-480] =5+6
+[FR-481] 0,000
+[FR-482] 0,000
+[FR-483] 0,000
+[FR-484] 0,000
+[FR-485] 0,000
+[FR-486] Année
+[FR-487] Année
+[FR-488] Année
+[FR-489] Année
+[FR-490] TOTAL CFP 2021-2027
+[FR-491] 2024
+[FR-492] 2025
+[FR-493] 2026
+[FR-494] 2027
+[FR-495] TOTAL des crédits opérationnels
+[FR-496] Engagements
+[FR-497] (4)
+[FR-498] 0,000
+[FR-499] 0,000
+[FR-500] 0,000
+[FR-501] 0,000
+[FR-502] 0,000
+[FR-503] Paiements
+[FR-504] (5)
+[FR-505] 0,000
+[FR-506] 0,000
+[FR-507] 0,000
+[FR-508] 0,000
+[FR-509] 0,000
+[FR-510] TOTAL des crédits de nature administrative financés par l’enveloppe de certains programmes spécifiques
+[FR-511] (6)
+[FR-512] 0,000
+[FR-513] 0,000
+[FR-514] 0,000
+[FR-515] 0,000
+[FR-516] 0,000
+[FR-517] TOTAL des crédits pour la RUBRIQUE <….>
+[FR-518] Engagements
+[FR-519] =4+6
+[FR-520] 0,000
+[FR-521] 0,000
+[FR-522] 0,000
+[FR-523] 0,000
+[FR-524] 0,000
+[FR-525] du cadre financier pluriannuel
+[FR-526] Paiements
+[FR-527] =5+6
+[FR-528] 0,000
+[FR-529] 0,000
+[FR-530] 0,000
+[FR-531] 0,000
+[FR-532] 0,000
+[FR-533] Année
+[FR-534] Année
+[FR-535] Année
+[FR-536] Année
+[FR-537] TOTAL CFP 2021-2027
+[FR-538] 2024
+[FR-539] 2025
+[FR-540] 2026
+[FR-541] 2027
+[FR-542] • TOTAL des crédits opérationnels (toutes les rubriques opérationnelles)
+[FR-543] Engagements
+[FR-544] (4)
+[FR-545] 0,000
+[FR-546] 0,000
+[FR-547] 0,000
+[FR-548] 0,000
+[FR-549] 0,000
+[FR-550] Paiements
+[FR-551] (5)
+[FR-552] 0,000
+[FR-553] 0,000
+[FR-554] 0,000
+[FR-555] 0,000
+[FR-556] 0,000
+[FR-557] • TOTAL des crédits de nature administrative financés par l'enveloppe de certains programmes spécifiques (toutes les rubriques opérationnelles)
+[FR-558] (6)
+[FR-559] 0,000
+[FR-560] 0,000
+[FR-561] 0,000
+[FR-562] 0,000
+[FR-563] 0,000
+[FR-564] TOTAL des crédits pour les rubriques 1 à 6
+[FR-565] Engagements
+[FR-566] =4+6
+[FR-567] 0,000
+[FR-568] 0,000
+[FR-569] 0,000
+[FR-570] 0,000
+[FR-571] 0,000
+[FR-572] du cadre financier pluriannuel (montant de référence)
+[FR-573] Paiements
+[FR-574] =5+6
+[FR-575] 0,000
+[FR-576] 0,000
+[FR-577] 0,000
+[FR-578] 0,000
+[FR-579] 0,000
+[FR-580] Rubrique du cadre financier pluriannuel
+[FR-581] 7
+[FR-582] «Dépenses administratives»
+[FR-583] En Mio EUR (à la 3e décimale)
+[FR-584] DG: <…….>
+[FR-585] Année
+[FR-586] Année
+[FR-587] Année
+[FR-588] Année
+[FR-589] TOTAL CFP 2021-2027
+[FR-590] 2024
+[FR-591] 2025
+[FR-592] 2026
+[FR-593] 2027
+[FR-594]  Ressources humaines
+[FR-595] 0,000
+[FR-596] 0,000
+[FR-597] 0,000
+[FR-598] 0,000
+[FR-599] 0,000
+[FR-600]  Autres dépenses administratives
+[FR-601] 0,000
+[FR-602] 0,000
+[FR-603] 0,000
+[FR-604] 0,000
+[FR-605] 0,000
+[FR-606] TOTAL DG <…….>
+[FR-607] Crédits
+[FR-608] 0,000
+[FR-609] 0,000
+[FR-610] 0,000
+[FR-611] 0,000
+[FR-612] 0,000
+[FR-613] DG: <…….>
+[FR-614] Année
+[FR-615] Année
+[FR-616] Année
+[FR-617] Année
+[FR-618] TOTAL CFP 2021-2027
+[FR-619] 2024
+[FR-620] 2025
+[FR-621] 2026
+[FR-622] 2027
+[FR-623]  Ressources humaines
+[FR-624] 0,000
+[FR-625] 0,000
+[FR-626] 0,000
+[FR-627] 0,000
+[FR-628] 0,000
+[FR-629]  Autres dépenses administratives
+[FR-630] 0,000
+[FR-631] 0,000
+[FR-632] 0,000
+[FR-633] 0,000
+[FR-634] 0,000
+[FR-635] TOTAL DG <…….>
+[FR-636] Crédits
+[FR-637] 0,000
+[FR-638] 0,000
+[FR-639] 0,000
+[FR-640] 0,000
+[FR-641] 0,000
+[FR-642] TOTAL des crédits pour la RUBRIQUE 7 du cadre financier pluriannuel
+[FR-643] (Total engagements = Total paiements)
+[FR-644] 0,000
+[FR-645] 0,000
+[FR-646] 0,000
+[FR-647] 0,000
+[FR-648] 0,000
+[FR-649] En Mio EUR (à la 3e décimale)
+[FR-650] Année
+[FR-651] Année
+[FR-652] Année
+[FR-653] Année
+[FR-654] TOTAL CFP 2021-2027
+[FR-655] 2024
+[FR-656] 2025
+[FR-657] 2026
+[FR-658] 2027
+[FR-659] TOTAL des crédits pour les RUBRIQUES 1 à 7
+[FR-660] Engagements
+[FR-661] 0,000
+[FR-662] 0,000
+[FR-663] 0,000
+[FR-664] 0,000
+[FR-665] 0,000
+[FR-666] du cadre financier pluriannuel
+[FR-667] Paiements
+[FR-668] 0,000
+[FR-669] 0,000
+[FR-670] 0,000
+[FR-671] 0,000
+[FR-672] 0,000
+[FR-673] (heading) 3.2.3.Synthèse de l’incidence estimée sur les crédits administratifs
+[FR-674] (heading) 3.2.3,1. Crédits issus du budget voté
+[FR-675] CRÉDITS VOTÉS
+[FR-676] Année
+[FR-677] Année
+[FR-678] Année
+[FR-679] Année
+[FR-680] TOTAL 2021-2027
+[FR-681] 2024
+[FR-682] 2025
+[FR-683] 2026
+[FR-684] 2027
+[FR-685] RUBRIQUE 7
+[FR-686] Ressources humaines
+[FR-687] 0,000
+[FR-688] 0,000
+[FR-689] 0,000
+[FR-690] 0,000
+[FR-691] 0,000
+[FR-692] Autres dépenses administratives
+[FR-693] 0,000
+[FR-694] 0,000
+[FR-695] 0,000
+[FR-696] 0,000
+[FR-697] 0,000
+[FR-698] Sous-total RUBRIQUE 7
+[FR-699] 0,000
+[FR-700] 0,000
+[FR-701] 0,000
+[FR-702] 0,000
+[FR-703] 0,000
+[FR-704] Hors RUBRIQUE 7
+[FR-705] Ressources humaines
+[FR-706] 0,000
+[FR-707] 0,000
+[FR-708] 0,000
+[FR-709] 0,000
+[FR-710] 0,000
+[FR-711] Autres dépenses de nature administrative
+[FR-712] 0,000
+[FR-713] 0,000
+[FR-714] 0,000
+[FR-715] 0,000
+[FR-716] 0,000
+[FR-717] Sous-total hors RUBRIQUE 7
+[FR-718] 0,000
+[FR-719] 0,000
+[FR-720] 0,000
+[FR-721] 0,000
+[FR-722] 0,000
+[FR-723] TOTAL
+[FR-724] 0,000
+[FR-725] 0,000
+[FR-726] 0,000
+[FR-727] 0,000
+[FR-728] 0,000
+[FR-729] (heading) 3.2.4.Besoins estimés en ressources humaines
+[FR-730] (heading) 3.2.4,1.Financement sur le budget voté
+[FR-731] Estimation à exprimer en équivalents temps plein (ETP)
+[FR-732] CRÉDITS VOTÉS
+[FR-733] Année
+[FR-734] Année
+[FR-735] Année
+[FR-736] Année
+[FR-737] 2024
+[FR-738] 2025
+[FR-739] 2026
+[FR-740] 2027
+[FR-741]  Emplois du tableau des effectifs (fonctionnaires et agents temporaires)
+[FR-742] 20 01 02 01 (Au siège et dans les bureaux de représentation de la Commission)
+[FR-743] 0
+[FR-744] 0
+[FR-745] 0
+[FR-746] 0
+[FR-747] 20 01 02 03 (Délégations de l’UE)
+[FR-748] 0
+[FR-749] 0
+[FR-750] 0
+[FR-751] 0
+[FR-752] 01 01 01 01 (Recherche indirecte)
+[FR-753] 0
+[FR-754] 0
+[FR-755] 0
+[FR-756] 0
+[FR-757] 01 01 01 11 (Recherche directe)
+[FR-758] 0
+[FR-759] 0
+[FR-760] 0
+[FR-761] 0
+[FR-762] Autres lignes budgétaires (à préciser)
+[FR-763] 0
+[FR-764] 0
+[FR-765] 0
+[FR-766] 0
+[FR-767] • Personnel externe (en ETP)
+[FR-768] 20 02 01 (AC, END de l’«enveloppe globale»)
+[FR-769] 0
+[FR-770] 0
+[FR-771] 0
+[FR-772] 0
+[FR-773] 20 02 03 (AC, AL, END et JPD dans les délégations de l’UE)
+[FR-774] 0
+[FR-775] 0
+[FR-776] 0
+[FR-777] 0
+[FR-778] Ligne d’appui administratif [XX.01.YY.YY]
+[FR-779] - au siège
+[FR-780] 0
+[FR-781] 0
+[FR-782] 0
+[FR-783] 0
+[FR-784] - dans les délégations de l’UE
+[FR-785] 0
+[FR-786] 0
+[FR-787] 0
+[FR-788] 0
+[FR-789] 01 01 01 02 (AC, END - Recherche indirecte)
+[FR-790] 0
+[FR-791] 0
+[FR-792] 0
+[FR-793] 0
+[FR-794] 01 01 01 12 (AC, END - Recherche directe)
+[FR-795] 0
+[FR-796] 0
+[FR-797] 0
+[FR-798] 0
+[FR-799] Autres lignes budgétaires (à préciser) - Rubrique 7
+[FR-800] 0
+[FR-801] 0
+[FR-802] 0
+[FR-803] 0
+[FR-804] Autres lignes budgétaires (à préciser) - Hors rubrique 7
+[FR-805] 0
+[FR-806] 0
+[FR-807] 0
+[FR-808] 0
+[FR-809] TOTAL
+[FR-810] 0
+[FR-811] 0
+[FR-812] 0
+[FR-813] 0
+[FR-814] Aucune ressource supplémentaire nécessaire L’équipe actuelle continuera à gérer l’initiative. Il n’est pas nécessaire de prévoir des effectifs supplémentaires.
+[FR-815] (heading) 3.2.5.Vue d’ensemble de l’incidence estimée sur les investissements liés aux technologies numériques
+[FR-816] TOTAL des crédits numériques et informatiques
+[FR-817] Année
+[FR-818] Année
+[FR-819] Année
+[FR-820] Année
+[FR-821] TOTAL CFP 2021-2027
+[FR-822] 2024
+[FR-823] 2025
+[FR-824] 2026
+[FR-825] 2027
+[FR-826] RUBRIQUE 7
+[FR-827] Dépenses informatiques (institutionnelles)
+[FR-828] 0,000
+[FR-829] 0,000
+[FR-830] 0,000
+[FR-831] 0,000
+[FR-832] 0,000
+[FR-833] Sous-total RUBRIQUE 7
+[FR-834] 0,000
+[FR-835] 0,000
+[FR-836] 0,000
+[FR-837] 0,000
+[FR-838] 0,000
+[FR-839] Hors RUBRIQUE 7
+[FR-840] Dépenses pour les systèmes informatiques soutenant une politique consacrées aux programmes opérationnels
+[FR-841] 0,000
+[FR-842] 0,000
+[FR-843] 0,000
+[FR-844] 0,000
+[FR-845] 0,000
+[FR-846] Sous-total hors RUBRIQUE 7
+[FR-847] 0,000
+[FR-848] 0,000
+[FR-849] 0,000
+[FR-850] 0,000
+[FR-851] 0,000
+[FR-852] TOTAL
+[FR-853] 0,000
+[FR-854] 0,000
+[FR-855] 0,000
+[FR-856] 0,000
+[FR-857] 0,000
+[FR-858] (heading) 3.2.6.Compatibilité avec le cadre financier pluriannuel actuel
+[FR-859] La proposition/l’initiative:
+[FR-860] Aucune ressource supplémentaire nécessaire L’équipe actuelle continuera à gérer l’initiative.
+[FR-861] (heading) 3.2.7.Participation de tiers au financement
+[FR-862] La proposition/l’initiative:
+[FR-863] Crédits en Mio EUR (à la 3e décimale)
+[FR-864] Année 2024
+[FR-865] Année 2025
+[FR-866] Année 2026
+[FR-867] Année 2027
+[FR-868] Total
+[FR-869] Préciser l'organisme de cofinancement
+[FR-870] TOTAL crédits cofinancés
+[FR-871] 3.3. Incidence estimée sur les recettes
+[FR-872] En Mio EUR (à la 3e décimale)
+[FR-873] Ligne budgétaire de recettes:
+[FR-874] Montants inscrits pour l'exercice en cours
+[FR-875] Incidence de la proposition/de l’initiative
+[FR-876] Année 2024
+[FR-877] Année 2025
+[FR-878] Année 2026
+[FR-879] Année 2027
+[FR-880] Article ………….
+[FR-881] Pour les recettes affectées, préciser la(les) ligne(s) budgétaire(s) de dépenses concernée(s).
+[FR-882] Autres remarques (relatives par exemple à la méthode/formule utilisée pour le calcul de l’incidence sur les recettes ou toute autre information).
+[FR-883] (heading) 4.Dimensions numériques
+[FR-884] (heading) 4.1.Exigences pertinentes en matière numérique
+[FR-885] Aucune exigence pertinente en matière numérique. La proposition fixe l’objectif climatique pour 2040 dans la législation, fournissant ainsi une certaine prévisibilité et une indication claire de la trajectoire de transition nécessaire. Elle ne prescrit pas d’initiatives ni de mesures particulières, pas plus qu’elle ne contient d’exigences en matière de communication d’informations ou dans un autre domaine. Il n’est pas possible d’utiliser des moyens numériques pour établir l’objectif climatique pour 2040. Les éventuelles propositions complémentaires visant à réviser les instruments connexes ou à adopter d’éventuels nouveaux instruments en vue de réaliser les réductions supplémentaires des émissions de gaz à effet de serre qui s’imposent peuvent comporter des exigences pertinentes en matière numérique qui, le cas échéant, seront alors évaluées dans le cadre de ces propositions.
+[FR-886] (heading) 4.2.Données
+[FR-887] Aucune exigence pertinente en matière numérique n’a été relevée.
+[FR-888] (heading) 4.3.Solutions numériques
+[FR-889] Aucune exigence pertinente en matière numérique n’a été relevée.
+[FR-890] (heading) 4.4.Évaluation de l’interopérabilité
+[FR-891] Aucune exigence pertinente en matière numérique n’a été relevée.
+[FR-892] (heading) 4.5.Mesures de soutien de la mise en œuvre numérique
+[FR-893] Aucune exigence pertinente en matière numérique n’a été relevée.

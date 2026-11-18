@@ -1,0 +1,973 @@
+# RELEASE celex_52025AE4381
+
+## EN  http://publications.europa.eu/resource/cellar/d29ea3bf-856c-11f1-bf5e-01aa75ed71a1
+TITLE: Opinion of the European Economic and Social Committee – Proposal for a Directive amending Council Directive 98/58/EC and EP and Council Directive 2009/128/EC and repealing Council Directives 82/711/EEC and 85/572/EEC – simplification and strengthening of food and feed safety requirements (COM(2025) 1021 final – 2025/0409 (COD)) – Proposal for a Regulation amending Regulations (EC) No 999/2001, (EC) No 1829/2003, (EC) No 1831/2003, (EC) No 852/2004, (EC) No 853/2004, (EC) No 396/2005, (EC) No 1099/2009, (EC) No 1107/2009, (EU) No 528/2012, (EU) 2017/625 – simplification and strengthening of food and feed safety requirements (COM(2025) 1030 final)
+[EN-00] (heading) Opinion of the European Economic and Social Committee
+[EN-01] (heading) Proposal for a Directive amending Council Directive 98/58/EC and EP and Council Directive 2009/128/EC and repealing Council Directives 82/711/EEC and 85/572/EEC – simplification and strengthening of food and feed safety requirements
+[EN-02] (heading) (COM(2025) 1021 final – 2025/0409 (COD))
+[EN-03] (heading) Proposal for a Regulation amending Regulations (EC) No 999/2001, (EC) No 1829/2003, (EC) No 1831/2003, (EC) No 852/2004, (EC) No 853/2004, (EC) No 396/2005, (EC) No 1099/2009, (EC) No 1107/2009, (EU) No 528/2012, (EU) 2017/625 – simplification and strengthening of food and feed safety requirements
+[EN-04] (heading) (COM(2025) 1030 final)
+[EN-05] Rapporteur:
+[EN-06] Co-rapporteur:
+[EN-07] (heading) 1. RECOMMENDATIONS
+[EN-08] (heading) THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE (EESC)
+[EN-09] 1.1.
+[EN-10] 1.2.
+[EN-11] 1.3.
+[EN-12] 1.4.
+[EN-13] 1.5.
+[EN-14] 1.6.
+[EN-15] 1.7.
+[EN-16] 1.8.
+[EN-17] 1.9.
+[EN-18] 1.10.
+[EN-19] 1.11.
+[EN-20] 1.12.
+[EN-21] 1.13.
+[EN-22] 1.14.
+[EN-23] 1.15.
+[EN-24] 1.16.
+[EN-25] (heading) 2. EXPLANATORY NOTES
+[EN-26] (heading) Arguments in support of recommendation 1.1-1.3
+[EN-27] 2.1.
+[EN-28] 2.2.
+[EN-29] (heading) Arguments in support of recommendation 1.4
+[EN-30] 2.3.
+[EN-31] 2.4.
+[EN-32] (heading) Arguments in support of recommendations 1.5 and 1.6
+[EN-33] 2.5.
+[EN-34] (heading) Arguments in support of recommendation 1.7
+[EN-35] 2.6.
+[EN-36] (heading) Arguments in support of recommendation 1.8
+[EN-37] 2.7.
+[EN-38] 2.8.
+[EN-39] 2.9.
+[EN-40] 2.10.
+[EN-41] 2.11.
+[EN-42] (heading) Arguments in support of recommendation 1.10
+[EN-43] 2.12.
+[EN-44] 2.13.
+[EN-45] (heading) Arguments in support of recommendations 1.8 and 1.9
+[EN-46] 2.14.
+[EN-47] (heading) Arguments in support of recommendation 1.18
+[EN-48] 2.15.
+[EN-49] (heading) Arguments in support of recommendation 1.11
+[EN-50] 2.16.
+[EN-51] (heading) Arguments in support of recommendation 1.13
+[EN-52] 2.17.
+[EN-53] (heading) Arguments in support of recommendation 1.15
+[EN-54] 2.18.
+[EN-55] (heading) Arguments in support of recommendation 1.16
+[EN-56] 2.19.
+[EN-57] (heading) Arguments in support of recommendation 1.17
+[EN-58] 2.20.
+[EN-59] (heading) 3. PROPOSED AMENDMENTS TO THE LEGISLATIVE PROPOSAL OF THE EUROPEAN COMMISSION
+[EN-60] (heading) Amendment 1
+[EN-61] (heading) linked to recommendation 1.15
+[EN-62] Article 1(2) of COM(2025) 1030 final, modifying Article 3 of Regulation (EC) No 1107/2009
+[EN-63] (2) Article 3 is amended as follows:
+[EN-64] (2) Article 3 is amended as follows:
+[EN-65] (c)
+[EN-66] the following point 35 is added:
+[EN-67] (c)
+[EN-68] the following point 35 is added:
+[EN-69] ‘35.
+[EN-70] ‘biocontrol substance’ means:
+[EN-71] ‘35.
+[EN-72] “biocontrol substance” means:
+[EN-73] (a)
+[EN-74] micro-organisms,
+[EN-75] (a)
+[EN-76] micro-organisms,
+[EN-77] (b)
+[EN-78] inorganic substances as occurring in nature, with the exception of heavy metals and their salts or
+[EN-79] (b)
+[EN-80] inorganic substances as occurring in nature, or
+[EN-81] (c)
+[EN-82] substances of biological origin or produced synthetically that are functionally identical and structurally similar to them.’;
+[EN-83] (c)
+[EN-84] substances of biological origin or produced synthetically that are functionally identical and structurally similar to them.’;
+[EN-85] (heading) Reason
+[EN-86] (heading) Biocontrol definition
+[EN-87] The definition of ‘biocontrol substance’ must include heavy metals such as copper, which are essential for organic production and for other forms of agriculture.
+[EN-88] (heading) Amendment 2
+[EN-89] (heading) linked to recommendation 1.7
+[EN-90] Amendment to Article 1(2) of COM(2025) 1021 final, modifying Article 9 of Directive 2009/128/EC
+[EN-91] (2) Article 9 is amended as follows:
+[EN-92] (2) Article 9 is amended as follows:
+[EN-93] a.
+[EN-94] in paragraph 1, the following new subparagraph is added:
+[EN-95] a.
+[EN-96] paragraph 1 is replaced by the following:
+[EN-97] ‘The prohibition provided for in the first subparagraph may only be derogated from in accordance with paragraphs 2 to 6 of this Article or with Article 9a.’
+[EN-98] b.
+[EN-99] in paragraph 2, the first sentence of the first subparagraph is replaced by the following:
+[EN-100] b.
+[EN-101] in paragraph 2, the first sentence of the first subparagraph is replaced by the following:
+[EN-102] ‘2. By way of derogation from paragraph 1, aerial spraying may be allowed in special cases provided the following conditions are met:’;
+[EN-103] ‘2. Drone-spraying may be permitted provided the following conditions are met:’
+[EN-104] c.
+[EN-105] in paragraph 2, point (a) is replaced by the following:
+[EN-106] ‘(a)
+[EN-107] it poses a lower risk to human health and the environment as compared with land-based application of pesticides, in accordance with Article 9a(2);
+[EN-108] (heading) Reason
+[EN-109] Directive 2009/128/EC currently stipulates that Member States are to ensure that aerial spraying is prohibited (Article 9(1)) but provides for derogations in special cases (Article 9(2)).
+[EN-110] Since the adoption of Directive 2009/128/EC, aerial spraying technology has evolved significantly. Recent analyses highlight the development of advanced drone systems equipped with precision application and sensor-based control, enabling improved accuracy and efficiency while reducing chemical inputs. As demonstrated in the study entitled A review of drone technology and operation processes in agricultural crop spraying1 , the use of drones has made it possible to reduce water and chemical consumption, in some cases maintaining effectiveness with a reduction of up to 30 % in pesticide dosage. In addition to these demonstrated technical efficiencies, recent reports2 indicate that drones are increasingly being used by European farmers for data-driven decision-making related to soil conditions, crop health and resource management. Taken together, these developments support the need to allow aerial spraying by 2026 in order to reflect technological progress and the current operational realities of European agriculture.
+[EN-111] Furthermore, in accordance with the principles enshrined in Article 5 of the Treaty on European Union (TEU), particularly the principles of subsidiarity and proportionality, the European Union is to act only where the objectives of a proposed measure cannot be sufficiently achieved by the Member States at national, regional or local level, and where such action would be more effective. Consequently, in cases where alternative methods of pesticide application, such as aerial or land-based spraying, yield equivalent outcomes in terms of human health and environmental protection, the principle of subsidiarity dictates that the choice of method should remain with the farmers themselves. Therefore, when outcomes are equivalent, it is both legally and policy-wise justified to grant farmers the autonomy to determine the method of pesticide application best suited to their circumstances, in accordance with the new Article 9a(2).
+[EN-112] (heading) Amendment 3
+[EN-113] (heading) linked to recommendation 1.7
+[EN-114] Article 1(3) of COM(2025) 1021 final, adding a new Article 9a to Directive 2009/128/EC
+[EN-115] 1.
+[EN-116] By way of further derogation from Article 9(1), Member States may, in the case of professional users, exempt from the prohibition laid down in that Article, the aerial spraying of pesticides by unmanned aircraft systems identified pursuant to paragraph 2.[...]
+[EN-117] 1.
+[EN-118] Member States may, in the case of professional users, exempt from the conditions laid down in that Article, the aerial spraying of pesticides by unmanned aircraft systems identified pursuant to Article 9 paragraph 2. [...]
+[EN-119] 2.
+[EN-120] The Commission shall adopt a delegated act in accordance with Article 20a supplementing this Directive to identify the types of unmanned aircraft systems that have lower or equal risks compared to the risks arising from land-based application equipment for the same use.
+[EN-121] 2.
+[EN-122] The Commission shall adopt a delegated act in accordance with Article 20a supplementing this Directive to identify the types of unmanned aircraft systems that have lower or equal risks compared to the risks arising from land-based application equipment for the same use. Particular attention is needed when evaluating the risk of pesticide spray drift onto adjoining land, rivers or natural areas, and onto the property of non-farming rural dwellers. Farmers and contractors shall be allowed to use drones provided that they are officially certified as qualified to carry this out.
+[EN-123] (heading) Reason
+[EN-124] Ensuring health and safety and the protection of the environment when using drones to spray pesticides is essential, especially with regard to workers that work close to pesticide application.
+[EN-125] (heading) Amendment 4
+[EN-126] Article 1(4) of COM(2025) 1030 final, modifying Article 5 of Regulation 1107/2009
+[EN-127] (4) Article 5 is replaced by the following:
+[EN-128] (4) Article 5 is replaced by the following:
+[EN-129] (heading) ‘Article 5
+[EN-130] (heading) ‘Article 5
+[EN-131] (a)
+[EN-132] active substances that are identified as candidates for substitution in accordance with Article 24;
+[EN-133] (a)
+[EN-134] active substances that are identified as candidates for substitution in accordance with Article 24;
+[EN-135] (b)
+[EN-136] active substances that are approved under Article 4(7); or
+[EN-137] (b)
+[EN-138] active substances that are approved under Article 4(7); or
+[EN-139] (c)
+[EN-140] active substances for which a limited period of approval is set in accordance with Article 6 (j) in particular in the light of relevant uncertainties emerging from the risk assessment including as a result of data gaps.’
+[EN-141] (c)
+[EN-142] active substances for which a limited period of approval is set , the length of which is to be recommended by the authority in accordance with Article 6 (j) in particular in the light of relevant uncertainties and critical areas of concern emerging from the risk assessment including as a result of data gaps and for substances with mutagenic, carcinogenic, or reprotoxic properties as well as endocrine disruptors that may cause adverse effects in humans and in non-target organisms .
+[EN-143] (heading) Reason
+[EN-144] The Commission proposes changes to Regulation (EC) 1107/2009 that would reverse the current approach of periodic approvals, making unlimited approval of active substances for plant protection products the rule. As exposure to chemicals and pesticides is among the most dangerous occupational hazards to agri-food workers, and the periodic reviews have been seen as a regulatory tool to ensure independent and thorough scrutiny, taking evolving scientific evidence into account. Moreover, even with the strengthened role of EFSA in raising the need for targeted reassessment the proposed targeted reassessment risk will likely not be sufficient to balance this out as the provision still grants the Commission broad discretion rather than obligating it to act based on the latest scientific information or on requests from Member States. The amendments are proposing a more risk-based and targeted approach to the approval and renewal of active substances, very much in line with the precautionary principle, which would narrow the scope of substances with unlimited approval to low-risk substances.
+[EN-145] (heading) Amendment 5
+[EN-146] Article 1(9) of COM(2025) 1030 final, modifying Article 14 of Regulation 1107/2009
+[EN-147] (9) Article 14 is replaced by the following:
+[EN-148] (9) Article 14 is replaced by the following:
+[EN-149] (heading) ‘Article 14
+[EN-150] (heading) ‘Article 14
+[EN-151] 1. […]
+[EN-152] 1. […]
+[EN-153] 2. The renewal of approval of active substances shall be for an unlimited period, except for:
+[EN-154] 2. The renewal of approval of active substances shall be for an unlimited period, except for:
+[EN-155] (a)
+[EN-156] active substances that are approved as candidates for substitution in accordance with Article 24,
+[EN-157] (a)
+[EN-158] active substances that are approved as candidates for substitution in accordance with Article 24,
+[EN-159] (b)
+[EN-160] active substances whose approvals are renewed under Article 4(7); or
+[EN-161] (b)
+[EN-162] active substances whose approvals are renewed under Article 4(7); or
+[EN-163] (c)
+[EN-164] active substances for which a limited period of renewal is set in accordance with Article 6 (j) in particular in the light of relevant uncertainties emerging from the risk assessment including as a result of data gaps. ’;
+[EN-165] (c)
+[EN-166] active substances for which a limited period of approval is set , the length of which is to be recommended by the authority in accordance with Article 6 (j) in particular in the light of relevant uncertainties and critical areas of concern emerging from the risk assessment including as a result of data gaps and for substances with mutagenic, carcinogenic, or reprotoxic properties as well as endocrine disruptors that may cause adverse effects in humans and in non-target organisms .
+[EN-167] (heading) Reason
+[EN-168] Same reason as for Amendment 4.
+[EN-169] (heading) Amendment 6
+[EN-170] (heading) linked to recommendation 1.8
+[EN-171] Article 1(11) of COM(2025) 1030 final, adding a new Article 18a to Regulation 1107/2009
+[EN-172] 1.
+[EN-173] The Commission may initiate a targeted reassessment of the approval of active substances at any time, to verify whether certain approval criteria or specific aspects thereof are, in the light of current scientific and technical knowledge still met.
+[EN-174] 1.
+[EN-175] The Commission may initiate a targeted reassessment of the approval of active substances at any time, to verify whether certain approval criteria or specific aspects thereof are, in the light of current scientific and technical knowledge still met.
+[EN-176] (heading) Reason
+[EN-177] The European Food Safety Authority should also be involved to ensure transparency and broaden the scope of the assessment.
+[EN-178] (heading) Amendment 7
+[EN-179] (heading) linked to recommendation 1.8
+[EN-180] Article 1(13) of COM(2025) 1030 final, modifying Article 20(2) of Regulation 1107/2009
+[EN-181] 2. The Regulation referred to in paragraph 1 shall provide for a maximum grace period that the Member States may set when withdrawing or amending authorisations for plant protection products as a result of that Regulation. That maximum grace period shall normally not exceed 6 months for the sale and distribution, and in addition a maximum of one year for the disposal, storage, and use of existing stocks of the plant protection products concerned. In case there are no other available reasonable means to plant protection products containing the active substances concerned, the maximum grace period should not exceed one year for the sale and distribution, and in addition a maximum of two years for the disposal, storage, and use of existing stocks of the plant protection products concerned. In case of immediate and serious concerns for human health or animal health or the environment that led to withdrawal on non-renewal of the approval, the Regulation referred to in paragraph 1 shall provide that the Member States may not set a grace period.
+[EN-182] 2. The Regulation referred to in paragraph 1 shall provide for a maximum grace period that the Member States may set when withdrawing or amending authorisations for plant protection products as a result of that regulation. That maximum grace period shall normally not exceed 6 months for the sale and distribution, and in addition a maximum of one year for disposal, storage and use of existing stocks of the plant protection products concerned. In case there are no other available reasonable means to plant protection products containing the active substance concerned, the maximum grace period should not exceed one year for the sale and distribution, and in addition a maximum of two years for the disposal, storage, and use of existing stocks of the plant protection products concerned. The Member States may consult the European Food Safety Authority for its opinion on the granting of a grace period as part of the risk assessment process. In case of immediate and serious concerns, or where the active substance does not meet approval criteria related to human health or environmental protection, leading to withdrawal or non-renewal of the approval, the Regulation referred to in paragraph 1 shall provide that the Member States may not set a grace period.
+[EN-183] (heading) Reason
+[EN-184] It is important to get an independent expert opinion when deciding on the appropriateness of a grace period.
+[EN-185] (heading) Amendment 8
+[EN-186] (heading) linked to recommendation 1.10
+[EN-187] Article 1(33)(d) of COM(2025) 1030 final, modifying Article 51(9) of Regulation 1107/2009
+[EN-188] 9. detailed rules for the implementation of this Article 51 may be established in accordance with the procedure referred to in Article 79(3)
+[EN-189] 9. detailed rules for the implementation of this Article 51 shall be established in accordance with the procedure referred to in Article 79(3)
+[EN-190] (heading) Reason
+[EN-191] This Article needs to be strengthened by replacing the word ‘may’ with the word ‘shall’.
+[EN-192] (heading) Amendment 9
+[EN-193] (heading) linked to recommendation 1.16
+[EN-194] Amendment to Article 1(16) of COM(2025) 1030 final, modifying Regulation (EC) No 1107/2009
+[EN-195] (16a) Article 24 (Candidates for substitution)
+[EN-196] 3. Before withdrawing or not renewing the approval of an active substance approved as a candidate for substitution, the Commission shall assess whether alternative substances or methods are available that provide an equivalent level of effectiveness and are economically viable for farmers, while ensuring a high level of protection of human health and the environment. Substitution must not create new dependencies or risks .
+[EN-197] (heading) Reason
+[EN-198] In order to ensure food security in Europe, farmers must have all possible substances to protect their crops from pests and adverse weather conditions.
+[EN-199] (heading) Amendment 10
+[EN-200] Article 1(17) of COM(2025) 1030 final, inserting new Article 27a of Regulation 1107/2009
+[EN-201] (17)
+[EN-202] a new Article 27a is inserted:
+[EN-203] (17)
+[EN-204] a new Article 27a is inserted:
+[EN-205] (heading) ‘Article 27a
+[EN-206] (heading) ‘Article 27a
+[EN-207] 1. For all active substances approved at the latest on (…) [OP please insert the date of entry into force of this Regulation], approvals shall be deemed unlimited in time, except for:
+[EN-208] 1. For all active substances approved at the latest on (…) [OP please insert the date of entry into force of this Regulation], approvals shall be deemed unlimited in time, except for:
+[EN-209] (a)
+[EN-210] active substances identified as candidates for substitution in accordance with Article 24;
+[EN-211] (a)
+[EN-212] active substances identified as candidates for substitution in accordance with Article 24;
+[EN-213] (b)
+[EN-214] active substances approved under Article 4(7);
+[EN-215] (b)
+[EN-216] active substances approved under Article 4(7);
+[EN-217] (c)
+[EN-218] active substances for which the submission of an application for renewal under Article 15(1) was required before [OP: please insert the date of entry into force of this Regulation] but was not submitted before the deadline referred to in Article 15(1);
+[EN-219] (c)
+[EN-220] active substances for which the submission of an application for renewal under Article 15(1) was required before [OP: please insert the date of entry into force of this Regulation] but was not submitted before the deadline referred to in Article 15(1);
+[EN-221] (d)
+[EN-222] active substances for which a procedure for the renewal of approval is ongoing on [OP: please insert the date of entry into force of this Regulation].
+[EN-223] (d)
+[EN-224] active substances for which a procedure for the renewal of approval is ongoing on [OP: please insert the date of entry into force of this Regulation].
+[EN-225] (e)
+[EN-226] active substances for which a limited period of approval is set, the length of which is to be recommended by the authority in accordance with Article 6 (j) in particular in the light of relevant uncertainties and critical areas of concern emerging from the risk assessment including as a result of data gaps and for substances with mutagenic, carcinogenic, or reprotoxic properties as well as endocrine disruptors that may cause adverse effects in humans and in non-target organisms.
+[EN-227] (heading) Reason
+[EN-228] Same reason as for Amendment 4.
+[EN-229] (heading) Amendment 11
+[EN-230] (heading) linked to recommendation 1.10
+[EN-231] Article 1(24) of COM(2025) 1030 final, modifying Article 40 of Regulation 1107/2009
+[EN-232] (24) Article 40 is replaced by the following:
+[EN-233] (24) Article 40 is replaced by the following:
+[EN-234] (heading) Article 40
+[EN-235] (heading) Article 40
+[EN-236] 1. The holder of an authorisation granted in accordance with Article 29 may apply for an authorisation for the same plant protection product, the same use and under comparable agricultural practices in another Member State under the mutual recognition procedure , provided for in this subsection, in the following cases:
+[EN-237] 1. When an authorisation for a PPP is granted to an applicant by a Member State in accordance with Article 29 , that authorisation for the same plant protection product, the same use and under comparable agricultural practices is automatically granted to all Member State s of the same zone under the mutual recognition procedure . By way of derogation, automatic mutual recognition is granted in the following cases:
+[EN-238] (a)
+[EN-239] the authorisation was granted by a Member State (reference Member State) which belongs to the same zone and the authorised plant protection product is placed on the market in the reference Member State;
+[EN-240] (a)
+[EN-241] the authorisation was granted by a Member State for use in greenhouses, as post-harvest treatment, for treatment of empty rooms or containers used for storing plant or plant products, for seed treatment, for uses that are solely and explicitly needed in order to apply the provisions of Regulation (EU) 2016/2031 or for plant protection products containing as active substances only biocontrol active substances regardless of the zone to which the reference Member State belongs and the authorised plant protection product is placed on the market in the reference Member State.
+[EN-242] (b)
+[EN-243] the authorisation was granted by a Member State (reference Member State) which belongs to a different zone provided that the authorisation for which the application was made is not used for the purpose of mutual recognition in another Member State within the same zone and the authorised plant protection product is placed on the market in the reference Member State;
+[EN-244] (b)
+[EN-245] in the case of seed treatment, automatic mutual recognition will be granted if the plant protection product is authorised in at least one Member State for seed treatment in professional facilities.
+[EN-246] (c)
+[EN-247] the authorisation was granted by a Member State for use in greenhouses, as post-harvest treatment, for treatment of empty rooms or containers used for storing plant or plant products, for seed treatment, for uses that are solely and explicitly needed in order to apply the provisions of Regulation (EU) 2016/2031 or for plant protection products containing as active substances only biocontrol active substances regardless of the zone to which the reference Member State belongs and the authorised plant protection product is placed on the market in the reference Member State.
+[EN-248] (c)
+[EN-249] in all cases, the minimal environmental and health standards to be respected should be the same in all Member States in order for this automatic mutual recognition to be granted.
+[EN-250] 1 bis. In the case where a product has been approved for seed treatment in one country, it may be marketed in the other member states provided that the applicant specifies all member states that they wish to market their product under the same label while allowing Member States to restrict or refuse authorisation where justified by specific environmental or health conditions.
+[EN-251] (heading) Reason
+[EN-252] (heading) Automatic mutual recognition
+[EN-253] It is necessary to introduce a provision so that a product authorised in one Member State is automatically authorised in all countries within the same climatic zone. Introducing an automatic recognition mechanism for derogations granted by individual Member States would ensure:
+[EN-254] (1)
+[EN-255] Greater regulatory coherence and a level playing field for farmers: if a PPP is authorised in one Member State, there is no technical reason to impede farmers of other Member States to use such a PPP.
+[EN-256] (2)
+[EN-257] Administrative simplification: eliminating the need for the applicant to request authorisations in each Member State would reduce the bureaucratic burden for both national authorities and economic operators.
+[EN-258] Rapid response to plant health emergencies: automatic sharing of authorisations would allow timely and coordinated action, essential to prevent or contain the spread of transboundary plant diseases or infestations.
+[EN-259] (heading) Amendment 12
+[EN-260] (heading) linked to recommendation 1.10
+[EN-261] Article 1(31) of COM(2025) 1030 final, modifying Article 46 of Regulation 1107/2009
+[EN-262] 2. Where a Member State withdraws or amends an authorisation or does not renew it for other reasons than those referred to in paragraph 1, it may set a grace period that shall not exceed 6 months for the sale and the distribution and an additional maximum of 1 year for the disposal, storage, and use of existing stocks of the plant protection products concerned).’;
+[EN-263] 2. Where a Member State withdraws or amends an authorisation or does not renew it for other reasons than those referred to in paragraph 1, it may set a grace period that shall not exceed 6 months for the sale and the distribution and an additional maximum of 1 year for the disposal, storage, and use of existing stocks of the plant protection products concerned).’;
+[EN-264] (heading) Reason
+[EN-265] (heading) Grace periods for sowing
+[EN-266] There is lack of clarity and consistency in current EU legislation regarding the use of seed stocks after the withdrawal of plant protection product (PPP) authorisations. As sowing and harvest timings vary across crops and Member States, the absence of defined grace periods creates uncertainty for seed companies and farmers.
+[EN-267] (heading) Amendment 13
+[EN-268] (heading) linked to recommendation 1.10
+[EN-269] Article 1(32) of COM(2025) 1030 final, modifying Article 49 of Regulation 1107/2009,
+[EN-270] Remove point 1 Article 49
+[EN-271] (32) Article 49 is replaced by the following:
+[EN-272] (32) Article 49 is replaced by the following:
+[EN-273] 1. The treatment of seeds and plant reproductive material with plant protection products as well as the sowing of the treated seeds and plant reproductive material constitutes a use of a plant protection product.
+[EN-274] (heading) Reason
+[EN-275] This modification introduces more complexity for operators instead of simplification.
+[EN-276] Since the sowing of the treated seeds constitutes a use of a plant protection product, farmers who sow this seed, as well as sowing service companies, will be required to undergo training and certification on plant protection products and renew this training periodically. Furthermore, national authorities will be required to maintain official oversight. There is no real reason to modify the rules on this matter, and moreover, it does not simplify the current rules; on the contrary, it adds bureaucratic requirements for those involved in sowing.
+[EN-277] (heading) Amendment 14
+[EN-278] (heading) linked to recommendation 1.10
+[EN-279] Article 1(32) of COM(2025) 1030 final, modifying Article 49 of Regulation 1107/2009
+[EN-280] 6. Without prejudice to other Union legislation concerning the labelling of seeds and plant reproductive material, the label and documents accompanying the treated seeds and plant reproductive material shall include the name of the plant protection product with which they were treated, its authorisation number and the Member State which authorised it, the name(s) of the active substance(s) in that product, standard phrases for safety precautions as provided for in Regulation (EC) No 1272/2008 and, where applicable, risk mitigation measures set out in the authorisation for that product.
+[EN-281] 6. Without prejudice to other Union legislation concerning the labelling of seeds and plant reproductive material, the label or documents accompanying the treated seeds and plant reproductive material shall include the name of the plant protection product with which they were treated, its authorisation number and the Member State which authorised it, the name(s) of the active substance(s) in that product, standard phrases for safety precautions which are relevant for the treated seeds, as provided for in Regulation (EC) No 1272/2008 and, where applicable, risk mitigation measures relevant for the treated seeds set out in the authorisation for that product.
+[EN-282] (heading) Reason
+[EN-283] Explained in point 2.16.
+[EN-284] (heading) Amendment 15
+[EN-285] (heading) linked to recommendation 1.10
+[EN-286] Amendment to Article 1 of COM(2025) 1030 final, modifying Regulation (EC) No 1107/2009
+[EN-287] Paragraph (33a) is added to Article 1 of COM(2025) 1030
+[EN-288] (33a). Article 53 is amended as follows:
+[EN-289] a.
+[EN-290] A new paragraph 1a is added:
+[EN-291] 1a. Following the notification by the Member State requesting authorisation for a limited and controlled emergency use, the Commission shall adopt a decision, in accordance with the regulatory procedure referred to in Article 79(3), making the same derogation use automatically applicable in all Member States belonging to the same zone as the Member State requesting the authorisation, provided that they are also concerned by the same kind of limited and controlled emergency.
+[EN-292] b.
+[EN-293] paragraph 3 is replaced by the following:
+[EN-294] 3. If necessary, the Commission shall supplement the decision referred to in paragraph 1a, based on the opinion of the Authority, as to when and under what conditions the Member States of the same climatic zone:
+[EN-295] (a)
+[EN-296] may or may not extend the duration of the measure or repeat it; or
+[EN-297] (b)
+[EN-298] shall withdraw or amend its measure.
+[EN-299] (heading) Reason
+[EN-300] (heading) Automatic mutual recognition for emergency use
+[EN-301] Currently, derogations for the use of plant protection products not authorised in the EU under Article 53 of Regulation (EC) No 1107/2009 are granted on a case-by-case basis at the national level by Member States, even when it involves the same substance and similar agronomic situations. This fragmented approach leads to unequal treatment of farmers across the Union, creates competitive distortions in the internal market, and slows down the EU’s effectiveness in responding to shared plant health emergency situations.
+[EN-302] Introducing an automatic recognition mechanism for derogations granted by an individual Member State would ensure:
+[EN-303] (1)
+[EN-304] Greater regulatory coherence: if a derogation is technically justified and accepted by the Commission for a specific agronomic and climatic context, there is no technical reason to deny its application in similar contexts in other Member States.
+[EN-305] (2)
+[EN-306] A level playing field for farmers: uniform application of derogations would prevent competitive imbalances between agricultural operators in different countries, safeguarding fairness within the single market.
+[EN-307] (3)
+[EN-308] Administrative simplification: eliminating the need for each Member State to initiate an individual procedure would reduce the bureaucratic burden for both national authorities and economic operators.
+[EN-309] (4)
+[EN-310] Rapid response to plant health emergencies: automatic sharing of derogations would enable timely and coordinated action, essential to preventing or containing the spread of transboundary plant diseases or infestations.
+[EN-311] (heading) Amendment 16
+[EN-312] (heading) linked to recommendation 1.17
+[EN-313] Amendment to Article 5 of COM(2025) 1030 final, modifying Article 2 of Regulation (EC) No 1829/2003
+[EN-314] (heading) Reason
+[EN-315] The proposed text raises concerns regarding fermentation and the scope of the exemption from GMO legislation under Regulation (EC) No 1829/2003. Both Regulation 1829/2003 and the Commission’s 2006 report refer to genetically modified micro-organisms used as processing aids (e.g. enzymes or additives).
+[EN-316] The Commission’s proposed clarification, however, appears to broaden this concept to cover any GMO used in production. In fermentation processes for synthetic milk, GM micro-organisms are not processing aids but the actual producers of the final product. The product is therefore produced by GMOs, not merely with their support.
+[EN-317] Treating such uses as exempt would be comparable to authorising the marketing of milk produced by a genetically modified cow.
+[EN-318] Brussels, 29 April 2026.
+[EN-319] ELI: http://data.europa.eu/eli/C/2026/3557/oj
+[EN-320] ISSN 1977-091X (electronic edition)
+
+## DE  http://publications.europa.eu/resource/cellar/d29ea3bf-856c-11f1-bf5e-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses
+[DE-01] (heading) Vorschlag für eine Richtlinie des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 98/58/EG des Rates und der Richtlinie 2009/128/EG des Europäischen Parlaments und des Rates hinsichtlich der Vereinfachung und Verschärfung der Anforderungen an die Lebens- und Futtermittelsicherheit und zur Aufhebung der Richtlinien 82/711/EWG und 85/572/EWG des Rates
+[DE-02] (heading) (COM(2025) 1021 final — 2025/0409 (COD))
+[DE-03] (heading) Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 1829/2003, (EG) Nr. 1831/2003, (EG) Nr. 852/2004, (EG) Nr. 853/2004, (EG) Nr. 396/2005, (EG) Nr. 1099/2009, (EG) Nr. 1107/2009, (EU) Nr. 528/2012 und (EU) 2017/625 hinsichtlich der Vereinfachung und Stärkung der Anforderungen an die Lebens- und Futtermittelsicherheit
+[DE-04] (heading) (COM(2025) 1030 final — 2025/0410 (COD))
+[DE-05] Berichterstatter:
+[DE-06] Ko-Berichterstatter:
+[DE-07] (heading) 1. EMPFEHLUNGEN
+[DE-08] (heading) DER EUROPÄISCHE WIRTSCHAFTS- UND SOZIALAUSSCHUSS (EWSA)
+[DE-09] 1.1.
+[DE-10] 1.2.
+[DE-11] 1.3.
+[DE-12] 1.4.
+[DE-13] 1.5.
+[DE-14] 1.6.
+[DE-15] 1.7.
+[DE-16] 1.8.
+[DE-17] 1.9.
+[DE-18] 1.10.
+[DE-19] 1.11.
+[DE-20] 1.12.
+[DE-21] 1.13.
+[DE-22] 1.14.
+[DE-23] 1.15.
+[DE-24] 1.16.
+[DE-25] (heading) 2. ERLÄUTERUNGEN
+[DE-26] (heading) Begründung für die Empfehlungen 1.1–1.3
+[DE-27] 2.1.
+[DE-28] 2.2.
+[DE-29] (heading) Begründung für Empfehlung 1.4
+[DE-30] 2.3.
+[DE-31] 2.4.
+[DE-32] (heading) Begründung für die Empfehlungen 1.5 und 1.6
+[DE-33] 2.5.
+[DE-34] (heading) Begründung für Empfehlung 1.7
+[DE-35] 2.6.
+[DE-36] (heading) Begründung für Empfehlung 1.8
+[DE-37] 2.7.
+[DE-38] 2.8.
+[DE-39] 2.9.
+[DE-40] 2.10.
+[DE-41] 2.11.
+[DE-42] (heading) Begründung für Empfehlung 1.10
+[DE-43] 2.12.
+[DE-44] 2.13.
+[DE-45] (heading) Begründung für die Empfehlungen 1.8 und 1.9
+[DE-46] 2.14.
+[DE-47] (heading) Begründung für die Empfehlung 1.18
+[DE-48] 2.15.
+[DE-49] (heading) Begründung für Empfehlung 1.11
+[DE-50] 2.16.
+[DE-51] (heading) Begründung für Empfehlung 1.13
+[DE-52] 2.17.
+[DE-53] (heading) Begründung für Empfehlung 1.15
+[DE-54] 2.18.
+[DE-55] (heading) Begründung für Empfehlung 1.16
+[DE-56] 2.19.
+[DE-57] (heading) Begründung für die Empfehlungen 1.17
+[DE-58] 2.20.
+[DE-59] (heading) 3. VORSCHLÄGE FÜR ÄNDERUNGEN AM LEGISLATIVVORSCHLAG DER EUROPÄISCHEN KOMMISSION
+[DE-60] (heading) Änderung 1
+[DE-61] (heading) Diese Änderung bezieht sich auf Empfehlung 1.15.
+[DE-62] Artikel 1 Nummer 2 des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 3 der Verordnung (EG) Nr. 1107/2009
+[DE-63] 2. Artikel 3 wird wie folgt geändert:
+[DE-64] 2. Artikel 3 wird wie folgt geändert:
+[DE-65] c)
+[DE-66] Folgende Nummer 35 wird angefügt:
+[DE-67] c)
+[DE-68] Folgende Nummer 35 wird angefügt:
+[DE-69] „35.
+[DE-70] ‚biologischer Wirkstoff‘
+[DE-71] ‚35.
+[DE-72] ‚biologischer Wirkstoff‘
+[DE-73] a)
+[DE-74] Mikroorganismen,
+[DE-75] a)
+[DE-76] Mikroorganismen,
+[DE-77] b)
+[DE-78] in der Natur vorkommende anorganische Stoffe mit Ausnahme von Schwermetallen und deren Salzen oder
+[DE-79] b)
+[DE-80] in der Natur vorkommende anorganische Stoffe oder
+[DE-81] c)
+[DE-82] Stoffe biologischen Ursprungs oder synthetisch hergestellte Stoffe, die mit diesen funktional identisch sind und ihnen strukturell ähneln;“
+[DE-83] c)
+[DE-84] Stoffe biologischen Ursprungs oder synthetisch hergestellte Stoffe, die mit diesen funktional identisch sind und ihnen strukturell ähneln;‘
+[DE-85] (heading) Begründung
+[DE-86] (heading) Definition des Begriffs ‚biologischer Wirkstoff‘
+[DE-87] Schwermetalle wie Kupfer dürfen nicht von der Begriffsbestimmung ausgenommen werden, da sie für die ökologische/biologische Produktion und andere Formen der Landwirtschaft sehr wichtig sind.
+[DE-88] (heading) Änderung 2
+[DE-89] (heading) Diese Änderung bezieht sich auf Empfehlung 1.7.
+[DE-90] Artikel 1 Nummer 2 des Vorschlags COM(2025) 1021 final zur Änderung von Artikel 9 der Richtlinie 2009/128/EG
+[DE-91] 2. Artikel 9 wird wie folgt geändert:
+[DE-92] 2. Artikel 9 wird wie folgt geändert:
+[DE-93] a.
+[DE-94] In Absatz 1 wird folgender Unterabsatz eingefügt:
+[DE-95] a.
+[DE-96] Absatz 1 erhält folgende Fassung:
+[DE-97] ‚Von dem Verbot nach Unterabsatz 1 darf nur gemäß den Absätzen 2 bis 6 des vorliegenden Artikels oder gemäß Artikel 9a abgewichen werden.‘
+[DE-98] b.
+[DE-99] Absatz 2 Unterabsatz 1 Satz 1 erhält folgende Fassung:
+[DE-100] b.
+[DE-101] Absatz 2 Unterabsatz 1 Satz 1 erhält folgende Fassung:
+[DE-102] ‚(2) Abweichend von Absatz 1 darf das Spritzen oder Sprühen mit Luftfahrzeugen in besonderen Fällen genehmigt werden, wenn die folgenden Voraussetzungen erfüllt sind:‘.
+[DE-103] ‚(2) Das Spritzen oder Sprühen mit Drohnen darf nur genehmigt werden, wenn die folgenden Voraussetzungen erfüllt sind:‘
+[DE-104] c.
+[DE-105] Absatz 2 Buchstabe a erhält folgende Fassung:
+[DE-106] ‚a)
+[DE-107] Es muss im Vergleich mit dem Einsatz von Bodengeräten gemäß Artikel 9a Absatz 2 mit eindeutigen Vorteilen im Sinne geringerer Auswirkungen auf die menschliche Gesundheit und die Umwelt verbunden sein.‘
+[DE-108] (heading) Begründung
+[DE-109] Nach der Richtlinie 2009/128/EG müssen die Mitgliedstaaten zurzeit sicherstellen, dass das Spritzen oder Sprühen mit Luftfahrzeugen verboten ist (Artikel 9 Absatz 1). In besonderen Fällen gelten jedoch Ausnahmen (Artikel 9 Absatz 2).
+[DE-110] Seit der Annahme der Richtlinie 2009/128/EG hat sich die Technologie für das Spritzen oder Sprühen mit Luftfahrzeugen wesentlich weiterentwickelt. In aktuellen Untersuchungen wird darauf hingewiesen, dass es inzwischen moderne Drohnensysteme mit hoher Präzision und sensorgestützten Steuerelementen gibt, die bei geringerem Chemikalieneintrag mehr Genauigkeit und Effizienz ermöglichen. Eine Studie mit dem Titel A review of drone technology and operation processes in agricultural crop spraying 1 hat bestätigt, dass der Einsatz von Drohnen eine Senkung des Wasser- und Chemikalienverbrauchs ermöglicht: In einigen Fällen konnte mit einer um bis zu 30 % niedrigeren Pestiziddosierung die gleiche Wirkung erzielt werden. Neben den belegten technischen Effizienzgewinnen wird in aktuellen Berichten2 zudem festgestellt, dass immer mehr europäische Landwirte Drohnen einsetzen, um in Bezug auf Bodenbedingungen, Pflanzengesundheit und Ressourcenmanagement datengestützte Entscheidungen zu treffen. In ihrer Gesamtheit verdeutlichen diese Entwicklungen, dass das Spritzen oder Sprühen mit Luftfahrzeugen bis 2026 gestattet werden muss, da sich die Voraussetzungen in der europäischen Landwirtschaft durch den technologischen Fortschritt und in Bezug auf die derzeitigen betrieblichen Gegebenheiten geändert haben.
+[DE-111] Außerdem gilt nach den in Artikel 5 des Vertrags über die Europäische Union (EUV) verankerten Grundsätzen, insbesondere den Grundsätzen der Subsidiarität und der Verhältnismäßigkeit, dass die Union nur tätig, sofern die Ziele einer in Betracht gezogenen Maßnahme von den Mitgliedstaaten weder auf zentraler noch auf regionaler oder lokaler Ebene ausreichend verwirklicht werden können, sondern auf Unionsebene besser zu verwirklichen sind. Wenn also eine andere Methode für die Ausbringung von Pestiziden, wie im Fall des Spritzens oder Sprühens mit Luftfahrzeugen oder mit Bodengeräten, in Bezug auf den Schutz der menschlichen Gesundheit und der Umwelt zu demselben Ergebnis führt, gilt nach dem Subsidiaritätsprinzip, dass die Landwirte selbst über die gewählte Methode entscheiden. Bei gleichem Ergebnis ist es demnach sowohl rechtlich als auch politisch gerechtfertigt, die Landwirte im Einklang mit dem neuen Artikel 9a Absatz 2 selbst unabhängig entscheiden zu lassen, welche Methode sich für die Ausbringung von Pestiziden unter ihren Umständen am besten eignet.
+[DE-112] (heading) Änderung 3
+[DE-113] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.7.
+[DE-114] In Artikel 1 Nummer 3 des Vorschlags COM(2025) 1021 final wird ein neuer Artikel 9a in die Richtlinie 2009/128/EG aufgenommen.
+[DE-115] 1.
+[DE-116] In weiterer Abweichung von Artikel 9 Absatz 1 können die Mitgliedstaaten im Falle von beruflichen Verwendern das Spritzen oder Sprühen von Pestiziden mit unbemannten Luftfahrtsystemen, die gemäß Absatz 2 bestimmt wurden, von dem in dem genannten Artikel festgelegten Verbot ausnehmen. [...]
+[DE-117] 1.
+[DE-118] Im Falle von beruflichen Verwendern können die Mitgliedstaaten das Spritzen oder Sprühen von Pestiziden mit unbemannten Luftfahrtsystemen, die gemäß Artikel 9 Absatz 2 bestimmt wurden, von den in dem genannten Artikel festgelegten Bedingungen ausnehmen. [...]
+[DE-119] 2.
+[DE-120] Die Kommission erlässt [...] gemäß Artikel 20a einen delegierten Rechtsakt zur Ergänzung dieser Richtlinie, in dem die Arten unbemannter Luftfahrtsysteme bestimmt werden, die im Vergleich mit dem Einsatz von Bodengeräten für denselben Verwendungszweck niedrigere oder gleich hohe Risiken aufweisen.
+[DE-121] 2.
+[DE-122] Die Kommission erlässt [...] gemäß Artikel 20a einen delegierten Rechtsakt zur Ergänzung dieser Richtlinie, in dem die Arten unbemannter Luftfahrtsysteme bestimmt werden, die im Vergleich mit dem Einsatz von Bodengeräten für denselben Verwendungszweck niedrigere oder gleich hohe Risiken aufweisen. Der Bewertung der Risiken, die für benachbarte Flächen, Flüsse oder Naturgebiete und Flächen im Eigentum von nicht in der Landwirtschaft tätigen Bewohnern des ländlichen Raums durch Spritz- oder Sprühverluste bei der Ausbringung von Pestiziden bestehen, muss besondere Aufmerksamkeit gewidmet werden. Landwirte und Auftragnehmer dürfen Drohnen nur einsetzen, wenn sie dafür qualifiziert und amtlich zugelassen sind.
+[DE-123] (heading) Begründung
+[DE-124] Wenn Drohnen zum Spritzen oder Sprühen von Pestiziden eingesetzt werden, muss für den Schutz der Gesundheit und Sicherheit insbesondere der Arbeitnehmer, die in der Nähe der Pestizidausbringung arbeiten, und für den Schutz der Umwelt gesorgt werden.
+[DE-125] (heading) Änderung 4
+[DE-126] Artikel 1 Absatz 4 von COM(2025) 1030 final zur Änderung von Artikel 5 der Verordnung (EG) Nr. 1107/2009
+[DE-127] (4) Artikel 5 erhält folgende Fassung:
+[DE-128] (4) Artikel 5 erhält folgende Fassung:
+[DE-129] (heading) „Artikel 5
+[DE-130] (heading) „Artikel 5
+[DE-131] a)
+[DE-132] Wirkstoffe, die gemäß Artikel 24 als Substitutionskandidaten eingestuft sind,
+[DE-133] a)
+[DE-134] Wirkstoffe, die gemäß Artikel 24 als Substitutionskandidaten eingestuft sind,
+[DE-135] b)
+[DE-136] Wirkstoffe, die gemäß Artikel 4 Absatz 7 genehmigt werden oder
+[DE-137] b)
+[DE-138] Wirkstoffe, die gemäß Artikel 4 Absatz 7 genehmigt werden oder
+[DE-139] c)
+[DE-140] Wirkstoffe, für deren Genehmigung gemäß Artikel 6 Buchstabe j ein begrenzter Genehmigungszeitraum festgelegt wird, insbesondere aufgrund einschlägiger Unsicherheiten, die sich aus der Risikobewertung ergeben, auch aufgrund von Datenlücken.“
+[DE-141] c)
+[DE-142] Wirkstoffe, für deren Genehmigung gemäß Artikel 6 Buchstabe j ein von der Behörde zu empfehlender, begrenzter Genehmigungszeitraum festgelegt wird, insbesondere aufgrund einschlägiger Unsicherheiten und kritischer Bedenken , die sich aus der Risikobewertung ergeben, auch aufgrund von Datenlücken , sowie Stoffe mit mutagenen, karzinogenen oder reproduktionstoxischen Eigenschaften sowie endokrine Disruptoren, die schädliche Auswirkungen auf Mensch und Nichtzielorganismen haben können .“
+[DE-143] (heading) Begründung
+[DE-144] Die Kommission schlägt Änderungen an der Verordnung (EG) Nr. 1107/2009 vor, die den derzeitigen Ansatz der regelmäßigen Genehmigungen umkehren und die zeitlich unbegrenzte Genehmigung von Wirkstoffen für Pflanzenschutzmittel zur Regel machen würden. Da die Exposition gegenüber Chemikalien und Pestiziden zu den gefährlichsten berufsbedingten Gefahren für Arbeitskräfte in der Agrar- und Ernährungswirtschaft gehört, wurden die regelmäßigen Überprüfungen als Regulierungsinstrument angesehen, um eine unabhängige und gründliche Kontrolle unter Berücksichtigung neuer wissenschaftlicher Erkenntnisse zu gewährleisten. Darüber hinaus wird das vorgeschlagene Verfahren einer gezielten Neubewertung — trotz der gestärkten Rolle der EFSA bei der Hervorhebung der Notwendigkeit einer gezielten Neubewertung — wahrscheinlich nicht ausreichen, um dies auszugleichen, da der Kommission in der Bestimmung nach wie vor ein weiter Ermessensspielraum eingeräumt wird, anstatt sie zu verpflichten, auf der Grundlage der neuesten wissenschaftlichen Informationen oder auf Ersuchen der Mitgliedstaaten zu handeln. Mit den Änderungen wird ein stärker risikobasierter und gezielterer Ansatz für die Genehmigung und Erneuerung der Genehmigung von Wirkstoffen vorgeschlagen, der klar mit dem Vorsorgeprinzip im Einklang steht und den Anwendungsbereich von Wirkstoffen mit unbegrenzter Gültigkeitsdauer auf Wirkstoffe mit geringem Risiko beschränken würde.
+[DE-145] (heading) Änderung 5
+[DE-146] Artikel 1 Absatz 9 von COM(2025) 1030 final zur Änderung von Artikel 14 der Verordnung (EG) Nr. 1107/2009
+[DE-147] (9) Artikel 14 erhält folgende Fassung:
+[DE-148] (9) Artikel 14 erhält folgende Fassung:
+[DE-149] (heading) „Artikel 14
+[DE-150] (heading) „Artikel 14
+[DE-151] 1. [...]
+[DE-152] 1. [...]
+[DE-153] 2. Die Erneuerung der Genehmigung für Wirkstoffe gilt zeitlich unbegrenzt, außer für:
+[DE-154] 2. Die Erneuerung der Genehmigung für Wirkstoffe gilt zeitlich unbegrenzt, außer für:
+[DE-155] a)
+[DE-156] Wirkstoffe, die gemäß Artikel 24 als Substitutionskandidaten genehmigt sind,
+[DE-157] a)
+[DE-158] Wirkstoffe, die gemäß Artikel 24 als Substitutionskandidaten genehmigt sind,
+[DE-159] b)
+[DE-160] Wirkstoffe, deren Genehmigungen gemäß Artikel 4 Absatz 7 erneuert werden, oder
+[DE-161] b)
+[DE-162] Wirkstoffe, deren Genehmigungen gemäß Artikel 4 Absatz 7 erneuert werden, oder
+[DE-163] c)
+[DE-164] Wirkstoffe, für deren Genehmigung gemäß Artikel 6 Buchstabe j ein begrenzter Genehmigungszeitraum festgelegt wird, insbesondere aufgrund einschlägiger Unsicherheiten, die sich aus der Risikobewertung ergeben, auch aufgrund von Datenlücken.“
+[DE-165] c)
+[DE-166] Wirkstoffe, für deren Genehmigung gemäß Artikel 6 Buchstabe j ein von der Behörde zu empfehlender, begrenzter Genehmigungszeitraum festgelegt wird, insbesondere aufgrund einschlägiger Unsicherheiten und kritischer Bedenken , die sich aus der Risikobewertung ergeben, auch aufgrund von Datenlücken , sowie Stoffe mit mutagenen, karzinogenen oder reproduktionstoxischen Eigenschaften sowie endokrine Disruptoren, die schädliche Auswirkungen auf Mensch und Nichtzielorganismen haben können .“
+[DE-167] (heading) Begründung
+[DE-168] Gleiche Begründung wie bei Änderung 4.
+[DE-169] (heading) Änderung 6
+[DE-170] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.8.
+[DE-171] In Artikel 1 Nummer 11 des Vorschlags COM(2025) 1030 final wird ein neuer Artikel 18a in die Verordnung 1107/2009/EG aufgenommen.
+[DE-172] 1.
+[DE-173] Die Kommission kann jederzeit eine gezielte Neubewertung der Genehmigung für Wirkstoffe einleiten, um zu überprüfen, ob bestimmte Genehmigungskriterien oder bestimmte Aspekte davon auf der Grundlage des neuesten Stands von Wissenschaft und Technik weiterhin erfüllt sind.
+[DE-174] 1.
+[DE-175] Die Kommission kann jederzeit eine gezielte Neubewertung der Genehmigung für Wirkstoffe einleiten, um zu überprüfen, ob bestimmte Genehmigungskriterien oder bestimmte Aspekte davon auf der Grundlage des neuesten Stands von Wissenschaft und Technik weiterhin erfüllt sind.
+[DE-176] (heading) Begründung
+[DE-177] Die EFSA sollte auch im Interesse der Transparenz und einer breiter angelegten Bewertung einbezogen werden.
+[DE-178] (heading) Änderung 7
+[DE-179] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.8.
+[DE-180] Artikel 1 Nummer 13 des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 20 Absatz 2 der Verordnung (EG) Nr. 1107/2009
+[DE-181] (2) Die Verordnung gemäß Absatz 1 sieht eine Höchstdauer des Übergangszeitraums vor, den die Mitgliedstaaten bei der Aufhebung oder Änderung von Zulassungen für Pflanzenschutzmittel aufgrund dieser Verordnung festlegen können. Diese Höchstdauer des Übergangszeitraums beträgt in der Regel höchstens sechs Monate für den Verkauf und den Vertrieb und zusätzlich höchstens ein Jahr für die Entsorgung, die Lagerung und den Verbrauch der Lagerbestände des betreffenden Pflanzenschutzmittels. Stehen keine anderen angemessenen Mittel für Pflanzenschutzmittel zur Verfügung, die den betreffenden Wirkstoff enthalten, beträgt die Höchstdauer des Übergangszeitraums höchstens ein Jahr für den Verkauf und den Vertrieb und zusätzlich höchstens zwei Jahre für die Entsorgung, die Lagerung und den Verbrauch der Lagerbestände des betreffenden Pflanzenschutzmittels. Bei Aufhebung oder Nichterneuerung der Genehmigung aufgrund unmittelbarer und ernsthafter Bedenken in Bezug auf die Gesundheit von Mensch oder Tier oder die Umwelt sieht die in Absatz 1 genannte Verordnung vor, dass die Mitgliedstaaten keinen Übergangszeitraum festlegen dürfen.
+[DE-182] (2) Die Verordnung gemäß Absatz 1 sieht eine Höchstdauer des Übergangszeitraums vor, den die Mitgliedstaaten bei der Aufhebung oder Änderung von Zulassungen für Pflanzenschutzmittel aufgrund dieser Verordnung festlegen können. Diese Höchstdauer des Übergangszeitraums beträgt in der Regel höchstens sechs Monate für den Verkauf und den Vertrieb und zusätzlich höchstens ein Jahr für die Entsorgung, die Lagerung und den Verbrauch der Lagerbestände des betreffenden Pflanzenschutzmittels. Stehen keine anderen angemessenen Mittel für Pflanzenschutzmittel zur Verfügung, die den betreffenden Wirkstoff enthalten, beträgt die Höchstdauer des Übergangszeitraums höchstens ein Jahr für den Verkauf und den Vertrieb und zusätzlich höchstens zwei Jahre für die Entsorgung, die Lagerung und den Verbrauch der Lagerbestände des betreffenden Pflanzenschutzmittels. Die Mitgliedstaaten können die Europäische Behörde für Lebensmittelsicherheit bezüglich der Gewährung eines Übergangszeitraums im Rahmen der Risikobewertung um Stellungnahme ersuchen. Bei Aufhebung oder Nichterneuerung der Genehmigung aufgrund unmittelbarer und ernsthafter Bedenken oder wenn der Wirkstoff die in Bezug auf die menschliche Gesundheit oder die Umwelt geltenden Genehmigungskriterien nicht erfüllt, sieht die in Absatz 1 genannte Verordnung vor, dass die Mitgliedstaaten keinen Übergangszeitraum festlegen dürfen.
+[DE-183] (heading) Begründung
+[DE-184] Bevor über die Angemessenheit eines Übergangszeitraums entschieden wird, muss die Meinung einer unabhängigen sachkundigen Stelle eingeholt werden.
+[DE-185] (heading) Änderung 8
+[DE-186] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.10
+[DE-187] Artikel 1 Nummer 33 Buchstabe d des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 51 Absatz 9 der Verordnung (EG) Nr. 1107/2009
+[DE-188] (9) Die genauen Durchführungsvorschriften zu diesem Artikel 51 können nach dem Verfahren gemäß Artikel 79 Absatz 3 festgelegt werden .
+[DE-189] (9) Die genauen Durchführungsvorschriften zu diesem Artikel 51 werden nach dem Verfahren gemäß Artikel 79 Absatz 3 festgelegt.
+[DE-190] (heading) Begründung
+[DE-191] Der Wortlaut muss strenger formuliert werden. Deshalb sollte das Modalverb „können“ gestrichen werden.
+[DE-192] (heading) Änderung 9
+[DE-193] (heading) Diese Änderung bezieht sich auf Empfehlung 1.16.
+[DE-194] Artikel 1 Nummer 16 des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 9 der Verordnung 1107/2009/EG
+[DE-195] 16a. Artikel 24 (Substitutionskandidaten)
+[DE-196] (3) Bevor die Genehmigung eines als Substitutionskandidat genehmigten Wirkstoffs aufgehoben oder nicht erneuert wird, prüft die Kommission, ob es andere Stoffe oder Methoden gibt, die ebenso wirksam und für die Landwirte wirtschaftlich tragfähig sind und dabei ein hohes Maß an Schutz für die menschliche Gesundheit und die Umwelt gewährleisten. Die Substitution eines Wirkstoffs darf nicht zu neuen Abhängigkeiten oder Risiken führen.
+[DE-197] (heading) Begründung
+[DE-198] Damit in Europa Ernährungssicherheit herrscht, müssen den Landwirten alle möglichen Stoffe zur Verfügung stehen, um ihre Kulturen vor Schädlingsbefall und widrigen Witterungsverhältnissen zu schützen.
+[DE-199] (heading) Änderung 10
+[DE-200] Artikel 1 Nummer 17 des Vorschlags COM(2025) 1030 final zur Einfügung eines neuen Artikels 27a der Verordnung (EG) Nr. 1107/2009
+[DE-201] 17.
+[DE-202] Ein neuer Artikel 27a wird eingefügt:
+[DE-203] 17.
+[DE-204] Ein neuer Artikel 27a wird eingefügt:
+[DE-205] (heading) „Artikel 27a
+[DE-206] (heading) „Artikel 27a
+[DE-207] 1. In Bezug auf alle Wirkstoffe, die spätestens am (...) [OP: Bitte Datum des Inkrafttretens dieser Verordnung einfügen] genehmigt wurden, gelten die Genehmigungen als zeitlich unbegrenzt erteilt, außer für
+[DE-208] 1. In Bezug auf alle Wirkstoffe, die spätestens am (...) [OP: Bitte Datum des Inkrafttretens dieser Verordnung einfügen] genehmigt wurden, gelten die Genehmigungen als zeitlich unbegrenzt erteilt, außer für
+[DE-209] a)
+[DE-210] Wirkstoffe, die gemäß Artikel 24 als Substitutionskandidaten eingestuft sind,
+[DE-211] a)
+[DE-212] Wirkstoffe, die gemäß Artikel 24 als Substitutionskandidaten eingestuft sind,
+[DE-213] b)
+[DE-214] Wirkstoffe, die gemäß Artikel 4 Absatz 7 genehmigt werden,
+[DE-215] b)
+[DE-216] Wirkstoffe, die gemäß Artikel 4 Absatz 7 genehmigt werden,
+[DE-217] c)
+[DE-218] Wirkstoffe, für die vor dem [OP: bitte das Datum des Inkrafttretens dieser Verordnung einfügen] ein Antrag auf Erneuerung gemäß Artikel 15 Absatz 1 erforderlich war, der jedoch nicht vor Ablauf der in Artikel 15 Absatz 1 genannten Frist gestellt wurde,
+[DE-219] c)
+[DE-220] Wirkstoffe, für die vor dem [OP: bitte das Datum des Inkrafttretens dieser Verordnung einfügen] ein Antrag auf Erneuerung gemäß Artikel 15 Absatz 1 erforderlich war, der jedoch nicht vor Ablauf der in Artikel 15 Absatz 1 genannten Frist gestellt wurde,
+[DE-221] d)
+[DE-222] Wirkstoffe, für die am [OP: bitte das Datum des Inkrafttretens dieser Verordnung einfügen] ein Verfahren zur Erneuerung der Genehmigung anhängig ist .
+[DE-223] d)
+[DE-224] Wirkstoffe, für die am [OP: bitte das Datum des Inkrafttretens dieser Verordnung einfügen] ein Verfahren zur Erneuerung der Genehmigung anhängig ist ,
+[DE-225] e)
+[DE-226] Wirkstoffe, für deren Genehmigung gemäß Artikel 6 Buchstabe j ein von der Behörde zu empfehlender, begrenzter Genehmigungszeitraum festgelegt wird, insbesondere aufgrund einschlägiger Unsicherheiten und kritischer Bedenken, die sich aus der Risikobewertung ergeben, auch aufgrund von Datenlücken, sowie Stoffe mit mutagenen, karzinogenen oder reproduktionstoxischen Eigenschaften sowie endokrine Disruptoren, die schädliche Auswirkungen auf Mensch und Nichtzielorganismen haben können.
+[DE-227] (heading) Begründung
+[DE-228] Gleiche Begründung wie bei Änderung 4.
+[DE-229] (heading) Änderung 11
+[DE-230] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.10
+[DE-231] Artikel 1 Nummer 24 des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 40 der Verordnung (EG) Nr. 1107/2009
+[DE-232] 24. Artikel 40 erhält folgende Fassung:
+[DE-233] 24. Artikel 40 erhält folgende Fassung:
+[DE-234] (heading) Artikel 40
+[DE-235] (heading) Artikel 40
+[DE-236] (1) Der Inhaber einer nach Artikel 29 gewährten Zulassung kann in den nachstehenden Fällen eine Zulassung für dasselbe Pflanzenschutzmittel, für dieselben Verwendungen und unter vergleichbaren landwirtschaftlichen Bedingungen in einem anderen Mitgliedstaat nach dem in diesem Unterabschnitt festgelegten Verfahren der gegenseitigen Anerkennung beantragen:
+[DE-237] (1) Wenn ein Mitgliedstaat einem Antragsteller nach Artikel 29 eine Zulassung für ein Pflanzenschutzmittel erteilt, wird diese Zulassung für dasselbe Pflanzenschutzmittel, für dieselben Verwendungen und unter vergleichbaren landwirtschaftlichen Bedingungen nach dem Verfahren der gegenseitigen Anerkennung automatisch allen Mitgliedstaaten derselben Zone erteilt. Abweichend davon wird in den folgenden Fällen eine automatische gegenseitige Anerkennung gewährt:
+[DE-238] a)
+[DE-239] Die Zulassung wurde von einem Mitgliedstaat (Referenzmitgliedstaat) erteilt, der zur selben Zone gehört, und das zugelassene Pflanzenschutzmittel wird im Referenzmitgliedstaat in Verkehr gebracht;
+[DE-240] a)
+[DE-241] Die Zulassung wurde von einem Mitgliedstaat für die Verwendung in Gewächshäusern, zur Behandlung nach der Ernte. zur Behandlung leerer Lagerräume oder Behälter, die zur Aufbewahrung von Pflanzen oder Pflanzenerzeugnissen dienen, zur Behandlung von Saatgut, für Verwendungszwecke, die ausschließlich und ausdrücklich für die Anwendung der Bestimmungen der Verordnung (EU) 2016/2031 erforderlich sind, oder für Pflanzenschutzmittel, die als Wirkstoffe ausschließlich biologische Wirkstoffe enthalten, erteilt, unabhängig davon, zu welcher Zone der Referenzmitgliedstaat gehört, und das zugelassene Pflanzenschutzmittel wird im Referenzmitgliedstaat in Verkehr gebracht ;
+[DE-242] b)
+[DE-243] die Zulassung wurde von einem Mitgliedstaat (Referenzmitgliedstaat) erteilt, der zu einer anderen Zone gehört, sofern die Zulassung, für die der Antrag gestellt wurde, nicht zum Zwecke der gegenseitigen Anerkennung in einem anderen Mitgliedstaat innerhalb der gleichen Zone verwendet wird, und das zugelassene Pflanzenschutzmittel wird im Referenzmitgliedstaat in Verkehr gebracht;
+[DE-244] b)
+[DE-245] bei der Saatgutbehandlung wird eine automatische gegenseitige Anerkennung gewährt, wenn das Pflanzenschutzmittel in mindestens einem Mitgliedstaat für die Saatgutbehandlung in professionellen Einrichtungen zugelassen ist;
+[DE-246] c)
+[DE-247] die Zulassung wurde von einem Mitgliedstaat für die Verwendung in Gewächshäusern, zur Behandlung nach der Ernte. zur Behandlung leerer Lagerräume oder Behälter, die zur Aufbewahrung von Pflanzen oder Pflanzenerzeugnissen dienen, zur Behandlung von Saatgut, für Verwendungszwecke, die ausschließlich und ausdrücklich für die Anwendung der Bestimmungen der Verordnung (EU) 2016/2031 erforderlich sind, oder für Pflanzenschutzmittel, die als Wirkstoffe ausschließlich biologische Wirkstoffe enthalten, erteilt, unabhängig davon, zu welcher Zone der Referenzmitgliedstaat gehört, und das zugelassene Pflanzenschutzmittel wird im Referenzmitgliedstaat in Verkehr gebracht.
+[DE-248] c)
+[DE-249] damit die automatische gegenseitige Anerkennung gewährt werden kann, gelten in Bezug auf Umwelt und Gesundheit in allen Fällen und in allen Mitgliedstaaten dieselben Mindeststandards.
+[DE-250] (1a) Wenn ein Erzeugnis in einem Land für die Saatgutbehandlung zugelassen wurde, darf es in den anderen Mitgliedstaaten in Verkehr gebracht werden, sofern der Antragsteller angibt, in welchen Mitgliedstaaten er sein Erzeugnis mit derselben Kennzeichnung in Verkehr zu bringen beabsichtigt, wobei die betreffenden Mitgliedstaaten die Zulassung beschränken oder verweigern können, soweit das aus besonderen ökologischen oder gesundheitlichen Gründen gerechtfertigt ist.
+[DE-251] (heading) Begründung
+[DE-252] (heading) Automatische gegenseitige Anerkennung
+[DE-253] Es muss vorgesehen werden, dass ein in einem Mitgliedstaat zugelassenes Erzeugnis automatisch in allen Ländern derselben Klimazone zugelassen wird. Durch die automatische Anerkennung von Ausnahmeregelungen bestimmter Mitgliedstaaten würde Folgendes gewährleistet:
+[DE-254] 1.
+[DE-255] Größere regulatorische Kohärenz und gleiche Wettbewerbsbedingungen für Landwirte: Wenn ein Pflanzenschutzmittel in einem Mitgliedstaat zugelassen ist, gibt es keinen technischen Grund, Landwirte aus anderen Mitgliedstaaten an der Verwendung eines solchen Pflanzenschutzmittels zu hindern.
+[DE-256] 2.
+[DE-257] Vereinfachung der Verwaltung: Wenn der Antragsteller nicht mehr in jedem Mitgliedstaat eine Zulassung beantragen muss, sinkt der Verwaltungsaufwand sowohl für die nationalen Behörden als auch für die Wirtschaftsakteure.
+[DE-258] Rasche Reaktion auf Notfälle im Bereich der Pflanzengesundheit: Wenn Zulassungen automatisch gemeinsam genutzt werden können, kann so rechtzeitig und koordiniert gehandelt werden, wie das nötig ist, um die Ausbreitung von grenzüberschreitend auftretenden Pflanzenkrankheiten oder grenzüberschreitend auftretendem Schädlingsbefall zu verhindern oder einzudämmen.
+[DE-259] (heading) Änderung 12
+[DE-260] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.10
+[DE-261] Artikel 1 Nummer 31 des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 46 der Verordnung (EG) Nr. 1107/2009
+[DE-262] (2) Hebt ein Mitgliedstaat eine Zulassung aus anderen als den in Absatz 1 genannten Gründen auf, ändert er sie oder verlängert er sie nicht, so kann er einen Übergangszeitraum von höchstens sechs Monaten für den Verkauf und den Vertrieb sowie von zusätzlich höchstens einem Jahr für die Beseitigung, die Lagerung und den Verbrauch der Lagerbestände der betreffenden Pflanzenschutzmittel festsetzen.
+[DE-263] (2) Hebt ein Mitgliedstaat eine Zulassung aus anderen als den in Absatz 1 genannten Gründen auf, ändert er sie oder verlängert er sie nicht, so kann er einen Übergangszeitraum von höchstens sechs Monaten für den Verkauf und den Vertrieb sowie von zusätzlich höchstens einem Jahr für die Beseitigung, die Lagerung und den Verbrauch der Lagerbestände der betreffenden Pflanzenschutzmittel festsetzen.
+[DE-264] (heading) Begründung
+[DE-265] (heading) Übergangszeiträume für die Aussaat
+[DE-266] Die geltenden EU-Rechtsvorschriften über die Verwendung von Saatgutbeständen nach dem Widerruf von Zulassungen für Pflanzenschutzmittel sind nicht ausreichend eindeutig und kohärent. Da die Zeitpläne für die Aussaat und Ernte je nach Kulturpflanze und Mitgliedstaat unterschiedlich sind, führt das Fehlen festgelegter Übergangszeiträume zu Unsicherheit für Saatgutunternehmen und Landwirte.
+[DE-267] (heading) Änderung 13
+[DE-268] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.10
+[DE-269] Artikel 1 Nummer 32 von COM(2025) 1030 final zur Änderung von Artikel 49 der Verordnung (EG) Nr. 1107/2009
+[DE-270] Streichung von Artikel 49 Absatz 1
+[DE-271] 32. Artikel 49 erhält folgende Fassung:
+[DE-272] 32. Artikel 49 erhält folgende Fassung:
+[DE-273] (1) Die Behandlung von Saatgut und Pflanzenvermehrungsmaterial mit Pflanzenschutzmitteln sowie die Aussaat des behandelten Saatguts und Pflanzenvermehrungsmaterials stellen eine Verwendung eines Pflanzenschutzmittels dar.
+[DE-274] (heading) Begründung
+[DE-275] Diese Änderung stellt keine Vereinfachung dar, sondern vergrößert den Aufwand für die Wirtschaftsakteure.
+[DE-276] Da die Aussaat des behandelten Saatguts eine Verwendung eines Pflanzenschutzmittels darstellt, müssen Landwirte, die dieses Saatgut aussäen, sowie Aussaatdienstleister für Pflanzenschutzmittel qualifiziert und zugelassen sein und sich diesbezüglich regelmäßig schulen lassen. Darüber hinaus müssen die nationalen Behörden eine amtliche Aufsicht garantieren. Es besteht kein wirklicher Grund zur Änderung der Vorschriften in diesem Bereich. Außerdem werden die geltenden Vorschriften dadurch nicht vereinfacht, sondern der Verwaltungsaufwand für die an der Aussaat Beteiligten vergrößert.
+[DE-277] (heading) Änderung 14
+[DE-278] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.10
+[DE-279] Artikel 1 Nummer 32 des Vorschlags COM(2025) 1030 final zur Änderung von Artikel 49 der Verordnung (EG) Nr. 1107/2009
+[DE-280] (6) Unbeschadet anderer Unionsvorschriften über die Kennzeichnung von Saatgut und Pflanzenvermehrungsmaterial sind auf dem Etikett und in den Begleitdokumenten des behandelten Saatguts und Pflanzenvermehrungsmaterials die Bezeichnung des Pflanzenschutzmittels, mit dem sie behandelt wurden, die Zulassungsnummer und der Mitgliedstaat, der die Zulassung erteilt hat, die Bezeichnung(en) des Wirkstoffs/der Wirkstoffe in dem betreffenden Produkt, die Standardsätze betreffend Sicherheitsvorkehrungen gemäß der Richtlinie (EG) Nr. 1272/2008 und gegebenenfalls die in der Zulassung für das Produkt vorgesehenen Maßnahmen zur Risikominderung anzugeben.
+[DE-281] (6) Unbeschadet anderer Unionsvorschriften über die Kennzeichnung von Saatgut und Pflanzenvermehrungsmaterial sind auf dem Etikett oder in den Begleitdokumenten des behandelten Saatguts und Pflanzenvermehrungsmaterials die Bezeichnung des Pflanzenschutzmittels, mit dem sie behandelt wurden, die Zulassungsnummer und der Mitgliedstaat, der die Zulassung erteilt hat, die Bezeichnung(en) des Wirkstoffs/der Wirkstoffe in dem betreffenden Produkt, die für das behandelte Saatgut relevanten Standardsätze betreffend Sicherheitsvorkehrungen gemäß der Richtlinie (EG) Nr. 1272/2008 und gegebenenfalls die in der Zulassung für das Produkt vorgesehenen , für das behandelte Saatgut relevanten Maßnahmen zur Risikominderung anzugeben.
+[DE-282] (heading) Begründung
+[DE-283] Siehe Ziffer 2.16.
+[DE-284] (heading) Änderung 15
+[DE-285] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.10
+[DE-286] Artikel 1 des Vorschlags COM(2025) 1030 final zur Änderung der Verordnung (EG) Nr. 1107/2009
+[DE-287] In Artikel 1 des Vorschlags COM(2025) 1030 wird folgende Nummer 33a eingefügt:
+[DE-288] 33a. Artikel 53 wird wie folgt geändert:
+[DE-289] a.
+[DE-290] Der folgende neue Absatz 1a wird eingefügt:
+[DE-291] (1a) Die Kommission erlässt nach der Mitteilung des Mitgliedstaats, der die Zulassung für eine begrenzte und kontrollierte Anwendung im Notfall beantragt, im Einklang mit dem in Artikel 79 Absatz 3 genannten Regelungsverfahren einen Beschluss, wonach die Ausnahme automatisch in allen Mitgliedstaaten gilt, die zu derselben Zone wie der antragstellende Mitgliedstaat gehören, sofern sie von dem begrenzten und kontrollierten Notfall ebenfalls betroffen sind.
+[DE-292] b.
+[DE-293] Absatz 3 erhält folgende Fassung:
+[DE-294] (3) Gegebenenfalls wird die Entscheidung gemäß Absatz 1a von der Kommission, gestützt auf die Stellungnahme der Behörde, im Hinblick darauf ergänzt, wann und unter welchen Bedingungen Mitgliedstaaten in derselben Klimazone
+[DE-295] a)
+[DE-296] die Maßnahme verlängern oder wiederholen dürfen oder
+[DE-297] b)
+[DE-298] die Maßnahme zurücknehmen oder abändern müssen.
+[DE-299] (heading) Begründung
+[DE-300] (heading) Automatische gegenseitige Anerkennung für die Verwendung im Notfall
+[DE-301] Derzeit werden Ausnahmen für die Verwendung von Pflanzenschutzmitteln, die in der EU nicht gemäß Artikel 53 der Verordnung (EG) Nr. 1107/2009 zugelassen sind, von den Mitgliedstaaten auf Einzelfallbasis auf nationaler Ebene gewährt, selbst wenn sich die Zulassung auf denselben Stoff und eine vergleichbare agronomische Situation bezieht. Dieser fragmentierte Ansatz führt in der Union zu einer Ungleichbehandlung der Landwirte, zu Wettbewerbsverzerrungen im Binnenmarkt und dazu, dass die EU in gemeinsamen Krisensituationen im Bereich der Pflanzengesundheit zu langsam reagiert.
+[DE-302] Durch die automatische Anerkennung der Ausnahmeregelungen eines Mitgliedstaats würde Folgendes gewährleistet:
+[DE-303] 1.
+[DE-304] Größere regulatorische Kohärenz: Wenn eine Ausnahme in einem bestimmten agronomischen und klimatischen Kontext technisch gerechtfertigt ist und von der Kommission akzeptiert wird, gibt es keine technischen Gründe dafür, sie in einer vergleichbaren Situation in einem anderen Mitgliedstaat nicht zu gewähren.
+[DE-305] 2.
+[DE-306] Gleiche Wettbewerbsbedingungen für Landwirte: Durch die einheitliche Anwendung von Ausnahmeregelungen könnten Wettbewerbsungleichgewichte zwischen den landwirtschaftlichen Akteuren der verschiedenen Länder verhindert und für Fairness im Binnenmarkt gesorgt werden.
+[DE-307] 3.
+[DE-308] Vereinfachung der Verwaltung: Wenn die Zulassung nicht mehr in jedem Mitgliedstaat einzeln beantragt werden muss, sinkt der Verwaltungsaufwand sowohl für die nationalen Behörden als auch für die Wirtschaftsakteure.
+[DE-309] 4.
+[DE-310] Rasche Reaktion auf Notfälle im Bereich der Pflanzengesundheit: Wenn Ausnahmen automatisch gemeinsam genutzt werden, kann rechtzeitig und koordiniert gehandelt werden, wie das nötig ist, um die Ausbreitung von grenzüberschreitend auftretenden Pflanzenkrankheiten oder Schädlingsbefall zu verhindern oder einzudämmen.
+[DE-311] (heading) Änderung 16
+[DE-312] (heading) Diese Änderung bezieht sich auf die Empfehlung 1.17
+[DE-313] Artikel 5 des Vorschlags COM(2025) 1030 final zur Änderung der Verordnung (EG) Nr. 1829/2003
+[DE-314] (heading) Begründung
+[DE-315] Der vorgeschlagene Text wirft Bedenken hinsichtlich der Fermentierung und des Geltungsbereichs der Ausnahme von den GVO-Vorschriften der Verordnung (EG) Nr. 1829/2003 auf. Sowohl die Verordnung (EG) Nr. 1829/2003 als auch der Bericht der Kommission von 2006 beziehen sich auf als Verarbeitungshilfsstoffe (z. B. Enzyme oder Zusatzstoffe) eingesetzte genetisch veränderte Mikroorganismen (GVM).
+[DE-316] Mit der von der Kommission vorgeschlagenen Klarstellung wird der Begriff jedoch offenbar auf alle zur Herstellung verwendeten GVO ausgeweitet. Bei der Fermentierung synthetischer Milch werden GVM aber nicht als Verarbeitungshilfsstoffe eingesetzt, die GVM erzeugen das Endprodukt. Die Milch wir also nicht nur mithilfe von, sondern aus GVO hergestellt.
+[DE-317] Derartige Verwendungsarten auszunehmen, wäre mit der Zulassung des Inverkehrbringens von Milch von genetisch veränderten Kühen vergleichbar.
+[DE-318] Brüssel, den 29. April 2026
+[DE-319] ELI: http://data.europa.eu/eli/C/2026/3557/oj
+[DE-320] ISSN 1977-088X (electronic edition)
+
+## FR  http://publications.europa.eu/resource/cellar/d29ea3bf-856c-11f1-bf5e-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Avis du Comité économique et social européen
+[FR-01] (heading) Proposition de directive modifiant la directive 98/58/CE du Conseil et la directive 2009/128/CE du Parlement européen et du Conseil en ce qui concerne la simplification et le renforcement des exigences en matière de sécurité des denrées alimentaires et des aliments pour animaux, et abrogeant les directives 82/711/CEE et 85/572/CEE du Conseil
+[FR-02] (heading) [COM(2025) 1021 final — 2025/0409(COD)]
+[FR-03] (heading) Proposition de règlement modifiant les règlements (CE) no 999/2001, (CE) no 1829/2003, (CE) no 1831/2003, (CE) no 852/2004, (CE) no 853/2004, (CE) no 396/2005, (CE) no 1099/2009, (CE) no 1107/2009, (UE) no 528/2012 et (UE) 2017/625 en ce qui concerne la simplification et le renforcement des exigences en matière de sécurité des denrées alimentaires et des aliments pour animaux
+[FR-04] (heading) [COM(2025) 1030 final]
+[FR-05] Rapporteur:
+[FR-06] Corapporteur:
+[FR-07] (heading) 1. RECOMMANDATIONS
+[FR-08] (heading) LE COMITÉ ÉCONOMIQUE ET SOCIAL EUROPÉEN (CESE):
+[FR-09] 1.1.
+[FR-10] 1.2.
+[FR-11] 1.3.
+[FR-12] 1.4.
+[FR-13] 1.5.
+[FR-14] 1.6.
+[FR-15] 1.7.
+[FR-16] 1.8.
+[FR-17] 1.9.
+[FR-18] 1.10.
+[FR-19] 1.11.
+[FR-20] 1.12.
+[FR-21] 1.13.
+[FR-22] 1.14.
+[FR-23] 1.15.
+[FR-24] 1.16.
+[FR-25] (heading) 2. NOTES EXPLICATIVES
+[FR-26] (heading) Arguments à l’appui des recommandations 1.1 à 1.3
+[FR-27] 2.1.
+[FR-28] 2.2.
+[FR-29] (heading) Arguments à l’appui de la recommandation 1.4
+[FR-30] 2.3.
+[FR-31] 2.4.
+[FR-32] (heading) Arguments à l’appui des recommandations 1.5 et 1.6
+[FR-33] 2.5.
+[FR-34] (heading) Arguments à l’appui de la recommandation 1.7
+[FR-35] 2.6.
+[FR-36] (heading) Arguments à l’appui de la recommandation 1.8
+[FR-37] 2.7.
+[FR-38] 2.8.
+[FR-39] 2.9.
+[FR-40] 2.10.
+[FR-41] 2.11.
+[FR-42] (heading) Arguments à l’appui de la recommandation 1.10
+[FR-43] 2.12.
+[FR-44] 2.13.
+[FR-45] (heading) Arguments à l’appui des recommandations 1.8 et 1.9
+[FR-46] 2.14.
+[FR-47] (heading) Arguments à l’appui de la recommandation 1.10
+[FR-48] 2.15.
+[FR-49] (heading) Arguments à l’appui de la recommandation 1.11
+[FR-50] 2.16.
+[FR-51] (heading) Arguments à l’appui de la recommandation 1.12
+[FR-52] 2.17.
+[FR-53] (heading) Arguments à l’appui de la recommandation 1.13
+[FR-54] 2.18.
+[FR-55] (heading) Arguments à l’appui de la recommandation 1.14
+[FR-56] 2.19.
+[FR-57] (heading) Arguments à l’appui de la recommandation 1.15
+[FR-58] 2.20.
+[FR-59] (heading) 3. AMENDEMENTS PROPOSÉS À LA PROPOSITION LÉGISLATIVE DE LA COMMISSION
+[FR-60] (heading) Amendement 1
+[FR-61] (heading) lié à la recommandation 1.13
+[FR-62] Article 1er, paragraphe 2, du document COM(2025) 1030 final, modifiant l’article 3 du règlement CE no 1107/2009
+[FR-63] 2) l’article 3 est modifié comme suit:
+[FR-64] 2) l’article 3 est modifié comme suit:
+[FR-65] c)
+[FR-66] le point 35 suivant est ajouté:
+[FR-67] c)
+[FR-68] le point 35 suivant est ajouté:
+[FR-69] «35.
+[FR-70] “substance de lutte biologique”,
+[FR-71] 35.
+[FR-72] substance de lutte biologique,
+[FR-73] a)
+[FR-74] les micro-organismes;
+[FR-75] a)
+[FR-76] les micro-organismes;
+[FR-77] b)
+[FR-78] les substances inorganiques présentes dans la nature , à l’exception des métaux lourds et de leurs sels ; ou
+[FR-79] b)
+[FR-80] les substances inorganiques présentes dans la nature; ou
+[FR-81] c)
+[FR-82] les substances d’origine biologique et les substances produites de manière synthétique qui sont identiques sur le plan fonctionnel et présentent une similarité structurelle avec les premières;»,
+[FR-83] c)
+[FR-84] les substances d’origine biologique et les substances produites de manière synthétique qui sont identiques sur le plan fonctionnel et présentent une similarité structurelle avec les premières;,
+[FR-85] (heading) Exposé des motifs
+[FR-86] (heading) Définition de la lutte biologique
+[FR-87] La définition d’une substance de lutte biologique doit inclure les métaux lourds tels que le cuivre, lesquels sont essentiels pour la production biologique et d’autres formes d’agriculture.
+[FR-88] (heading) Amendement 2
+[FR-89] (heading) lié à la recommandation 1.7
+[FR-90] Modification apportée à l’article 1er, paragraphe 2, du document COM(2025) 1021 final, modifiant l’article 9 de la directive 2009/128/CE
+[FR-91] 2) l’article 9 est modifié comme suit:
+[FR-92] 2) l’article 9 est modifié comme suit:
+[FR-93] a.
+[FR-94] au paragraphe 1, le nouvel alinéa suivant est ajouté:
+[FR-95] a.
+[FR-96] le paragraphe 1 est remplacé par le texte suivant:
+[FR-97] Il ne peut être dérogé à l’interdiction prévue au premier alinéa qu’en vertu des paragraphes 2 à 6 du présent article ou de l’article 9 bis.,
+[FR-98] b.
+[FR-99] au paragraphe 2, la première phrase du premier alinéa est remplacée par le texte suivant:
+[FR-100] b.
+[FR-101] au paragraphe 2, la première phrase du premier alinéa est remplacée par le texte suivant:
+[FR-102] «2. Par dérogation au paragraphe 1, la pulvérisation aérienne peut être autorisée dans des cas particuliers, pourvu que les conditions ci-après soient remplies:»;
+[FR-103] «2. La pulvérisation par drone peut être autorisée pourvu que les conditions ci-après soient remplies:»
+[FR-104] c.
+[FR-105] au paragraphe 2, le point a) est remplacé par le texte suivant:
+[FR-106] «a)
+[FR-107] elle présente un risque inférieur pour la santé humaine et l’environnement par rapport à l’application terrestre de pesticides, conformément à l’article 9 bis, paragraphe 2;
+[FR-108] (heading) Exposé des motifs
+[FR-109] La directive 2009/128/CE prévoit actuellement que les États membres veillent à ce que la pulvérisation aérienne soit interdite (article 9, paragraphe 1), mais prévoit des dérogations dans des cas particuliers (article 9, paragraphe 2).
+[FR-110] Depuis l’adoption de la directive 2009/128/CE, les technologies de pulvérisation aérienne ont considérablement évolué. Des analyses récentes mettent en évidence le développement de systèmes avancés de drones équipés d’une application de précision et d’un contrôle par capteurs, ce qui permet d’améliorer leur précision et leur efficacité tout en réduisant les intrants chimiques. Comme le montre l’étude sur le thème «Examen des technologies liées aux drones et des processus d’exploitation dans la pulvérisation des cultures agricoles»1, l’utilisation de drones a permis de réduire la consommation d’eau et de produits chimiques, tout en maintenant dans certains cas la même efficacité avec une réduction jusqu’à 30 % du dosage des pesticides. Outre ces gains d’efficacité technique avérés, de récents rapports2 indiquent que les drones sont de plus en plus utilisés par les agriculteurs européens pour prendre des décisions fondées sur des données concernant l’état des sols, la santé des cultures et la gestion des ressources. Prises ensemble, ces évolutions confirment la nécessité d’autoriser la pulvérisation aérienne d’ici à 2026 afin de tenir compte des progrès technologiques et des réalités opérationnelles actuelles de l’agriculture européenne.
+[FR-111] En outre, conformément aux principes consacrés à l’article 5 du traité sur l’Union européenne (TUE), notamment les principes de subsidiarité et de proportionnalité, l’Union intervient seulement si les objectifs d’une action envisagée ne peuvent pas être atteints de manière suffisante par les États membres, tant au niveau national qu’au niveau régional ou local, et dans la mesure où ladite action serait plus efficace. Par conséquent, dans les cas où d’autres méthodes d’application de pesticides, telles que la pulvérisation aérienne ou terrestre, produisent des résultats équivalents sur le plan de la santé humaine et de la protection de l’environnement, le principe de subsidiarité impose que le choix de la méthode reste du ressort des agriculteurs eux-mêmes. Dès lors, à résultats équivalents, il se justifie, tant sur le plan juridique que sur le plan politique, d’accorder aux agriculteurs l’autonomie de déterminer la méthode d’application de pesticides la mieux adaptée à leur situation, conformément au nouvel article 9 bis, paragraphe 2.
+[FR-112] (heading) Amendement 3
+[FR-113] (heading) lié à la recommandation 1.7
+[FR-114] Article 1er, paragraphe 3, du document COM(2025) 1021 final, insérant un nouvel article 9 bis de la directive 2009/128/CE
+[FR-115] 1.
+[FR-116] Par dérogation supplémentaire à l’article 9, paragraphe 1, les États membres peuvent, dans le cas d’utilisateurs professionnels, exempter de l’interdiction établie audit article la pulvérisation aérienne de pesticides par des systèmes d’aéronefs sans équipage à bord déterminés conformément au paragraphe 2. [...]
+[FR-117] 1.
+[FR-118] Les États membres peuvent, dans le cas d’utilisateurs professionnels, exempter des conditions établies audit article la pulvérisation aérienne de pesticides par des systèmes d’aéronefs sans équipage à bord déterminés conformément à l’article 9, paragraphe 2. […]
+[FR-119] 2.
+[FR-120] La Commission adopte un acte délégué en vertu de l’article 20 bis en vue de compléter la présente directive par la détermination des types de systèmes d’aéronefs sans équipage à bord présentant des risques inférieurs ou identiques aux risques résultant du matériel d’application terrestre destiné à la même utilisation.
+[FR-121] 2.
+[FR-122] La Commission adopte un acte délégué en vertu de l’article 20 bis en vue de compléter la présente directive par la détermination des types de systèmes d’aéronefs sans équipage à bord présentant des risques inférieurs ou identiques aux risques résultant du matériel d’application terrestre destiné à la même utilisation. Il convient d’accorder une attention particulière à l’évaluation du risque de dérive des pesticides sur les terres, dans les cours d’eau ou les zones naturelles voisins, ainsi que sur les propriétés des résidents ruraux non liés au monde agricole. Les agriculteurs et les contractants sont autorisés à utiliser des drones, à condition qu’ils soient officiellement certifiés aptes à ce faire.
+[FR-123] (heading) Exposé des motifs
+[FR-124] Il est essentiel de garantir la santé et la sécurité ainsi que la protection de l’environnement lorsque des drones sont utilisés pour pulvériser des pesticides, en particulier eu égard aux travailleurs qui exercent des activités à proximité de l’application de ces pesticides.
+[FR-125] (heading) Amendement 4
+[FR-126] Article 1er, paragraphe 4, du document COM(2025) 1030 final, modifiant l’article 5 du règlement CE no 1107/2009
+[FR-127] 4) l’article 5 est remplacé par le texte suivant:
+[FR-128] 4) l’article 5 est remplacé par le texte suivant:
+[FR-129] (heading) «Article 5
+[FR-130] (heading) Article 5
+[FR-131] a)
+[FR-132] des substances actives dont on envisage la substitution conformément à l’article 24;
+[FR-133] a)
+[FR-134] des substances actives dont on envisage la substitution conformément à l’article 24;
+[FR-135] b)
+[FR-136] des substances actives approuvées en vertu de l’article 4, paragraphe 7; ou
+[FR-137] b)
+[FR-138] des substances actives approuvées en vertu de l’article 4, paragraphe 7; ou
+[FR-139] c)
+[FR-140] des substances actives pour lesquelles une période d’approbation limitée est fixée conformément à l’article 6, point j), compte tenu notamment d’incertitudes mises en lumière par l’évaluation des risques, y compris en raison de lacunes dans les données.»;
+[FR-141] c)
+[FR-142] des substances actives pour lesquelles une période d’approbation limitée , dont la durée doit être recommandée par l’Autorité, est fixée conformément à l’article 6, point j), compte tenu notamment d’incertitudes et de domaines critiques de préoccupation mis en lumière par l’évaluation des risques, y compris en raison de lacunes dans les données , ainsi que des substances ayant des propriétés mutagènes, cancérogènes ou reprotoxiques ou des effets perturbateurs endocriniens pouvant être néfastes pour l’être humain et les organismes non ciblés .;
+[FR-143] (heading) Exposé des motifs
+[FR-144] La Commission propose d’apporter au règlement (CE) no 1107/2009 des modifications qui inverseraient l’approche actuelle des approbations périodiques; l’approbation illimitée des substances actives des produits phytopharmaceutiques deviendrait ainsi la règle. Étant donné que l’exposition aux produits chimiques et aux pesticides figure parmi les risques professionnels les plus dangereux auxquels sont exposés les travailleurs du secteur agroalimentaire, les réexamens périodiques sont considérés comme un outil réglementaire qui vise à garantir une analyse indépendante et approfondie tenant compte de l’évolution des données scientifiques. En outre, malgré le renforcement du rôle de l’EFSA pour signaler la nécessité de procéder à une réévaluation ciblée des risques, cette dernière ne sera probablement pas suffisante pour équilibrer cette situation, étant donné que la disposition continue d’accorder à la Commission un large pouvoir d’appréciation au lieu de l’obliger à agir sur la base des informations scientifiques les plus récentes ou des demandes des États membres. Les modifications ci-dessus proposent que l’approbation et le renouvellement des substances actives suivent une approche plus ciblée et fondée sur les risques, parfaitement conforme au principe de précaution, qui réduirait la catégorie des substances actives bénéficiant d’une approbation illimitée à celles qui ne présentent qu’un risque faible.
+[FR-145] (heading) Amendement 5
+[FR-146] Article 1er, paragraphe 9, du document COM(2025) 1030 final, modifiant l’article 14 du règlement CE no 1107/2009
+[FR-147] 9) l’article 14 est remplacé par le texte suivant:
+[FR-148] 9) l’article 14 est remplacé par le texte suivant:
+[FR-149] (heading) «Article 14
+[FR-150] (heading) Article 14
+[FR-151] 1. […]
+[FR-152] 1. […]
+[FR-153] 2. Le renouvellement de l’approbation des substances actives est valable pour une période illimitée, à l’exception:
+[FR-154] 2. Le renouvellement de l’approbation des substances actives est valable pour une période illimitée, à l’exception:
+[FR-155] a)
+[FR-156] des substances actives approuvées en tant que substances dont on envisage la substitution conformément à l’article 24;
+[FR-157] a)
+[FR-158] des substances actives approuvées en tant que substances dont on envisage la substitution conformément à l’article 24;
+[FR-159] b)
+[FR-160] des substances actives dont les approbations sont renouvelées en vertu de l’article 4, paragraphe 7; ou;
+[FR-161] b)
+[FR-162] des substances actives dont les approbations sont renouvelées en vertu de l’article 4, paragraphe 7; ou;
+[FR-163] c)
+[FR-164] des substances actives pour lesquelles une période de renouvellement limitée est fixée conformément à l’article 6, point j), compte tenu notamment d’incertitudes mises en lumière par l’évaluation des risques, y compris en raison de lacunes dans les données.;
+[FR-165] c)
+[FR-166] des substances actives pour lesquelles une période d’approbation limitée , dont la durée doit être recommandée par l’Autorité, est fixée conformément à l’article 6, point j), compte tenu notamment d’incertitudes et de domaines critiques de préoccupation mis en lumière par l’évaluation des risques, y compris en raison de lacunes dans les données , ainsi que des substances ayant des propriétés mutagènes, cancérogènes ou reprotoxiques ou des effets perturbateurs endocriniens pouvant être néfastes pour l’être humain et les organismes non ciblés .»;
+[FR-167] (heading) Exposé des motifs
+[FR-168] Voir l’exposé des motifs de l’amendement 4.
+[FR-169] (heading) Amendement 6
+[FR-170] (heading) lié à la recommandation 1.8
+[FR-171] Article 1er, paragraphe 11, du document COM(2025) 1030 final, insérant un nouvel article 18 bis du règlement 1107/2009
+[FR-172] 1.
+[FR-173] La Commission peut à tout moment procéder à une réévaluation ciblée de l’approbation des substances actives, afin de vérifier si certains critères d’approbation ou certains aspects spécifiques de ceux-ci sont toujours remplis, à la lumière des connaissances scientifiques et techniques actuelles.
+[FR-174] 1.
+[FR-175] La Commission peut à tout moment procéder à une réévaluation ciblée de l’approbation des substances actives, afin de vérifier si certains critères d’approbation ou certains aspects spécifiques de ceux-ci sont toujours remplis, à la lumière des connaissances scientifiques et techniques actuelles.
+[FR-176] (heading) Exposé des motifs
+[FR-177] L’Autorité européenne de sécurité des aliments devrait également être associée afin de garantir la transparence et d’élargir le périmètre de l’évaluation.
+[FR-178] (heading) Amendement 7
+[FR-179] (heading) lié à la recommandation 1.8
+[FR-180] Article 1er, paragraphe 13, du document COM(2025) 1030 final, modifiant l’article 20, paragraphe 2, du règlement CE no 1107/2009
+[FR-181] 2. Le règlement visé au paragraphe 1 prévoit un délai de grâce maximal que les États membres peuvent fixer lorsqu’ils retirent ou modifient des autorisations de produits phytopharmaceutiques en vertu dudit règlement. Ce délai de grâce maximal ne peut normalement excéder six mois pour la vente et la distribution et un an supplémentaire pour l’élimination, le stockage et l’utilisation des stocks existants des produits phytopharmaceutiques concernés. S’il n’existe pas d’autres moyens raisonnables disponibles relatifs aux produits phytopharmaceutiques contenant la substance active concernée, le délai de grâce maximal ne peut dépasser un an pour la vente et la distribution et deux ans supplémentaires pour l’élimination, le stockage et l’utilisation des stocks existants des produits phytopharmaceutiques concernés. En cas de préoccupations immédiates et graves concernant la santé humaine ou animale ou l’environnement ayant pour conséquence le retrait ou le non-renouvellement de l’approbation, le règlement visé au paragraphe 1 prévoit que les États membres ne peuvent pas fixer de délai de grâce.;
+[FR-182] 2. Le règlement visé au paragraphe 1 prévoit un délai de grâce maximal que les États membres peuvent fixer lorsqu’ils retirent ou modifient des autorisations de produits phytopharmaceutiques en vertu dudit règlement. Ce délai de grâce maximal ne peut normalement excéder six mois pour la vente et la distribution et un an supplémentaire pour l’élimination, le stockage et l’utilisation des stocks existants des produits phytopharmaceutiques concernés. S’il n’existe pas d’autres moyens raisonnables disponibles relatifs aux produits phytopharmaceutiques contenant la substance active concernée, le délai de grâce maximal ne peut dépasser un an pour la vente et la distribution et deux ans supplémentaires pour l’élimination, le stockage et l’utilisation des stocks existants des produits phytopharmaceutiques concernés. Les États membres peuvent consulter l’Autorité européenne de sécurité des aliments pour obtenir son avis sur l’octroi d’un délai de grâce dans le cadre du processus d’évaluation des risques. En cas de préoccupations immédiates et graves , ou si la substance active ne respecte pas les critères d’approbation liés à la santé humaine ou à la protection de l’environnement , ayant pour conséquence le retrait ou le non-renouvellement de l’approbation, le règlement visé au paragraphe 1 prévoit que les États membres ne peuvent pas fixer de délai de grâce.;
+[FR-183] (heading) Exposé des motifs
+[FR-184] Il est important d’obtenir l’avis d’un expert indépendant lorsqu’il s’agit de décider de la pertinence d’un délai de grâce.
+[FR-185] (heading) Amendement 8
+[FR-186] (heading) lié à la recommandation 1.10
+[FR-187] Article 1er, paragraphe 33, point d), du document COM(2025) 1030 final, modifiant l’article 51, paragraphe 9, du règlement CE no 1107/2009
+[FR-188] «9. Des modalités d’application du présent article 51 peuvent être arrêtées selon la procédure visée à l’article 79, paragraphe 3.»;
+[FR-189] «9. Des modalités d’application du présent article 51 sont arrêtées selon la procédure visée à l’article 79, paragraphe 3.»;
+[FR-190] (heading) Exposé des motifs
+[FR-191] Il convient de renforcer le présent article en remplaçant «peuvent être» par «sont».
+[FR-192] (heading) Amendement 9
+[FR-193] (heading) lié à la recommandation 1.14
+[FR-194] Modification apportée à l’article 1er, paragraphe 16, du document COM(2025) 1030 final, modifiant le règlement CE no 1107/2009
+[FR-195] 16 bis) l’article 24 (Substances dont on envisage la substitution)
+[FR-196] 3. Avant le retrait ou le non-renouvellement de l’approbation d’une substance active approuvée comme substance dont on envisage la substitution, la Commission évalue s’il existe des substances ou des méthodes de remplacement offrant un niveau d’efficacité équivalent et économiquement viables pour les agriculteurs, tout en garantissant un haut niveau de protection de la santé humaine et de l’environnement. La substitution ne saurait créer de nouvelles dépendances ou de nouveaux risques.
+[FR-197] (heading) Exposé des motifs
+[FR-198] Afin de garantir la sécurité alimentaire en Europe, les agriculteurs doivent disposer de toutes les substances possibles pour protéger leurs cultures des organismes nuisibles et des mauvaises conditions météorologiques.
+[FR-199] (heading) Amendement 10
+[FR-200] Article 1er, paragraphe 17, du document COM(2025) 1030 final, insérant un nouvel article 27 bis dans le règlement CE no 1107/2009
+[FR-201] 17)
+[FR-202] un nouvel article 27 bis est inséré:
+[FR-203] 17)
+[FR-204] un nouvel article 27 bis est inséré:
+[FR-205] (heading) «Article 27 bis
+[FR-206] (heading) «Article 27 bis
+[FR-207] 1. Pour toutes les substances actives approuvées au plus tard le (...) [OP: veuillez insérer la date d’entrée en vigueur du présent règlement], les approbations sont réputées avoir une durée illimitée, à l’exception:
+[FR-208] 1. Pour toutes les substances actives approuvées au plus tard le (...) [OP: veuillez insérer la date d’entrée en vigueur du présent règlement], les approbations sont réputées avoir une durée illimitée, à l’exception:
+[FR-209] a)
+[FR-210] des substances actives dont on envisage la substitution conformément à l’article 24;
+[FR-211] a)
+[FR-212] des substances actives dont on envisage la substitution conformément à l’article 24;
+[FR-213] b)
+[FR-214] des substances actives approuvées en vertu de l’article 4, paragraphe 7;
+[FR-215] b)
+[FR-216] des substances actives approuvées en vertu de l’article 4, paragraphe 7;
+[FR-217] c)
+[FR-218] des substances actives pour lesquelles la présentation d’une demande de renouvellement en vertu de l’article 15, paragraphe 1, était requise avant le [OP: veuillez insérer la date d’entrée en vigueur du présent règlement] mais qui n’a pas été soumise avant la date limite visée à l’article 15, paragraphe 1;
+[FR-219] c)
+[FR-220] des substances actives pour lesquelles la présentation d’une demande de renouvellement en vertu de l’article 15, paragraphe 1, était requise avant le [OP: veuillez insérer la date d’entrée en vigueur du présent règlement] mais qui n’a pas été soumise avant la date limite visée à l’article 15, paragraphe 1;
+[FR-221] d)
+[FR-222] des substances actives pour lesquelles une procédure de renouvellement de l’approbation est en cours au [OP: veuillez insérer la date d’entrée en vigueur du présent règlement].
+[FR-223] d)
+[FR-224] des substances actives pour lesquelles une procédure de renouvellement de l’approbation est en cours au [OP: veuillez insérer la date d’entrée en vigueur du présent règlement] ;
+[FR-225] e)
+[FR-226] des substances actives pour lesquelles une période d’approbation limitée, dont la durée doit être recommandée par l’Autorité, est fixée conformément à l’article 6, point j), compte tenu notamment d’incertitudes et de domaines critiques de préoccupation mis en lumière par l’évaluation des risques, y compris en raison de lacunes dans les données, ainsi que des substances ayant des propriétés mutagènes, cancérogènes ou reprotoxiques ou des effets perturbateurs endocriniens pouvant être néfastes pour l’être humain et les organismes non ciblés .
+[FR-227] (heading) Exposé des motifs
+[FR-228] Voir l’exposé des motifs de l’amendement 4.
+[FR-229] (heading) Amendement 11
+[FR-230] (heading) lié à la recommandation 1.10
+[FR-231] Article 1er, paragraphe 24, du document COM(2025) 1030 final, modifiant l’article 40 du règlement CE no 1107/2009
+[FR-232] 24) l’article 40 est remplacé par le texte suivant:
+[FR-233] 24) l’article 40 est remplacé par le texte suivant:
+[FR-234] (heading) «Article 40
+[FR-235] (heading) «Article 40
+[FR-236] 1. Le titulaire d’ une autorisation accordée conformément à l’article 29 peut , au titre de la procédure de reconnaissance mutuelle prévue dans la présente sous-section , demander une autorisation pour un même produit phytopharmaceutique, une même utilisation et une utilisation selon des pratiques agricoles comparables dans un autre État membre, dans les cas suivants:
+[FR-237] 1. Lorsqu’ une autorisation de produit phytopharmaceutique est accordée à un demandeur par un État membre conformément à l’article 29 , cette autorisation est automatiquement accordée , au titre de la procédure de reconnaissance mutuelle, pour un même produit phytopharmaceutique, une même utilisation et une utilisation selon des pratiques agricoles comparables dans tous les États membres de la même zone. Par dérogation, la reconnaissance mutuelle automatique est accordée dans les cas suivants:
+[FR-238] a)
+[FR-239] l’autorisation a été accordée par un État membre (État membre de référence) qui appartient à la même zone et le produit phytopharmaceutique autorisé est mis sur le marché dans l’État membre de référence;
+[FR-240] a)
+[FR-241] l’autorisation a été accordée par un État membre pour une utilisation en serre, en tant que traitement après récolte, pour le traitement de locaux ou de conteneurs vides utilisés pour le stockage de végétaux ou de produits végétaux, pour le traitement des semences, pour des utilisations qui sont uniquement et explicitement nécessaires à l’application des dispositions du règlement (UE) 2016/2031 ou pour des produits phytopharmaceutiques contenant, en tant que substances actives, uniquement des substances actives de lutte biologique, quelle que soit la zone à laquelle appartient l’État membre de référence, et le produit phytopharmaceutique autorisé est mis sur le marché dans l’État membre de référence;
+[FR-242] b)
+[FR-243] l’autorisation a été accordée par un État membre (État membre de référence) qui appartient à une zone différente, à condition que l’autorisation demandée ne soit pas utilisée aux fins de la reconnaissance mutuelle dans un autre État membre de la même zone, et le produit phytopharmaceutique autorisé est mis sur le marché dans l’État membre de référence;
+[FR-244] b)
+[FR-245] en cas de traitement des semences, la reconnaissance mutuelle automatique sera accordée si le produit phytopharmaceutique est autorisé dans au moins un État membre pour le traitement des semences dans des installations professionnelles;
+[FR-246] c)
+[FR-247] l’autorisation a été accordée par un État membre pour une utilisation en serre, en tant que traitement après récolte, pour le traitement de locaux ou de conteneurs vides utilisés pour le stockage de végétaux ou de produits végétaux, pour le traitement des semences, pour des utilisations qui sont uniquement et explicitement nécessaires à l’application des dispositions du règlement (UE) 2016/2031 ou pour des produits phytopharmaceutiques contenant, en tant que substances actives, uniquement des substances actives de lutte biologique, quelle que soit la zone à laquelle appartient l’État membre de référence, et le produit phytopharmaceutique autorisé est mis sur le marché dans l’État membre de référence.
+[FR-248] c)
+[FR-249] dans tous les cas, les normes environnementales et sanitaires minimales à respecter devraient être les mêmes dans tous les États membres pour que cette reconnaissance mutuelle automatique puisse être accordée.
+[FR-250] 1 bis. Lorsqu’un produit a été approuvé pour le traitement des semences dans un pays, il peut être commercialisé dans les autres États membres, à condition que le demandeur précise à tous les États membres qu’il souhaite commercialiser son produit sous la même étiquette, les États membres étant toutefois autorisés à restreindre ou à refuser une autorisation lorsque des conditions sanitaires ou environnementales spécifiques le justifient.
+[FR-251] (heading) Exposé des motifs
+[FR-252] (heading) Reconnaissance mutuelle automatique
+[FR-253] Il y a lieu d’introduire une disposition permettant qu’un produit autorisé dans un État membre soit automatiquement autorisé dans tous les pays de la même zone climatique. L’introduction d’un mécanisme de reconnaissance automatique des dérogations accordées par chacun des États membres garantirait:
+[FR-254] 1)
+[FR-255] une plus grande cohérence réglementaire et des conditions de concurrence équitables pour les agriculteurs: si un produit phytopharmaceutique est autorisé dans un État membre, aucune raison technique ne saurait empêcher les agriculteurs d’autres États membres de l’utiliser;
+[FR-256] 2)
+[FR-257] une simplification administrative: supprimer l’obligation pour le demandeur de demander des autorisations dans chaque État membre permettrait de réduire la charge administrative, tant pour les autorités nationales que pour les opérateurs économiques;
+[FR-258] 3. une réaction rapide aux urgences phytosanitaires: le partage automatique des autorisations permettrait une action rapide et coordonnée, chose essentielle pour prévenir ou contenir la propagation transfrontière des maladies de végétaux ou des infestations.
+[FR-259] (heading) Amendement 12
+[FR-260] (heading) lié à la recommandation 1.10
+[FR-261] Article 1er, paragraphe 31, du document COM(2025) 1030 final, modifiant l’article 46 du règlement CE no 1107/2009
+[FR-262] 2. Lorsqu’un État membre retire ou modifie une autorisation ou ne la renouvelle pas pour d’autres raisons que celles visées au paragraphe 1, il peut fixer un délai de grâce n’excédant pas six mois pour la vente et la distribution et un an supplémentaire pour l’élimination, le stockage et l’utilisation des stocks existants des produits phytopharmaceutiques concernés. »;
+[FR-263] 2. Lorsqu’un État membre retire ou modifie une autorisation ou ne la renouvelle pas pour d’autres raisons que celles visées au paragraphe 1, il peut fixer un délai de grâce n’excédant pas six mois pour la vente et la distribution et un an supplémentaire pour l’élimination, le stockage et l’utilisation des stocks existants des produits phytopharmaceutiques concernés.
+[FR-264] (heading) Exposé des motifs
+[FR-265] (heading) Délais de grâce pour l’ensemencement
+[FR-266] La législation actuelle de l’Union pâtit d’un manque de clarté et de cohérence en ce qui concerne l’utilisation des stocks de semences après le retrait d’une autorisation accordée à un produit phytopharmaceutique. Alors que les dates d’ensemencement et de récolte varient d’une culture à l’autre et d’un État membre à l’autre, l’absence de délais de grâce bien définis crée une incertitude pour les entreprises semencières et les agriculteurs.
+[FR-267] (heading) Amendement 13
+[FR-268] (heading) lié à la recommandation 1.10
+[FR-269] Article 1er, paragraphe 32, du document COM(2025) 1030 final, modifiant l’article 49 du règlement CE no 1107/2009
+[FR-270] Supprimer le paragraphe 1 de l’article 49
+[FR-271] 32) l’article 49 est remplacé par le texte suivant:
+[FR-272] 32) l’article 49 est remplacé par le texte suivant:
+[FR-273] 1. Le traitement de semences et de matériel de reproduction des végétaux à l’aide de produits phytopharmaceutiques ainsi que l’ensemencement des semences et du matériel de reproduction des végétaux traités constituent une utilisation d’un produit phytopharmaceutique.
+[FR-274] (heading) Exposé des motifs
+[FR-275] Au lieu d’une simplification, cette modification engendre davantage de complexité pour les opérateurs.
+[FR-276] Étant donné que l’ensemencement des semences traitées constitue une utilisation d’un produit phytopharmaceutique, les agriculteurs qui sèment ces semences, de même que les entreprises proposant des services d’ensemencement, seront tenus de se soumettre à une formation et à une certification sur les produits phytopharmaceutiques et de renouveler périodiquement cette formation. De plus, les autorités nationales seront tenues de maintenir un contrôle officiel. Il n’existe aucune raison valable de modifier les règles en la matière. Qui plus est, cette modification ne simplifie pas les règles actuelles; au contraire, elle introduit de nouvelles exigences administratives pour les acteurs de l’ensemencement.
+[FR-277] (heading) Amendement 14
+[FR-278] (heading) lié à la recommandation 1.10
+[FR-279] Article 1er, paragraphe 32, du document COM(2025) 1030 final, modifiant l’article 49 du règlement CE no 1107/2009
+[FR-280] 6. Sans préjudice d’autres dispositions de la législation de l’Union concernant l’étiquetage des semences et du matériel de reproduction des végétaux, l’étiquette et les documents accompagnant les semences et le matériel de reproduction des végétaux traités mentionnent le nom du produit phytopharmaceutique avec lequel ils ont été traités, le numéro d’autorisation et l’État membre qui l’a autorisé, le(s) nom(s) de la (des) substance(s) active(s) présente(s) dans le produit, les phrases types pour les précautions en matière de sécurité prévues dans le règlement (CE) no 1272/2008 et les mesures d’atténuation des risques énoncées dans l’autorisation de ce produit le cas échéant.
+[FR-281] 6. Sans préjudice d’autres dispositions de la législation de l’Union concernant l’étiquetage des semences et du matériel de reproduction des végétaux, l’étiquette ou les documents accompagnant les semences et le matériel de reproduction des végétaux traités mentionnent le nom du produit phytopharmaceutique avec lequel ils ont été traités, le numéro d’autorisation et l’État membre qui l’a autorisé, le(s) nom(s) de la (des) substance(s) active(s) présente(s) dans le produit, les phrases types pour les précautions en matière de sécurité pertinentes pour les semences traitées, prévues dans le règlement (CE) no 1272/2008 , et les mesures d’atténuation des risques pertinentes pour les semences traitées, énoncées dans l’autorisation de ce produit le cas échéant.
+[FR-282] (heading) Exposé des motifs
+[FR-283] Expliqué au paragraphe 2.16.
+[FR-284] (heading) Amendement 15
+[FR-285] (heading) lié à la recommandation 1.10
+[FR-286] Modification apportée à l’article 1er du document COM(2025) 1030 final, modifiant le règlement (CE) no 1107/2009
+[FR-287] Le paragraphe 33 bis) est ajouté à l’article 1er du document COM(2025) 1030 final.
+[FR-288] 33 bis) l’article 53 est modifié comme suit:
+[FR-289] a.
+[FR-290] un nouveau paragraphe 1 bis est inséré:
+[FR-291] 1 bis. À la suite de la notification par l’État membre demandant une autorisation pour un usage d’urgence limité et contrôlé, la Commission adopte une décision, conformément à la procédure de réglementation visée à l’article 79, paragraphe 3, rendant automatiquement applicable la même dérogation dans tous les États membres appartenant à la même zone que l’État membre qui demande l’autorisation, à condition qu’ils soient aussi confrontés au même type d’urgence limitée et contrôlée.
+[FR-292] b.
+[FR-293] le paragraphe 3 est remplacé par le texte suivant:
+[FR-294] 3. Si nécessaire, la Commission complète la décision visée au paragraphe 1 bis, sur la base de l’avis de l’Autorité, en indiquant si et dans quelles conditions les États membres de la même zone climatique:
+[FR-295] a)
+[FR-296] | peuvent ou ne peuvent pas prolonger ou répéter la durée de la mesure; ou
+[FR-297] b)
+[FR-298] retirent ou modifient la mesure prise.
+[FR-299] (heading) Exposé des motifs
+[FR-300] (heading) Reconnaissance mutuelle automatique en cas d’utilisation d’urgence
+[FR-301] Actuellement, les dérogations pour l’utilisation de produits phytopharmaceutiques non autorisés dans l’Union européenne au titre de l’article 53 du règlement (CE) no 1107/2009 sont accordées au cas par cas au niveau national par les États membres, même lorsqu’il s’agit de la même substance et de situations agronomiques similaires. Cette approche fragmentée entraîne une inégalité de traitement des agriculteurs au sein de l’Union, crée des distorsions de concurrence sur le marché intérieur et ralentit toute réaction efficace de l’UE en cas de situations d’urgence phytosanitaire communes.
+[FR-302] L’introduction d’un mécanisme de reconnaissance automatique des dérogations accordées par un État membre garantirait:
+[FR-303] 1)
+[FR-304] une plus grande cohérence réglementaire: si une dérogation est techniquement justifiée et acceptée par la Commission pour un contexte agronomique et climatique donné, il n’existe aucune raison technique de refuser son application dans d’autres États membres confrontés à des contextes similaires;
+[FR-305] 2)
+[FR-306] des conditions de concurrence équitables pour les agriculteurs: une application uniforme des dérogations permettrait d’éviter les déséquilibres concurrentiels entre les opérateurs agricoles des différents pays, et de préserver ainsi l’équité au sein du marché unique;
+[FR-307] 3)
+[FR-308] une simplification administrative: supprimer l’obligation pour chaque État membre d’entamer une procédure individuelle permettrait de réduire la charge administrative, tant pour les autorités nationales que pour les opérateurs économiques;
+[FR-309] 4)
+[FR-310] une réaction rapide aux urgences phytosanitaires: le partage automatique des dérogations permettrait une action rapide et coordonnée, chose essentielle pour prévenir ou contenir une propagation transfrontière des maladies de végétaux ou des infestations.
+[FR-311] (heading) Amendement 16
+[FR-312] (heading) lié à la recommandation 1.15
+[FR-313] Modification apportée à l’article 5 du document COM(2025) 1030 final, modifiant l’article 2 du règlement (CE) no 1829/2003
+[FR-314] (heading) Exposé des motifs
+[FR-315] Le texte proposé soulève des inquiétudes concernant la fermentation et quant à la portée de l’exemption prévue dans la législation sur les OGM au titre du règlement (CE) no 1829/2003. Tant le règlement (CE) no 1829/2003 que le rapport 2006 de la Commission font référence aux micro-organismes génétiquement modifiés utilisés comme auxiliaires technologiques (enzymes ou additifs, par exemple).
+[FR-316] La clarification proposée par la Commission semble toutefois élargir ce concept pour couvrir tout OGM utilisé dans la production. Dans les processus de fermentation du lait synthétique, les micro-organismes génétiquement modifiés ne sont pas des auxiliaires technologiques, mais les véritables producteurs du produit final. L’aliment est donc produit à partir d’OGM, et non simplement avec leur aide.
+[FR-317] Assimiler de telles utilisations à des exemptions reviendrait à autoriser la commercialisation de lait produit par une vache génétiquement modifiée.
+[FR-318] Bruxelles, le 29 avril 2026.
+[FR-319] ELI: http://data.europa.eu/eli/C/2026/3557/oj
+[FR-320] ISSN 1977-0936 (electronic edition)

@@ -1,0 +1,919 @@
+# RELEASE celex_52025DC0298
+
+## EN  http://publications.europa.eu/resource/cellar/64b1e502-42b1-11f0-b9f2-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL Annual Report on Research and Technological Development Activities of the European Union and Monitoring of Horizon Europe in 2024
+[EN-00] (heading) Annual Report on Research and Technological Development Activities of the European Union and Monitoring of Horizon Europe in 2024
+[EN-01] (heading) 1.Background
+[EN-02] This report provides an overview of the EU’s key research and innovation (R&I) activities and monitoring of Horizon Europe and the Euratom Research and Training Programme in 2024.
+[EN-03] It was drafted in accordance with Article 190 of the Treaty on the Functioning of the European Union and Article 7 of the Euratom Treaty , in conjunction with Article 50 of Regulation (EU) 2021/695 of the European Parliament and of the Council establishing Horizon Europe – the Framework Programme for Research and Innovation and with Article 12 of Council Regulation (Euratom) 2021/765 establishing the Research and Training Programme of the European Atomic Energy Community .
+[EN-04] (heading) 2.Political context and policy developments
+[EN-05] 2024 marked the 40th anniversary of the EU’s first R&I funding programme and was an occasion to reflect on past achievements. Over the last four decades, the EU has demonstrated a steadfast commitment to advancing scientific progress and economic growth, earmarking over EUR 280 billion for R&I. These efforts have resulted in more than 120 000 grants involving approximately 75 000 beneficiaries. Notably, over 30 top EU-funded researchers have gone on to win Nobel Prizes for their work.
+[EN-06] By learning from past achievements, while considering recent developments such as global security challenges or the rise of artificial intelligence (AI), the EU will continue to use its strengths in R&I to secure a global competitive edge.
+[EN-07] (heading) 2.1.Europe’s sustainable prosperity, single market and competitiveness
+[EN-08] In a rapidly evolving global landscape, innovation is a primary driver of economic prosperity and competitiveness. In 2024, the Letta and Draghi reports offered strategic roadmaps to strengthen the EU’s economic position.
+[EN-09] Enrico Letta’s report ‘ Much More than a Market ’ advocated for a ‘fifth freedom’ – free movement of knowledge – to enhance research, innovation and education in the single market. An example of an advance in this respect in 2024 is that Romania joined the unitary patent system , bringing the number of its members to 18.
+[EN-10] Mario Draghi’s Report on the Future of European Competitiveness underscored the importance of embedding R&I at the core of the EU’s economy to drive sustainable growth. A key advancement in this area in 2024 was the Commission’s adoption of a Communication on Advanced Materials for Industrial Leadership , followed by Council Conclusions . R&I was highlighted as a way to secure a leading position in the field.
+[EN-11] Competitiveness was a central focus of the 2024 European Semester , including recognition of the EU’s lagging position in R&I investments compared to other major economies and the continued challenge of reaching the 3% GDP target. R&I featured prominently in the country reports for all Member States, with Czechia, France, Croatia, Lithuania, Luxembourg and Slovenia receiving country-specific recommendations on R&I.
+[EN-12] The circular economy is key to support Europe’s competitiveness. In 2024, the Ecodesign for Sustainable Products Regulation (ESPR) entered into force and an Ecodesign Forum was established to involve stakeholders in implementing it. Initial steps were taken to implement the ESPR digital product passport, supported by several R&I projects.
+[EN-13] (heading) 2.2 Strategic autonomy and economic security in the R&I domain
+[EN-14] In 2024, the Commission worked on the implementation of the European Economic Security Strategy . This was reinforced by the Council Recommendation on enhancing research security , which emphasises self-governance in the sector supported by government measures. The Commission also started work to set up a due diligence platform to help European universities and research organisations evaluate risks and opportunities in international collaborations. Additionally, the Commission began joint risk assessments with Member States on four critical technology areas: advanced semiconductors, AI, quantum and biotechnology.
+[EN-15] As part of the Strategic Technologies for Europe Platform (STEP), the EIC STEP Scale Up scheme offered equity investments to start-ups, SMEs, and small mid-caps. The aim was to scale up innovations in strategic technology sectors such as digital, deep tech, clean tech and biotech. EUR 6.3 billion was reprogrammed under cohesion policy to bolster critical technologies and industries.
+[EN-16] The Commission also adopted a white paper on R&I involving technologies with dual-use potential, launching a public consultation.
+[EN-17] The Commission awarded a concession contract to develop the EU’s secure connectivity satellite system, IRIS². This will incentivise the deployment of innovative technology and strengthen the EU’s strategic autonomy by 2030.
+[EN-18] (heading) 2.3.Green and digital transition
+[EN-19] In 2024, the Commission presented a Communication proposing the 2040 EU climate target, recommending a 90% net greenhouse gas emissions reduction by 2040 relative to 1990. One of the key steps proposed to achieve this goal is an industrial transformation driven by R&I. This Communication was accompanied by the Industrial Carbon Management Communication , with a dedicated R&I chapter.
+[EN-20] A number of further initiatives under the European Green Deal entailed an R&I component: notably, projects’ results helped to support the implementation of the Nature Restoration Regulation and the Long-term Vision for the EU’s Rural Areas . Moreover, the Communication on Biotechnology and Biomanufacturing identified boosting R&I as a way forward, and the Net-Zero Industry Act granted legal status to the Strategic Energy Technology Plan to boost the EU’s clean energy tech manufacturing. The Staff Working Document ‘ Towards a roadmap for accelerating the deployment of Hydrogen Valleys across Europe: challenges and opportunities ’ was also adopted, in line with the REPowerEU plan. Following the Commission’s proposal, the European Parliament and Council adopted regulations on critical raw materials and the net zero industry .
+[EN-21] 2024 also saw progress on the digital transition, to which R&I are key contributors. For example, the white paper on digital infrastructure needs presented possible scenarios to ensure that the EU has the state-of-the-art digital infrastructure required to support innovation. The new Cultural Heritage Cloud also offered a European platform for researchers and practitioners to collaborate on cultural heritage R&I.
+[EN-22] In addition, 2024 marked a new peak in the rapid acceleration of progress in AI, driven by significant advances in widespread data availability, computing power and machine learning. The AI innovation package aimed to support EU start-ups and SMEs in developing trustworthy AI and established the European AI Office. The GenAI4EU initiative under this package will support the development of generative AI solutions. Lastly, the Commission published guidelines on the use of generative AI in research .
+[EN-23] (heading) 2.4.Partnership with Member States
+[EN-24] As of December, 175 R&I-related milestones and targets had been met, out of 710 which Member States must achieve to receive the corresponding Recovery and Resilience Facility payments. As regards synergies with cohesion policy, Malta and Lithuania made budget transfers from the European Regional Development Fund to Horizon Europe.
+[EN-25] Furthermore, the bilateral discussions between the Commission and Member States were deepened through enhanced dialogues with Estonia, Germany and the Netherlands. Intensified deployment of the Policy Support Facility also helped Member States enhance their R&I systems. Specific exercises started with Bulgaria, Czechia, Finland and Ukraine, and mutual learning exercises were launched on topics such as science for policy, research careers and AI for science.
+[EN-26] The European Research Area (ERA) Policy Platform was launched, enabling information to be shared among Member States, associated countries, R&I stakeholders and the Commission. In addition, the Communication on the implementation of the ERA assessed the progress achieved since the 2020 ERA Communication and the first ERA policy agenda.
+[EN-27] (heading) 2.5Global Europe
+[EN-28] The Commission continued to play a key role in multilateral R&I cooperation. Together with the Belgian Presidency, it co-organised a ministerial conference as part of the multilateral dialogue on principles and values for international R&I cooperation. It participated in the Group on Earth Observations , the Intergovernmental Panel on Climate Change (IPCC) and the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services .
+[EN-29] With regard to specific regions and countries, a number of highlights are noteworthy:
+[EN-30] (heading) 2.6.Non-nuclear direct actions implemented by the Joint Research Centre (JRC)
+[EN-31] The JRC supported several initiatives through its research, including:
+[EN-32] (heading) 3.Implementation and Monitoring of Horizon Europe & Euratom
+[EN-33] (heading) 3.1.Horizon Europe in 2024 – highlights & new features
+[EN-34] The Commission adopted an amendment to the Horizon Europe ‘main’ 2023-2024 work programme. A package of experimental actions was introduced to make the programme more open and support early-stage researchers. The New European Bauhaus (NEB) Destination launched three topics, as an intermediary step paving the way towards the upcoming NEB Facility. Calls for 2025 were included in the work programme to ensure continuity of recurrent actions such as the Marie Skłodowska-Curie Actions, ‘Teaming for Excellence’ and ‘ERA Fellowships’.
+[EN-35] Support to Ukraine through Horizon Europe
+[EN-36] In 2024, twelve Ukrainian cities joined the SUN4Ukraine initiative under the EU Climate-Neutral and Smart Cities Mission. The initiative supports Ukrainian cities aiming to become climate-neutral. Support via MSCA4Ukraine continued, with EUR 10 million added for displaced researchers’ fellowships. The EIT Community RIS Hub in Kyiv became fully operational in 2024, serving as a one-stop shop to access EIT Knowledge and Innovation Communities (KIC). Ukraine was also involved in R&I cooperation on marine and river-based ecosystems in the Black Sea basin, notably via the ‘Restore our Ocean and Waters by 2030’ mission and the Sustainable Blue Economy Partnership.
+[EN-37] Association to Horizon Europe
+[EN-38] In 2024, the number of associated countries reached 19, with the UK becoming fully associated (except for the EIC Accelerator Fund) and Canada joining for pillar II. Association negotiations were concluded with the Republic of Korea, while formal negotiations started with Japan. The Council adopted a mandate to start first formal negotiation with Singapore, and negotiations were initiated with Egypt. Negotiations with Switzerland concluded, with the agreement expected to be signed in 2025. The combined operational contribution from associated countries in 2024 totalled EUR 2.8 billion, with almost 10 000 participations.
+[EN-39] (heading) 3.2.Horizon Europe monitoring data
+[EN-40] Funding opportunities
+[EN-41] The 656 calls for proposals launched under the Horizon Europe main and other work programmes up until 2024 covered a total of 2 534 research topics with a budget of EUR 59.4 billion.
+[EN-42] The proposed topics aimed to attract R&I projects that would address the von der Leyen Commission’s priorities for 2019-2024 . In total, so far 95.5% of projects have contributed to these priorities.
+[EN-43] Project proposals and success rates
+[EN-44] Source: Horizon Proposals Dashboard frozen on 6 January 2025
+[EN-45] Interest in the programme remained strong, with 88 803 eligible proposals submitted over the period 2021-2024. Quality remained stable overall, and more than half of the eligible proposals (54%) reached the minimum evaluation score threshold.
+[EN-46] By January 2025, 14 592 proposals had been retained for funding, for a total estimated budget of EUR 43 billion. The success rate of proposals was 16.4%.
+[EN-47] However, due to a lack of funds only around 30% of proposals that passed the minimum threshold for funding are being financed. An additional EUR 81.7 billion would have been needed to fund all such proposals submitted in 2021-2024.
+[EN-48] Funded projects
+[EN-49] Source: Horizon Projects Dashboard frozen on 6 January 2025
+[EN-50] Following the evaluation of the proposals until the end of 2024, EUR 43.2 billion was awarded through 15 148 grants. Some grants were still under preparation at the end of 2024.
+[EN-51] The average grant size is EUR 2.9 million. Average EU funding allocated to mono-beneficiary grants (45% of grants) is around EUR 1.2 million while it is around EUR 4.2 million for multi-beneficiary grants (55% of grants). The latter involve an average of 11.5 participants.
+[EN-52] Programme part
+[EN-53] Eligible proposals
+[EN-54] Accepted proposals
+[EN-55] Success rate of proposals (% of eligible)
+[EN-56] EU contribution requested in retained proposals (in million EUR)
+[EN-57] Signed grants
+[EN-58] EU contribu-tion in signed grants (in million EUR)
+[EN-59] Average grant size (in million EUR)
+[EN-60] Pillar 1 - Excellent Science
+[EN-61] European Research Council (ERC)
+[EN-62] 30 413
+[EN-63] 4 404
+[EN-64] 14.5%
+[EN-65] 7 849
+[EN-66] 4 182
+[EN-67] 7 319
+[EN-68] 1.8
+[EN-69] Marie Skłodowska-Curie Actions (MSCA)
+[EN-70] 27 366
+[EN-71] 4 473
+[EN-72] 16.3%
+[EN-73] 2 596
+[EN-74] 4 704
+[EN-75] 2 641
+[EN-76] 0.6
+[EN-77] Research infrastructures
+[EN-78] 399
+[EN-79] 167
+[EN-80] 41.9%
+[EN-81] 1 181
+[EN-82] 173
+[EN-83] 1 214
+[EN-84] 7
+[EN-85] Pillar II - Global Challenges and European Industrial Competitiveness
+[EN-86] Cluster 1 - Health
+[EN-87] 2 502
+[EN-88] 562
+[EN-89] 22.5%
+[EN-90] 4 590
+[EN-91] 565
+[EN-92] 4 312
+[EN-93] 7.6
+[EN-94] Cluster 2 - Culture, creativity and inclusive society
+[EN-95] 2 311
+[EN-96] 330
+[EN-97] 14.3%
+[EN-98] 1 135
+[EN-99] 322
+[EN-100] 991
+[EN-101] 3.1
+[EN-102] Cluster 3 - Civil Security for Society
+[EN-103] 1 022
+[EN-104] 136
+[EN-105] 13.3%
+[EN-106] 600
+[EN-107] 145
+[EN-108] 611
+[EN-109] 4.2
+[EN-110] Cluster 4 - Digital, Industry and Space
+[EN-111] 5 655
+[EN-112] 1 091
+[EN-113] 19.3%
+[EN-114] 8 083
+[EN-115] 1 094
+[EN-116] 7 439
+[EN-117] 6.8
+[EN-118] Cluster 5 - Climate, Energy and Mobility
+[EN-119] 5 291
+[EN-120] 1 091
+[EN-121] 20.6%
+[EN-122] 7 946
+[EN-123] 1 159
+[EN-124] 7 945
+[EN-125] 6.9
+[EN-126] Cluster 6 - Food, Bioeconomy, Natural Resources, Agriculture and Environment
+[EN-127] 3 408
+[EN-128] 763
+[EN-129] 22.4%
+[EN-130] 4 636
+[EN-131] 720
+[EN-132] 4 190
+[EN-133] 5.8
+[EN-134] Pillar III – Innovative Europe
+[EN-135] The European Innovation Council (EIC)*
+[EN-136] 6 289
+[EN-137] 554
+[EN-138] 8.8%
+[EN-139] 1 650
+[EN-140] 1 114
+[EN-141] 2 925
+[EN-142] 2.6
+[EN-143] European innovation ecosystems
+[EN-144] 1 330
+[EN-145] 267
+[EN-146] 20.1%
+[EN-147] 307
+[EN-148] 272
+[EN-149] 297
+[EN-150] 1.1
+[EN-151] The European Institute of Innovation and Technology (EIT)
+[EN-152] 25
+[EN-153] 20
+[EN-154] 80%
+[EN-155] 1 189
+[EN-156] 26
+[EN-157] 1 741
+[EN-158] 66.9
+[EN-159] Widening Participation and Strengthening the European Research Area
+[EN-160] Widening participation and spreading excellence
+[EN-161] 2 509
+[EN-162] 647
+[EN-163] 25.8%
+[EN-164] 1 464
+[EN-165] 583
+[EN-166] 1 398
+[EN-167] 2.4
+[EN-168] Reforming and enhancing the European R&I system
+[EN-169] 283
+[EN-170] 87
+[EN-171] 30.7%
+[EN-172] 197
+[EN-173] 89
+[EN-174] 193
+[EN-175] 2.2
+[EN-176] Total for Horizon Europe
+[EN-177] 88 803
+[EN-178] 14 592
+[EN-179] 16.4%
+[EN-180] 43 425
+[EN-181] 15 148
+[EN-182] 43 215
+[EN-183] 2.85
+[EN-184] *Figures for EIC Accelerator (proposals) are not included.
+[EN-185] Addressing EU policy priorities
+[EN-186] Source: Horizon Europe Performance Programme Statement
+[EN-187] R&I play a central role in accelerating the green transition. So far, Horizon Europe is well on track to meet its target of 35% of spending allocated to address climate change, while preliminary estimates indicate that 7.7% of the programme’s spending for 2021-2027 is allocated to biodiversity.
+[EN-188] In addition, 21.2% of Horizon Europe contributes to the digital transformation, with investments in digital technologies set at EUR 11 657 million between 2021 and 2024.
+[EN-189] In 2024, an estimated EUR 104 million was also allocated to projects whose principal objective is to improve gender equality and EUR 1 391 million to projects that will contribute to gender equality.
+[EN-190] Applicants and beneficiaries
+[EN-191] Source: Horizon Projects Dashboard frozen on 6 January 2025
+[EN-192] The projects signed in the first four years of the programme involve 28 136 unique participants from 171 different countries, with 35.8% of participants from SMEs. On average, each participant takes part in 3.6 projects. Participants from Member States represent nearly 82% of all eligible applications submitted, and 19.8% are from widening countries.
+[EN-193] The table shows a shift in application distribution between associated and non-associated countries. Associated countries now account for 12.6% of all applications, while non-associated countries make up 5.6%. This reversal from January 2023 is largely due to the UK’s new associated country status.
+[EN-194] Country group
+[EN-195] Applications in eligible proposals
+[EN-196] % of total number of applications
+[EN-197] Success rate of application
+[EN-198] Participation in signed grants
+[EN-199] % of all participation
+[EN-200] EU contribution in signed grants (in million EUR)
+[EN-201] % of total EU contribution in signed grants
+[EN-202] Member States
+[EN-203] 380 816
+[EN-204] 81.8%
+[EN-205] 20.3%
+[EN-206] 85 351
+[EN-207] 84%
+[EN-208] 39 451
+[EN-209] 91.3%
+[EN-210] Non-widening countries
+[EN-211] 288 513
+[EN-212] 62.0%
+[EN-213] 21.0%
+[EN-214] 67 441
+[EN-215] 66.4%
+[EN-216] 33 498
+[EN-217] 77.5%
+[EN-218] Widening countries
+[EN-219] 92 303
+[EN-220] 19.8%
+[EN-221] 18.0%
+[EN-222] 17 910
+[EN-223] 17.6%
+[EN-224] 5 952
+[EN-225] 13.8%
+[EN-226] Associated countries
+[EN-227] 58 817
+[EN-228] 12.6%
+[EN-229] 18.3%
+[EN-230] 10 200
+[EN-231] 10%
+[EN-232] 3 238
+[EN-233] 7.4%
+[EN-234] Associated countries – without the UK
+[EN-235] 30 271
+[EN-236] 6.5%
+[EN-237] 17.8%
+[EN-238] 5 841
+[EN-239] 5.7%
+[EN-240] 2 850
+[EN-241] 6.6%
+[EN-242] Associated – UK only
+[EN-243] 28 546
+[EN-244] 6.1%
+[EN-245] 18.8%
+[EN-246] 4 359
+[EN-247] 4.3%
+[EN-248] 388
+[EN-249] 0.9%
+[EN-250] Non-associated countries
+[EN-251] 25 990
+[EN-252] 5.6%
+[EN-253] 21.5%
+[EN-254] 6 045
+[EN-255] 6.0%
+[EN-256] 526
+[EN-257] 1.2%
+[EN-258] TOTAL
+[EN-259] 465 623
+[EN-260] 21.9%
+[EN-261] 20.1%
+[EN-262] 101 596
+[EN-263] 100%
+[EN-264] 43 215
+[EN-265] 100%
+[EN-266] The highest share of participants comes from higher education institutions (34%), receiving the highest financial contribution (EUR 15 billion). Private sector entities and research organisations represent 30.7% and 21.9% of participation respectively and each receives a similar contribution (EUR 11.9 billion).
+[EN-267] The number of new participants in the programme continues to increase. New participants represent 51.1% of all participants, compared to 47% a year ago. However, their participation rate (i.e. the number of projects joined on average by each participant) remains low compared to the old-timers (1.25 versus 6). Newcomers mainly come from the private sector, particularly from SMEs, and have been granted 11.6% of all Horizon Europe funds so far.
+[EN-268] Overall, Member States were awarded EUR 39.5 billion or 91.3% of the funds. Widening countries were awarded 13.8% of the funds. Associated countries were awarded 7.4% or just over EUR 3 billion and non-associated countries 1.2% or EUR 526 million. The observations made regarding participation also apply to share of funding. With the UK’s association, the distribution of total funding between associated and non-associated countries has altered significantly compared to January 2023.
+[EN-269] Key impact pathways
+[EN-270] Data Source: KIP dashboard frozen on 6 January 2025
+[EN-271] Key impact pathways (KIPs) were introduced in Horizon Europe to track the programme’s impact through short-, medium-, and long-term indicators. This section provides an overview of short-term indicators. A total of 6 922 peer-reviewed publications (KIP 1) have emerged from Horizon Europe. A total of 10 222 publications, including non-peer-reviewed articles, have been reported under Horizon Europe, with over 79% available in open access via beneficiaries (KIP 3). Additionally, 124 intellectual property rights outputs have been declared (KIP 7). Horizon Europe is also facilitating the upskilling of 95 156 researchers (KIP 2), with women representing 44.1% of them. Moreover, the programme has created and/or maintained 39 543 jobs (expressed as full-time equivalents) in the EU (KIP 8). Co-investments totalling EUR 10.2 billion have already been mobilised by participants to implement R&I projects (KIP 9).
+[EN-272] However, only 983 projects (6.5%) had been closed at the time of this analysis and only 21% of projects had completed periodic reporting, therefore the number of reported and quantifiable results is expected to increase by 2025.
+[EN-273] Focus on European partnerships
+[EN-274] Data Source: Horizon Projects dashboard frozen on 6 January 2025
+[EN-275] As of January 2025, 50 European partnerships had been identified and another ten announced in the second 2025-2027 strategic plan , of which three were still pending signature.
+[EN-276] Under the 10 active joint undertakings (institutionalised partnerships based on Article 187 TFEU), 530 grants have been signed for a total of EUR 4.8 billion (or 11% of Horizon Europe funds granted over 2021-2024). Those involve 4 281 organisations (engaged in 9 186 projects), two thirds of which are private companies. Of those, 44% are SMEs. 81% of the EU funds are directed to activities supporting the digital and climate transitions. An additional EUR 3.86 billion was brought in by the beneficiaries, representing 45% of the total project investments.
+[EN-277] EUR 4 billion from Horizon Europe supported 11 co-programmed partnerships, with 589 grants to 4 753 distinct organisations, a third of which were SMEs.
+[EN-278] As regards co-funded partnerships, grant agreements were signed with 14 consortia of beneficiaries under pillar II and with one consortium under pillar III for a total of EUR 1.17 billion. Partners are expected to contribute between 50% and 70% of the funds, or an additional EUR 2.5 billion for R&I.
+[EN-279] Focus on the European Institute of Innovation and Technology (EIT)
+[EN-280] In 2024, 82 start-ups were founded by students from EIT programmes and 112 start-ups were born out of EIT innovation projects. Additionally, through the Deep Tech Talent Initiative, 388 partners pledged to train over 1 million individuals by 2025, with more than 900 000 receiving training by 2024. By December 2024, the European Battery Alliance Academy run by the EIT KIC InnoEnergy had met its goal of training 100 000 learners by 2025. Furthermore, the European Commission confirmed the upcoming new EIT KIC on Water, Marine, and Maritime Sectors and Ecosystems.
+[EN-281] Focus on EU missions
+[EN-282] Source: Horizon Proposals and Project Dashboards frozen on 6 January 2025
+[EN-283] By the end of 2024, 54 Horizon Europe mission calls had been launched, closed and evaluated. Those attracted 862 eligible proposals. 236 Horizon Europe grants involving 3302 beneficiaries have been signed for a total of EUR 1 842 million, with the funding split as follows across the five missions:
+[EN-284] Key achievements of the missions in 2024 include the following:
+[EN-285] (heading) 3.3.In-depth analysis: Horizon Europe monitoring flashes and other studies
+[EN-286] Several reports have been published in 2024, including:
+[EN-287] Horizon Europe mid-term evaluation
+[EN-288] The expert group report on the interim evaluation of Horizon Europe, ‘ Align, act, accelerate ’, was published. The experts gave recommendations for making the programme more effective at aligning R&I with Europe’s strategic goals. Moreover, the Commission released several evaluations and reports focused on specific impact areas of Horizon Europe and its predecessor (green transition, resilient Europe, innovative Europe).
+[EN-289] (heading) 3.4.Dissemination and exploitation
+[EN-290] More than 5 000 beneficiaries have already been supported by the Horizon Results Platform and Horizon Boosters. The Commission provided Cordis Results Packs and Boosters on:
+[EN-291] Examples of other notable publications and outreach events include the following:
+[EN-292] (heading) 3.5.Implementation and monitoring of the Euratom programme
+[EN-293] In 2024 the JRC published 90 peer-reviewed articles on diverse nuclear research topics. It produced 10 reference materials, incorporated into nuclear libraries, 10 technical systems for nuclear safeguards, and three contributions to international standards. It provided 37 specialised training courses for over 900 beneficiaries from the EU, Ukraine and other countries. Over 350 nuclear safeguards inspectors and officers received training through the European Nuclear Security Training Centre (EUSECTRA). A total of 59 EU and Ukrainian researchers used the JRC’s nuclear research facilities.
+[EN-294] As Euratom’s implementing body for the Generation IV International Forum, the JRC hosted key meetings and conducted research on Generation IV systems.
+[EN-295] The JRC supported the Commission’s response to Russia’s illegal war of aggression against Ukraine by providing technical expertise for sanction packages and conducting benchmarking on radiological dispersion with European radiation protection authorities.
+[EN-296] In 2024, the Commission initiated 21 nuclear research projects, including partnerships on radioactive waste management and nuclear materials, funded with EUR 121 million from the Euratom programme. Nearly EUR 48 million was allocated to nuclear power plant safety, and EUR 11 million supported ionising radiation applications.
+[EN-297] Following a Euratom work programme amendment, the Commission launched two new initiatives: a future public-private fusion energy partnership and a European nuclear skills initiative. The ex post evaluation of the 2014-2020 Euratom Research and Training Programme was published.
+[EN-298] Furthermore, the Commission launched a second project to strengthen nuclear fuel supply security for Russian-designed nuclear power plants in Europe and Ukraine.
+[EN-299] Lastly, the Commission established the European Industrial Alliance on Small Modular Reactors (SMRs), aiming at the deployment of the EU’s first SMR. This was underpinned by direct and indirect actions on the safe design, security, safeguards, construction and operation of SMRs.
+[EN-300] (heading) 4.Outlook 2025
+[EN-301] In 2025, the Commission is planning to adopt the Horizon Europe ‘main’ work programmes for 2025 and for 2026-2027. The two work programmes will contribute to the key strategic orientations of the second Horizon Europe strategic plan 2025-2027 as well as to the overarching Commission political priorities for 2024-2029. The work programmes will also contribute to the Commission’s simplification efforts, in particular making the programme more accessible to applicants and simplifying reporting for beneficiaries.
+[EN-302] Furthermore, the Commission is set to propose the next Multiannual Financial Framework, incorporating insights from a broad public consultation to align R&I funding with future funding priorities. Initiatives in 2025, such as the Competitiveness Compass and the Clean Industrial Deal, as well as the forthcoming Start-up and Scale-up Strategy, will ensure that the EU stays at the forefront of R&I. These initiatives will help address future challenges and leverage opportunities for sustainable growth.
+
+## DE  http://publications.europa.eu/resource/cellar/64b1e502-42b1-11f0-b9f2-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Jahresbericht über die Tätigkeiten der Europäischen Union im Bereich der Forschung und technologischen Entwicklung und über die Überwachung von „Horizont Europa“ im Jahr 2024
+[DE-01] (heading) 1.Hintergrund
+[DE-02] Dieser Bericht bietet einen Überblick über die wichtigsten Tätigkeiten der EU im Bereich Forschung und Innovation (FuI) und die Überwachung in Bezug auf „Horizont Europa“ sowie das Programm der Europäischen Atomgemeinschaft für Forschung und Ausbildung 2024.
+[DE-03] Er wurde im Einklang mit Artikel 190 des Vertrags über die Arbeitsweise der Europäischen Union und Artikel 7 des Euratom-Vertrags in Verbindung mit Artikel 50 der Verordnung (EU) 2021/695 des Europäischen Parlaments und des Rates zur Einrichtung von „Horizont Europa“, dem Rahmenprogramm für Forschung und Innovation und mit Artikel 12 der Verordnung (Euratom) 2021/765 des Rates über das Programm der Europäischen Atomgemeinschaft für Forschung und Ausbildung erstellt.
+[DE-04] (heading) 2.Politischer Kontext und politische Entwicklungen
+[DE-05] 2024 jährte sich das erste FuI-Finanzierungsprogramm der EU zum 40. Mal und bot Gelegenheit, über frühere Erfolge nachzudenken. In den letzten vier Jahrzehnten hat sich die EU unerschütterlich für die Förderung des wissenschaftlichen Fortschritts und des Wirtschaftswachstums eingesetzt und über 280 Mrd. EUR für FuI bereitgestellt. Diese Bemühungen haben zu mehr als 120 000 Finanzhilfen geführt, an denen rund 75 000 Begünstigte beteiligt waren. Insbesondere haben mehr als 30 EU-geförderte Spitzenforschende Nobelpreise für ihre Arbeit erhalten.
+[DE-06] Die EU hat aus früheren Errungenschaften gelernt und wird die jüngsten Entwicklungen wie etwa globale Sicherheitsherausforderungen oder den zunehmenden Einsatz künstlicher Intelligenz (KI) berücksichtigen. Vor diesem Hintergrund wird sie ihre Stärken im Bereich der Forschung und Innovation weiterhin nutzen, um einen globalen Wettbewerbsvorteil zu sichern.
+[DE-07] (heading) 2.1.Nachhaltiger Wohlstand, Binnenmarkt und Wettbewerbsfähigkeit Europas
+[DE-08] In einem sich rasch wandelnden globalen Umfeld ist Innovation ein wichtiger Motor für wirtschaftlichen Wohlstand und Wettbewerbsfähigkeit. Im Jahr 2024 lieferten der Letta- und der Draghi-Bericht strategische Fahrpläne zur Stärkung der wirtschaftlichen Position der EU.
+[DE-09] Der Bericht von Enrico Letta mit dem Titel „ Much More than a Market “ (Weit mehr als ein Markt) plädiert für eine „fünfte Freiheit“ – den freien Verkehr von Wissen –, um Forschung, Innovation und Bildung im Binnenmarkt zu fördern. Ein Beispiel für einen Fortschritt in dieser Hinsicht im Jahr 2024 ist der Beitritt Rumäniens zum einheitlichen Patentsystem , wodurch dessen Mitgliederzahl auf 18 angewachsen ist.
+[DE-10] In Mario Draghis Bericht über die Zukunft der europäischen Wettbewerbsfähigkeit wird betont, wie wichtig es ist, Forschung und Innovation in den Mittelpunkt der EU-Wirtschaft zu stellen, um nachhaltiges Wachstum zu fördern. Im Jahr 2024 war ein wichtiger Fortschritt in diesem Bereich die Annahme einer Mitteilung der Kommission zu fortgeschrittenen Werkstoffen für eine industrielle Führungsrolle , gefolgt von entsprechenden Schlussfolgerungen des Rates . Forschung und Innovation wurden als Möglichkeit hervorgehoben, eine führende Position in diesem Bereich sicherzustellen.
+[DE-11] Die Wettbewerbsfähigkeit stand im Mittelpunkt des Europäischen Semesters 2024 , wobei eingeräumt wurde, dass die EU hinsichtlich FuI-Investitionen im Vergleich zu anderen großen Volkswirtschaften im Rückstand ist und vor der anhaltenden Herausforderung steht, diesbezüglich das Ziel von 3 % des BIP zu erreichen. Forschung und Innovation spielten in den Länderberichten für alle Mitgliedstaaten eine herausragende Rolle, wobei Tschechien, Frankreich, Kroatien, Litauen, Luxemburg und Slowenien länderspezifische Empfehlungen zu FuI erhielten.
+[DE-12] Die Kreislaufwirtschaft ist für die Wettbewerbsfähigkeit Europas von entscheidender Bedeutung. Im Jahr 2024 trat die Ökodesign-Verordnung für nachhaltige Produkte in Kraft, und es wurde ein Ökodesign-Forum eingerichtet, um die Interessenträger in die Umsetzung der Verordnung einzubeziehen. Es wurden erste Schritte zur Umsetzung des digitalen Produktpasses der Ökodesign-Verordnung für nachhaltige Produkte unternommen, der durch mehrere FuI-Projekte unterstützt wurde.
+[DE-13] (heading) 2.2 Strategische Autonomie und wirtschaftliche Sicherheit im Bereich FuI
+[DE-14] 2024 arbeitete die Kommission an der Umsetzung der Europäischen Strategie für wirtschaftliche Sicherheit . Dies wurde durch die Empfehlung des Rates zur Stärkung der Forschungssicherheit bekräftigt, in der die Selbstverwaltung des Sektors, mit Unterstützung durch staatliche Maßnahmen, hervorgehoben wird. Die Kommission hat ferner die Einrichtung einer Plattform für die Erfüllung der Sorgfaltspflicht in die Wege geleitet, um europäische Hochschulen und Forschungseinrichtungen dabei zu unterstützen, Risiken und Chancen in der internationalen Zusammenarbeit zu bewerten. Darüber hinaus begann die Kommission mit gemeinsamen Risikobewertungen mit den Mitgliedstaaten in vier kritischen Technologiebereichen: fortgeschrittene Halbleiter, KI, Quanten- und Biotechnologie.
+[DE-15] Im Rahmen der Plattform „Strategische Technologien für Europa“ (STEP) bot das EIC-STEP-Scale-up-Programm Beteiligungsinvestitionen für Start-up-Unternehmen, KMU und kleine Unternehmen mit mittlerer Kapitalisierung an. Ziel war es, Innovationen in strategischen Technologiesektoren wie Digitaltechnik, technologieintensive Innovationen, saubere Technologien und Biotechnologie auszubauen. 6,3 Mrd. EUR wurden im Rahmen der Kohäsionspolitik neu vergeben, um kritische Technologien und Industrien zu stärken.
+[DE-16] Darüber hinaus nahm die Kommission ein Weißbuch über FuI an, das Technologien mit Dual-Use-Potenzial umfasst, und leitete in diesem Zusammenhang eine öffentliche Konsultation ein.
+[DE-17] Die Kommission vergab einen Konzessionsvertrag für die Entwicklung des Satellitensystems für sichere Interkonnektivität der EU, IRIS². Dadurch werden Anreize für den Einsatz innovativer Technologien geschaffen und die strategische Unabhängigkeit der EU bis 2030 gestärkt.
+[DE-18] (heading) 2.3.Grüner und digitaler Wandel
+[DE-19] Im Jahr 2024 legte die Kommission eine Mitteilung vor, in der sie das EU-Klimaziel für 2040 vorschlägt und eine Verringerung der Nettotreibhausgasemissionen um 90 % bis 2040 gegenüber 1990 empfiehlt. Einer der wichtigsten Schritte, die zur Erreichung dieses Ziels vorgeschlagen werden, ist ein industrieller Wandel, der durch Forschung und Innovation vorangetrieben wird. Diese Mitteilung wurde von der Mitteilung über das industrielle CO2-Management flankiert, die ein eigenes Kapitel über Forschung und Innovation enthält.
+[DE-20] Eine Reihe weiterer Initiativen im Rahmen des europäischen Grünen Deals umfassten eine FuI-Komponente; insbesondere trugen die Projektergebnisse dazu bei, die Umsetzung der Verordnung über die Wiederherstellung der Natur und der langfristigen Vision für die ländlichen Gebiete der EU zu unterstützen. Darüber hinaus wurde in der Mitteilung über Biotechnologie und Bioproduktion festgehalten, dass die Förderung von FuI ein Weg in die Zukunft ist, und mit der Netto-Null-Industrie-Verordnung wurde dem Strategieplan für Energietechnologie ein rechtlicher Status verliehen, um die Herstellung von Technologien für saubere Energie in der EU zu fördern. Zudem wurde im Einklang mit dem REPowerEU-Plan die Arbeitsunterlage der Kommissionsdienststellen mit dem Titel „ Towards a roadmap for accelerating the deployment of Hydrogen Valleys across Europe: challenges and opportunities“ (Ein Fahrplan für die Beschleunigung der Schaffung von Wasserstofftälern in ganz Europa: Herausforderungen und Chancen) angenommen. Das Europäische Parlament und der Rat folgten dem Vorschlag der Kommission und nahmen Verordnungen über kritische Rohstoffe und die Netto-Null-Industrie an.
+[DE-21] Im Jahr 2024 wurden auch Fortschritte beim digitalen Wandel erzielt, zu dem FuI einen wesentlichen Beitrag leisten. So wurden im Weißbuch über den Bedarf an digitaler Infrastruktur mögliche Szenarien vorgestellt, um sicherzustellen, dass die EU über die moderne digitale Infrastruktur verfügt, die erforderlich ist, um Innovationen zu unterstützen. Die neue Cloud für das kulturelle Erbe bot auch eine europäische Plattform für Forschende und Anwender zur Zusammenarbeit in Forschung und Innovation im Bereich des Kulturerbes.
+[DE-22] Darüber hinaus war 2024 ein neuer Höchststand bei der raschen Beschleunigung der Fortschritte im Bereich der KI zu verzeichnen, was auf erhebliche Fortschritte bei der weitverbreiteten Datenverfügbarkeit, der Rechenleistung und dem maschinellen Lernen zurückzuführen ist. Das KI-Innovationspaket zielte darauf ab, Start-up-Unternehmen und KMU in der EU bei der Entwicklung vertrauenswürdiger KI zu unterstützen und das Europäische Büro für künstliche Intelligenz einzurichten. Im Rahmen dieses Pakets wird die GenAI4EU-Initiative die Entwicklung generativer KI-Lösungen unterstützen. Schließlich veröffentlichte die Kommission Leitlinien für den Einsatz generativer KI in der Forschung .
+[DE-23] (heading) 2.4.Partnerschaften mit Mitgliedstaaten
+[DE-24] Bis Dezember waren 175 der 710 Etappenziele und Zielwerte im Zusammenhang mit FuI, welche die Mitgliedstaaten erreichen müssen, um die entsprechenden Zahlungen aus der Aufbau- und Resilienzfazilität zu erhalten, erreicht worden. Was Synergien mit der Kohäsionspolitik anbelangt, so nahmen Malta und Litauen Mittelübertragungen vom Europäischen Fonds für regionale Entwicklung auf „Horizont Europa“ vor.
+[DE-25] Darüber hinaus wurden die bilateralen Gespräche zwischen der Kommission und den Mitgliedstaaten durch verstärkte Dialoge mit Estland, Deutschland und den Niederlanden vertieft. Der verstärkte Einsatz der Fazilität für politische Unterstützung hat den Mitgliedstaaten auch geholfen, ihre FuI-Systeme zu verbessern. Spezifische Übungen wurden mit Bulgarien, Tschechien, Finnland und der Ukraine aufgenommen, und es wurden Übungen zum gegenseitigen Lernen zu Themen wie Wissenschaft für Politik, Forschungslaufbahnen und KI für die Wissenschaft eingeleitet.
+[DE-26] Die politische Plattform für den Europäischen Forschungsraum (EFR) wurde ins Leben gerufen, um den Austausch von Informationen zwischen Mitgliedstaaten, assoziierten Ländern, FuI-Interessenträgern und der Kommission zu ermöglichen. Darüber hinaus wurden in der Mitteilung über die Umsetzung des EFR die seit der EFR-Mitteilung 2020 und der ersten politischen EFR-Agenda erzielten Fortschritte bewertet.
+[DE-27] (heading) 2.5Europa in der Welt
+[DE-28] Die Kommission spielte weiterhin eine Schlüsselrolle bei der multilateralen FuI-Zusammenarbeit. Gemeinsam mit dem belgischen Ratsvorsitz organisierte sie eine Ministerkonferenz im Rahmen des multilateralen Dialogs über Grundsätze und Werte für die internationale FuI-Zusammenarbeit. Sie nahm an der Gruppe zur Erdbeobachtung , dem Zwischenstaatlichen Ausschuss für Klimaänderungen (Intergovernmental Panel on Climate Change – IPCC) und der Zwischenstaatlichen Plattform Wissenschaft-Politik für Biodiversität und Ökosystemdienstleistungen teil.
+[DE-29] In Bezug auf bestimmte Regionen und Länder sind einige wichtige Punkte hervorzuheben:
+[DE-30] (heading) 2.6.Direkte Maßnahmen der Gemeinsamen Forschungsstelle (JRC) außerhalb des Nuklearbereichs
+[DE-31] Die JRC unterstützte im Rahmen ihrer Forschung mehrere Initiativen, darunter
+[DE-32] (heading) 3.Durchführung und Überwachung von „Horizont Europa“ und des Euratom-Programms
+[DE-33] (heading) 3.1.„Horizont Europa“ 2024 – Wichtige und neue Aspekte
+[DE-34] Die Kommission hat eine Änderung des „Hauptarbeitsprogramms“ von „Horizont Europa“ 2023-2024 angenommen. Es wurde ein Paket experimenteller Maßnahmen eingeführt, um das Programm offener zu gestalten und Forschungsarbeiten in der Frühphase zu unterstützen. Mit dem Ziel des Neuen Europäischen Bauhauses (NEB) wurden drei Themen ins Leben gerufen, die als Zwischenschritt den Weg für die künftige NEB-Fazilität ebnen. Aufforderungen für 2025 wurden in das Arbeitsprogramm aufgenommen, um die Kontinuität wiederkehrender Maßnahmen wie der Marie-Skłodowska-Curie-Maßnahmen, des „Teams für Exzellenz“ und der „ERA-Stipendien“ zu gewährleisten.
+[DE-35] Unterstützung der Ukraine durch „Horizont Europa“
+[DE-36] Im Jahr 2024 traten zwölf ukrainische Städte der SUN4Ukraine Initiative im Rahmen der EU-Mission für klimaneutrale und intelligente Städte bei. Mit der Initiative werden ukrainische Städte unterstützt, die Klimaneutralität erreichen wollen. Die Unterstützung über MSCA4Ukraine wurde fortgesetzt, wobei 10 Mio. EUR für Stipendien für vertriebene Forschende hinzugefügt wurden. Das EIT Community RIS Hub in Kyiv nahm 2024 vollumfänglich seinen Betrieb auf und diente als zentrale Anlaufstelle für den Zugang zu Wissens- und Innovationsgemeinschaften (KIC) des EIT. Die Ukraine war auch an der FuI-Zusammenarbeit zu marinen und flussgestützten Ökosystemen im Schwarzmeerbecken beteiligt, insbesondere im Rahmen der Mission „Wiederbelebung unserer Ozeane und Gewässer bis 2030“ und der Partnerschaft für eine nachhaltige blaue Wirtschaft.
+[DE-37] Assoziierung mit „Horizont Europa“
+[DE-38] Im Jahr 2024 wurde die Zahl von 19 assoziierten Ländern erreicht, wobei das Vereinigte Königreich vollständig assoziiert wurde (mit Ausnahme des EIC-Accelerator-Fonds) und Kanada für die Säule II beitrat. Die Assoziierungsverhandlungen mit der Republik Korea wurden abgeschlossen, während formelle Verhandlungen mit Japan aufgenommen wurden. Der Rat nahm ein Mandat zur Aufnahme erster formeller Verhandlungen mit Singapur an, und die Verhandlungen mit Ägypten wurden aufgenommen. Die Verhandlungen mit der Schweiz wurden abgeschlossen, wobei das Abkommen voraussichtlich 2025 unterzeichnet wird. Der kombinierte operative Beitrag der assoziierten Länder belief sich im Jahr 2024 auf insgesamt 2,8 Mrd. EUR mit fast 10 000 Teilnehmern.
+[DE-39] (heading) 3.2.Überwachungsdaten zu „Horizont Europa“
+[DE-40] Finanzierungsmöglichkeiten
+[DE-41] Bis Ende 2024 wurden im Rahmen der Hauptarbeitsprogramme und anderer Arbeitsprogramme von „Horizont Europa“ 656 Aufforderungen zur Einreichung von Vorschlägen veröffentlicht, die insgesamt 2 534 Forschungsthemen abdecken; hierfür wurden Mittel in Höhe von 59,4 Mrd. EUR bereitgestellt.
+[DE-42] Die vorgeschlagenen Themen zielten darauf ab, FuI-Projekte anzuziehen, die dazu beitragen werden, die Prioritäten der Kommission für 2019-2024 umzusetzen. Insgesamt haben bisher 95,5 % der Projekte zu diesen Prioritäten beigetragen.
+[DE-43] Projektvorschläge und Erfolgsquoten
+[DE-44] Quelle: Dashboard für Horizont-Vorschläge mit Stand vom 6. Januar 2025
+[DE-45] Das Interesse am Programm blieb hoch, mit 88 803 förderfähigen Vorschlägen, die im Zeitraum 2021-2024 eingereicht wurden. Die Qualität blieb insgesamt stabil, und mehr als die Hälfte der förderfähigen Vorschläge (54 %) erreichte die Mindestpunktzahl für die Bewertung.
+[DE-46] Bis Januar 2025 waren 14 592 Vorschläge für eine Finanzierung ausgewählt worden, was einem geschätzten Gesamtbudget von 43 Mrd. EUR entspricht. Die Erfolgsquote der Vorschläge lag bei 16,4 %.
+[DE-47] Aufgrund fehlender Mittel werden jedoch nur etwa 30 % der Vorschläge, die die Mindestschwelle für die Förderung erreicht haben, finanziert. Zusätzliche Mittel in Höhe von 81,7 Mrd. EUR wären erforderlich gewesen, um alle diese Vorschläge zu finanzieren, die im Zeitraum 2021-2024 eingereicht wurden.
+[DE-48] Geförderte Projekte
+[DE-49] Quelle: Dashboard für Horizont-Projekte mit Stand vom 6. Januar 2025
+[DE-50] Nach der Bewertung der Vorschläge zum Jahresende 2024 wurden im Rahmen von 15 148 Finanzhilfevereinbarungen Mittel in Höhe von 43,2 Mrd. EUR gewährt. Einige Finanzhilfen befanden sich Ende 2024 noch in der Vorbereitung.
+[DE-51] Die durchschnittliche Höhe der Finanzhilfe beträgt 2,9 Mio. EUR. Bei Finanzhilfen für einen einzelnen Begünstigten (45 % der Finanzhilfen) stellt die EU im Durchschnitt etwa 1,2 Mio. EUR bereit, bei Finanzhilfen für mehrere Begünstigte (55 % der Finanzhilfen) etwa 4,2 Mio. EUR. Letztere umfassen durchschnittlich 11,5 Teilnehmer.
+[DE-52] Programmteil
+[DE-53] Förderfähige Vorschläge
+[DE-54] Angenommene Vorschläge
+[DE-55] Erfolgsquote der Vorschläge (% der förderfähigen Projekte)
+[DE-56] Für die beibehaltenen Vorschläge beantragter EU-Beitrag (in Mio. EUR)
+[DE-57] Unterzeichnete Finanzhilfevereinbarungen
+[DE-58] EU-Beitrag zu unterzeichneten Finanzhilfevereinbarungen (in Mio. EUR)
+[DE-59] Durchschnittliche Höhe der Finanzhilfe (in Mio. EUR)
+[DE-60] Säule 1 – Wissenschaftsexzellenz
+[DE-61] Europäischer Forschungsrat (ERC)
+[DE-62] 30 413
+[DE-63] 4 404
+[DE-64] 14,5 %
+[DE-65] 7 849
+[DE-66] 4 182
+[DE-67] 7 319
+[DE-68] 1,8
+[DE-69] Marie-Skłodowska-Curie-Maßnahmen (MSCA)
+[DE-70] 27 366
+[DE-71] 4 473
+[DE-72] 16,3 %
+[DE-73] 2 596
+[DE-74] 4 704
+[DE-75] 2 641
+[DE-76] 0,6
+[DE-77] Forschungsinfrastrukturen
+[DE-78] 399
+[DE-79] 167
+[DE-80] 41,9 %
+[DE-81] 1 181
+[DE-82] 173
+[DE-83] 1 214
+[DE-84] 7
+[DE-85] Säule II – Globale Herausforderungen und industrielle Wettbewerbsfähigkeit Europas
+[DE-86] Cluster 1 – Gesundheit
+[DE-87] 2 502
+[DE-88] 562
+[DE-89] 22,5 %
+[DE-90] 4 590
+[DE-91] 565
+[DE-92] 4 312
+[DE-93] 7,6
+[DE-94] Cluster 2 – Kultur, Kreativität und eine inklusive Gesellschaft
+[DE-95] 2 311
+[DE-96] 330
+[DE-97] 14,3 %
+[DE-98] 1 135
+[DE-99] 322
+[DE-100] 991
+[DE-101] 3,1
+[DE-102] Cluster 3 – Zivile Sicherheit für die Gesellschaft
+[DE-103] 1 022
+[DE-104] 136
+[DE-105] 13,3 %
+[DE-106] 600
+[DE-107] 145
+[DE-108] 611
+[DE-109] 4,2
+[DE-110] Cluster 4 – Digitalisierung, Industrie und Weltraum
+[DE-111] 5 655
+[DE-112] 1 091
+[DE-113] 19,3 %
+[DE-114] 8 083
+[DE-115] 1 094
+[DE-116] 7 439
+[DE-117] 6,8
+[DE-118] Cluster 5 – Klima, Energie und Mobilität
+[DE-119] 5 291
+[DE-120] 1 091
+[DE-121] 20,6 %
+[DE-122] 7 946
+[DE-123] 1 159
+[DE-124] 7 945
+[DE-125] 6,9
+[DE-126] Cluster 6 – Lebensmittel, Bioökonomie, natürliche Ressourcen, Landwirtschaft und Umwelt
+[DE-127] 3 408
+[DE-128] 763
+[DE-129] 22,4 %
+[DE-130] 4 636
+[DE-131] 720
+[DE-132] 4 190
+[DE-133] 5,8
+[DE-134] Säule III – Innovatives Europa
+[DE-135] Europäischer Innovationsrat (EIC)*
+[DE-136] 6 289
+[DE-137] 554
+[DE-138] 8,8 %
+[DE-139] 1 650
+[DE-140] 1 114
+[DE-141] 2 925
+[DE-142] 2,6
+[DE-143] Europäische Innovationssysteme
+[DE-144] 1 330
+[DE-145] 267
+[DE-146] 20,1 %
+[DE-147] 307
+[DE-148] 272
+[DE-149] 297
+[DE-150] 1,1
+[DE-151] Europäisches Innovations- und Technologieinstitut (EIT)
+[DE-152] 25
+[DE-153] 20
+[DE-154] 80 %
+[DE-155] 1 189
+[DE-156] 26
+[DE-157] 1 741
+[DE-158] 66,9
+[DE-159] Ausweitung der Beteiligung und Stärkung des Europäischen Forschungsraums
+[DE-160] Ausweitung der Beteiligung und Verbreitung von Exzellenz
+[DE-161] 2 509
+[DE-162] 647
+[DE-163] 25,8 %
+[DE-164] 1 464
+[DE-165] 583
+[DE-166] 1 398
+[DE-167] 2,4
+[DE-168] Reformierung und Stärkung des Europäischen FuI-Systems
+[DE-169] 283
+[DE-170] 87
+[DE-171] 30,7 %
+[DE-172] 197
+[DE-173] 89
+[DE-174] 193
+[DE-175] 2,2
+[DE-176] „Horizont Europa“ insgesamt
+[DE-177] 88 803
+[DE-178] 14 592
+[DE-179] 16,4 %
+[DE-180] 43 425
+[DE-181] 15 148
+[DE-182] 43 215
+[DE-183] 2,85
+[DE-184] *Zahlen für EIC-Accelerator (Vorschläge) sind nicht enthalten.
+[DE-185] Umsetzung der politischen Prioritäten der EU
+[DE-186] Quelle: „Horizont Europa“ Überblick über die Leistung des Programms
+[DE-187] FuI spielen eine wichtige Rolle bei der Beschleunigung des grünen Wandels. Bislang ist „Horizont Europa“ auf gutem Weg, sein Ziel, 35 % der Ausgaben für die Bekämpfung des Klimawandels zu verwenden, zu erreichen, während vorläufigen Schätzungen zufolge 7,7 % der Ausgaben des Programms für den Zeitraum 2021-2027 der biologischen Vielfalt zugewiesen werden.
+[DE-188] Darüber hinaus tragen 21,2 % von „Horizont Europa“ zum digitalen Wandel bei, wobei sich die Investitionen in digitale Technologien zwischen 2021 und 2024 auf 11,657 Mrd. EUR belaufen.
+[DE-189] Im Jahr 2024 wurden 104 Mio. EUR für Projekte bereitgestellt, deren Hauptziel die Verbesserung der Geschlechtergleichstellung ist, und rund 1,391 Mrd. EUR für Projekte, die zur Geschlechtergleichstellung beitragen.
+[DE-190] Antragsteller und Begünstigte
+[DE-191] Quelle: Dashboard für Horizont-Projekte mit Stand vom 6. Januar 2025
+[DE-192] An den Projekten, die in den ersten vier Jahren des Programms unterzeichnet wurden, sind 28 136 Teilnehmer aus 171 verschiedenen Ländern beteiligt, wovon 35,8 % KMU sind. Im Durchschnitt nimmt jeder Teilnehmer an 3,6 Projekten teil. Die Teilnehmer aus den Mitgliedstaaten machen fast 82 % aller förderfähigen Anträge aus, 19,8 % kommen aus Ausweitungsländern.
+[DE-193] Die Tabelle zeigt eine Verschiebung der Antragsverteilung zwischen assoziierten und nicht assoziierten Ländern. Auf assoziierte Länder entfallen nun 12,6 % aller Anträge, 5,6 % auf nicht assoziierte Länder. Diese Umkehrung ab Januar 2023 ist weitgehend auf den Status des Vereinigten Königreichs als neues assoziiertes Land zurückzuführen.
+[DE-194] Ländergruppe
+[DE-195] Anträge in förderfähigen Vorschlägen
+[DE-196] % der Gesamtzahl der Anträge
+[DE-197] Erfolgsquote bei der Antragstellung
+[DE-198] Teilnahme an unterzeichneten Finanzhilfen
+[DE-199] % aller Teilnahmen
+[DE-200] EU-Beitrag zu unterzeichneten Finanzhilfevereinbarungen (in Mio. EUR)
+[DE-201] % des EU-Gesamtbeitrags zu unterzeichneten Finanzhilfevereinbarungen
+[DE-202] Mitgliedstaaten
+[DE-203] 380 816
+[DE-204] 81,8 %
+[DE-205] 20,3 %
+[DE-206] 85 351
+[DE-207] 84 %
+[DE-208] 39 451
+[DE-209] 91,3 %
+[DE-210] Nicht-Ausweitungsländer
+[DE-211] 288 513
+[DE-212] 62,0 %
+[DE-213] 21,0 %
+[DE-214] 67 441
+[DE-215] 66,4 %
+[DE-216] 33 498
+[DE-217] 77,5 %
+[DE-218] Ausweitungsländer
+[DE-219] 92 303
+[DE-220] 19,8 %
+[DE-221] 18,0 %
+[DE-222] 17 910
+[DE-223] 17,6 %
+[DE-224] 5 952
+[DE-225] 13,8 %
+[DE-226] Assoziierte Länder
+[DE-227] 58 817
+[DE-228] 12,6 %
+[DE-229] 18,3 %
+[DE-230] 10 200
+[DE-231] 10 %
+[DE-232] 3 238
+[DE-233] 7,4 %
+[DE-234] Assoziierte Länder – ohne Vereinigtes Königreich
+[DE-235] 30 271
+[DE-236] 6,5 %
+[DE-237] 17,8 %
+[DE-238] 5 841
+[DE-239] 5,7 %
+[DE-240] 2 850
+[DE-241] 6,6 %
+[DE-242] Assoziiert – nur Vereinigtes Königreich
+[DE-243] 28 546
+[DE-244] 6,1 %
+[DE-245] 18,8 %
+[DE-246] 4 359
+[DE-247] 4,3 %
+[DE-248] 388
+[DE-249] 0,9 %
+[DE-250] Nicht assoziierte Länder
+[DE-251] 25 990
+[DE-252] 5,6 %
+[DE-253] 21,5 %
+[DE-254] 6 045
+[DE-255] 6,0 %
+[DE-256] 526
+[DE-257] 1,2 %
+[DE-258] INSGESAMT
+[DE-259] 465 623
+[DE-260] 21,9 %
+[DE-261] 20,1 %
+[DE-262] 101 596
+[DE-263] 100 %
+[DE-264] 43 215
+[DE-265] 100 %
+[DE-266] Der höchste Anteil der Teilnehmer stammt aus Hochschuleinrichtungen (34 %), die den höchsten Finanzbeitrag (15 Mrd. EUR) erhalten. Einrichtungen des Privatsektors und Forschungseinrichtungen machen 30,7 % bzw. 21,9 % der Beteiligung aus und erhalten jeweils einen ähnlichen Beitrag (11,9 Mrd. EUR).
+[DE-267] Die Zahl der neuen Programmteilnehmer steigt weiter an. Neue Teilnehmer machen 51,1 % aller Teilnehmer aus, gegenüber 47 % vor einem Jahr. Ihre Beteiligungsquote (d. h. die Zahl der Projekte, denen sich jeder Teilnehmer im Durchschnitt angeschlossen hat) ist jedoch im Vergleich zu den bestehenden Teilnehmern nach wie vor gering (1,25 gegenüber 6). Neueinsteiger kommen hauptsächlich aus dem Privatsektor, insbesondere aus KMU, und haben bisher 11,6 % aller „Horizont-Europa“-Mittel erhalten.
+[DE-268] Insgesamt erhielten die Mitgliedstaaten 39,5 Mrd. EUR (91,3 % der Mittel). Ausweitungsländer erhielten 13,8 % der Mittel. Assoziierte Länder erhielten 7,4 % oder etwas mehr als 3 Mrd. EUR und nicht assoziierte Länder 1,2 % bzw. 526 Mio. EUR. Die Beobachtungen zur Beteiligung gelten auch für den Finanzierungsanteil. Mit der Assoziierung des Vereinigten Königreichs hat sich die Aufteilung der Gesamtmittel zwischen assoziierten und nicht assoziierten Ländern im Vergleich zum Januar 2023 deutlich verändert.
+[DE-269] Zentrale Wirkungspfade
+[DE-270] Datenquelle: Dashboard zu den zentralen Wirkungspfaden mit Stand vom 6. Januar 2025
+[DE-271] Zentrale Wirkungspfade (Key Impact Pathways – KIPs) wurden in „Horizont Europa“ eingeführt, um die Wirkung des Programms anhand kurz-, mittel- und langfristiger Indikatoren nachzuverfolgen. Dieser Abschnitt gibt einen Überblick über die kurzfristigen Indikatoren. Insgesamt gab es 6 922 in Peer-Reviews geprüfte Veröffentlichungen (KIP 1), die aus „Horizont Europa“ hervorgegangen sind. Im Rahmen von „Horizont Europa“ wurden insgesamt 10 222 Veröffentlichungen gemeldet, einschließlich nicht in Peer-Reviews geprüfter Artikel, wobei zu 79 % davon über die Begünstigten ein offener Zugang besteht (KIP 3). Darüber hinaus wurden 124 Ergebnisse zum Schutz der Rechte des geistigen Eigentums gemeldet (KIP 7). „Horizont Europa“ erleichtert auch die Weiterqualifizierung von 95 156 Forschenden (KIP 2), von denen 44,1 % Frauen sind. Darüber hinaus wurden im Rahmen des Programms 39 543 Arbeitsplätze (angegeben in Vollzeitäquivalenten) in der EU geschaffen und/oder erhalten (KIP 8). Koinvestitionen in Höhe von insgesamt 10,2 Mrd. EUR wurden von den Teilnehmern bereits für die Durchführung von FuI-Projekten mobilisiert (KIP 9).
+[DE-272] Zum Zeitpunkt dieser Analyse waren jedoch erst 983 Projekte (6,5 %) abgeschlossen, und nur 21 % der Projekte hatten eine regelmäßige Berichterstattung abgeschlossen, weshalb die Zahl der gemeldeten und quantifizierbaren Ergebnisse bis 2025 steigen dürfte.
+[DE-273] Schwerpunkt europäische Partnerschaften
+[DE-274] Datenquelle: Dashboard für Horizont-Projekte mit Stand vom 6. Januar 2025
+[DE-275] Bis Januar 2025 wurden 50 europäische Partnerschaften ermittelt und weitere zehn im zweiten Strategieplan 2025-2027 angekündigt, von denen drei noch unterzeichnet werden müssen.
+[DE-276] Im Rahmen der 10 aktiven gemeinsamen Unternehmen (institutionelle Partnerschaften auf der Grundlage des Artikels 187 AEUV) wurden 530 Finanzhilfen in Höhe von insgesamt 4,8 Mrd. EUR (bzw. 11 % der im Zeitraum 2021-2024 im Rahmen von „Horizont Europa“ gewährten Mittel) gewährt. Daran sind 4 281 Organisationen beteiligt (die an 9 186 Projekten teilnehmen), von denen zwei Drittel private Unternehmen sind. 44 % dieser Unternehmen sind KMU. 81 % der EU-Mittel sind für Maßnahmen zur Unterstützung des digitalen Wandels und der Klimawende bestimmt. Weitere 3,86 Mrd. EUR wurden von den Begünstigten eingebracht, was 45 % der gesamten Projektinvestitionen entspricht.
+[DE-277] Mit 4 Mrd. EUR aus „Horizont Europa“ wurden elf ko-programmierte Partnerschaften unterstützt, davon 589 Finanzhilfen an 4 753 verschiedene Organisationen, von denen ein Drittel KMU waren.
+[DE-278] Bei den kofinanzierten Partnerschaften wurden mit 14 Konsortien von Begünstigten im Rahmen der Säule II und mit einem Konsortium im Rahmen der Säule III Finanzhilfevereinbarungen über insgesamt 1,17 Mrd. EUR unterzeichnet. Es wird erwartet, dass die Partner zwischen 50 % und 70 % der Mittel, bzw. zusätzliche 2,5 Mrd. EUR für FuI beitragen.
+[DE-279] Schwerpunkt Europäisches Innovations- und Technologieinstitut (EIT)
+[DE-280] Im Jahr 2024 wurden·82 Start-ups von Studierenden gegründet, die an EIT-Programmen teilnahmen, und 112 Start-ups gingen aus EIT-Innovationsprojekten hervor. Darüber hinaus sagten 388 Partner im Rahmen der Deep Tech Talent Initiative zu, bis 2025 mehr als eine Million Personen auszubilden, wobei bis 2024 mehr als 900 000 Personen ausgebildet werden sollten. Bis Dezember 2024 hatte die Akademie der Europäischen Batterieallianz, die von der EIT KIC InnoEnergy betrieben wird, ihr Ziel erreicht, bis 2025 100 000 Personen auszubilden. Darüber hinaus bestätigte die Europäische Kommission die bevorstehende neue EIT-KIC für Wasser-, Meeres- und maritime Sektoren und Ökosysteme.
+[DE-281] Schwerpunkt EU-Missionen
+[DE-282] Quelle: Dashboards zu Vorschlägen und Projekten von „Horizont Europa“ mit Stand vom 6. Januar 2025
+[DE-283] Bis Ende 2024 wurden 54 Aufforderungen zu den Missionen in „Horizont Europa“ veröffentlicht, abgeschlossen und evaluiert. Für diese Aufforderungen wurden 862 förderfähige Vorschläge eingereicht. 236 Finanzhilfen im Rahmen von „Horizont Europa“, an denen 3302 Begünstigte beteiligt waren, wurden in Höhe von insgesamt 1,842 Mrd. EUR unterzeichnet, wobei die Mittel wie folgt auf die fünf Missionen aufgeteilt wurden:
+[DE-284] Zu den wichtigsten Ergebnissen der Missionen im Jahr 2024 gehören:
+[DE-285] (heading) 3.3.Eingehende Analyse: „Horizont Europa“ – Monitoring-Kurzberichte (monitoring flashes) und andere Studien
+[DE-286] Im Jahr 2024 wurden mehrere Berichte veröffentlicht, unter anderem
+[DE-287] Halbzeitbewertung von „Horizont Europa“
+[DE-288] Der Bericht der Expertengruppe über die Zwischenbewertung von „Horizont Europa“ mit dem Titel „Align, act, accelerate“ (Angleichen, handeln, beschleunigen) wurde veröffentlicht. Die Experten gaben Empfehlungen ab, wie das Programm wirksamer gestaltet werden kann, um FuI mit den strategischen Zielen Europas in Einklang zu bringen. Darüber hinaus veröffentlichte die Kommission mehrere Evaluierungen und Berichte mit Schwerpunkt auf spezifischen Wirkungsbereichen von „Horizont Europa“ und seinem Vorgänger (Grüner Wandel, Resilientes Europa, Innovatives Europa).
+[DE-289] (heading) 3.4.Verbreitung und Nutzung
+[DE-290] Mehr als 5 000 Begünstigte wurden bereits von der Horizont-Ergebnisplattform und Horizont-Boostern unterstützt. Die Kommission stellte Cordis Results Packs und Booster zu folgenden Themen zur Verfügung:
+[DE-291] Beispiele für andere wichtige Veröffentlichungen und Outreach-Veranstaltungen sind u. a.:
+[DE-292] (heading) 3.5.Durchführung und Überwachung des Euratom-Programms
+[DE-293] Im Jahr 2024 veröffentlichte die JRC 90 Peer-Review-Artikel zu verschiedenen Themen der Nuklearforschung. Sie fertigte 10 Referenzmaterialien an, die in Nuklearbibliotheken integriert sind, 10 technische Systeme für nukleare Sicherungsmaßnahmen und drei Beiträge zu internationalen Normen. Im Rahmen des Programms wurden 37 spezielle Schulungen für mehr als 900 Begünstigte aus der EU, der Ukraine und anderen Ländern angeboten. Über 350 Inspektoren und Beamte im Bereich der nuklearen Sicherung wurden vom Europäischen Ausbildungszentrum für nukleare Sicherung (EUSECTRA) geschult. Insgesamt haben 59 Forschende aus der EU und der Ukraine die kerntechnischen Forschungseinrichtungen der JRC genutzt.
+[DE-294] Als Durchführungsstelle von Euratom für das Internationale Forum „Generation IV“ veranstaltete die JRC wichtige Sitzungen und führte Forschungsarbeiten zu Systemen der Generation IV durch.
+[DE-295] Die JRC unterstützte die Reaktion der Kommission auf den rechtswidrigen Angriffskrieg Russlands gegen die Ukraine, indem sie technisches Fachwissen für Sanktionspakete bereitstellte und Benchmarking zur radiologischen Ausbreitung mit den europäischen Strahlenschutzbehörden durchführte.
+[DE-296] Im Jahr 2024 leitete die Kommission 21 Kernforschungsprojekte ein, darunter Partnerschaften zur Entsorgung von radioaktiven Abfällen und von Nuklearmaterial, die mit 121 Mio. EUR aus dem Euratom-Programm finanziert wurden. Fast 48 Mio. EUR wurden für die Sicherheit von Kernkraftwerken und 11 Mio. EUR wurden für Anwendungen für ionisierende Strahlung bereitgestellt.
+[DE-297] Nach einer Änderung des Euratom-Arbeitsprogramms leitete die Kommission zwei neue Initiativen ein, eine künftige öffentlich-private Partnerschaft zu Fusionsenergie und eine europäische Initiative für Kompetenzen im Nuklearbereich. Die Ex-post-Bewertung des Euratom-Programms für Forschung und Ausbildung 2014-2020 wurde veröffentlicht.
+[DE-298] Darüber hinaus leitete die Kommission ein zweites Projekt zur Verbesserung der Sicherheit der Versorgung mit Kernbrennstoffen für Kernkraftwerke russischer Bauart in Europa und der Ukraine ein.
+[DE-299] Schließlich gründete die Kommission die Europäische Industrieallianz für kleine modulare Reaktoren (Small Modular Reactors, SMR), die auf die Einrichtung des ersten SMR der EU abzielt. Dies wurde durch direkte und indirekte Maßnahmen in Bezug auf die sichere Gestaltung, die Sicherheit, die Sicherungsmaßnahmen, den Bau und den Betrieb von SMR untermauert.
+[DE-300] (heading) 4.Ausblick 2025
+[DE-301] 2025 plant die Kommission die Annahme der „Hauptarbeitsprogramme“ für „Horizont Europa“ für 2025 und 2026-2027. Die beiden Arbeitsprogramme werden zu den zentralen strategischen Ausrichtungen des zweiten Strategieplans von „Horizont Europa“ 2025-2027 sowie zu den übergeordneten politischen Prioritäten der Kommission für 2024-2029 beitragen. Die Arbeitsprogramme werden auch zu den Vereinfachungsbemühungen der Kommission beitragen, insbesondere um das Programm für Antragsteller leichter zugänglich zu machen und die Berichterstattung für die Begünstigten zu vereinfachen.
+[DE-302] Darüber hinaus wird die Kommission den nächsten mehrjährigen Finanzrahmen vorschlagen, in den Erkenntnisse aus einer breit angelegten öffentlichen Konsultation einfließen, um die Finanzierung von FuI mit künftigen Finanzierungsprioritäten in Einklang zu bringen. Initiativen im Jahr 2025 wie der Kompass für Wettbewerbsfähigkeit und der Deal für eine saubere Industrie sowie die bevorstehende Start-up- und Scale-up-Strategie werden sicherstellen, dass die EU bei FuI Vorreiterin bleibt. Diese Initiativen werden dazu beitragen, künftige Herausforderungen anzugehen und Chancen für nachhaltiges Wachstum zu nutzen.
+
+## FR  http://publications.europa.eu/resource/cellar/64b1e502-42b1-11f0-b9f2-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Rapport annuel sur les activités de l’Union européenne en matière de recherche et de développement technologique et sur le suivi d’«Horizon Europe» en 2024
+[FR-01] (heading) 1.Contexte
+[FR-02] Le présent rapport offre un aperçu des principales activités de recherche et d’innovation (R&I) menées par l’Union et du suivi d’Horizon Europe et du programme Euratom de recherche et de formation en 2024.
+[FR-03] Il a été rédigé conformément à l’article 190 du traité sur le fonctionnement de l’Union européenne et à l’article 7 du traité Euratom , en lien avec l’article 50 du règlement (UE) 2021/695 du Parlement européen et du Conseil portant établissement du programme-cadre pour la recherche et l’innovation «Horizon Europe» et l’article 12 du règlement (Euratom) 2021/765 du Conseil établissant le programme de recherche et de formation de la Communauté européenne de l’énergie atomique .
+[FR-04] (heading) 2.Contexte politique et évolution des politiques
+[FR-05] L’année 2024 a marqué le 40e anniversaire du premier programme de financement de l’Union consacré à la R&I et a été l’occasion de réfléchir aux réalisations passées. Au cours des quatre dernières décennies, l’Union a fait preuve d’un engagement sans faille en faveur du progrès scientifique et de la croissance économique, consacrant plus de 280 milliards d’euros à la R&I. Ces efforts ont donné lieu à plus de 120 000 subventions comptant environ 75 000 bénéficiaires. Plus de 30 chercheurs de haut niveau financés par l’Union ont notamment remporté des prix Nobel pour leur travail.
+[FR-06] En tirant les enseignements des réalisations passées, tout en tenant compte des évolutions récentes telles que les défis mondiaux en matière de sécurité ou la montée en puissance de l’intelligence artificielle (IA), l’Union continuera d’exploiter ses atouts en matière de R&I pour obtenir un avantage concurrentiel mondial.
+[FR-07] (heading) 2.1.Prospérité durable, marché unique et compétitivité de l’Europe
+[FR-08] Dans un paysage mondial en évolution rapide, l’innovation est un moteur essentiel de la prospérité économique et de la compétitivité. En 2024, les rapports Letta et Draghi ont proposé des feuilles de route stratégiques pour renforcer la position économique de l’Union.
+[FR-09] Le rapport d’Enrico Letta intitulé « Much More than a Market (Bien plus qu’un marché) » plaidait en faveur d’une «cinquième liberté», la libre circulation des connaissances, afin de renforcer la recherche, l’innovation et l’éducation dans le marché unique. L’adhésion de la Roumanie au système de brevet unitaire , portant le nombre de ses membres à 18, est un exemple d’avancée à cet égard en 2024.
+[FR-10] Le rapport de Mario Draghi sur l’avenir de la compétitivité européenne a souligné l’importance d’intégrer la R&I au cœur de l’économie de l’Union pour stimuler une croissance durable. L’adoption par la Commission d’une communication intitulée «Matériaux avancés pour assurer la primauté industrielle» , suivie de conclusions du Conseil , représente une avancée dans ce domaine en 2024. La R&I a été mise en avant comme un moyen de s’assurer une position de premier plan dans ce domaine.
+[FR-11] La compétitivité était au cœur du Semestre européen 2024 , et la question de la reconnaissance du retard de l’Union concernant sa position en matière d’investissements dans la R&I par rapport à d’autres grandes économies a notamment été abordée, ainsi que celle du défi permanent que représente la réalisation de l’objectif de 3 % du PIB. La R&I figure en bonne place dans les rapports par pays pour tous les États membres, la République tchèque, la France, la Croatie, la Lituanie, le Luxembourg et la Slovénie ayant reçu des recommandations par pays sur la R&I.
+[FR-12] L’économie circulaire est essentielle pour soutenir la compétitivité de l’Europe. En 2024, le règlement sur l’écoconception pour des produits durables (REPD) est entré en vigueur et un forum sur l’écoconception a été créé pour associer les parties prenantes à sa mise en œuvre. Des mesures initiales ont été prises pour mettre en œuvre le passeport numérique des produits au titre du REPD, soutenu par plusieurs projets de R&I.
+[FR-13] (heading) 2.2. Autonomie stratégique et sécurité économique dans le domaine de la R&I
+[FR-14] En 2024, la Commission a travaillé à la mise en œuvre de la stratégie européenne en matière de sécurité économique . Cette stratégie a été renforcée par la recommandation du Conseil sur le renforcement de la sécurité de la recherche , qui met l’accent sur l’autogouvernance dans le secteur soutenu par des mesures gouvernementales. La Commission a également entamé des travaux visant à mettre en place une plateforme sur le devoir de diligence afin d’aider les universités et les organismes de recherche européens à évaluer les risques et les possibilités en matière de collaboration internationale. En outre, la Commission a entamé des évaluations conjointes des risques avec les États membres dans quatre domaines technologiques critiques: semi-conducteurs avancés, IA, quantique et biotechnologie.
+[FR-15] Dans le cadre de la plateforme «Technologies stratégiques pour l’Europe» (STEP), le programme d’extension STEP du CEI a proposé des investissements en fonds propres aux start-ups, aux PME et aux petites entreprises à moyenne capitalisation. L’objectif consistait à intensifier les innovations dans des secteurs technologiques stratégiques tels que le numérique, les très hautes technologies, les technologies propres et les biotechnologies. 6,3 milliards d’euros ont été reprogrammés au titre de la politique de cohésion afin de renforcer les technologies et les industries critiques.
+[FR-16] La Commission a également adopté un livre blanc sur la R&I portant sur des technologies à double usage potentiel et lancé une consultation publique.
+[FR-17] La Commission a attribué un contrat de concession pour mettre au point le système satellite de connectivité sécurisée de l’Union, IRIS². Cela encouragera le déploiement de technologies innovantes et renforcera l’autonomie stratégique de l’Union d’ici à 2030.
+[FR-18] (heading) 2.3.Transition écologique et numérique
+[FR-19] En 2024, la Commission a présenté une communication proposant l’objectif climatique de l’Union à l’horizon 2040 et recommandant une réduction de 90 % des émissions nettes de gaz à effet de serre d’ici à 2040 par rapport à 1990. L’une des étapes clés proposées pour atteindre cet objectif est une transformation industrielle guidée par la R&I. Cette communication s’accompagnait de la communication sur la gestion industrielle du carbone , dont un chapitre est consacré à la R&I.
+[FR-20] Un certain nombre d’autres initiatives dans le cadre du pacte vert pour l’Europe comprenaient une composante R&I: les résultats des projets ont notamment contribué à soutenir la mise en œuvre du règlement relatif à la restauration de la nature et de la vision à long terme pour les zones rurales de l’UE . En outre, la communication sur les biotechnologies et la bioproduction a défini le renforcement de la R&I comme étant une voie à suivre et le règlement pour une industrie «zéro net» a accordé un statut juridique au plan stratégique pour les technologies énergétiques afin de stimuler la production de technologies énergétiques propres de l’Union. Le document de travail des services de la Commission intitulé « Towards a roadmap for accelerating the deployment of HydrogenValleys across Europe: challenges and opportunities » (Vers une feuille de route pour accélérer le déploiement des vallées d’hydrogène en Europe: défis et opportunités) a également été adopté, conformément au plan REPowerEU. À la suite de la proposition de la Commission, le Parlement européen et le Conseil ont adopté des règlements sur les matières premières critiques et l’ industrie «zéro net» .
+[FR-21] En 2024, des progrès ont également été accomplis en ce qui concerne la transition numérique, dont l’un des contributeurs essentiels est la R&I. Par exemple, le livre blanc sur les besoins en infrastructures numériques présentait des scénarios possibles pour garantir que l’Union dispose des infrastructures numériques de pointe nécessaires pour soutenir l’innovation. Le nouveau nuage collaboratif au service du patrimoine culturel a également proposé une plateforme européenne permettant aux chercheurs et aux praticiens de collaborer dans le domaine de la R&I en matière de patrimoine culturel.
+[FR-22] En outre, l’année 2024 a marqué un nouveau pic dans l’ accélération rapide des progrès dans le domaine de l’IA, sous l’effet d’avancées significatives dans la disponibilité généralisée des données, la puissance de calcul et l’apprentissage automatique. Le train de mesures sur l’innovation en matière d’intelligence artificielle visait à aider les start-ups et les PME de l’Union à mettre au point une IA digne de confiance et a créé le Bureau européen de l’IA. L’initiative GenAI4EU dans le cadre de ce train de mesures soutiendra la mise au point de solutions d’IA générative. Enfin, la Commission a publié des lignes directrices sur l’utilisation de l’IA générative dans la recherche .
+[FR-23] (heading) 2.4.Partenariat avec les États membres
+[FR-24] En décembre, 175 jalons et cibles liés à la R&I avaient été atteints, sur les 710 que les États membres doivent atteindre pour recevoir les paiements correspondants au titre de la facilité pour la reprise et la résilience . En ce qui concerne les synergies avec la politique de cohésion, Malte et la Lituanie ont procédé à des transferts budgétaires du Fonds européen de développement régional vers Horizon Europe.
+[FR-25] En outre, les discussions bilatérales entre la Commission et les États membres ont été approfondies grâce à des dialogues renforcés avec l’Estonie, l’Allemagne et les Pays-Bas. L’intensification du déploiement du mécanisme de soutien aux politiques a également aidé les États membres à améliorer leurs systèmes de R&I. Des exercices spécifiques ont été lancés avec la Bulgarie, la République tchèque, la Finlande et l’Ukraine et des exercices d’apprentissage mutuel ont été lancés sur des sujets tels que la science au service des politiques, les carrières dans la recherche et l’IA pour la science.
+[FR-26] La plateforme politique de l’Espace européen de la recherche (EER) a été lancée, ce qui a permis le partage d’informations entre les États membres, les pays associés, les parties prenantes de la R&I et la Commission. En outre, la communication sur la mise en œuvre de l’EER a évalué les progrès accomplis depuis la communication de 2020 sur l’EER et le premier programme stratégique de l’EER.
+[FR-27] (heading) 2.5L’Europe dans le monde
+[FR-28] La Commission a continué de jouer un rôle clé dans la coopération multilatérale en matière de R&I. Avec la présidence belge, elle a coorganisé une conférence ministérielle dans le cadre du dialogue multilatéral sur les principes et les valeurs de la coopération internationale en matière de R&I. Elle a participé au groupe sur l’observation de la Terre , au Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC) et à la plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques .
+[FR-29] En ce qui concerne des régions et des pays spécifiques, un certain nombre de points marquants méritent d’être soulignés:
+[FR-30] (heading) 2.6.Actions directes non nucléaires mises en œuvre par le Centre commun de recherche (JRC)
+[FR-31] Le JRC a soutenu plusieurs initiatives dans le cadre de ses recherches, notamment:
+[FR-32] (heading) 3.Mise en œuvre et suivi d’Horizon Europe et du programme Euratom
+[FR-33] (heading) 3.1.Horizon Europe en 2024 – faits marquants et nouveautés
+[FR-34] La Commission a adopté une modification du programme de travail «principal» 2023-2024 d’Horizon Europe. Un ensemble d’actions expérimentales a été introduit pour rendre le programme plus ouvert et soutenir les chercheurs en début de carrière. L’itinéraire du nouveau Bauhaus européen a lancé trois thèmes, en tant qu’étape intermédiaire ouvrant la voie à la future facilité du nouveau Bauhaus européen. Des appels pour 2025 ont été inclus dans le programme de travail afin d’assurer la continuité des actions récurrentes telles que les actions Marie Skłodowska-Curie, la «formation d’équipes d’excellence» et les «bourses EER».
+[FR-35] Soutien à l’Ukraine dans le cadre d’Horizon Europe
+[FR-36] En 2024, douze villes ukrainiennes ont rejoint l’ initiative SUN4Ukraine dans le cadre de la mission de l’Union pour des villes neutres pour le climat et intelligentes. L’initiative soutient les villes ukrainiennes qui cherchent à devenir neutres pour le climat. Le soutien par l’intermédiaire de MSCA4Ukraine s’est poursuivi, avec 10 millions d’euros supplémentaires pour les bourses de chercheurs déplacées. Le pôle PRI communautaire de l’EIT à Kiev est devenu pleinement opérationnel en 2024 et sert de guichet unique pour accéder aux communautés de la connaissance et de l’innovation (CCI) de l’EIT. L’Ukraine a également participé à la coopération en matière de R&I sur les écosystèmes marins et fluviaux du bassin de la mer Noire, notamment dans le cadre de la mission «Restaurer notre océan et notre milieu aquatique d’ici à 2030» et du partenariat pour une économie bleue durable.
+[FR-37] Association avec Horizon Europe
+[FR-38] En 2024, les pays associés étaient au nombre de 19, le Royaume-Uni devenant pleinement associé (à l’exception du Fonds d’Accélération du CEI) et le Canada ayant adhéré au pilier II. Les négociations d’association ont été conclues avec la République de Corée, tandis que des négociations formelles ont débuté avec le Japon. Le Conseil a adopté un mandat pour entamer les premières négociations officielles avec Singapour et des négociations ont été engagées avec l’Égypte. Les négociations avec la Suisse se sont conclues, l’accord devrait être signé en 2025. La contribution opérationnelle combinée des pays associés en 2024 s’est élevée à 2,8 milliards d’euros, avec près de 10 000 participations.
+[FR-39] (heading) 3.2.Données de suivi d’Horizon Europe
+[FR-40] Possibilités de financement
+[FR-41] Les 656 appels à propositions lancés au titre du programme principal d’Horizon Europe et d’autres programmes de travail à la fin 2024 couvraient un total de 2 534 thèmes de recherche, pour un budget de 59,4 milliards d’euros.
+[FR-42] Les thèmes proposés visaient à attirer des projets de R&I qui aborderaient les priorités de la Commission von der Leyen pour la période 2019-2024 . Au total, jusqu’à présent, 95,5 % des projets ont contribué à ces priorités.
+[FR-43] Propositions de projets et taux de réussite
+[FR-44] Source: Tableau de bord des propositions Horizon arrêté au 6 janvier 2025
+[FR-45] L’intérêt pour le programme est resté fort, 88 803 propositions éligibles ayant été soumises au cours de la période 2021-2024. La qualité est restée globalement stable et plus de la moitié des propositions éligibles (54 %) ont atteint le seuil de note minimale d’évaluation.
+[FR-46] En janvier 2025, 14 592 propositions avaient été retenues en vue d’un financement, pour un budget total estimé à 43 milliards d’euros. Le taux de réussite des propositions était de 16,4 %.
+[FR-47] Toutefois, en raison d’un manque de fonds, seuls 30 % environ des propositions qui ont dépassé le seuil minimal de financement sont financées. Une enveloppe supplémentaire d’environ 81,7 milliards d’euros aurait été nécessaire pour financer toutes ces propositions soumises au cours de la période 2021-2024.
+[FR-48] Projets financés
+[FR-49] Source: Tableau de bord des projets Horizon arrêté au 6 janvier 2025
+[FR-50] À la suite de l’évaluation des propositions jusqu’à la fin de l’année 2024, 43,2 milliards d’euros ont été octroyés au moyen de 15 148 subventions. Certaines subventions étaient encore en préparation à la fin de l’année 2024.
+[FR-51] Le montant moyen de la subvention s’élevait à 2,9 millions d’euros. Le financement moyen de l’Union alloué aux subventions mono-bénéficiaires (45 % des subventions) s’élève à environ 1,2 million d’euros, tandis qu’il s’élève à quelque 4,2 millions d’euros pour les subventions pluri-bénéficiaires (55 % des subventions). Ces dernières rassemblent en moyenne 11,5 participants.
+[FR-52] Partie de programme
+[FR-53] Propositions éligibles
+[FR-54] Propositions acceptées
+[FR-55] Taux de réussite des propositions (en % des propositions éligibles)
+[FR-56] Contribution de l’Union demandée dans les propositions sélectionnées (en Mio EUR)
+[FR-57] Conventions de subvention signées
+[FR-58] Contribution de l’Union à des conventions de subvention signées (en Mio EUR)
+[FR-59] Montant moyen de la subvention (en Mio EUR)
+[FR-60] Pilier I - Science d’excellence
+[FR-61] Conseil européen de la recherche (CER)
+[FR-62] 30 413
+[FR-63] 4 404
+[FR-64] 14,5 %
+[FR-65] 7 849
+[FR-66] 4 182
+[FR-67] 7 319
+[FR-68] 1.8
+[FR-69] Actions Marie Skłodowska-Curie (MSCA)
+[FR-70] 27 366
+[FR-71] 4 473
+[FR-72] 16,3 %
+[FR-73] 2 596
+[FR-74] 4 704
+[FR-75] 2 641
+[FR-76] 0.6
+[FR-77] Infrastructures de recherche
+[FR-78] 399
+[FR-79] 167
+[FR-80] 41,9 %
+[FR-81] 1 181
+[FR-82] 173
+[FR-83] 1 214
+[FR-84] 7
+[FR-85] Pilier II – Problématiques mondiales et compétitivité industrielle européenne
+[FR-86] Pôle 1 - Santé
+[FR-87] 2 502
+[FR-88] 562
+[FR-89] 22,5 %
+[FR-90] 4 590
+[FR-91] 565
+[FR-92] 4 312
+[FR-93] 7,6
+[FR-94] Pôle 2 - Culture, créativité et société inclusive
+[FR-95] 2 311
+[FR-96] 330
+[FR-97] 14,3 %
+[FR-98] 1 135
+[FR-99] 322
+[FR-100] 991
+[FR-101] 3,1
+[FR-102] Pôle 3 - Sécurité civile pour la société
+[FR-103] 1 022
+[FR-104] 136
+[FR-105] 13,3 %
+[FR-106] 600
+[FR-107] 145
+[FR-108] 611
+[FR-109] 4,2
+[FR-110] Pôle 4 - Numérique, industrie et espace
+[FR-111] 5 655
+[FR-112] 1 091
+[FR-113] 19,3 %
+[FR-114] 8 083
+[FR-115] 1 094
+[FR-116] 7 439
+[FR-117] 6,8
+[FR-118] Pôle 5 - Climat, énergie et mobilité
+[FR-119] 5 291
+[FR-120] 1 091
+[FR-121] 20,6 %
+[FR-122] 7 946
+[FR-123] 1 159
+[FR-124] 7 945
+[FR-125] 6,9
+[FR-126] Pôle 6 - Alimentation, bioéconomie, ressources naturelles, agriculture et environnement
+[FR-127] 3 408
+[FR-128] 763
+[FR-129] 22,4 %
+[FR-130] 4 636
+[FR-131] 720
+[FR-132] 4 190
+[FR-133] 5,8
+[FR-134] Pilier III – Europe innovante
+[FR-135] Conseil européen de l’innovation (CEI)*
+[FR-136] 6 289
+[FR-137] 554
+[FR-138] 8,8 %
+[FR-139] 1 650
+[FR-140] 1 114
+[FR-141] 2 925
+[FR-142] 2,6
+[FR-143] Écosystèmes européens d’innovation
+[FR-144] 1 330
+[FR-145] 267
+[FR-146] 20,1 %
+[FR-147] 307
+[FR-148] 272
+[FR-149] 297
+[FR-150] 1,1
+[FR-151] Institut européen d’innovation et de technologie (EIT)
+[FR-152] 25
+[FR-153] 20
+[FR-154] 80 %
+[FR-155] 1 189
+[FR-156] 26
+[FR-157] 1 741
+[FR-158] 66,9
+[FR-159] Élargir la participation et renforcer l’espace européen de la recherche
+[FR-160] Élargir la participation et propager l’excellence
+[FR-161] 2 509
+[FR-162] 647
+[FR-163] 25,8 %
+[FR-164] 1 464
+[FR-165] 583
+[FR-166] 1 398
+[FR-167] 2,4
+[FR-168] Réformer et consolider le système européen de R&I
+[FR-169] 283
+[FR-170] 87
+[FR-171] 30,7 %
+[FR-172] 197
+[FR-173] 89
+[FR-174] 193
+[FR-175] 2,2
+[FR-176] Total pour Horizon Europe
+[FR-177] 88 803
+[FR-178] 14 592
+[FR-179] 16,4 %
+[FR-180] 43 425
+[FR-181] 15 148
+[FR-182] 43 215
+[FR-183] 2,85
+[FR-184] * Les chiffres relatifs à l’Accélérateur du CEI (propositions) ne sont pas inclus.
+[FR-185] Répondre aux priorités politiques de l’Union
+[FR-186] Source: Fiche de performance du programme relative à Horizon Europe
+[FR-187] La R&I joue un rôle important dans l’accélération de la transition écologique. À ce jour, Horizon Europe est en bonne voie pour atteindre son objectif de 35 % des dépenses allouées à la lutte contre le changement climatique, tandis que les estimations préliminaires indiquent que 7,7 % des dépenses du programme pour la période 2021-2027 sont consacrées à la biodiversité.
+[FR-188] En outre, 21,2 % d’Horizon Europe contribue à la transformation numérique, les investissements dans les technologies numériques s’élevant à 11 657 millions d’euros entre 2021 et 2024.
+[FR-189] En 2024, environ 104 millions d’euros ont été alloués à des projets dont l’objectif principal est d’améliorer l’égalité entre les femmes et les hommes et environ 1,391 milliard d’euros à des projets qui contribuent à l’égalité entre les hommes et les femmes.
+[FR-190] Demandeurs et bénéficiaires
+[FR-191] Source: Tableau de bord des projets Horizon arrêté au 6 janvier 2025
+[FR-192] Les projets signés au cours des quatre premières années du programme concernent 28 136 participants uniques originaires de 171 pays différents, dont 35,8 % de petites et moyennes entreprises (PME). En moyenne, chaque participant participe à 3,6 projets. Les participants des États membres représentent près de 82 % de l’ensemble des demandes admissibles soumises et 19,8 % proviennent de pays concernés par l’élargissement.
+[FR-193] Le tableau montre une évolution de la répartition des demandes entre les pays associés et les pays non associés. Les pays associés représentent désormais 12,6 % de l’ensemble des demandes, contre 5,6 % pour les pays non associés. Cette inversion depuis janvier 2023 s’explique en grande partie par le nouveau statut de pays associé du Royaume-Uni.
+[FR-194] Groupe de pays
+[FR-195] Demandes dans les propositions éligibles
+[FR-196] % du nombre total de demandes
+[FR-197] Taux de réussite des demandes
+[FR-198] Participation aux subventions signées
+[FR-199] % de toutes les participations
+[FR-200] Contribution de l’Union à des conventions de subvention signées (en Mio EUR)
+[FR-201] % de la contribution totale de l’Union aux conventions de subvention signées
+[FR-202] États membres
+[FR-203] 380 816
+[FR-204] 81,8 %
+[FR-205] 20,3 %
+[FR-206] 85 351
+[FR-207] 84 %
+[FR-208] 39 451
+[FR-209] 91,3 %
+[FR-210] Pays ne participant pas à l’élargissement
+[FR-211] 288 513
+[FR-212] 62,0 %
+[FR-213] 21,0 %
+[FR-214] 67 441
+[FR-215] 66,4 %
+[FR-216] 33 498
+[FR-217] 77,5 %
+[FR-218] Pays pouvant bénéficier de l’élargissement de la participation au programme
+[FR-219] 92 303
+[FR-220] 19,8 %
+[FR-221] 18,0 %
+[FR-222] 17 910
+[FR-223] 17,6 %
+[FR-224] 5 952
+[FR-225] 13,8 %
+[FR-226] Pays associés
+[FR-227] 58 817
+[FR-228] 12,6 %
+[FR-229] 18,3 %
+[FR-230] 10 200
+[FR-231] 10 %
+[FR-232] 3 238
+[FR-233] 7,4 %
+[FR-234] Pays associés - sans le Royaume-Uni
+[FR-235] 30 271
+[FR-236] 6,5 %
+[FR-237] 17,8 %
+[FR-238] 5 841
+[FR-239] 5,7 %
+[FR-240] 2 850
+[FR-241] 6,6 %
+[FR-242] Associé - Royaume-Uni uniquement
+[FR-243] 28 546
+[FR-244] 6,1 %
+[FR-245] 18,8 %
+[FR-246] 4 359
+[FR-247] 4,3 %
+[FR-248] 388
+[FR-249] 0,9 %
+[FR-250] Pays non associés
+[FR-251] 25 990
+[FR-252] 5,6 %
+[FR-253] 21,5 %
+[FR-254] 6 045
+[FR-255] 6,0 %
+[FR-256] 526
+[FR-257] 1,2 %
+[FR-258] TOTAL
+[FR-259] 465 623
+[FR-260] 21,9 %
+[FR-261] 20,1 %
+[FR-262] 101 596
+[FR-263] 100 %
+[FR-264] 43 215
+[FR-265] 100 %
+[FR-266] La proportion la plus élevée de participants provient d’établissements d’enseignement supérieur (34 %) et reçoit la contribution financière la plus élevée (15 milliards d’euros). Les entités du secteur privé et les organismes de recherche représentent respectivement 30,7 % et 21,9 % de la participation et reçoivent chacun une contribution similaire (11,9 milliards d’euros).
+[FR-267] Le nombre de nouveaux participants au programme continue d’augmenter. Les nouveaux participants représentent 51,1 % de l’ensemble des participants, contre 47 % il y a un an. Toutefois, leur taux de participation (c’est-à-dire le nombre de projets rejoints en moyenne par chaque participant) reste faible par rapport aux anciens participants (1,25 contre 6). Les nouveaux arrivants proviennent principalement du secteur privé, en particulier des PME, et ont bénéficié jusqu’à présent de 11,6 % de l’ensemble des fonds d’Horizon Europe.
+[FR-268] Au total, les entités situées dans les États membres ont reçu 39,5 milliards d’euros (91,3 % des fonds). Les pays pouvant bénéficier de l’élargissement ont reçu 13,8 % des fonds. Les pays associés se sont vu attribuer 7,4 %, soit un peu plus de 3 milliards d’euros, et les pays non associés 1,2 %, soit 526 millions d’euros. Les observations formulées concernant la participation s’appliquent également à la part du financement. En raison de l’adhésion du Royaume-Uni, la répartition du financement total entre les pays associés et les pays non associés a considérablement évolué par rapport à janvier 2023.
+[FR-269] Chemins d’impact clés
+[FR-270] Source des données: Tableau de bord des CIC arrêté au 6 janvier 2025
+[FR-271] Des chemins d’impact clés (CIC) ont été introduits dans Horizon Europe afin de suivre l’impact du programme au moyen d’indicateurs à court, moyen et long terme. La présente section donne une vue d’ensemble des indicateurs à court terme. Au total, 6 922 publications évaluées par des pairs (CIC 1) sont issues d’Horizon Europe. Au total, 10 222 publications, y compris des articles n’ayant pas fait l’objet d’une évaluation par les pairs, ont été signalées dans le cadre d’Horizon Europe, dont plus de 79 % sont disponibles en libre accès par l’intermédiaire des bénéficiaires (CIC 3). En outre, 124 produits de droits de propriété intellectuelle ont été déclarés (CIC 7). Horizon Europe facilite également la mise à niveau des compétences de 95 156 chercheurs (CIC 2), les femmes représentant 44,1 % d’entre eux. En outre, le programme a créé et/ou conservé 39 543 emplois (exprimés en équivalents temps plein) dans l’Union (CIC 8). Des co-investissements d’un montant total de 10,2 milliards d’euros ont déjà été mobilisés par les participants pour mettre en œuvre des projets de R&I (CIC 9).
+[FR-272] Toutefois, seuls 983 projets (6,5 %) avaient été clôturés au moment de la présente analyse et seuls 21 % des projets avaient soumis des rapports périodiques, de sorte que le nombre de résultats communiqués et quantifiables devrait augmenter d’ici à 2025.
+[FR-273] Les partenariats européens
+[FR-274] Source des données: Tableau de bord des projets Horizon arrêté au 6 janvier 2025
+[FR-275] En janvier 2025, 50 partenariats européens avaient été identifiés et dix autres avaient été annoncés dans le deuxième plan stratégique 2025-2027 , dont trois étaient encore en attente de signature.
+[FR-276] Dans le cadre des 10 entreprises communes actives (partenariats institutionnalisés fondés sur l’article 187 du TFUE), 530 subventions ont été signées pour un montant total de 4,8 milliards d’euros (soit 11 % des fonds d’Horizon Europe octroyés sur la période 2021-2024). Il s’agit de 4 281 organisations (engagées dans 9 186 projets), dont deux tiers sont des entreprises privées. 44 % d’entre elles sont des PME. 81 % des fonds de l’Union sont consacrés à des activités de soutien aux transitions numérique et climatique. 3,86 milliards d’euros supplémentaires ont été apportés par les bénéficiaires, ce qui représente 45 % des investissements totaux dans les projets.
+[FR-277] 4 milliards d’euros provenant d’Horizon Europe ont soutenu 11 partenariats coprogrammés, avec 589 subventions en faveur de 4 753 organisations distinctes, dont un tiers étaient des PME.
+[FR-278] En ce qui concerne les partenariats cofinancés, des conventions de subvention ont été signées avec 14 consortiums de bénéficiaires au titre du pilier II et avec un consortium au titre du pilier III pour un montant total de 1,17 milliard d’euros. Il est attendu des partenaires qu’ils apportent une contribution allant de 50 % à 70 % des fonds, soit 2,5 milliards d’euros supplémentaires en faveur de la R&I.
+[FR-279] L’Institut européen d’innovation et de technologie (EIT)
+[FR-280] En 2024, 82 start-ups ont été fondées par des étudiants issus des programmes de l’EIT, et 112 ont vu le jour grâce à des projets d’innovation de l’EIT. En outre, dans le cadre de l’initiative «Deep Tech Talent», 388 partenaires se sont engagés à former plus de 1 million de personnes d’ici à 2025, dont plus de 900 000 auront reçu une formation fin 2024. En décembre 2024, l’Académie de l’alliance européenne pour les batteries, gérée par la CCI InnoEnergy de l’EIT, avait atteint son objectif de former 100 000 apprenants d’ici à 2025. En outre, la Commission européenne a confirmé la future nouvelle CCI de l’EIT sur les secteurs et écosystèmes aquatiques, marins et maritimes.
+[FR-281] Les missions de l’Union
+[FR-282] Source: Tableaux de bord des propositions et projets Horizon, arrêtés au 6 janvier 2025
+[FR-283] À la fin de l’année 2024, 54 appels à mission au titre d’Horizon Europe avaient été lancés, clôturés et évalués. Ceux-ci ont attiré 862 propositions éligibles. 236 conventions de subvention au titre d’Horizon Europe associant 3 302 bénéficiaires ont été signées pour un total de 1 842 millions d’euros, répartis comme suit entre les cinq missions:
+[FR-284] Les principales réalisations des missions en 2024 sont les suivantes:
+[FR-285] (heading) 3.3.Analyse approfondie: les Monitoring Flash d’Horizon Europe et autres études
+[FR-286] Plusieurs rapports ont été publiés en 2024, notamment:
+[FR-287] Évaluation à mi-parcours d’Horizon Europe
+[FR-288] Le rapport du groupe d’experts sur l’évaluation à mi-parcours d’Horizon Europe, intitulé « Align, act, accelerate », a été publié. Les experts ont formulé des recommandations visant à rendre le programme plus efficace pour aligner la R&I sur les objectifs stratégiques de l’Europe. En outre, la Commission a publié plusieurs évaluations et rapports axés sur des domaines d’impact spécifiques d’Horizon Europe et de son prédécesseur (transition écologique, Europe résiliente, Europe innovante).
+[FR-289] (heading) 3.4.Diffusion et exploitation des résultats
+[FR-290] Plus de 5 000 bénéficiaires ont déjà bénéficié du soutien de la plateforme des résultats d’Horizon et d’Horizon Boosters. La Commission a fourni les packs et boosters de résultat de Cordis suivants:
+[FR-291] Parmi les autres publications et actions de sensibilisation notables figurent les suivantes:
+[FR-292] (heading) 3.5.Mise en œuvre et suivi du programme Euratom
+[FR-293] En 2024, le JRC a publié 90 articles évalués par les pairs sur divers sujets de recherche nucléaire. Il a produit 10 documents de référence, intégrés dans des bibliothèques nucléaires, 10 systèmes techniques de contrôle de sécurité nucléaire et trois contributions aux normes internationales. Il a dispensé 37 formations spécialisées à plus de 900 bénéficiaires de l’Union, d’Ukraine et d’autres pays. Plus de 350 inspecteurs et agents chargés du contrôle de sécurité nucléaire ont reçu une formation par l’intermédiaire du Centre européen de formation en sécurité nucléaire (EUSECTRA). Au total, 59 chercheurs européens et ukrainiens ont utilisé les installations de recherche nucléaire du JRC.
+[FR-294] En tant qu’organe de mise en œuvre d’Euratom pour le Forum international Génération IV, le JRC a organisé des réunions clés et mené des recherches sur les systèmes de génération IV.
+[FR-295] Le JRC a soutenu la réponse de la Commission à la guerre d’agression illégale menée par la Russie contre l’Ukraine en fournissant une expertise technique pour les trains de mesures de sanctions et en procédant à une évaluation comparative de la dispersion radiologique avec les autorités européennes de radioprotection.
+[FR-296] En 2024, la Commission a lancé 21 projets de recherche nucléaire, y compris des partenariats sur la gestion des déchets radioactifs et les matières nucléaires, financés à hauteur de 121 millions d’euros au titre du programme Euratom. Près de 48 millions d’euros ont été alloués à la sûreté des centrales nucléaires et 11 millions d’euros à des applications de rayonnements ionisants.
+[FR-297] À la suite d’une modification du programme de travail Euratom, la Commission a lancé deux nouvelles initiatives: un futur partenariat public-privé dans le domaine de l’énergie de fusion et une initiative européenne en matière de compétences nucléaires. L’évaluation ex post du programme Euratom de recherche et de formation 2014-2020 a été publiée.
+[FR-298] En outre, la Commission a lancé un deuxième projet visant à renforcer la sécurité de l’approvisionnement en combustible nucléaire des centrales nucléaires de conception russe en Europe et en Ukraine.
+[FR-299] Enfin, la Commission a mis en place l’alliance industrielle européenne pour les petits réacteurs modulaires (PRM), dans le but de déployer le premier PRM de l’Union. Cette démarche s’est appuyée sur des actions directes et indirectes en matière de sécurité de la conception, de la sûreté, des garanties, de la construction et de l’exploitation des PRM.
+[FR-300] (heading) 4.Perspectives 2025
+[FR-301] En 2025, la Commission prévoit d’adopter les «principaux» programmes de travail d’Horizon Europe pour 2025 et pour la période 2026-2027. Les deux programmes de travail contribueront aux orientations stratégiques clés du deuxième plan stratégique d’Horizon Europe 2025-2027 ainsi qu’aux grandes priorités politiques de la Commission pour la période 2024-2029. Les programmes de travail contribueront également aux efforts de simplification de la Commission, notamment en rendant le programme plus accessible aux demandeurs et en simplifiant l’établissement de rapports pour les bénéficiaires.
+[FR-302] En outre, la Commission devrait proposer le prochain cadre financier pluriannuel, en intégrant les enseignements tirés d’une vaste consultation publique afin d’aligner le financement de la R&I sur les futures priorités en matière de financement. Des initiatives en 2025, telles que la boussole pour la compétitivité et le pacte pour une industrie propre, ainsi que la future stratégie en faveur des start-ups et des entreprises en expansion, garantiront que l’Union reste à la pointe de la R&I. Ces initiatives contribueront à relever les défis futurs et à tirer parti des possibilités de croissance durable.

@@ -1,0 +1,802 @@
+# RELEASE celex_52025DC0920
+
+## EN  http://publications.europa.eu/resource/cellar/063cc73c-b8ab-11f0-b37f-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS on the Implementation and Enforcement of EU Trade Policy
+[EN-00] (heading) on the Implementation and Enforcement of EU Trade Policy
+[EN-01] Contents
+[EN-02] In recent years, the global geopolitical paradigm has undergone a significant shift, resulting in changes in the implementation and enforcement of EU trade policy.
+[EN-03] This fifth report on the implementation and enforcement of EU trade policy reflects concerted efforts to recalibrate and strengthen trade relations, build collaborative partnerships and navigate the complexities of an increasingly fragmented world, illustrating the cross-cutting role of trade in buttressing competitiveness, security and sustainability.
+[EN-04] Trade agreements have helped to strengthen EU’s competitiveness globally
+[EN-05] In uncertain economic times, trade agreements have helped to boost EU companies’ access to third country markets and EU exports in important sectors, as the following examples show:
+[EN-06] Furthermore, the EU’s more recent agreements supporting investment and promoting the use of EU rules and standards, thus ensuring a level-playing field, have had a positive effect on small and medium-sized enterprises (SMEs) and their expansion outside the EU. This has been essential for the EU’s over 680 000 SMEs which engage in exports, and which represent 95% of all exporting EU companies.
+[EN-07] A recent ex post evaluation study on CETA conducted for the Commission compared the percentage increase in the number of EU SMEs exporting to Canada in the years leading up to CETA (2012-2016) with the percentage increase during the first five years following its provisional application (2017-2022). It concluded that the number of EU SMEs exporting to Canada had grown by 20.3%, an increase that also trumped the increase in larger firms exporting (i.e. by 13.8%).
+[EN-08] Trade agreements have also increased resilience and helped to diversify the EU economy
+[EN-09] Pursuing EU trade policy objectives as part of an integrated set of EU policies also supports the wider transformation of specific sectors.
+[EN-10] Economic security and supply chain security: trade agreements have supported diversification and secured the supply of inputs
+[EN-11] Trade agreements have helped EU companies to find new export markets while diversifying supply sources and export destinations. In turn, this has enabled them to respond flexibly to global risks and reduce dependencies on specific markets.
+[EN-12] The total fall in EU exports of goods to Russia of EUR 53.1 billion (2024 to 2019-2021 average) was more than outweighed by an over EUR 200 billion worth increase in EU exports to EU FTA partners over the same period.
+[EN-13] After trade sanctions were imposed on Russia, EU firms rapidly found new alternative markets, often in countries which already had a trade agreement with the EU.
+[EN-14] The EU’s network of trade agreements in place reinforces the EU’s ability to enhance its strategic flexibility, supporting the Union’s long-term economic interests. The value of new trade agreements pending adoption or under negotiation has also come into sharper focus in view of recent developments, notably the US tariff measures. In this context, agreements like Mercosur, once in place, will make an important contribution to diversification, which is a core part of the EU’s trade strategy. A successful bilateral agenda could also help to counter the knock-on effect of US tariffs, i.e. an increase in Chinese exports to other countries, and the subsequent erosion of EU market shares.
+[EN-15] The EU’s large network of trade agreements and partnerships has strengthened its geopolitical presence in a rapidly deteriorating international environment. In this context, it has contributed to supply chain resilience by helping the EU to secure critical inputs, such as energy and raw materials needed for the clean energy transition and other critical sectors of the EU economy, and to reduce the EU’s over-dependence on individual markets, a vulnerability which could be used against it.
+[EN-16] Effectively tackling trade barriers has enabled companies to compete on fair terms and ensured reciprocity
+[EN-17] The Commission has continued its work within the WTO and within trade agreement management structures to tackle behind-the-border barriers, in particular technical barriers. The value of EU exports affected by technical barriers to trade (TBT) in third countries in 2024 was in the order of EUR 25 billion. As the graph below shows, EU exports most affected by TBT are exports to China (EUR 14 billion), followed by Morocco (EUR 5 billion) and Colombia (EUR 2 billion).
+[EN-18] Figure 1: Examples of EU exports affected by TBT in third countries (2024)
+[EN-19] TBT are often most acute with partners which either do not have an EU trade agreement or which have a relatively old agreement with the EU.
+[EN-20] The strong institutional component of EU trade agreements has helped all parties to prevent and remove trade barriers as efficiently as possible, through regular contacts between trade and sectoral experts.
+[EN-21] By contrast, where diplomatic engagement is unsuccessful, the Commission will resort to dispute settlement (five new cases were launched between June 2024 and June 2025) or use autonomous measures to defend its interests. In 2025, the Commission has started to use its powers under the EU’s International Procurement Instrument (IPI) to tackle unfair practices limiting access to public contracts for EU suppliers, goods and services in trading partner countries:
+[EN-22] Trade agreements have played a major part in promoting sustainability
+[EN-23] Scope of the report
+[EN-24] This is the fifth consolidated annual report on the implementation and enforcement of trade commitments covered by preferential bilateral trade agreements in place in 2024 and the WTO. It provides an overview of the EU’s main activities and achievements in 2024, and the first seven months of 2025 led by the Commission’s Chief Trade Enforcement Officer.
+[EN-25] The accompanying staff working document contains additional information on 41 of the EU’s major preferential agreements. The Commission’s website contains supplementary information to this report on: (i) the evolution of EU trade with preferential partners in 2024; (ii) the use of tariff preferences on EU exports and imports from preferential trading partners, both for the EU and Member States; and (iii) data on the use of tariff rate quotas under certain trade agreements.
+[EN-26] This report focuses on the implementation and enforcement of EU trade policy through the EU’s network of preferential trade agreements and relationships. It also ties in with broader issues relating to economic security and enforcement in specific areas, which are only briefly touched on in this report, but are the subject of Commission reports in their own right. Those issues include:
+[EN-27] In addition, separate annual reports are prepared on the application of the Foreign Subsidies Regulation and the International Procurement Instrument.
+[EN-28] II.1 EU trade with preferential partners – main developments in 2024
+[EN-29] 2024 saw the entry into force of the EU-New Zealand FTA (1 May 2024) and the EPA with Kenya (1 July 2024), bringing the number of preferential trade agreements in place to 44 and representing 46.1% of total EU external trade.
+[EN-30] As Figure 2 below shows, the EU’s largest preferential partners (i.e. those accounting for a share of total EU trade with preferential partners exceeding 5%) were the UK (21.8% of EU trade with preferential partners), followed by Switzerland (14.2%), Türkiye (9.1%), Norway (6.9%), Japan (5.6%) and South Korea (5.3%). Together, these six partners accounted for 63% of EU preferential trade in 2024.
+[EN-31] Figure 2: EU trade by preferential partner (2024)
+[EN-32] Source: Eurostat Comext
+[EN-33] As Figure 3 below shows, although EU trade with preferential partners in 2024 declined by 0.8%, a greater decline was registered in EU trade with all partners (-1.1%) and non-FTA partners (-1.4%). Over the same period, growth in EU exports to preferential partners rose by 1.4%, outstripping growth in exports to all partners (1.1%) and non-FTA partners (0.7%).
+[EN-34] Figure 3: Annual growth in EU goods trade by type of partner (2023-2024)
+[EN-35] Source: Eurostat Comext
+[EN-36] Especially the more modern trade agreements, such as CETA, the EU-Japan EPA or the EU-Viet Nam FTA tend to facilitate market access for EU industry.
+[EN-37] EU trade agreements have also helped the EU maintain its position as the number one exporter of agri-food products
+[EN-38] EU agri-food exports to all partners hit a new record in 2024, reaching EUR 235 billion (+2.8% compared to 2023). In 2024, EU trade with preferential partners (imports and exports) increased by more (+6.4%) than EU trade with non-FTA partners (+2.8%).
+[EN-39] Figure 4: Annual growth in EU agri-food trade by type of partner (2023-2024)
+[EN-40] The UK was by far the number one destination for EU agri-food exports among preferential partners and overall, representing 23% of total EU exports.
+[EN-41] EU agri-food exports to the UK rose by EUR 12 billion (+29%) between the entry into force of the EU-UK Trade and Cooperation Agreement in 2021 and 2024. Similarly, EU exports have increased by EUR 2.1 billion (+139%) to Ukraine since 2016, by EUR 1.6 billion (+51%) to Canada since 2017, and by EUR 1 billion (+15%) to Japan since 2019.
+[EN-42] Following a decrease in 2023, EU agri-food imports rebounded to 2022 levels, totalling almost EUR 172 billion in 2024. This recovery was primarily driven by higher import prices for cocoa, coffee, fruit and nuts. Brazil was the EU’s top supplier, accounting for a 10% market share of total EU agri-food imports, followed by the UK (9%), which consolidated its position as the top source of EU agri-food imports among preferential partners. Ukraine was also a major supplier of the EU food chain (8%), with grain accounting for half of Ukrainian exports destined mainly for the EU animal feed market.
+[EN-43] The EU’s broad network of trade agreements has contributed to its generally strong agri-food trading performance. In particular, EU agri-food trade increased with Canada, Japan and Viet Nam following the implementation of corresponding trade agreements, with exports of products granted preferential access seeing significant increases due to the elimination or reduction of tariffs. A Commission study published in November 2024 looking at the export performance of EU products granted preferential access under CETA found exports had grown by an average of 14% between 2019 and 2023, which was worth an additional EUR 400 million. This success could be partly attributed to the steady removal of sanitary and phytosanitary (SPS) barriers in partner countries (95 between 2020 and 2024) through close cooperation with Member States.
+[EN-44] Exports of high-value EU products are safeguarded through the protection of geographical indications (GIs) under FTAs and other international agreements. As of 31 December 2024, a vast number of EU geographical indications benefited from protection under bilateral agreements with more than 30 countries which together account for some 60% of global GDP and 30% of the world’s population.
+[EN-45] New Zealand – advantages for protected EU GIs.
+[EN-46] Overall, EU agri-food trade is highly diversified and involves many import and export partners. Nevertheless, trade dependencies remain for certain agri-food products. In terms of imports, FTAs ensure stability in trade relations between the EU and its partners, boosting the EU’s resilience. On 12 June 2025 the Council also adopted a regulation imposing new tariffs on the remaining agricultural products and certain fertilisers from Russia and Belarus that were not yet subject to extra customs duties. The aim is to reduce EU dependence on those imports as well as to reduce Russian export revenues, thereby limiting its ability to finance its war of aggression against Ukraine. The regulation entered into force on 1 July 2025.
+[EN-47] EU services trade with preferential partners increased more than with non-FTA partners
+[EN-48] EU trade in services (imports and exports) with preferential partners was worth EUR 1.3 trillion in 2023 (latest figures available), representing almost half (48%) of total EU trade in services. In 2022-2023, EU trade in services with preferential partners increased faster than trade with non-FTA partners (+4.5% versus +1.2%).
+[EN-49] The EU’s trade balance in services with preferential partners showed a surplus of EUR 178.2 billion, while its trade balance with the rest of the world showed a deficit of EUR 25.4 billion. The EU’s total trade balance in services reached EUR 152.8 billion in 2023, representing a decrease of 15.6% compared to 2022.
+[EN-50] Following the recovery from the COVID-19 pandemic which saw EU trade in services (imports and exports) experience a sharp rise between 2021 and 2022 (+24.1%), growth slowed to a more normal level in 2023 (+2.8%). Meanwhile, the EU exported some EUR 1 427 billion in services in 2023 (+1.6% compared to 2022). The main export sectors were other business services (23.9%), telecommunications, computer, and information services (20.7%), transport services (17.2%), travel services (126%) and financial services (7.1%). The EU imported some EUR 1 274 billion in services (+4.1% compared to 2022).
+[EN-51] Figure 5: Annual growth in EU trade in services (2022-2023)
+[EN-52] The EU is a global leader in digitally delivered services, which in 2023 accounted for more than half (54%) of the EU’s total external trade in services and corresponded to around EUR 3 trillion in imports and exports.
+[EN-53] Preventing/removing barriers through FTA committees
+[EN-54] Experience addressing potential trade barriers has consistently shown that the EU is most effective when it can identify and anticipate new legislative or regulatory barriers before they become law. It is also one of the reasons why in both the WTO and in the management structures for EU trade agreements so much emphasis is placed on transparency and early warning. Prevention is also crucial for SMEs which may have limited resources to follow potential developments in their export markets.
+[EN-55] The most effective action has been collective, i.e. mobilising the resources of the Commission, EU delegations, Member States and businesses operating both in partner countries and in the EU. For example, coordinated action under the EU-UK Trade and Cooperation Agreement recently helped to prevent a potential barrier being introduced in the form of subsidies for offshore wind investments by way of the UK’s Sustainable Industry Rewards with a budget of EUR 646 million. The EU successfully challenged this measure in 2022.
+[EN-56] To build capacity, the Commission and Member States are continuing to explore practical ways of facilitating information flows between EU delegations and Member States’ embassies in third countries.
+[EN-57] Trade agreements have acted as a stepping stone to cooperation in areas of mutual interest
+[EN-58] Dealing with different technical regulations across jurisdictions heavily influences the costs and complexities of doing business abroad. For this reason, the EU uses its trade agreements as a way of facilitating regulatory cooperation in areas of mutual interest, lowering costs by recognising each party’s approaches and promoting coherence between them. Below are some examples of successful cooperation in 2024.
+[EN-59] In 2024, the Commission contracted an independent consultant to conduct an ex post evaluation of the impact of EU FTAs on key environmental aspects, including climate. The evaluation, published in February 2025, provides a qualitative analysis of the impact of environmental and climate provisions in seven EU trade agreements, based on a desk analysis and interviews with various stakeholders. It is accompanied by 20 case studies covering a total of 11 partner countries.
+[EN-60] In March 2024, a second formal complaint concerning TSD policy was filed with the Single Entry Point. It concerned the TSD chapter of the EU-Viet Nam FTA, in particular the commitment made by Viet Nam to ‘make continued and sustained efforts towards ratifying the outstanding fundamental ILO conventions’. The Commission’s preliminary assessment noted the limited progress made by Viet Nam in relation to continued and sustained efforts towards ratifying ILO Convention 87. On 27 November 2024, Viet Nam adopted a new Trade Union Law. However, this new law does not make ratification of Convention 87 a condition or requirement, nor does it constitute ratification of Convention 87. On 21 March 2025, the Viet Namese Ministry of Home Affairs provided a written update on several labour-related issues of interest to the EU. The letter provided some recent insights and included Viet Nam’s interpretation of its new Trade Union law, but it did not provide sufficient details about Viet Nam’s past and planned efforts to assess whether it complies with the commitment under the EU-Viet Nam FTA to make continued and sustained efforts towards the ratification of ILO Convention 87. Further analysis is therefore needed, for which the Commission looks forward to receiving additional information from Viet Nam.
+[EN-61] A third TSD complaint also regarding the EU-Viet Nam FTA was received in February 2025, concerning human rights and labour rights violations. The Commission is currently conducting its preliminary assessment of this complaint.
+[EN-62] The EU has continued to fund technical cooperation supporting sustainability objectives
+[EN-63] Working with Domestic Advisory Groups (DAGs)
+[EN-64] An EU project to support the implementation of civil society mechanisms under trade agreements – contracted by the Commission in 2018 with a budget of EUR 3 million – was concluded at the end of 2024. Thanks to input from the DAGs, a new financial facility is being set up to support the functioning of DAGs, with the possibility of supporting them in several FTA partner countries, including Andean and Central American countries. The new support facility (with a budget of EUR 1.5 million for two years, renewable once) will finance the work of DAGs in the EU and in developing partner countries. The scope of the new contract for this project has been adjusted to take on board the needs of DAG members, such as additional expert input, note-taking during meetings and secretarial support for DAGs in partner countries to help them organise meetings.
+[EN-65] Contributions by both European and partner-country DAGs, who monitor the situation on the ground in partner countries, inform the Commission’s position in ensuring implementation of TSD commitments. Below are some examples.
+[EN-66] Examples of input from DAGs.
+[EN-67] Throughout 2024, the Commission maintained its strong commitment to helping EU businesses, in particular SMEs, make the most of EU trade agreements.
+[EN-68] The Access2Markets platform has attracted 12 million visitors since its launch in 2020. In 2024, it received more than three million visitors, the most of any year so far. At the same time, the Commission has trained 14 000 stakeholders to use the platform, enabling them to benefit from free, multilingual information. The Access2Markets platform has been regularly upgraded to make it even more streamlined, user-friendly and helpful for European SMEs looking to expand internationally. It now also includes new services statistics.
+[EN-69] International trade offers a variety of benefits for the economy, businesses and consumers. Data from 2023 showed that while around 95% of companies exporting from the EU were SMEs, the value of their exports accounted for only 30% of total exports. In 2024, the Commission again stepped up its efforts to help SMEs have more of an international reach.
+[EN-70] Enterprise Europe Network
+[EN-71] The Enterprise Europe Network (EEN) supports SMEs with international ambitions, including start-ups and scale-ups. It offers business partnering services, market entry and import/export support, and regulatory guidance.
+[EN-72] To this end, the EEN has cooperated closely with contact points established in international markets of significant interest to EU SMEs, including Japan, South Korea, Singapore, Viet Nam, India, Canada, Chile, the UK, and the US.
+[EN-73] On 30 September 2024, an open invitation was published to strengthen the EEN and expand it to include additional strategic third countries. The goal of the open invitation was to add new business support organisations to the EEN, known as ‘international network partners’, and to leverage their experience on the ground.
+[EN-74] In December 2024, the EEN addressed an online survey to its advisers providing internationalisation services for local businesses. The main findings of the survey were as follows.
+[EN-75] In 2024, the EEN supported and hosted webinars promoting EU trade agreements streamed on YouTube, including webinars on:
+[EN-76] Concrete results of the work done by EEN business advisers and examples of how they have helped EU SMEs to seize trade opportunities can be found on the EEN website.
+[EN-77] Market Access Days
+[EN-78] The Commission, in cooperation with Member States, has continued to organise Market Access Days. These events, held in various EU countries, have helped to increase awareness among businesses at national and local level of the benefits of EU trade agreements. In 2024, Market Access Days were held in France, Austria, Germany, Belgium, the Netherlands and Hungary. The Chief Trade Enforcement Officer participated in these events which brought together nearly 700 stakeholders to discuss the specific challenges of accessing third-country markets and the competitive advantages of trade agreements.
+[EN-79] Study of the EU SME internationalisation strategy
+[EN-80] On 3 February 2025, the Commission published a study of the EU SME internationalisation strategy. The study mapped and analysed existing national and EU support measures, identified gaps, overlaps and potential improvements. It offered recommendations for making more efficient use of existing national and EU resources. The outcomes of the study were presented at a workshop on 7 February 2025. The Commission is working on implementing the study’s key recommendations.
+[EN-81] Implementation of SME chapters in EU trade agreements
+[EN-82] EU-Canada Comprehensive Economic and Trade Agreement (CETA). In December 2024, following regular discussions between their respective SME Contact Points, the EU and Canada agreed on a three-year action plan (2025-2027) to implement the CETA recommendation on SMEs.
+[EN-83] EU-Japan Economic Partnership Agreement (EPA). On 20 September 2024, the EU and Japanese SME Contact Points held their fourth meeting under the EPA, which was followed up by a separate meeting on 11 November 2024 in Brussels. Both sides reported on their latest initiatives to implement the information-sharing provisions under the EPA and on other activities to encourage more SMEs to take advantage of the EPA. The joint activity report of the SME Contact Points is available online. In addition, the EU-Japan Centre for Industrial Cooperation continued to play a key role in supporting SMEs. Examples of EU SMEs successfully entering the Japanese market are available online.
+[EN-84] EU-New Zealand FTA. Following the entry into force of the EU-New Zealand FTA on 1 May 2024, the EU and New Zealand SME Contact Points held their first meeting on 11 December 2024. They discussed progress on implementing the information-sharing commitments under the SME chapter, topics of interest for future meetings and how to structure future work.
+[EN-85] World Trade Organization (WTO)
+[EN-86] In 2024, the EU contributed to the development of the Global Trade Helpdesk, an initiative jointly led by the WTO, the International Trade Centre and the UN Conference on Trade and Development to simplify market research by bringing together trade and business information in a single online portal. The EU participated in the 13th Ministerial Conference of the WTO which took place between 26 February and 2 March 2024 in Abu Dhabi. At that conference, two documents entitled Access to finance for women-led micro, small and medium-sized enterprises (‘MSMEs’): a compendium of financial inclusion initiatives and A compendium of special provisions for MSMEs in Authorized Economic Operator (AEO) Programs, were published, with significant contributions from the EU.
+[EN-87] In the course of 2024, the EU also took part in the four meetings of the WTO Informal Working Group on MSMEs – composed of 103 countries – at which it presented to WTO members the EEN, the TRACES online platform for animal and plant health certification, and action taken to implement the December 2020 MSME Package.
+[EN-88] In 2024, a mix of ongoing geopolitical tensions, economic fluctuations and shifts in trade policies increasingly shaped the global trade landscape. Countries and trade blocs grappled with finding a balance between protecting domestic industries and ensuring a free and fair trading system is in place.
+[EN-89] Import restrictions, local content requirements, discriminatory practices and, more generally, measures directed at import substitution (e.g. non-automatic licences for a variety of imports), in particular in the Southern Neighbourhood but also in Asia, became the industrial policy of choice for some of the EU’s trading partners.
+[EN-90] EU businesses continued to face export restrictive measures targeting (critical) raw materials to create policy space for industrial development and processing, taken in particular by partner countries in South-East Asia (e.g. Indonesia’s export ban on nickel ore), the Far East (e.g. China’s restrictions on rare earth exports), or Sub-Saharan Africa (e.g. Ghana and Tanzania or, more recently, export bans on lithium imposed by Namibia and Zimbabwe), but also the US move to restrict export access to advanced semiconductors for over 120 countries, including some EU Member States.
+[EN-91] The importance of addressing and navigating trade barriers and protectionist measures again came to the fore and was a continued cause for concern as a total of 23 new barriers were registered. The majority were sanitary and phytosanitary measures (nine new barriers), followed by technical barriers to trade (five new barriers) and barriers to service provision (four new barriers).
+[EN-92] A total of 410 market access barriers across 67 third countries were recorded in the Commission’s Access2Markets database as at the end of 2024. This represented a decrease of 13 compared to the 423 barriers registered at the end of 2023. The reduction reflected – as in previous years – the implementation of a two-pronged strategy: first, proactively working with partner countries to eliminate trade barriers affecting EU exporters and, second, conducting regular internal reviews to remove outdated entries that no longer represent actual market access challenges.
+[EN-93] In terms of geographical distribution, the highest numbers of market access barriers in 2024 were registered in Russia (32), India (31) and China (30), followed by the US (24), Brazil and Indonesia (18 each). This overall pattern is broadly consistent with 2023, although the order of the top three countries changed, with Russia and India overtaking China. Brazil and Indonesia again had the same number of barriers. Other third countries with 10 or more barriers included South Korea (17), Türkiye (14), Malaysia, Australia and Algeria (11 each), and Mexico, Thailand and Morocco (10 each). As Figure 6 below shows, 63% of barriers to trade were imposed by non-preferential trading partners.
+[EN-94] Figure 6: Distribution of barriers per type of agreement
+[EN-95] As Figure 7 below shows, sanitary and phytosanitary (SPS) measures represented the largest category of barriers in 2024, accounting for 93 barriers or 23% of all registered barriers, the same as in 2024. Technical barriers to trade (TBT) were the second-largest category, with 79 barriers, while tariffs, tariff equivalents and quantitative restrictions accounted for 65 barriers. The top three categories combined made up 58% of all active trade barriers as at the end of 2024.
+[EN-96] Figure 7: Types of barriers registered as at the end of 2024
+[EN-97] In terms of trends, 2024 saw a sharp decline in two specific categories: tariffs and quantitative restrictions, which saw the number of barriers fall from 70 to 65, and export taxes and restrictions, which saw barriers fall from 20 to 16. SPS measures also continued their downward trajectory, registering a cumulative reduction of nearly 15% since 2020, consolidating a five-year trend. Similarly, tariffs and quantitative restrictions, and administrative procedures, both decreased by 17% over the same period. Government procurement-related barriers registered a decrease of 4% compared to 2020.
+[EN-98] The number of barriers in all other categories remained broadly stable compared to figures from the end of 2020.
+[EN-99] In 2024, the number of newly registered barriers increased further compared to 2023, while remaining well below pre-COVID levels. A total of 23 new barriers were recorded in 2024, up from 16 in 2023.
+[EN-100] Category
+[EN-101] 2020
+[EN-102] 2021
+[EN-103] 2022
+[EN-104] 2023
+[EN-105] 2024
+[EN-106] SPS
+[EN-107] 13
+[EN-108] 2
+[EN-109] 3
+[EN-110] 3
+[EN-111] 9
+[EN-112] TBT
+[EN-113] 5
+[EN-114] 6
+[EN-115] 2
+[EN-116] 3
+[EN-117] 5
+[EN-118] Tariffs and equivalents and quantitative restrictions
+[EN-119] 5
+[EN-120] 2
+[EN-121] 3
+[EN-122] 4
+[EN-123] 2
+[EN-124] Administrative procedures
+[EN-125] 5
+[EN-126] 1
+[EN-127] 0
+[EN-128] 4
+[EN-129] 2
+[EN-130] Services & investment
+[EN-131] 4
+[EN-132] 1
+[EN-133] 0
+[EN-134] 0
+[EN-135] 4
+[EN-136] Other measures55
+[EN-137] 4
+[EN-138] 2
+[EN-139] 0
+[EN-140] 0
+[EN-141] 0
+[EN-142] IPR
+[EN-143] 1
+[EN-144] 0
+[EN-145] 2
+[EN-146] 0
+[EN-147] 1
+[EN-148] Public procurement
+[EN-149] 3
+[EN-150] 2
+[EN-151] 0
+[EN-152] 0
+[EN-153] 0
+[EN-154] Export taxes and restrictions
+[EN-155] 1
+[EN-156] 0
+[EN-157] 0
+[EN-158] 2
+[EN-159] 0
+[EN-160] Grand total
+[EN-161] 41
+[EN-162] 16
+[EN-163] 10
+[EN-164] 16
+[EN-165] 23
+[EN-166] The largest increase came from SPS measures, where nine new barriers were registered, more than in any of the three previous years. TBT also rose to five newly registered barriers, compared with three in 2023. By contrast, tariffs, tariff equivalents and quantitative restrictions, decreased to two from four in 2023. Four new barriers were registered in the category of services and investment after none were recorded in the two previous years.
+[EN-167] In 2024, as the table below shows, agriculture and fisheries remained the most affected sector with 10 new barriers, more than double the number recorded in 2023. Services also saw an increase with four new measures, up from one the year before. New barriers were also recorded in previously unaffected industries such as cosmetics, electronics, wood/paper, textiles/leather, and ceramics/glass. By contrast, horizontal measures fell to zero.
+[EN-168] Type of sector
+[EN-169] New barriers
+[EN-170] 2022
+[EN-171] New barriers
+[EN-172] 2023
+[EN-173] New barriers 2024
+[EN-174] Agriculture & Fisheries
+[EN-175] 5
+[EN-176] 4
+[EN-177] 10
+[EN-178] Horizontal
+[EN-179] 3
+[EN-180] 5
+[EN-181] 0
+[EN-182] Wines and spirits
+[EN-183] 1
+[EN-184] 1
+[EN-185] 1
+[EN-186] Other industries
+[EN-187] 1
+[EN-188] 1
+[EN-189] 0
+[EN-190] Automotive
+[EN-191] 0
+[EN-192] 2
+[EN-193] 0
+[EN-194] Pharmaceuticals
+[EN-195] 0
+[EN-196] 2
+[EN-197] 2
+[EN-198] Mining
+[EN-199] 0
+[EN-200] 1
+[EN-201] 0
+[EN-202] Services
+[EN-203] 0
+[EN-204] 1
+[EN-205] 4
+[EN-206] Ceramics and glass
+[EN-207] 0
+[EN-208] 0
+[EN-209] 1
+[EN-210] Cosmetics
+[EN-211] 0
+[EN-212] 0
+[EN-213] 2
+[EN-214] Electronics
+[EN-215] 0
+[EN-216] 0
+[EN-217] 1
+[EN-218] Wood, paper and pulp
+[EN-219] 0
+[EN-220] 0
+[EN-221] 1
+[EN-222] Textiles and leather
+[EN-223] 0
+[EN-224] 0
+[EN-225] 1
+[EN-226] Total
+[EN-227] 10
+[EN-228] 16
+[EN-229] 23
+[EN-230] Figure 8 below shows the geographical spread of new trade barriers in 2024. The Southern Neighbourhood again registered the highest number of new trade barriers, with eight barriers. This was closely followed by South and South-East Asia, Australia and New Zealand, which registered six new barriers.
+[EN-231] Figure 8: Geographical spread of new trade barriers in 2024
+[EN-232] C. Barriers removed in 2024
+[EN-233] In 2024, progress was made in tackling trade barriers, with 44 barriers fully or partially removed in 27 partner countries. This was achieved through a combination of diplomatic outreach and the effective use of institutional mechanisms under bilateral trade agreements and in the WTO.
+[EN-234] In all cases, the Commission cooperated closely with Member States and EU stakeholders through the Market Access Partnership, under which monthly meetings are held of the Market Access Advisory Committee which brings together the Commission, Member States and EU business associations. The EU’s delegations in partner countries played a key role in tackling trade barriers, leveraging their expertise on the ground and facilitating direct access to partner countries’ authorities. The Council’s Trade Policy Committee also regularly discussed implementation and enforcement issues, including in relation to country-specific barriers.
+[EN-235] Most tackled barriers (48%) related to the agriculture and fisheries sector. Additionally, 14% of cases addressed cross-sectoral issues, affecting products from more than one industry.
+[EN-236] Figure 9: Number of barriers tackled per sector (2024)
+[EN-237] Once again, the majority of barriers removed concerned SPS measures, with 21 barriers removed in 2024 and similar successes during the first seven months of 2025. The prevention and full or partial removal of such barriers, achieved in close cooperation with Member States trade counsellors and relevant industry associations, had a direct positive impact on the European food sector, as the following examples show.
+[EN-238] Five of the barriers lifted in 2024 were TBT, while a further seven concerned tariffs, tariff equivalents or quantitative restrictions. The removal of these barriers helped reduce costs and improve market access for EU exporters. Below are some examples of the barriers removed.
+[EN-239] In 2024, good progress was also made on tackling export restrictions.
+[EN-240] While most barriers continue to be tackled by bilateral engagement with the trading partner through FTA committees or committees in the WTO, it continues to be necessary in some cases to move to formal dispute settlement procedures, either under a bilateral agreement or in the WTO. For the latter, it remains therefore crucial to preserve the ability to get disputes adjudicated between WTO Members.
+[EN-241] In particular, the Multi-Party Interim Appeal Arbitration Agreement (MPIA) as well as ad hoc appeal arbitration agreements have helped to preserve the adjudication of disputes at the WTO notwithstanding the WTO’s Appellate Body has not been functioning since 2019 due to the United States blocking the appointment of its members. The MPIA guarantees its participants access to a functioning dispute settlement system in the WTO and ensures that rules can be enforced, and trade disputes can be adjudicated, without appealing “into the void”. After Paraguay, Malaysia and the UK joined in the first half of 2025, the MPIA now covers 57 out of 166 WTO Members (counting EU Member States), accounting for 57% of world trade. The MPIA was put in place in 2020 and has proven effective in ensuring the orderly resolution of disputes.
+[EN-242] At the time of drafting this report, no appeals ‘into the void’ have been filed in any dispute between MPIA participants. The first MPIA award was issued in December 2022 in a case brought by the EU (DS591, Colombia – Frozen fries).
+[EN-243] On 22 April 2025 the EU also appealed within the MPIA in case DS611 (China – Anti-Suit Injunctions). On 21 July, the WTO appeal Arbitrator overruled important findings of the initial panel and agreed with the EU that concluded that China’s anti-suit injunction policy is inconsistent with the TRIPS Agreement. This is an important win for EU-based high-tech companies whose research outcomes were undermined by the Chinese policies in questions. It ensures European companies can continue to defend their intellectual property in European courts.
+[EN-244] Dispute settlement remains an important avenue for EU enforcement action. It is a well-established, rules-based approach to dispute resolution that provides legal certainty and predictability to traders, businesses and governments.
+[EN-245] In total, five new disputes were launched between June 2024 and July 2025:
+[EN-246] Where the EU is confronted with delaying tactics or partner countries fail to comply with the expert panels’ conclusions the Commission may activate compliance proceedings, as done in DS577 (US – Ripe olives). Following the failure by the US to implement the findings of the compliance panel report of 14 March 2024, the EU, on 14 November 2024, requested the WTO Dispute Settlement Body to authorise the imposition of countermeasures as provided by Article 22.2 of the Dispute Settlement Understanding (DSU). Following the US request for an arbitration on the level of countermeasures proposed by the EU, a WTO panel was established on 29 November 2024 and the proceedings are currently ongoing.
+[EN-247] Finally, the Commission continued efforts to ensure the full implementation of panel rulings in the EU’s favour. To do so, it is making full use of the possibilities offered by the WTO dispute settlement scheme. In November 2024 the Commission launched a consultation under its strengthened Enforcement Regulation on the effect that India’s WTO inconsistent tariffs on certain ICT goods have on entities affected by the Indian measures or by possible EU commercial policy measures in response.
+[EN-248] The Commission’s Single Entry Point is a centralised platform for companies, trade associations and other EU stakeholders to efficiently report trade barriers. It provides a streamlined process for assessing complaints and has now received more than 180 external complaints since it was launched five years ago. The vast majority (approximately 97%) concern market access issues, while 3% relate to trade and sustainable development (TSD) matters. In 2024, the Single Entry Point again proved to be an effective instrument.
+[EN-249] Single Entry Point: How does it work?
+[EN-250] Complaints may be submitted using dedicated online forms on the Access2Markets platform. There is one form for market access issues and another for TSD matters and the General Scheme of Preferences (GSP). These forms are intended to provide the European Commission’s Directorate-General for Trade and Economic Security (DG TRADE) with sufficient information to carry out a preliminary assessment and determine the appropriate course of action.
+[EN-251] In December 2023, DG TRADE updated and further streamlined the Single Entry Point operational guidelines, introducing an indicative timeline of 120 working days for the processing of TSD/GSP-related complaints.
+[EN-252] To clarify matters, pre-notification meetings may be organised with prospective complainants and follow-up discussions may be held once complaints have been submitted. The Commission may also, if necessary, launch a complaint on its own initiative (ex officio).
+[EN-253] In 2024, the Single Entry Point received 43 complaints concerning trade barriers in 24 partner countries, spanning all geographical regions. As in previous years, the largest number of complaints (approximately one third) concerned the region comprising the Southern Neighbourhood, the Middle East, Türkiye, Russia and Central Asia. This was followed by the region comprising South and South-East Asia, Australia, and New Zealand, which accounted for 28% of complaints. Europe and the Eastern Neighbourhood accounted for nearly one fifth of all complaints. Together these three regions accounted for approximately 78% of all complaints received in 2024.
+[EN-254] Figure 10: Complaints submitted to the Single Entry Point in 2024 by region
+[EN-255] In 2024, the Single Entry Point received complaints from a broad range of stakeholders. The vast majority were submitted by EU businesses, with 25 complaints coming from individual companies, 10 from European trade associations, and 3 from national industry associations. An additional four complaints were submitted by EU Member States. This is consistent with the general trend since the Single Entry Point was launched. To date, 89% of all external complaints have come from EU businesses, with 52% from individual companies, 29% from EU-level associations, and 8% from national associations. Member States account for the remaining 10%.
+[EN-256] So far, 48% of all complaints submitted have related to the identification of new or existing trade barriers.
+[EN-257] Not all complaints received in 2024 led to the finding of a trade barrier. Furthermore, some complaints were not taken up as they were not submitted to the Single Entry Point by EU stakeholders or other bodies entitled to submit complaints in accordance with the operating guidelines. A number of complaints were not processed further because the Single Entry Point did not receive sufficient information to proceed with an assessment. In addition, some complaints concerned EU Member States and were therefore outside the scope of the Single Entry Point. Finally, some complaints were not registered as trade barriers as the Single Entry Point did not find any evidence of an infringement in its preliminary assessment. These complaints were closed without any further action.
+[EN-258] A practical example: Argentina – ceramic tiles
+[EN-259] Complaint: At the end of 2023, the Single Entry Point received a complaint concerning a resolution introduced by Argentina establishing a new import certification scheme for both domestically produced and imported ceramic tiles.
+[EN-260] Issue reported: The scheme required manufacturers to have a third-party conformity assessment carried out by the Argentine Institute of Standardisation and Certification (IRAM) before they could place their products on the market. This measure was regarded as an unnecessary obstacle for EU manufacturers who already manufacture their tiles according to a globally accepted self-certification standard which does not call for a third-party conformity assessment. The scheme therefore imposed a significant economic/administrative burden on EU companies wishing to compete on the Argentinian market.
+[EN-261] Action taken: Following joint efforts by the Commission, various Member States and the EU delegation in Buenos Aires, a meeting was held in March 2024 with the Argentinian Secretary of Commerce who conceded that the resolution placed an excessive burden on producers and put the final consumer in Argentina at risk of having to pay higher prices for ceramic tiles.
+[EN-262] Solution: On 30 August 2024, a new resolution (236/2024) was published which removed the requirements for importers. Instead, companies that are required to certify imports of construction materials (including ceramic tiles) will be able to present a sworn declaration of compliance with international certification, which will be deemed equivalent to certification by the IRAM. The removal of this barrier is estimated to be worth approximately EUR 16 million per year to EU exporters of ceramic tiles to Argentina.
+[EN-263] Albania, Armenia, Australia, Bosnia and Herzegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Georgia, Guatemala, Honduras, Hong Kong, Iceland, Iraq, Israel, Japan, Kazakhstan, South Korea, Kosovo, Lichtenstein, Mexico, Moldova, Montenegro, Aruba, New Zealand, Nicaragua, North Macedonia, Norway, Panama, Peru, Serbia, Singapore, Switzerland, Taiwan, Ukraine, the UK, the US and Viet Nam.
+
+## DE  http://publications.europa.eu/resource/cellar/063cc73c-b8ab-11f0-b37f-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) über die Umsetzung und Durchsetzung der Handelspolitik der EU
+[DE-01] Inhalt
+[DE-02] In den letzten Jahren hat sich das globale geopolitische Paradigma erheblich gewandelt, was zu Veränderungen bei der Umsetzung und Durchsetzung der EU-Handelspolitik geführt hat.
+[DE-03] In diesem fünften Bericht über die Umsetzung und Durchsetzung der Handelspolitik der EU werden die konzertierten Anstrengungen dargelegt, die unternommen wurden, um Handelsbeziehungen neu auszurichten und zu stärken, Kooperationspartnerschaften aufzubauen und die komplexen Herausforderungen einer zunehmend fragmentierten Welt zu bewältigen, was die bereichsübergreifende Rolle des Handels bei der Stärkung von Wettbewerbsfähigkeit, Sicherheit und Nachhaltigkeit verdeutlicht.
+[DE-04] Handelsabkommen haben dazu beigetragen, die Wettbewerbsfähigkeit der EU weltweit zu stärken
+[DE-05] In unsicheren wirtschaftlichen Zeiten haben Handelsabkommen zur Verbesserung des Zugangs von EU-Unternehmen zu Drittlandsmärkten und zur Förderung der EU-Ausfuhren in wichtigen Sektoren beigetragen, wie die folgenden Beispiele zeigen:
+[DE-06] Darüber hinaus haben sich die jüngsten Abkommen der EU zur Investitionsförderung und zur verstärkten Anwendung von EU-Vorschriften und -Standards und damit zur Gewährleistung gleicher Wettbewerbsbedingungen positiv auf kleine und mittlere Unternehmen (KMU) und deren Expansion außerhalb der EU ausgewirkt. Dies war für die mehr als 680 000 KMU in der EU, die Ausfuhren tätigen und 95 % aller ausführenden EU-Unternehmen ausmachen, von entscheidender Bedeutung.
+[DE-07] In einer kürzlich im Auftrag der Kommission durchgeführten Studie zur Ex-post-Bewertung des CETA wurde der prozentuale Anstieg der Zahl der KMU in der EU, die in den Jahren vor dem CETA (2012-2016) Ausfuhren nach Kanada tätigten, mit dem prozentualen Anstieg in den ersten fünf Jahren nach seiner vorläufigen Anwendung (2017–2022) verglichen. Ergebnis der Studie war, dass die Zahl der in der EU ansässigen KMU, die Ausfuhren nach Kanada tätigen, um 20,3 % gestiegen ist, ein Anstieg, der zudem über dem bei größeren Unternehmen zu verzeichnenden Anstieg (13,8 %) lag.
+[DE-08] Handelsabkommen haben die Widerstandsfähigkeit der EU-Wirtschaft gestärkt und zu ihrer Diversifizierung beigetragen
+[DE-09] Durch die Verfolgung der handelspolitischen Ziele der EU im Rahmen eines integrierten EU-Maßnahmenpakets wird auch der allgemeine Wandel in bestimmten Sektoren unterstützt.
+[DE-10] Wirtschaftliche Sicherheit und Sicherheit der Lieferkette: Handelsabkommen haben zur Diversifizierung beigetragen und die Versorgung mit Inputs gesichert
+[DE-11] Handelsabkommen haben den EU-Unternehmen bei der Erschließung neuer Ausfuhrmärkte und der Diversifizierung von Versorgungsquellen und Ausfuhrländern geholfen. Dadurch war es ihnen wiederum möglich, flexibel auf globale Risiken zu reagieren und Abhängigkeiten von bestimmten Märkten zu verringern.
+[DE-12] Der Rückgang der EU-Warenausfuhren nach Russland um insgesamt 53,1 Mrd. EUR (Durchschnitt von 2024 gegenüber dem Durchschnitt im Zeitraum 2019-2021) wurde durch den Anstieg der EU-Ausfuhren in FHA-Partnerländer der EU im selben Zeitraum im Wert von über 200 Mrd. EUR mehr als aufgewogen.
+[DE-13] Nach der Verhängung von Handelssanktionen gegen Russland fanden EU-Unternehmen rasch neue alternative Märkte, häufig in Ländern, die bereits über ein Handelsabkommen mit der EU verfügen.
+[DE-14] Durch das bestehende Netz von EU-Handelsabkommen ist die EU besser in der Lage, ihre strategische Flexibilität zu stärken, was auch den langfristigen wirtschaftlichen Interessen der Union dient. Die Bedeutung neuer Handelsabkommen, deren Annahme noch aussteht oder über die derzeit verhandelt wird, ist angesichts der jüngsten Entwicklungen, insbesondere der Zollmaßnahmen der USA, ebenfalls stärker in den Mittelpunkt gerückt. In diesem Zusammenhang werden Abkommen wie Mercosur, sobald sie in Kraft sind, einen wichtigen Beitrag zur Diversifizierung leisten, die ein zentraler Bestandteil der EU-Handelsstrategie ist. Eine erfolgreiche bilaterale Agenda könnte auch dazu beitragen, den Folgewirkungen der US-Zölle, d. h. dem Anstieg der chinesischen Ausfuhren in andere Länder und dem damit einhergehenden Verlust von EU-Marktanteilen, entgegenzuwirken.
+[DE-15] Das große Netz von Handelsabkommen und Partnerschaften der EU hat ihre geopolitische Präsenz in einem sich rasch verschlechternden internationalen Umfeld gestärkt. In diesem Zusammenhang hat es zur Widerstandsfähigkeit der Lieferketten beigetragen, ist die EU dank dieses Netzes doch besser in der Lage, kritische Inputs wie Energie und Rohstoffe, die für die Energiewende und andere kritische Sektoren der EU-Wirtschaft benötigt werden, zu sichern, und die übermäßige Abhängigkeit der EU von einzelnen Märkten zu verringern – eine Schwachstelle, die gegen die EU ausgespielt werden könnte.
+[DE-16] Durch den wirksamen Abbau von Handelshemmnissen wurden die Unternehmen in die Lage versetzt, zu fairen Bedingungen zu konkurrieren, und wurde Gegenseitigkeit gewährleistet
+[DE-17] Die Kommission hat in der WTO und in den im Rahmen der Handelsabkommen eingerichteten Verwaltungsstrukturen weiter darauf hingearbeitet, Hemmnisse hinter der Grenze, insbesondere technische Hemmnisse, zu beseitigen. Der Wert der von technischen Handelshemmnissen in Drittländern betroffenen EU-Ausfuhren belief sich im Jahr 2024 auf etwa 25 Mrd. EUR. Wie die nachstehende Grafik zeigt, handelt es sich bei den EU-Ausfuhren, die am stärksten von technischen Handelshemmnissen betroffen sind, um Ausfuhren nach China (14 Mrd. EUR), gefolgt von Marokko (5 Mrd. EUR) und Kolumbien (2 Mrd. EUR).
+[DE-18] Abbildung 1: Beispiele für EU-Ausfuhren, die von technischen Handelshemmnissen in Drittländern betroffen sind (2024)
+[DE-19] Besonders ausgeprägt sind technische Handelshemmnisse häufig bei Partnern, die entweder über kein Handelsabkommen mit der EU verfügen oder deren Abkommen mit der EU relativ alt ist.
+[DE-20] Die starke institutionelle Komponente der EU-Handelsabkommen hat durch die in ihrem Rahmen stattfindenden regelmäßige Kontakte zwischen Handels- und Branchenexperten allen Parteien dabei geholfen, Handelshemmnisse so effizient wie möglich zu verhindern und zu beseitigen.
+[DE-21] Bleiben diplomatische Bemühungen hingegen erfolglos, nimmt die Kommission Streitbeilegungsverfahren in Anspruch (im Zeitraum Juni 2024 bis Juni 2025 wurden fünf neue Verfahren eingeleitet) oder ergreift autonome Maßnahmen, um ihre Interessen zu schützen. 2025 hat die Kommission damit begonnen, ihre Befugnisse im Rahmen des EU-Instruments betreffend das internationale Beschaffungswesen (International Procurement Instrument – IPI) zu nutzen, um gegen unlautere Praktiken vorzugehen, die den Zugang von Anbietern, Waren und Dienstleistungen aus der EU zu öffentlichen Aufträgen in Handelspartnerländern einschränken:
+[DE-22] Handelsabkommen haben eine wichtige Rolle bei der Förderung der Nachhaltigkeit gespielt
+[DE-23] Gegenstand des Berichts
+[DE-24] Der vorliegende Bericht ist der fünfte konsolidierte Jahresbericht über die Umsetzung und Durchsetzung von Handelsverpflichtungen im Rahmen der im Jahr 2024 bestehenden bilateralen Präferenzhandelsabkommen sowie der WTO. Er gibt einen Überblick über die wichtigsten Aktivitäten und Errungenschaften der EU, die im Jahr 2024 und in den ersten sieben Monaten des Jahres 2025 unter Federführung des Leitenden Handelsbeauftragten der Kommission durchgeführt bzw. erzielt wurden.
+[DE-25] Die begleitende Arbeitsunterlage der Kommissionsdienststellen enthält zusätzliche Informationen über 41 der wichtigsten bilateralen Präferenzhandelsabkommen der EU. Die Website der Kommission enthält ergänzende Informationen zu diesem Bericht betreffend: i) die Entwicklung des EU-Handels mit Präferenzhandelspartnern im Jahr 2024, ii) die Inanspruchnahme von Zollpräferenzen bei EU-Ausfuhren und Einfuhren der Präferenzhandelspartner, sowohl für die EU als auch für die Mitgliedstaaten, und iii) Daten zur Nutzung von Zollkontingenten im Rahmen bestimmter Handelsabkommen.
+[DE-26] Der Schwerpunkt dieses Berichts liegt auf der Umsetzung und Durchsetzung der EU-Handelspolitik durch das Netz von Präferenzhandelsabkommen und -beziehungen der EU. Er steht jedoch auch im Zusammenhang mit umfassenderen Fragen der wirtschaftlichen Sicherheit und Durchsetzung in bestimmten Bereichen, die in diesem Bericht nur kurz behandelt werden, aber Gegenstand gesonderter Berichte der Kommission sind. Hierzu zählen unter anderem:
+[DE-27] Darüber hinaus werden gesonderte Jahresberichte über die Anwendung der Verordnung über drittstaatliche Subventionen und des Instruments betreffend das internationale Beschaffungswesen erstellt.
+[DE-28] II.1 Handel der EU mit Präferenzhandelspartnern – wichtigste Entwicklungen im Jahr 2024
+[DE-29] 2024 traten das FHA zwischen der EU und Neuseeland (1. Mai 2024) und das WPA mit Kenia (1. Juli 2024) in Kraft, wodurch sich die Zahl bestehender Präferenzhandelsabkommen auf 44 erhöhte; der diesbezügliche Handel entsprach dabei 46,1 % des gesamten Außenhandels der EU.
+[DE-30] Wie Abbildung 2 zeigt, waren die größten Präferenzhandelspartner der EU (d. h. diejenigen, auf die jeweils mehr als 5 % des gesamten EU-Handels mit Präferenzhandelspartnern entfallen) das Vereinigte Königreich (21,8 % des EU-Handels mit Präferenzhandelspartnern), gefolgt von der Schweiz (14,2 %), der Türkei (9,1 %), Norwegen (6,9 %), Japan (5,6 %) und Südkorea (5,3 %). Auf diese sechs Partner entfielen 2024 zusammen 63 % des EU-Präferenzhandels.
+[DE-31] Abbildung 2: EU-Handel nach Präferenzhandelspartnern (2024)
+[DE-32] Quelle: Eurostat Comext.
+[DE-33] Wie aus Abbildung 3 hervorgeht, ging der Handel der EU mit Präferenzhandelspartnern im Jahr 2024 um 0,8 % zurück; beim Handel der EU mit allen Partnern (-1,1 %) und Handelspartnern ohne FHA (-1,4 %) war jedoch ein noch stärkerer Rückgang zu verzeichnen. Im selben Zeitraum war bei den EU-Ausfuhren in die Länder der Präferenzhandelspartner ein Anstieg um 1,4 % zu verzeichnen; dieser lag damit über den Zuwächsen, den es bei den Ausfuhren in alle Partnerländer (1,1 %) und in die Länder von Handelspartnern ohne FHA (0,7 %) gab.
+[DE-34] Abbildung 3: Jährliches Wachstum des EU-Warenhandels nach Art des Partners (2023-2024)
+[DE-35] Quelle: Eurostat Comext.
+[DE-36] Insbesondere die moderneren Handelsabkommen wie das CETA, das WPA zwischen der EU und Japan oder das FHA zwischen der EU und Vietnam erleichtern der EU-Industrie meist den Marktzugang.
+[DE-37] EU-Handelsabkommen haben auch dazu beigetragen, dass die EU ihre Position als wichtigster Ausführer von Agrarlebensmittelerzeugnissen behaupten konnte
+[DE-38] Bei den Agrarlebensmittelausfuhren der EU in alle Partnerländer war 2024 mit 235 Mrd. EUR (+2,8 % gegenüber 2023) ein neuer Rekord zu verzeichnen. 2024 nahm der Handel der EU mit Präferenzhandelspartnern (Einfuhren und Ausfuhren) stärker zu (+6,4 %) als der Handel der EU mit Handelspartnern ohne FHA (+2,8 %).
+[DE-39] Abbildung 4: Jährliches Wachstum des EU-Agrarlebensmittelhandels nach Art des Partners (2023-2024)
+[DE-40] Das Vereinigte Königreich war unter den Präferenzhandelspartnern sowie insgesamt das mit Abstand wichtigste Bestimmungsland für Agrarlebensmittelausfuhren der EU: 23 % aller EU-Ausfuhren entfielen auf das Vereinigte Königreich.
+[DE-41] Die Agrarlebensmittelausfuhren der EU in das Vereinigte Königreich stiegen zwischen dem Jahr 2021, als das Handels- und Kooperationsabkommen zwischen der EU und dem Vereinigten Königreich in Kraft trat, und dem Jahr 2024 um 12 Mrd. EUR (+29 %). Ebenso stiegen die Ausfuhren der EU in die Ukraine seit 2016 um 2,1 Mrd. EUR (+139 %), nach Kanada seit 2017 um 1,6 Mrd. EUR (+51 %) und nach Japan seit 2019 um 1 Mrd. EUR (+15 %).
+[DE-42] Nach einem Rückgang im Jahr 2023 stiegen die Agrarlebensmitteleinfuhren der EU wieder auf das Niveau von 2022 und beliefen sich 2024 insgesamt auf fast 172 Mrd. EUR. Grund für diese Erholung waren in erster Linie die höheren Einfuhrpreise für Kakao, Kaffee, Obst und Nüsse. Brasilien war mit einem Anteil von 10 % an den gesamten Agrarlebensmitteleinfuhren der EU der wichtigste Lieferant der EU, gefolgt vom Vereinigten Königreich (9 %), das seine Position als wichtigste Quelle für Agrarlebensmitteleinfuhren der EU unter den Präferenzhandelspartnern festigen konnte. Die Ukraine war ebenfalls ein wichtiger Lieferant in der Lebensmittelkette der EU (8 %), wobei Getreide die Hälfte der ukrainischen Ausfuhren ausmachte und dieses hauptsächlich für den EU-Futtermittelmarkt bestimmt war.
+[DE-43] Das breite Netz von Handelsabkommen der EU hat zur grundsätzlich starken Handelsleistung der EU im Agrarlebensmittelsektor beigetragen. Insbesondere nahm der Agrarlebensmittelhandel der EU mit Kanada, Japan und Vietnam nach der Umsetzung entsprechender Handelsabkommen zu, wobei die Ausfuhren von Erzeugnissen, denen präferenzieller Zugang gewährt wurde, aufgrund der Abschaffung oder Senkung der Zölle erheblich gestiegen sind. In einer im November 2024 veröffentlichten Studie der Kommission über die Ausfuhrleistung im Hinblick auf EU-Erzeugnisse, denen im Rahmen des CETA präferenzieller Zugang gewährt wird, wurde festgestellt, dass die Ausfuhren zwischen 2019 und 2023 um durchschnittlich 14 % gestiegen waren, was einem Zuwachs von 400 Mio. EUR entspricht. Dieser Erfolg könnte zum Teil auf die durch die enge Zusammenarbeit mit den Mitgliedstaaten erzielte kontinuierliche Beseitigung gesundheitspolizeilicher und pflanzenschutzrechtlicher Hemmnisse in den Partnerländern (95 zwischen 2020 und 2024) zurückzuführen sein.
+[DE-44] Ausfuhren hochwertiger EU-Erzeugnisse werden durch den Schutz geografischer Angaben im Rahmen von Freihandelsabkommen und anderen internationalen Abkommen gesichert. Zum 31. Dezember 2024 war eine große Zahl geografischer Angaben der EU im Rahmen bilateraler Abkommen mit mehr als 30 Ländern geschützt, die zusammen etwa 60 % des weltweiten BIP und 30 % der Weltbevölkerung ausmachen.
+[DE-45] Neuseeland – Vorteile für geschützte geografische Angaben der EU.
+[DE-46] Insgesamt ist der Agrarlebensmittelhandel der EU stark diversifiziert und umfasst viele Ein- und Ausfuhrpartner. Dennoch bestehen beim Handel mit bestimmten Agrarlebensmittelerzeugnissen nach wie vor Abhängigkeiten. In Bezug auf Einfuhren gewährleisten FHA Stabilität in den Handelsbeziehungen zwischen der EU und ihren Partnern und stärken die Widerstandsfähigkeit der EU. Am 12. Juni 2025 nahm der Rat zudem eine Verordnung zur Einführung neuer Zölle auf die verbleibenden landwirtschaftlichen Erzeugnisse und bestimmte Düngemittel aus Russland und Belarus, für die noch keine zusätzlichen Zölle galten, an. Ziel ist es, die Abhängigkeit der EU von diesen Einfuhren zu reduzieren und für geringere Ausfuhrerlöse Russlands zu sorgen, um dem Land die Finanzierung seines Angriffskriegs gegen die Ukraine auf diese Weise zu erschweren. Die Verordnung trat am 1. Juli 2025 in Kraft.
+[DE-47] Der EU-Dienstleistungsverkehr mit Präferenzhandelspartnern nahm stärker zu als der Dienstleistungsverkehr mit Handelspartnern ohne FHA
+[DE-48] Der EU-Dienstleistungsverkehr (Ein- und Ausfuhren) mit Präferenzhandelspartnern belief sich 2023 auf 1,3 Billionen EUR (letzte verfügbare Zahlen), was fast der Hälfte (48 %) des gesamten Dienstleistungsverkehrs der EU entspricht. Zwischen 2022 und 2023 nahm der EU-Dienstleistungsverkehr mit Präferenzhandelspartnern schneller zu als der Dienstleistungsverkehr mit Handelspartnern ohne FHA (+4,5 % gegenüber +1,2 %).
+[DE-49] Die Handelsbilanz der EU im Dienstleistungsverkehr mit Präferenzhandelspartnern wies einen Überschuss von 178,2 Mrd. EUR auf, während ihre Handelsbilanz mit der übrigen Welt ein Defizit von 25,4 Mrd. EUR aufwies. Die Gesamthandelsbilanz der EU im Dienstleistungsverkehr belief sich 2023 auf 152,8 Mrd. EUR, was einem Rückgang um 15,6 % gegenüber 2022 entspricht.
+[DE-50] Nach der Erholung von der COVID-19-Pandemie, in deren Folge der EU-Dienstleistungsverkehr (Einfuhren und Ausfuhren) zwischen 2021 und 2022 stark zunahm (+24,1 %), verlangsamte sich das Wachstum 2023 wieder auf ein eher normales Maß (+2,8 %). Unterdessen führte die EU 2023 Dienstleistungen im Wert von rund 1 427 Mrd. EUR aus (+1,6 % gegenüber 2022). Die wichtigsten Ausfuhrsektoren waren sonstige unternehmensbezogene Dienstleistungen (23,9 %), Telekommunikations-, EDV- und Informationsdienstleistungen (20,7 %), Transportdienstleistungen (17,2 %), Reisedienstleistungen (126 %) und Finanzdienstleistungen (7,1 %). Die EU führte Dienstleistungen im Wert von rund 1 274 Mrd. EUR ein (+4,1 % gegenüber 2022).
+[DE-51] Abbildung 5: Jährliches Wachstum des EU-Dienstleistungsverkehrs (2022-2023)
+[DE-52] Die EU ist bei den digital bereitgestellten Dienstleistungen weltweit führend; auf diese Dienstleistungen entfiel im Jahr 2023 mehr als die Hälfte (54 %) des gesamten Außenhandels der EU mit Dienstleistungen und sie machten rund 3 Billionen EUR der Ein- und Ausfuhren aus.
+[DE-53] Verhinderung/Beseitigung von Hemmnissen durch FHA-Ausschüsse
+[DE-54] Die Erfahrung im Umgang mit potenziellen Handelshemmnissen hat gezeigt, dass die EU immer dann besonders wirksam intervenieren kann, wenn neue rechtliche oder regulatorische Hemmnisse noch vor ihrem Inkrafttreten erkannt und antizipiert werden. Dies ist auch einer der Gründe, weshalb Transparenz und Frühwarnung sowohl in der WTO als auch in den im Rahmen der EU-Handelsabkommen eingerichteten Verwaltungsstrukturen eine so große Bedeutung zugemessen wird. Prävention ist auch für KMU von entscheidender Bedeutung, die möglicherweise nur über begrenzte Ressourcen verfügen, um potenzielle Entwicklungen auf ihren Ausfuhrmärkten zu verfolgen.
+[DE-55] Die wirksamsten Maßnahmen waren kollektive Maßnahmen, d. h. die Mobilisierung der Ressourcen der Kommission, der EU-Delegationen, der Mitgliedstaaten und der Unternehmen, die sowohl in den Partnerländern als auch in der EU tätig sind. So haben beispielsweise koordinierte Maßnahmen im Rahmen des Handels- und Kooperationsabkommens zwischen der EU und dem Vereinigten Königreich kürzlich dazu beigetragen, ein potenzielles Hemmnis in Form einer Subventionierung von Investitionen in Offshore-Windenergie über die mit 646 Mio. EUR ausgestatteten „Sustainable Industry Rewards“ des Vereinigten Königreichs zu verhindern. Die EU hat diese Maßnahme 2022 erfolgreich angefochten.
+[DE-56] Um Kapazitäten aufzubauen, prüfen die Kommission und die Mitgliedstaaten weiterhin praktische Möglichkeiten zur Erleichterung des Informationsflusses zwischen den EU-Delegationen und den Botschaften der Mitgliedstaaten in Drittländern.
+[DE-57] Handelsabkommen haben als Sprungbrett für die Zusammenarbeit in Bereichen von beiderseitigem Interesse gedient
+[DE-58] Den unterschiedlichen technischen Vorschriften in den einzelnen Ländern gerecht werden zu müssen, wirkt sich stark auf die Kosten und die Komplexität der Geschäftstätigkeit im Ausland aus. Aus diesem Grund nutzt die EU ihre Handelsabkommen, um die Zusammenarbeit in Regulierungsfragen in Bereichen von beiderseitigem Interesse zu erleichtern und die Kosten durch Anerkennung der jeweiligen Ansätze der Vertragsparteien und Förderung der Kohärenz zwischen diesen Ansätzen zu senken. Nachstehend sind einige Beispiele für eine erfolgreiche Zusammenarbeit im Jahr 2024 aufgeführt.
+[DE-59] Im Jahr 2024 beauftragte die Kommission einen unabhängigen Berater mit der Durchführung einer Ex-post-Bewertung der Auswirkungen der FHA der EU auf wichtige Umweltaspekte, einschließlich des Klimas. Diese im Februar 2025 veröffentlichte Bewertung enthält eine qualitative Analyse der Auswirkungen der Umwelt- und Klimabestimmungen in sieben EU-Handelsabkommen basierend auf einer Prüfung anhand der Aktenlage und auf Interviews mit verschiedenen Interessenträgern. Sie wird von 20 Fallstudien zu insgesamt 11 Partnerländern begleitet.
+[DE-60] Im März 2024 ging bei der zentralen Anlaufstelle eine zweite formelle Beschwerde betreffend die TSD-Bestimmungen ein. Sie betraf das TSD-Kapitel im FHA zwischen der EU und Vietnam, insbesondere die Zusage Vietnams, „kontinuierliche und nachhaltige Anstrengungen zu unternehmen, um die noch ausstehenden grundlegenden IAO-Übereinkommen zu ratifizieren“. In ihrer vorläufigen Bewertung stellte die Kommission fest, dass Vietnam bei den kontinuierlichen und nachhaltigen Anstrengungen zur Ratifizierung des IAO-Übereinkommens 87 nur wenig Fortschritte gemacht hatte. Am 27. November 2024 verabschiedete Vietnam ein neues Gewerkschaftsgesetz. Dieses neue Gesetz macht die Ratifizierung des Übereinkommens 87 jedoch weder zur Bedingung noch schreibt es sie vor, und es stellt auch keine Ratifizierung des Übereinkommens 87 dar. Am 21. März 2025 übermittelte das vietnamesische Innenministerium ein Schreiben mit aktuellen Informationen zu mehreren arbeitsbezogenen Themen, die für die EU von Interesse sind. Das Schreiben enthielt einige Erkenntnisse aus jüngster Zeit sowie die Auslegung des neuen Gewerkschaftsgesetzes durch Vietnam, lieferte jedoch keine ausreichenden Informationen zu den bisherigen und geplanten Anstrengungen Vietnams, sodass nicht bewertet werden konnte, ob das Land seiner Verpflichtung im Rahmen des FHA EU-Vietnam, kontinuierliche und nachhaltige Anstrengungen zur Ratifizierung des IAO-Übereinkommens 87 zu unternehmen, nachkommt. Daher ist eine weitere Analyse erforderlich, zu deren Durchführung die Kommission die Vorlage weiterer Informationen durch Vietnam erwartet.
+[DE-61] Im Februar 2025 ging eine – ebenfalls das FHA EU-Vietnam betreffende – dritte TSD-Beschwerde ein, die die Verletzung von Menschenrechten und Arbeitnehmerrechten betraf. Die Kommission führt derzeit ihre vorläufige Bewertung dieser Beschwerde durch.
+[DE-62] Die EU hat weiterhin die technische Zusammenarbeit zur Unterstützung der Nachhaltigkeitsziele finanziert
+[DE-63] Zusammenarbeit mit Internen Beratungsgruppen (Domestic Advisory Groups – DAG)
+[DE-64] Ein insgesamt mit 3 Mio. EUR ausgestattetes EU-Projekt zur Unterstützung der Umsetzung von Mechanismen der Zivilgesellschaft im Rahmen von Handelsabkommen, das 2018 von der Kommission in Auftrag gegeben wurde, wurde Ende 2024 abgeschlossen. Dank der Beiträge der DAG wird eine neue Finanzfazilität eingerichtet, um die Arbeit der DAG zu unterstützen, wobei die Möglichkeit zur Unterstützung von DAG in mehreren FHA-Partnerländern, einschließlich in Anden-Staaten und Ländern Zentralamerikas, besteht. Mit der neuen Unterstützungsfazilität (mit einer Mittelausstattung von 1,5 Mio. EUR für zwei Jahre, die einmal verlängert werden kann) wird die Arbeit der DAG in der EU und in Partner-Entwicklungsländern finanziert. Der Anwendungsbereich des neuen Vertrags für dieses Projekt wurde angepasst, um den Bedürfnissen der DAG-Mitglieder Rechnung zu tragen, wie z. B. zusätzliche Beiträge von Sachverständigen, Mitschrift bei Sitzungen und Unterstützung der Sekretariatsarbeiten der DAG in den Partnerländern, um sie bei der Organisation von Sitzungen zu unterstützen.
+[DE-65] Die Beiträge der DAG sowohl der EU als auch der Partnerländer, die die Lage vor Ort in den Partnerländern überwachen, fließen in den Standpunkt der Kommission ein, wenn es um die Sicherstellung der Umsetzung der TSD-Verpflichtungen geht. Nachstehend sind einige Beispiele aufgeführt.
+[DE-66] Beispiele für Beiträge von DAG.
+[DE-67] Während des gesamten Jahres 2024 setzte sich die Kommission weiterhin nachdrücklich dafür ein, Unternehmen in der EU, insbesondere KMU, dabei zu helfen, die EU-Handelsabkommen optimal zu nutzen.
+[DE-68] Die Plattform Access2Markets hatte seit ihrer Einrichtung im Jahr 2020 zwölf Millionen Besucher. Im Jahr 2024 verzeichnete sie mit mehr als drei Millionen Besuchern die bis dahin größte Besucherzahl. Gleichzeitig hat die Kommission 14 000 Interessenträger in der Nutzung der Plattform geschult, sodass sie von kostenlosen, mehrsprachigen Informationen profitieren können. Die Plattform Access2Markets wurde regelmäßig optimiert, sodass sie noch effizienter, benutzerfreundlicher und für europäische KMU, die international expandieren möchten, von noch größerem Nutzen ist. Sie enthält nun auch neue Dienstleistungsstatistiken.
+[DE-69] Der internationale Handel bietet der Wirtschaft, den Unternehmen und den Verbrauchern eine Vielzahl von Vorteilen. Daten aus dem Jahr 2023 zufolge waren rund 95 % der Unternehmen, die Ausfuhren aus der EU tätigten, zwar KMU, der Wert ihrer Ausfuhren machte jedoch nur 30 % der Gesamtausfuhren aus. Im Jahr 2024 verstärkte die Kommission noch einmal ihre Anstrengungen, KMU bei der Verbesserung ihrer internationalen Reichweite zu unterstützen.
+[DE-70] Enterprise Europe Network
+[DE-71] Das Enterprise Europe Network (EEN) unterstützt KMU mit internationalen Ambitionen, einschließlich Start-up-Unternehmen und Scale-up-Unternehmen. Es bietet Unternehmenspartnerschafts-Dienstleistungen, Unterstützung beim Markteintritt und bei Einfuhren/Ausfuhren sowie regulatorische Orientierungshilfe.
+[DE-72] Zu diesem Zweck arbeitete das EEN eng mit Kontaktstellen auf internationalen Märkten zusammen, die für KMU in der EU von erheblichem Interesse sind, darunter Japan, Südkorea, Singapur, Vietnam, Indien, Kanada, Chile, das Vereinigte Königreich und die USA.
+[DE-73] Am 30. September 2024 wurde eine offene Aufforderung mit dem Ziel veröffentlicht, das EEN zu stärken und auf weitere strategische Drittländer auszuweiten. Ziel der offenen Aufforderung war es, neue Organisationen zur Unterstützung von Unternehmen, auch als „internationale Netzwerkpartner“ bezeichnet, für das EEN zu gewinnen und ihre Erfahrungen vor Ort zu nutzen.
+[DE-74] Im Dezember 2024 führte das EEN bei seinen Beratern, die Internationalisierungsdienstleistungen für lokale Unternehmen anbieten, eine Online-Umfrage durch. Die wichtigsten Ergebnisse dieser Umfrage waren folgende:
+[DE-75] Im Jahr 2024 unterstützte und veranstaltete das EEN Webinare zur Förderung von EU-Handelsabkommen, die auf YouTube übertragen wurden, darunter Webinare zu folgenden Themen:
+[DE-76] Konkrete Ergebnisse der Arbeit von EEN-Unternehmensberatern und Beispiele dafür, wie sie KMU in der EU dabei geholfen haben, Handelsmöglichkeiten zu nutzen, finden sich auf der EEN-Website.
+[DE-77] Market Access Days
+[DE-78] Die Kommission hat in Zusammenarbeit mit den Mitgliedstaaten weiterhin Market Access Days organisiert. Diese Veranstaltungen, die in verschiedenen EU-Ländern stattfanden, haben dazu beigetragen, die Unternehmen auf nationaler und lokaler Ebene für die Vorteile von EU-Handelsabkommen zu sensibilisieren. 2024 fanden Market Access Days in Frankreich, Österreich, Deutschland, Belgien, den Niederlanden und Ungarn statt. Der Leitende Handelsbeauftragte nahm an diesen Veranstaltungen teil, bei denen fast 700 Interessenträger zusammenkamen, um die spezifischen Herausforderungen des Zugangs zu Drittlandsmärkten und die Wettbewerbsvorteile von Handelsabkommen zu erörtern.
+[DE-79] Studie über die EU-Strategie für die Internationalisierung von KMU
+[DE-80] Am 3. Februar 2025 veröffentlichte die Kommission eine Studie über die EU-Strategie für die Internationalisierung von KMU. In der Studie wurden bestehende nationale Unterstützungsmaßnahmen und EU-Unterstützungsmaßnahmen dargelegt und analysiert und Lücken, Überschneidungen und mögliche Verbesserungen aufgezeigt. Sie enthielt Empfehlungen für eine effizientere Nutzung der vorhandenen nationalen Ressourcen und EU-Ressourcen. Die Ergebnisse der Studie wurden bei einem Workshop am 7. Februar 2025 vorgestellt. Die Kommission arbeitet an der Umsetzung der wichtigsten Empfehlungen der Studie.
+[DE-81] Umsetzung der KMU-Kapitel in den Handelsabkommen der EU
+[DE-82] Umfassendes Wirtschafts- und Handelsabkommen EU-Kanada (CETA). Im Dezember 2024 einigten sich die EU und Kanada nach regelmäßigen Gesprächen zwischen ihren jeweiligen KMU-Kontaktstellen auf einen dreijährigen Aktionsplan (2025-2027) zur Umsetzung der CETA-Empfehlung zu KMU.
+[DE-83] Wirtschaftspartnerschaftsabkommen (WPA) EU-Japan. Am 20. September 2024 hielten die KMU-Kontaktstellen der EU und Japans ihre vierte Sitzung im Rahmen des WPA ab, gefolgt von einer gesonderten Sitzung am 11. November 2024 in Brüssel. Beide Seiten berichteten über ihre jüngsten Initiativen zur Umsetzung der Bestimmungen über den Informationsaustausch im Rahmen des WPA und über andere Maßnahmen, mit denen noch mehr KMU darin bestärkt werden sollen, das WPA für sich zu nutzen. Der gemeinsame Tätigkeitsbericht der KMU-Kontaktstellen ist online verfügbar. Darüber hinaus spielte das Zentrum für industrielle Zusammenarbeit EU-Japan bei der Unterstützung von KMU weiterhin eine Schlüsselrolle. Beispiele für KMU aus der EU, denen der Eintritt in den japanischen Markt gelungen ist, sind online verfügbar.
+[DE-84] FHA EU-Neuseeland. Nach dem Inkrafttreten des FHA zwischen der EU und Neuseeland am 1. Mai 2024 hielten die KMU-Kontaktstellen der EU und Neuseelands am 11. Dezember 2024 ihre erste Sitzung ab. Sie erörterten die Fortschritte bei der Erfüllung der im KMU-Kapitel enthaltenen Verpflichtungen zum Informationsaustausch, Themen, die für künftige Sitzungen von Interesse sind, und die Frage, wie künftige Tätigkeiten strukturiert werden sollen.
+[DE-85] Welthandelsorganisation (WTO)
+[DE-86] Im Jahr 2024 trug die EU zur Entwicklung des Global Trade Helpdesk bei, einer gemeinsamen Initiative der WTO, des Internationalen Handelszentrums und der Handels- und Entwicklungskonferenz der Vereinten Nationen zur Vereinfachung der Marktforschung durch Bündelung und Bereitstellung von Handels- und Unternehmensinformationen auf einem zentralen Online-Portal. Die EU nahm an der 13. Ministerkonferenz der WTO teil, die vom 26. Februar bis zum 2. März 2024 in Abu Dhabi stattfand. Auf dieser Konferenz wurden zwei Dokumente mit dem Titel Access to finance for women-led micro, small and medium-sized enterprises (‘MSMEs’): a compendium of financial inclusion initiatives (Zugang zu Finanzmitteln für von Frauen geführte Kleinstunternehmen und kleine und mittlere Unternehmen (KKMU): ein Kompendium der Initiativen zur finanziellen Inklusion) und A compendium of special provisions for MSMEs in Authorized Economic Operator (AEO) Programs (Ein Kompendium der Sonderbestimmungen für KKMU in Programmen für zugelassene Wirtschaftsbeteiligte (AEO)) mit jeweils maßgeblichen Beiträgen der EU vorgelegt.
+[DE-87] Im Laufe des Jahres 2024 nahm die EU auch an den vier Sitzungen der – aus 103 Ländern bestehenden – informellen KKMU-Arbeitsgruppe der WTO teil, bei denen sie den WTO-Mitgliedern das EEN, die TRACES-Online-Plattform für Tier- und Pflanzengesundheitsbescheinigungen und die Maßnahmen zur Umsetzung des KKMU-Pakets vom Dezember 2020 vorstellte.
+[DE-88] Im Jahr 2024 wurde die globale Handelslandschaft zunehmend von einer Mischung aus anhaltenden geopolitischen Spannungen, wirtschaftlichen Schwankungen und Veränderungen in der Handelspolitik beeinflusst. Länder und Handelsblöcke hatten Mühe damit, ein Gleichgewicht zwischen dem Schutz inländischer Industrien und der Gewährleistung eines freien und fairen Handelssystems zu finden.
+[DE-89] Einfuhrbeschränkungen, Local-Content-Anforderungen, diskriminierende Praktiken sowie ganz allgemein Maßnahmen zur Substitution von Einfuhren (z. B. nichtautomatische Lizenzen für eine Vielzahl von Einfuhren), insbesondere in der südlichen Nachbarschaft, aber auch in Asien, wurden für einige der EU-Handelspartner zur bevorzugten Industriestrategie.
+[DE-90] EU-Unternehmen waren weiterhin mit ausfuhrbeschränkenden Maßnahmen konfrontiert, die auf (kritische) Rohstoffe abzielen, damit politischer Raum für die industrielle Entwicklung und Verarbeitung geschaffen wird; hierzu zählen die Maßnahmen, die insbesondere von Partnerländern in Südostasien (z. B. das von Indonesien verhängte Ausfuhrverbot für Nickelerz), im Fernen Osten (z. B. Chinas Beschränkungen der Ausfuhren seltener Erden) oder in Afrika südlich der Sahara (z. B. Ghana, Tansania oder in jüngerer Zeit die von Namibia und Simbabwe verhängten Ausfuhrverbote für Lithium) ergriffen wurden, aber auch die Maßnahme der USA zur Beschränkung des Zugangs von mehr als 120 Ländern, darunter auch einige EU-Mitgliedstaaten, zu Ausfuhren von fortschrittlichen Halbleitern.
+[DE-91] Es zeigte sich erneut, wie wichtig es ist, Handelshemmnisse und protektionistische Maßnahmen anzugehen und zu überwinden, gab dieses Thema doch weiterhin Anlass zur Sorge, da insgesamt 23 neue Hemmnisse registriert wurden. Bei der Mehrzahl handelte es sich um gesundheitspolizeiliche und pflanzenschutzrechtliche Maßnahmen (neun neue Hemmnisse), gefolgt von technischen Handelshemmnissen (fünf neue Hemmnisse) und Hemmnissen für die Erbringung von Dienstleistungen (vier neue Hemmnisse).
+[DE-92] Ende 2024 waren insgesamt 410 Marktzugangshemmnisse in 67 Drittländern in der Datenbank Access2Markets der Kommission registriert. Dies sind 13 Hemmnisse weniger als Ende 2023, als noch 423 Hemmnisse registriert waren. Dieser Rückgang ist – wie bereits in den Vorjahren – auf die Verfolgung einer Doppelstrategie zurückzuführen: erstens proaktive Zusammenarbeit mit Partnerländern zur Beseitigung von Handelshemmnissen, die sich nachteilig auf EU-Ausführer auswirken, und zweitens Durchführung regelmäßiger interner Überprüfungen zur Löschung veralteter Einträge, die keine tatsächlichen Marktzugangsprobleme mehr darstellen.
+[DE-93] Was die geografische Verteilung betrifft, so wurden 2024 die meisten Marktzugangshemmnisse in Russland (32), Indien (31) und China (30) registriert, gefolgt von den USA (24), Brasilien und Indonesien (jeweils 18). Dieses Verteilungsmuster entspricht im Großen und Ganzen der Verteilung aus dem Jahr 2023, obgleich sich die Reihenfolge der drei Länder mit den meisten Hemmnissen geändert hat, da Russland und Indien China überholten. In Brasilien und Indonesien war erneut dieselbe Anzahl an Hemmnissen zu verzeichnen. Weitere Drittländer mit 10 oder mehr Hemmnissen waren Südkorea (17), die Türkei (14), Malaysia, Australien und Algerien (jeweils 11) sowie Mexiko, Thailand und Marokko (jeweils 10). Wie Abbildung 6 zeigt, wurden 63 % der Handelshemmnisse von nichtpräferenziellen Handelspartnern auferlegt.
+[DE-94] Abbildung 6: Verteilung der Hemmnisse nach Art des Abkommens
+[DE-95] Wie aus Abbildung 7 hervorgeht, stellten gesundheitspolizeiliche und pflanzenschutzrechtliche (sanitary and phytosanitary – SPS) Maßnahmen im Jahr 2024 die größte Kategorie von Hemmnissen dar, wobei 93 Hemmnisse bzw. 23 % aller registrierten Hemmnisse auf diese Kategorie entfielen, was den Werten aus dem Jahr 2024 entspricht. Technische Handelshemmnisse (Technical barriers to trade – TBT) waren mit 79 Hemmnissen die zweitgrößte Kategorie, während auf Zölle, Abgaben gleicher Wirkung und mengenmäßige Beschränkungen 65 Hemmnisse entfielen. Die drei wichtigsten Kategorien machten Ende 2024 58 % aller aktiven Handelshemmnisse aus.
+[DE-96] Abbildung 7: Arten der Ende 2024 registrierten Hemmnisse
+[DE-97] Was die Trends betrifft, so war 2024 in zwei spezifischen Kategorien ein starker Rückgang zu verzeichnen: In der Kategorie „Zölle und mengenmäßige Beschränkungen“, bei der die Zahl der Hemmnisse von 70 auf 65 sank, und in der Kategorie „Ausfuhrabgaben und -beschränkungen“, bei der die Hemmnisse von 20 auf 16 zurückgingen. Auch die SPS-Maßnahmen nahmen weiter ab und verzeichneten seit 2020 einen kumulativen Rückgang um fast 15 %, womit sich ein fünfjähriger Trend fortsetzte. Ebenso gab es bei Zöllen und mengenmäßigen Beschränkungen sowie bei Verwaltungsverfahren im selben Zeitraum eine Abnahme um 17 %. Die Hemmnisse im Zusammenhang mit dem öffentlichen Beschaffungswesen gingen im Vergleich zu 2020 um 4 % zurück.
+[DE-98] In allen anderen Kategorien blieb die Anzahl der Hemmnisse im Vergleich zu den Ende 2020 verzeichneten Zahlen relativ stabil.
+[DE-99] Im Jahr 2024 stieg die Zahl der neu registrierten Hemmnisse im Vergleich zu 2023 weiter an, blieb aber deutlich unter dem Niveau vor der COVID-19-Pandemie. Im Jahr 2024 wurden insgesamt 23 neue Hemmnisse verzeichnet, gegenüber 16 im Jahr 2023.
+[DE-100] Kategorie
+[DE-101] 2020
+[DE-102] 2021
+[DE-103] 2022
+[DE-104] 2023
+[DE-105] 2024
+[DE-106] SPS
+[DE-107] 13
+[DE-108] 2
+[DE-109] 3
+[DE-110] 3
+[DE-111] 9
+[DE-112] TBT
+[DE-113] 5
+[DE-114] 6
+[DE-115] 2
+[DE-116] 3
+[DE-117] 5
+[DE-118] Zölle, Abgaben gleicher Wirkung und mengenmäßige Beschränkungen
+[DE-119] 5
+[DE-120] 2
+[DE-121] 3
+[DE-122] 4
+[DE-123] 2
+[DE-124] Verwaltungsverfahren
+[DE-125] 5
+[DE-126] 1
+[DE-127] 0
+[DE-128] 4
+[DE-129] 2
+[DE-130] Dienstleistungen und Investitionen
+[DE-131] 4
+[DE-132] 1
+[DE-133] 0
+[DE-134] 0
+[DE-135] 4
+[DE-136] Sonstige Maßnahmen55
+[DE-137] 4
+[DE-138] 2
+[DE-139] 0
+[DE-140] 0
+[DE-141] 0
+[DE-142] Rechte des geistigen Eigentums
+[DE-143] 1
+[DE-144] 0
+[DE-145] 2
+[DE-146] 0
+[DE-147] 1
+[DE-148] Öffentliches Beschaffungswesen
+[DE-149] 3
+[DE-150] 2
+[DE-151] 0
+[DE-152] 0
+[DE-153] 0
+[DE-154] Ausfuhrabgaben und ‑beschränkungen
+[DE-155] 1
+[DE-156] 0
+[DE-157] 0
+[DE-158] 2
+[DE-159] 0
+[DE-160] Insgesamt
+[DE-161] 41
+[DE-162] 16
+[DE-163] 10
+[DE-164] 16
+[DE-165] 23
+[DE-166] Der stärkste Anstieg war bei SPS-Maßnahmen zu verzeichnen, bei denen neun neue Hemmnisse registriert wurden, mehr als in jedem der drei Vorjahre. Bei den TBT stieg die Zahl der neu registrierten Hemmnisse auf fünf, gegenüber drei im Jahr 2023. Im Gegensatz dazu gab es bei Zöllen, Abgaben gleicher Wirkung und mengenmäßigen Beschränkungen einen Rückgang von vier Hemmnissen im Jahr 2023 auf zwei im Jahr 2024. In der Kategorie „Dienstleistungen und Investitionen“ wurden vier neue Hemmnisse registriert, nachdem in den beiden Vorjahren keine Hemmnisse verzeichnet worden waren.
+[DE-167] Wie aus der nachstehenden Tabelle hervorgeht, war der Sektor Landwirtschaft und Fischerei auch im Jahr 2024 am stärksten betroffen: Hier wurden mit zehn neuen Hemmnissen mehr als doppelt so viele Hemmnisse registriert als noch im Jahr 2023. Auch bei den Dienstleistungen war mit vier neuen Maßnahmen (gegenüber einer Maßnahme im Vorjahr) ein Anstieg zu verzeichnen. Neue Hemmnisse wurden auch in bislang nicht betroffenen Wirtschaftsbereichen wie Kosmetika, Elektronik, Holz/Papier, Textilien/Leder und Keramik/Glas registriert. Im Gegensatz dazu gingen die horizontalen Maßnahmen auf null zurück.
+[DE-168] Art des Sektors
+[DE-169] Neue Hemmnisse
+[DE-170] 2022
+[DE-171] Neue Hemmnisse
+[DE-172] 2023
+[DE-173] Neue Hemmnisse 2024
+[DE-174] Landwirtschaft und Fischerei
+[DE-175] 5
+[DE-176] 4
+[DE-177] 10
+[DE-178] Horizontal
+[DE-179] 3
+[DE-180] 5
+[DE-181] 0
+[DE-182] Wein und Spirituosen
+[DE-183] 1
+[DE-184] 1
+[DE-185] 1
+[DE-186] Sonstige Wirtschaftsbereiche
+[DE-187] 1
+[DE-188] 1
+[DE-189] 0
+[DE-190] Automobilindustrie
+[DE-191] 0
+[DE-192] 2
+[DE-193] 0
+[DE-194] Arzneimittel
+[DE-195] 0
+[DE-196] 2
+[DE-197] 2
+[DE-198] Bergbau
+[DE-199] 0
+[DE-200] 1
+[DE-201] 0
+[DE-202] Dienstleistungen
+[DE-203] 0
+[DE-204] 1
+[DE-205] 4
+[DE-206] Keramik und Glas
+[DE-207] 0
+[DE-208] 0
+[DE-209] 1
+[DE-210] Kosmetika
+[DE-211] 0
+[DE-212] 0
+[DE-213] 2
+[DE-214] Elektronik
+[DE-215] 0
+[DE-216] 0
+[DE-217] 1
+[DE-218] Holz, Papier und Zellstoff
+[DE-219] 0
+[DE-220] 0
+[DE-221] 1
+[DE-222] Textilien und Leder
+[DE-223] 0
+[DE-224] 0
+[DE-225] 1
+[DE-226] Insgesamt
+[DE-227] 10
+[DE-228] 16
+[DE-229] 23
+[DE-230] Abbildung 8 zeigt die geografische Verteilung der neuen Handelshemmnisse im Jahr 2024. Die südliche Nachbarschaft verzeichnete mit acht Hemmnissen erneut die höchste Zahl neuer Handelshemmnisse, dicht gefolgt von Süd- und Südostasien, Australien und Neuseeland, wo sechs neue Hemmnisse zu verzeichnen waren.
+[DE-231] Abbildung 8: Geografische Verteilung neuer Handelshemmnisse im Jahr 2024
+[DE-232] C. Im Jahr 2024 beseitigte Hemmnisse
+[DE-233] Im Jahr 2024 wurden beim Abbau von Handelshemmnissen Fortschritte erzielt: So konnten 44 Hemmnisse in 27 Partnerländern ganz oder teilweise beseitigt werden. Dies gelang durch diplomatische Bemühungen und den wirksamen Einsatz der im Rahmen bilateraler Handelsabkommen geschaffenen bzw. in der WTO zur Verfügung stehenden institutionellen Mechanismen.
+[DE-234] In allen Fällen arbeitete die Kommission eng mit den Mitgliedstaaten und den Interessenträgern in der EU zusammen. Diese Zusammenarbeit erfolgte im Wege der Marktzugangspartnerschaft, in deren Rahmen monatliche Sitzungen des Beratenden Ausschusses für den Marktzugang stattfinden, in dem die Kommission, die Mitgliedstaaten und die Wirtschaftsverbände der EU zusammenkommen. Die EU-Delegationen in den Partnerländern spielten beim Abbau von Handelshemmnissen durch Nutzung ihres Fachwissens vor Ort und Erleichterung des direkten Zugangs zu den Behörden der Partnerländer eine Schlüsselrolle. Der Ausschuss für Handelspolitik des Rates befasste sich ebenfalls regelmäßig mit Fragen der Um- und Durchsetzung, auch hinsichtlich der länderspezifischen Hemmnisse.
+[DE-235] Die Mehrzahl der angegangenen Hemmnisse (48 %) betraf den Sektor Landwirtschaft und Fischerei. Darüber hinaus ging es in 14 % der Fälle um sektorübergreifende Fragen, die Erzeugnisse aus mehr als einem Wirtschaftsbereich betrafen.
+[DE-236] Abbildung 9: Anzahl angegangener Hemmnisse nach Sektor (2024)
+[DE-237] Die Mehrzahl der beseitigten Hemmnisse betraf erneut SPS-Maßnahmen, wobei im Jahr 2024 21 Hemmnisse beseitigt wurden und in den ersten sieben Monaten des Jahres 2025 ähnliche Erfolge zu verzeichnen waren. Die – in enger Zusammenarbeit mit den Handelsreferenten der Mitgliedstaaten und den einschlägigen Wirtschaftsverbänden erzielte – Vermeidung und vollständige oder teilweise Beseitigung solcher Hemmnisse hatte direkte positive Auswirkungen auf den europäischen Lebensmittelsektor, wie die folgenden Beispiele zeigen.
+[DE-238] Fünf der 2024 aufgehobenen Hemmnisse waren TBT, während es sich bei sieben weiteren Hemmnissen um Zölle, Abgaben gleicher Wirkung und mengenmäßige Beschränkungen handelte. Die Beseitigung dieser Hemmnisse trug dazu bei, die Kosten zu senken und den Marktzugang für EU-Ausführer zu verbessern. Nachstehend sind einige Beispiele für die beseitigten Hemmnisse aufgeführt.
+[DE-239] Im Jahr 2024 waren auch beim Abbau von Ausfuhrbeschränkungen deutliche Fortschritte zu verzeichnen.
+[DE-240] Die meisten Hemmnisse werden weiterhin durch bilaterale Zusammenarbeit mit dem Handelspartner im Rahmen von FHA- oder WTO-Ausschüssen angegangen, jedoch ist es nach wie vor in einigen Fällen notwendig, zu formellen Streitbeilegungsverfahren überzugehen, entweder im Rahmen eines bilateralen Abkommens oder im Rahmen der WTO. Für Letztere ist es daher weiterhin von entscheidender Bedeutung, die Möglichkeit der Rechtsprechung in Streitfällen zwischen WTO-Mitgliedern aufrechtzuerhalten.
+[DE-241] Insbesondere haben die Mehrparteien-Interimsvereinbarung (Multi-Party Interim Appeal Arbitration Agreement – MPIA) sowie Ad‑hoc‑Rechtsmittelschiedsvereinbarungen dazu beigetragen, die Rechtsprechung durch die WTO in Streitfällen aufrechtzuerhalten, obwohl das WTO-Rechtsmittelgremium seit 2019 nicht mehr tätig werden kann, da die Vereinigten Staaten die Ernennung seiner Mitglieder blockieren. Die MPIA garantiert ihren Teilnehmern den Zugang zu einem funktionierenden Streitbeilegungssystem in der WTO und ermöglicht die Durchsetzung von Regeln und die Rechtsprechung in Handelsstreitigkeiten, ohne dass Rechtsmittel „ins Leere“ eingelegt werden. Nach dem Beitritt Paraguays, Malaysias und des Vereinigten Königreichs im ersten Halbjahr 2025 umfasst die MPIA nun 57 der 166 WTO-Mitglieder (die EU-Mitgliedstaaten mitgezählt), auf die 57 % des Welthandels entfallen. Die MPIA wurde 2020 eingeführt und hat sich bei der Gewährleistung einer geordneten Beilegung von Streitigkeiten als wirksam erwiesen.
+[DE-242] Zum Zeitpunkt der Erstellung dieses Berichts wurden bei keiner der Streitigkeiten zwischen MPIA-Teilnehmern Rechtsmittel „ins Leere“ eingelegt. Der erste MPIA-Schiedsspruch erging im Dezember 2022 in einem von der EU angestrengten Streitfall (DS 591 Kolumbien – gefrorene Pommes frites).
+[DE-243] Am 22. April 2025 legte auch die EU im Rahmen der MPIA Rechtsmittel in der Sache DS611 (China – Prozessführungsverbote) ein. Am 21. Juli hob das WTO-Schiedsgericht zentrale Feststellungen des ursprünglichen Panels auf und pflichtete der EU in ihrer Schlussfolgerung bei, dass Chinas Politik der Prozessführungsverbote nicht mit dem TRIPS-Übereinkommen vereinbar ist. Dies ist ein wichtiger Erfolg für High-Tech-Unternehmen in der EU, deren Forschungsergebnisse durch die in Frage stehende chinesische Politik untergraben wurden. Damit ist sichergestellt, dass europäische Unternehmen ihr geistiges Eigentum weiterhin vor europäischen Gerichten verteidigen können.
+[DE-244] Die Streitbeilegung ist nach wie vor ein wichtiges Instrument für Durchsetzungsmaßnahmen der EU. Sie stellt eine etablierte und regelbasierte Möglichkeit zur Beilegung von Streitigkeiten dar, die Händlern, Unternehmen und Regierungen Rechtssicherheit und Berechenbarkeit bietet.
+[DE-245] Zwischen Juni 2024 und Juli 2025 wurden insgesamt fünf neue Streitbeilegungsverfahren eingeleitet:
+[DE-246] Sieht sich die EU Verzögerungstaktiken gegenüber oder kommen die Partnerländer den Entscheidungen des Expertenpanels nicht nach, kann die Kommission ein Verfahren zur Einhaltung der Vorschriften einleiten, wie es in der Sache DS 577 (USA – reife Oliven) geschehen ist. Nachdem die USA den Feststellungen im Bericht des Compliance-Panels vom 14. März 2024 keine Taten hatte folgen lassen, ersuchte die EU am 14. November 2024 das Streitbeilegungsgremium der WTO, die Ergreifung von Gegenmaßnahmen gemäß Artikel 22.2 der Streitbeilegungsvereinbarung zu genehmigen. Nach dem Antrag der USA auf ein Schiedsverfahren in Bezug auf den Umfang der von der EU vorgeschlagenen Gegenmaßnahmen wurde am 29. November 2024 ein WTO-Panel eingesetzt, und die Verfahren laufen derzeit.
+[DE-247] Schließlich unternahm die Kommission weiterhin Anstrengungen, um sicherzustellen, dass die Entscheidungen des Panels zugunsten der EU vollständig umgesetzt werden. Zu diesem Zweck macht sie umfassenden Gebrauch von den Möglichkeiten, die das WTO‑Streitbeilegungssystem bietet. Im November 2024 leitete die Kommission im Rahmen ihrer verschärften Durchsetzungsverordnung ein Konsultationsverfahren zu den Auswirkungen ein, die die von Indien auf bestimmte IKT-Waren angewendeten, mit den WTO-Regeln unvereinbaren Zölle auf Unternehmen haben, die von den indischen Maßnahmen oder von möglichen, von der EU als Reaktion hierauf ergriffenen handelspolitischen Maßnahmen betroffen sind.
+[DE-248] Die zentrale Anlaufstelle der Kommission ist eine zentrale Plattform, auf der Unternehmen, Wirtschaftsverbände und andere Interessenträger in der EU Handelshemmnisse effizient melden können. Sie bietet ein gestrafftes Verfahren für die Bewertung von Beschwerden und seit ihrer Einrichtung vor fünf Jahren sind mehr als 180 externe Beschwerden bei der Anlaufstelle eingegangen. Die große Mehrheit der Beschwerden (etwa 97 %) betrifft Probleme beim Marktzugang, während 3 % Probleme in Bezug auf Handel und nachhaltige Entwicklung (trade and sustainable development – TSD) betreffen. 2024 erwies sich die zentrale Anlaufstelle erneut als wirksames Instrument.
+[DE-249] Zentrale Anlaufstelle: Funktionsweise
+[DE-250] Beschwerden können über spezielle Online-Formulare auf der Plattform Access2Markets eingereicht werden. Es gibt ein Formular für Probleme beim Marktzugang und ein weiteres für Probleme in Bezug auf TSD und das Allgemeine Präferenzsystem (APS). Diese Formulare sollen der Generaldirektion Handel und wirtschaftliche Sicherheit der Kommission (GD TRADE) genügend Informationen an die Hand geben, um eine erste Bewertung vorzunehmen und über angemessene Maßnahmen zu entscheiden.
+[DE-251] Im Dezember 2023 aktualisierte und vereinfachte die GD TRADE den Leitfaden für die Nutzung der zentralen Anlaufstelle und legte eine vorläufige Frist von 120 Arbeitstagen für die Bearbeitung von Beschwerden im Zusammenhang mit TSD/APS fest.
+[DE-252] Zur Klärung von Fragen können vor der Einreichung einer Beschwerde Besprechungen mit potenziellen Beschwerdeführern organisiert werden, und nach der Einreichung der Beschwerde können Folgebesprechungen abgehalten werden. Die Kommission kann erforderlichenfalls auch von sich aus („von Amts wegen“) eine Beschwerde einlegen.
+[DE-253] Im Jahr 2024 gingen bei der zentralen Anlaufstelle 43 Beschwerden über Handelshemmnisse in 24 Partnerländern ein, die sich auf alle geografischen Regionen erstreckten. Wie schon in den Vorjahren betraf die Mehrheit der Beschwerden (etwa ein Drittel) die Region südliche Nachbarschaft, Naher Osten, Türkei, Russland und Zentralasien. Hierauf folgte die Region Süd- und Südostasien, Australien und Neuseeland, auf die 28 % der Beschwerden entfielen. Fast ein Fünftel aller Beschwerden betraf Europa und die östliche Nachbarschaft. Auf diese drei Regionen entfielen zusammen rund 78 % aller im Jahr 2024 eingegangenen Beschwerden.
+[DE-254] Abbildung 10: 2024 bei der zentralen Anlaufstelle eingereichte Beschwerden nach Region
+[DE-255] Im Jahr 2024 gingen bei der zentralen Anlaufstelle Beschwerden von einem breiten Spektrum von Interessenträgern ein. Die überwiegende Mehrheit wurde von der EU-Wirtschaft eingereicht, wobei 25 Beschwerden von Einzelunternehmen, zehn von europäischen Wirtschaftsverbänden und drei von nationalen Wirtschaftsverbänden eingereicht wurden. Weitere vier Beschwerden wurden von den EU-Mitgliedstaaten eingereicht. Dies entspricht dem seit der Einrichtung der zentralen Anlaufstelle zu beobachtenden allgemeinen Trend. Bislang wurden 89 % aller externen Beschwerden von der EU-Wirtschaft eingereicht, davon 52 % von Einzelunternehmen, 29 % von EU-Wirtschaftsverbänden und 8 % von nationalen Wirtschaftsverbänden. Die übrigen 10 % entfallen auf die Mitgliedstaaten.
+[DE-256] Bislang bezogen sich 48 % aller eingereichten Beschwerden auf die Ermittlung neuer oder bestehender Handelshemmnisse.
+[DE-257] Nicht alle 2024 eingegangenen Beschwerden führten zur Feststellung eines Handelshemmnisses. Darüber hinaus wurden einige Beschwerden nicht berücksichtigt, da ihre Einreichung bei der zentralen Anlaufstelle nicht durch EU-Interessenträger oder andere gemäß dem Leitfaden zur Einreichung von Beschwerden befugte Stellen erfolgte. Eine Reihe von Beschwerden wurde nicht weiterbearbeitet, da der zentralen Anlaufstelle nicht genügend Informationen vorgelegt worden waren, um eine Bewertung durchzuführen. Darüber hinaus betrafen einige Beschwerden EU-Mitgliedstaaten und fielen daher nicht in den Zuständigkeitsbereich der zentralen Anlaufstelle. Und schließlich wurden einige Beschwerden nicht als Handelshemmnisse registriert, da die zentrale Anlaufstelle bei ihrer vorläufigen Bewertung keinen Beleg für einen Verstoß fand. Diese Beschwerden wurden ohne Ergreifung weiterer Maßnahmen abgeschlossen.
+[DE-258] Praktisches Beispiel: Argentinien – Keramikfliesen
+[DE-259] Beschwerde: Ende 2023 ging bei der zentralen Anlaufstelle eine Beschwerde über eine Entschließung Argentiniens zur Einführung eines neuen Einfuhrzertifizierungssystems für sowohl im Inland hergestellte als auch eingeführte Keramikfliesen ein.
+[DE-260] Gemeldetes Problem: Gemäß dem System waren die Hersteller verpflichtet, von einer Drittstelle, nämlich dem argentinischen Institut für Normung und Zertifizierung (IRAM), eine Konformitätsbewertung durchführen zu lassen, bevor sie ihre Produkte in Verkehr bringen konnten. Diese Maßnahme wurde als unnötiges Hindernis für EU-Hersteller erachtet, die ihre Fliesen bereits nach einem weltweit anerkannten Eigenzertifizierungs-Standard herstellen, der keine Konformitätsbewertung durch eine Drittstelle erfordert. Dieses System stellte daher eine erhebliche wirtschaftliche/administrative Belastung für EU-Unternehmen dar, die auf dem argentinischen Markt tätig sein wollten.
+[DE-261] Ergriffene Maßnahmen: Nach gemeinsamen Bemühungen der Kommission, verschiedener Mitgliedstaaten und der EU-Delegation in Buenos Aires fand im März 2024 ein Treffen mit dem argentinischen Handelsminister statt, der einräumte, dass die Entschließung eine übermäßige Belastung für die Hersteller darstelle und das Risiko berge, dass der Endverbraucher in Argentinien höhere Preise für Keramikfliesen zahlen muss.
+[DE-262] Lösung: Am 30. August 2024 wurde eine neue Entschließung (236/2024) veröffentlicht, mit der die für Einführer geltenden Anforderungen aufgehoben wurden. Stattdessen können Unternehmen, die für Einfuhren von Baustoffen (einschließlich Keramikfliesen) eine Zertifizierung benötigen, eine eidesstattliche Erklärung über die Übereinstimmung mit der internationalen Zertifizierung vorlegen, die der Zertifizierung durch das IRAM als gleichwertig erachtet wird. Die Beseitigung dieses Hemmnisses wird für EU-Ausführer von Keramikfliesen nach Argentinien auf rund 16 Mio. EUR geschätzt.
+[DE-263] Albanien, Armenien, Australien, Bosnien und Herzegowina, Chile, Kolumbien, Costa Rica, Ecuador, El Salvador, Georgien, Guatemala, Honduras, Hongkong, Island, Irak, Israel, Japan, Kasachstan, Südkorea, Kosovo, Liechtenstein, Mexiko, Moldau, Montenegro, Aruba, Neuseeland, Nicaragua, Nordmazedonien, Norwegen, Panama, Peru, Serbien, Singapur, Schweiz, Taiwan, Ukraine, Vereinigtes Königreich, USA und Vietnam.
+
+## FR  http://publications.europa.eu/resource/cellar/063cc73c-b8ab-11f0-b37f-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) sur la mise en œuvre et l’application de la politique commerciale de l’UE
+[FR-01] Table des matières
+[FR-02] Ces dernières années, le paradigme géopolitique mondial a connu un changement important, entraînant des changements dans la mise en œuvre et l’application de la politique commerciale de l’UE.
+[FR-03] Ce cinquième rapport sur la mise en œuvre et l’application de la politique commerciale de l’UE reflète les efforts concertés visant à recalibrer et à renforcer les relations commerciales, à établir des partenariats de collaboration et à maîtriser les complexités d’un monde de plus en plus fragmenté, illustrant le rôle transversal que joue le commerce dans le renforcement de la compétitivité, de la sécurité et de la durabilité.
+[FR-04] Les accords commerciaux ont contribué à renforcer la compétitivité de l’UE à l’échelle mondiale
+[FR-05] En ces temps d’incertitude économique, les accords commerciaux ont contribué à renforcer l’accès des entreprises de l’UE aux marchés des pays tiers et à stimuler les exportations de l’UE dans des secteurs importants, comme le montrent les exemples suivants.
+[FR-06] En outre, les accords plus récents de l’UE visant à soutenir l’investissement et à promouvoir l’utilisation des règles et des normes de l’UE, garantissant ainsi des conditions de concurrence équitables, ont eu un effet positif sur les petites et moyennes entreprises (PME) et leur expansion en dehors de l’UE. Cela a été essentiel pour les plus de 680 000 PME de l’UE qui réalisent des exportations, et qui représentent 95 % de l’ensemble des entreprises exportatrices de l’UE.
+[FR-07] Une récente étude d’évaluation ex post sur l’AECG réalisée pour le compte de la Commission a comparé l’augmentation en pourcentage du nombre de PME de l’UE exportant vers le Canada au cours des années ayant précédé l’AECG (2012-2016) avec l’augmentation du pourcentage au cours des cinq premières années suivant son application provisoire (2017-2022). Elle a conclu que le nombre de PME de l’UE exportant vers le Canada avait augmenté de 20,3 %, soit un chiffre supérieur à la hausse de 13,8 % du nombre de grandes entreprises exportatrices.
+[FR-08] Les accords commerciaux ont également renforcé la résilience et contribué à diversifier l’économie de l’UE
+[FR-09] La poursuite des objectifs de la politique commerciale de l’UE dans le cadre d’un ensemble intégré de politiques de l’UE soutient également la transformation plus large de secteurs spécifiques.
+[FR-10] Sécurité économique et sécurité de la chaîne d’approvisionnement: les accords commerciaux ont soutenu la diversification et garanti l’approvisionnement en intrants
+[FR-11] Les accords commerciaux ont aidé les entreprises de l’UE à trouver de nouveaux marchés d’exportation tout en diversifiant leurs sources d’approvisionnement et leurs destinations d’exportation. Cela leur a permis de répondre avec souplesse aux risques mondiaux et de réduire les dépendances à l’égard de marchés spécifiques.
+[FR-12] La baisse totale des exportations de biens de l’UE vers la Russie de 53,1 milliards d’EUR (moyenne de 2024 à 2019-2021) a été plus que contrebalancée par une augmentation de plus de 200 milliards d’EUR des exportations de l’UE vers les partenaires des ALE de l’UE au cours de la même période.
+[FR-13] Après l’imposition de sanctions commerciales à la Russie, les entreprises de l’UE ont rapidement trouvé de nouveaux marchés alternatifs, souvent dans des pays qui avaient déjà conclu un accord commercial avec l’UE.
+[FR-14] Le réseau d’accords commerciaux de l’UE en place renforce la capacité de l’UE à accroître sa flexibilité stratégique, en soutenant les intérêts économiques à long terme de l’Union. La valeur des nouveaux accords commerciaux en attente d’adoption ou en cours de négociation a également fait l’objet d’une attention accrue compte tenu de l’évolution récente de la situation, notamment des mesures tarifaires américaines. Dans ce contexte, des accords tels que le Mercosur, une fois en place, apporteront une contribution importante à la diversification, qui constitue un élément central de la stratégie commerciale de l’UE. Un programme bilatéral fructueux pourrait également contribuer à contrer les répercussions des droits de douane américains, à savoir l’augmentation des exportations chinoises vers d’autres pays et l’érosion des parts de marché de l’UE qui en découle.
+[FR-15] Le vaste réseau d’accords et de partenariats commerciaux de l’UE a renforcé sa présence géopolitique dans un environnement international qui se détériore rapidement. Dans ce contexte, il a contribué à la résilience de la chaîne d’approvisionnement en aidant l’UE à sécuriser les intrants essentiels, tels que l’énergie et les matières premières nécessaires à la transition vers une énergie propre et à d’autres secteurs critiques de l’économie de l’UE, et à réduire la dépendance excessive de l’UE à l’égard de marchés individuels, une vulnérabilité qui pourrait être utilisée contre elle.
+[FR-16] La lutte efficace contre les obstacles au commerce a permis aux entreprises d’être compétitives dans des conditions équitables et a garanti la réciprocité
+[FR-17] La Commission a poursuivi ses travaux au sein de l’OMC et des structures de gestion des accords commerciaux afin de lutter contre les obstacles au-delà des frontières, en particulier les obstacles techniques. La valeur des exportations de l’UE affectées par les obstacles techniques au commerce (OTC) dans les pays tiers en 2024 était de l’ordre de 25 milliards d’EUR. Comme le montre le graphique ci-dessous, les exportations de l’UE les plus touchées par les OTC sont les exportations vers la Chine (14 milliards d’EUR), suivies de celle vers le Maroc (5 milliards d’EUR) et la Colombie (2 milliards d’EUR).
+[FR-18] Figure 1: exemples d’exportations de l’UE touchées par des OTC dans des pays tiers (2024)
+[FR-19] Les OTC les plus importants sont souvent liés aux partenaires qui n’ont pas conclu d’accord commercial avec l’UE ou dont l’accord conclu avec l’UE est relativement ancien.
+[FR-20] La forte composante institutionnelle des accords commerciaux de l’UE a aidé toutes les parties à prévenir et à supprimer les obstacles au commerce aussi efficacement que possible, grâce à des contacts réguliers entre experts du commerce et experts sectoriels.
+[FR-21] En revanche, lorsque l’engagement diplomatique échoue, la Commission recourt au règlement des différends (cinq nouveaux cas ont été ouverts entre juin 2024 et juin 2025) ou met en œuvre des mesures autonomes pour défendre ses intérêts. En 2025, la Commission a commencé à utiliser les pouvoirs qui lui sont conférés par l’instrument de l’UE relatif aux marchés publics internationaux pour lutter contre les pratiques déloyales limitant l’accès des fournisseurs, biens et services de l’UE aux marchés publics dans les pays partenaires commerciaux, comme indiqué ci-dessous.
+[FR-22] Les accords commerciaux ont joué un rôle majeur dans la promotion de la durabilité
+[FR-23] Portée du rapport
+[FR-24] Le présent document est le cinquième rapport annuel consolidé sur la mise en œuvre et l’application des engagements commerciaux couverts par les accords commerciaux bilatéraux préférentiels en place en 2024 et l’OMC. Il donne un aperçu des principales activités et réalisations de l’UE en 2024, ainsi que des sept premiers mois de 2025, sous la direction du responsable européen du respect des règles du commerce de la Commission.
+[FR-25] Le document de travail des services de la Commission qui accompagne le présent rapport contient des informations supplémentaires sur 41 des principaux accords préférentiels de l’UE. Le site internet de la Commission contient des informations complémentaires au présent rapport concernant: i) l’évolution des échanges commerciaux de l’UE avec ses partenaires préférentiels en 2024, ii) l’utilisation des préférences tarifaires sur les exportations et importations de l’UE en provenance des partenaires commerciaux préférentiels, tant pour l’UE que pour les États membres, et iii) des données sur l’utilisation des contingents tarifaires dans le cadre de certains accords commerciaux.
+[FR-26] Le présent rapport se concentre sur la mise en œuvre et l’application de la politique commerciale de l’UE par l’intermédiaire du réseau d’accords et de relations commerciaux préférentiels de l’UE. Il porte également sur des questions plus larges liées à la sécurité économique et à l’application de la législation dans des domaines spécifiques, qui ne sont que brièvement abordés dans le présent rapport, mais qui font l’objet de rapports à part entière de la Commission. Ces questions comprennent:
+[FR-27] En outre, des rapports annuels séparés sur l’application du règlement relatif aux subventions étrangères et de l’instrument relatif aux marchés publics internationaux sont élaborés.
+[FR-28] II.1 Échanges commerciaux de l’UE avec les partenaires préférentiels: principales évolutions en 2024
+[FR-29] L’année 2024 a vu l’entrée en vigueur de l’ALE UE-Nouvelle-Zélande (1er mai 2024) et de l’APE avec le Kenya (1er juillet 2024), portant à 44 le nombre d’accords commerciaux préférentiels en vigueur et représentant 46,1 % du commerce extérieur total de l’UE.
+[FR-30] Comme le montre le graphique 2 ci-dessous, les principaux partenaires préférentiels de l’UE (c’est-à-dire ceux qui représentent une part du total des échanges de l’UE avec ses partenaires préférentiels supérieure à 5 %) étaient le Royaume-Uni (21,8 % des échanges de l’UE avec ses partenaires préférentiels), suivi de la Suisse (14,2 %), de la Turquie (9,1 %), de la Norvège (6,9 %), du Japon (5,6 %) et de la Corée du Sud (5,3 %). À eux six, ces partenaires ont représenté 63 % du commerce préférentiel de l’UE en 2024.
+[FR-31] Figure 2: échanges commerciaux de l’UE par partenaire préférentiel (2024)
+[FR-32] Source: base Comext d’Eurostat.
+[FR-33] Comme le montre la figure 3 ci-dessous, bien que les échanges commerciaux de l’UE avec ses partenaires préférentiels aient diminué de 0,8 % en 2024, une baisse plus importante a été enregistrée dans les échanges de l’UE avec tous les partenaires (– 1,1 %) et avec les partenaires hors ALE (– 1,4 %). Au cours de la même période, la croissance des exportations de l’UE vers les partenaires préférentiels a augmenté de 1,4 %, dépassant la croissance des exportations vers tous les partenaires (1,1 %) et vers les partenaires hors ALE (0,7 %).
+[FR-34] Figure 3: croissance annuelle des échanges de marchandises de l’UE par type de partenaire (2023-2024)
+[FR-35] Source: base Comext d’Eurostat.
+[FR-36] En particulier, les accords commerciaux plus modernes, tels que l’AECG, l’APE UE-Japon ou l’ALE UE-Viêt Nam, tendent à faciliter l’accès au marché pour l’industrie de l’UE.
+[FR-37] Les accords commerciaux de l’UE ont également aidé l’UE à conserver sa position en tant que premier exportateur de produits agroalimentaires
+[FR-38] Les exportations agroalimentaires de l’UE vers tous les partenaires ont atteint un nouveau record en 2024, atteignant 235 milliards d’EUR (+ 2,8 % par rapport à 2023). En 2024, les échanges commerciaux de l’UE avec ses partenaires préférentiels (importations et exportations) ont augmenté davantage (+ 6,4 %) que les échanges de l’UE avec des partenaires hors ALE (+ 2,8 %).
+[FR-39] Figure 4: croissance annuelle des échanges de produits agroalimentaires de l’UE par type de partenaire (2023-2024)
+[FR-40] Le Royaume-Uni est resté de loin la première destination des exportations agroalimentaires de l’UE parmi les partenaires préférentiels ainsi que dans l’ensemble et représente 23 % des exportations totales de l’UE.
+[FR-41] Les exportations agroalimentaires de l’UE vers le Royaume-Uni ont augmenté de 12 milliards d’EUR (+ 29 %) entre l’entrée en vigueur en 2021 de l’accord de commerce et de coopération UE-Royaume-Uni et 2024. De même, les exportations de l’UE vers l’Ukraine ont augmenté de 2,1 milliards d’EUR (+ 139 %) depuis 2016, celles vers le Canada de 1,6 milliard d’EUR (+ 51 %) depuis 2017 et celles vers le Japon de 1 milliard d’EUR (+ 15 %) depuis 2019.
+[FR-42] Après une baisse en 2023, les importations agroalimentaires de l’UE ont rebondi pour atteindre leurs niveaux de 2022 et s’établir à près de 172 milliards d’EUR en 2024. Cette reprise s’explique principalement par la hausse des prix à l’importation du cacao, du café, des fruits et des fruits à coque. Le Brésil a été le premier fournisseur de l’UE, représentant une part de marché de 10 % du total des importations agroalimentaires de l’UE, suivi par le Royaume-Uni (9 %), qui a consolidé sa position en tant que principale source d’importations agroalimentaires de l’UE parmi les partenaires préférentiels. L’Ukraine était également un fournisseur important de la chaîne alimentaire de l’UE (8 %), les céréales représentant la moitié des exportations ukrainiennes et destinées principalement au marché de l’alimentation animale de l’UE.
+[FR-43] Le vaste réseau d’accords commerciaux de l’UE a contribué à ses bons résultats en matière d’échanges de produits agroalimentaires. En particulier, les échanges agroalimentaires de l’UE ont augmenté avec le Canada, le Japon et le Viêt Nam à la suite de la mise en œuvre des accords commerciaux correspondants, les exportations de produits qui bénéficient d’un accès préférentiel ayant connu des augmentations significatives grâce à l’élimination ou la réduction des droits de douane. Une étude de la Commission publiée en novembre 2024 portant sur les résultats à l’exportation des produits de l’UE bénéficiant d’un accès préférentiel dans le cadre de l’AECG a révélé que les exportations avaient augmenté en moyenne de 14 % entre 2019 et 2023, ce qui représentait une valeur supplémentaire de 400 millions d’EUR. Ce succès pourrait s’expliquer en partie par l’élimination continue des obstacles sanitaires et phytosanitaires (SPS) dans les pays partenaires (95 entre 2020 et 2024) grâce à une coopération étroite avec les États membres.
+[FR-44] Les exportations de produits de grande valeur de l’UE sont préservées par la protection des indications géographiques (IG) dans le cadre des ALE et d’autres accords internationaux. Au 31 décembre 2024, un grand nombre d’indications géographiques de l’UE bénéficiaient d’une protection au titre d’accords bilatéraux conclus avec plus de 30 pays, qui représentent ensemble environ 60 % du PIB mondial et 30 % de la population mondiale.
+[FR-45] Nouvelle-Zélande: avantages pour les IG protégées de l’UE.
+[FR-46] Dans l’ensemble, le commerce agroalimentaire de l’UE est très diversifié et fait participer de nombreux partenaires d’importation et d’exportation. Néanmoins, des dépendances commerciales subsistent pour certains produits agroalimentaires. En ce qui concerne les importations, les ALE garantissent la stabilité des relations commerciales entre l’UE et ses partenaires, renforçant ainsi la résilience de l’UE. Le 12 juin 2025, le Conseil a également adopté un règlement instituant de nouveaux droits de douane sur les autres produits agricoles et certains engrais originaires de Russie et de Biélorussie qui n’étaient pas encore soumis à des droits de douane supplémentaires. L’objectif est de réduire la dépendance de l’UE à l’égard de ces importations ainsi que de faire baisser les recettes d’exportation de la Russie, limitant ainsi sa capacité à financer sa guerre d’agression contre l’Ukraine. Ce règlement est entré en vigueur le 1er juillet 2025.
+[FR-47] Les échanges de services de l’UE avec les partenaires préférentiels ont augmenté davantage qu’avec les partenaires hors ALE
+[FR-48] Le commerce des services de l’UE (importations et exportations) avec ses partenaires préférentiels représentait 1 300 milliards d’EUR en 2023 (derniers chiffres disponibles), soit près de la moitié (48 %) du total des échanges de services de l’UE. Au cours de la période 2022-2023, les échanges de services entre l’UE et ses partenaires préférentiels ont augmenté plus rapidement que les échanges avec les partenaires hors ALE (+ 4,5 % contre + 1,2 %).
+[FR-49] La balance commerciale de l’UE dans le domaine des services avec ses partenaires préférentiels a enregistré un excédent de 178,2 milliards d’EUR, tandis que sa balance commerciale avec le reste du monde affichait un déficit de 25,4 milliards d’EUR. La balance commerciale totale de l’UE dans le secteur des services s’élevait à 152,8 milliards d’EUR en 2023, ce qui représente une baisse de 15,6 % par rapport à 2022.
+[FR-50] À la suite de la reprise post-pandémie de COVID-19, qui a vu les échanges de services de l’UE (importations et exportations) connaître une forte hausse entre 2021 et 2022 (+ 24,1 %), la croissance s’est ralentie pour atteindre un niveau plus normal en 2023 (+ 2,8 %). Dans le même temps, l’UE a exporté près de 1 427 milliards d’EUR de services en 2023 (+ 1,6 % par rapport à 2022). Les principaux secteurs d’exportation étaient les autres services aux entreprises (23,9 %), les télécommunications, les services informatiques et d’information (20,7 %), les services de transport (17,2 %), les services de voyage (126 %) et les services financiers (7,1 %). L’UE a importé près de 1 274 milliards d’EUR de services (+ 4,1 % par rapport à 2022).
+[FR-51] Figure 5: croissance annuelle des échanges de services de l’UE (2022-2023)
+[FR-52] L’UE est un acteur mondial de premier plan dans le domaine des services fournis par voie numérique, qui, en 2023, constituait plus de la moitié (54 %) du commerce extérieur total des services de l’UE et représentait environ 3 000 milliards d’EUR d’importations et d’exportations.
+[FR-53] Prévention/suppression des obstacles grâce aux comités des ALE
+[FR-54] L’expérience acquise dans la lutte contre les obstacles potentiels au commerce a constamment montré que l’UE est la plus efficace lorsqu’elle est en mesure de recenser et d’anticiper de nouveaux obstacles législatifs ou réglementaires avant qu’ils ne deviennent des lois. C’est également l’une des raisons pour lesquelles l’accent est mis sur la transparence et l’alerte précoce, tant au sein de l’OMC que des structures de gestion des accords commerciaux de l’UE. La prévention est également essentielle pour les PME, qui sont susceptibles de disposer de ressources limitées pour suivre l’évolution potentielle de leurs marchés d’exportation.
+[FR-55] L’action la plus efficace a été collective, à savoir la mobilisation des ressources de la Commission, des délégations de l’UE, des États membres et des entreprises opérant tant dans les pays partenaires que dans l’UE. Par exemple, une action coordonnée au titre de l’accord de commerce et de coopération entre l’UE et le Royaume-Uni a récemment contribué à empêcher l’introduction d’un obstacle potentiel sous la forme de subventions aux investissements dans l’éolien en mer au moyen des mesures de récompense du Royaume-Uni en faveur de l’industrie durable, dotées d’un budget de 646 millions d’EUR. L’UE a contesté ces mesures avec succès en 2022.
+[FR-56] Afin de renforcer les capacités, la Commission et les États membres continuent d’étudier les moyens pratiques de faciliter les flux d’informations entre les délégations de l’UE et les ambassades des États membres dans les pays tiers.
+[FR-57] Les accords commerciaux ont joué le rôle de tremplin vers la coopération dans des domaines d’intérêt mutuel
+[FR-58] Le fait de devoir composer avec différentes réglementations techniques d’un pays à l’autre influe lourdement sur les coûts et la complexité des activités commerciales à l’étranger. C’est pourquoi l’UE utilise ses accords commerciaux comme un moyen de faciliter la coopération réglementaire dans des domaines d’intérêt mutuel, de réduire les coûts en reconnaissant les approches de chaque partie et de promouvoir la cohérence entre elles. Voici quelques exemples de coopération fructueuse en 2024.
+[FR-59] En 2024, la Commission a chargé un consultant indépendant de procéder à une évaluation ex post de l’incidence des ALE de l’UE sur les principaux aspects environnementaux, y compris le climat. L’évaluation, publiée en février 2025, fournit une analyse qualitative de l’incidence des dispositions en matière d’environnement et de climat figurant dans sept accords commerciaux de l’UE, sur la base d’une analyse documentaire et d’entretiens avec diverses parties prenantes. Elle s’accompagne de 20 études de cas couvrant un total de 11 pays partenaires.
+[FR-60] En mars 2024, une deuxième plainte formelle concernant la politique en matière de commerce et de développement durable a été déposée auprès du guichet unique. Elle concernait le chapitre sur le commerce et le développement durable de l’ALE UE-Viêt Nam, en particulier l’engagement pris par le Viêt Nam de «déployer des efforts continus et soutenus en vue de la ratification des conventions fondamentales de l’OIT en suspens». L’évaluation préliminaire de la Commission a relevé les progrès limités accomplis par le Viêt Nam en ce qui concerne les efforts continus et soutenus en vue de la ratification de la convention nº 87 de l’OIT. Le 27 novembre 2024, le Viêt Nam a adopté une nouvelle loi sur les syndicats. Toutefois, cette nouvelle loi ne fait pas de la ratification de la convention nº 87 une condition ou une exigence, pas plus qu’elle ne constitue une ratification de la convention nº 87. Le 21 mars 2025, le ministère de l’intérieur vietnamien a fourni une mise à jour écrite sur plusieurs questions liées au travail présentant un intérêt pour l’UE. La lettre fournissait des informations récentes et comprenait l’interprétation par le Viêt Nam de sa nouvelle législation sur les syndicats, mais elle ne fournissait pas suffisamment de détails sur les efforts passés et prévus par le Viêt Nam pour évaluer s’il respecte l’engagement pris au titre de l’ALE UE-Viêt Nam de déployer des efforts continus et soutenus en vue de la ratification de la convention nº 87 de l’OIT. Une analyse plus approfondie est donc nécessaire, pour laquelle la Commission attend avec intérêt de recevoir des informations supplémentaires de la part du Viêt Nam.
+[FR-61] Une troisième plainte sur le commerce et le développement durable concernant également l’ALE UE-Viêt Nam a été reçue en février 2025 et portait sur des violations des droits de l’homme et des droits des travailleurs. La Commission procède actuellement à l’évaluation préliminaire de cette plainte.
+[FR-62] L’UE a continué de financer la coopération technique à l’appui des objectifs de durabilité
+[FR-63] Collaboration avec les groupes consultatifs internes (GCI)
+[FR-64] Un projet de l’UE visant à soutenir la mise en œuvre des mécanismes de la société civile dans le cadre d’accords commerciaux, conclu par la Commission en 2018 avec un budget de 3 millions d’EUR, s’est achevé à la fin de l’année 2024. Grâce aux contributions des GCI, une nouvelle facilité financière est en train d’être mise en place pour soutenir le fonctionnement des GCI, avec la possibilité de les soutenir dans plusieurs pays partenaires de l’ALE, dont des pays andins et d’Amérique centrale. Le nouveau mécanisme de soutien (doté d’un budget de 1,5 million d’EUR pour deux ans, renouvelable une fois) financera les travaux des GCI dans l’UE et dans les pays partenaires en développement. Le champ d’application du nouveau contrat pour ce projet a été adapté afin de tenir compte des besoins des membres des GCI, tels que les contributions supplémentaires d’experts, la prise de notes lors des réunions et le secrétariat des GCI dans les pays partenaires afin de les aider à organiser des réunions.
+[FR-65] Les contributions des GCI européens et de pays partenaires, qui surveillent la situation sur le terrain dans les pays partenaires, éclairent la position de la Commission s’agissant de veiller au respect des engagements CDD. En voici quelques exemples.
+[FR-66] Exemples de contributions des GCI.
+[FR-67] Tout au long de l’année 2024, la Commission a maintenu son ferme engagement en faveur du soutien aux entreprises de l’UE, en particulier aux PME, pour qu’elles tirent le meilleur parti des accords commerciaux de l’UE.
+[FR-68] La plateforme Access2Markets a attiré 12 millions de visiteurs depuis son lancement en 2020. En 2024, elle a accueilli plus de trois millions de visiteurs, soit l’année la plus fréquentée à ce jour. Dans le même temps, la Commission a formé 14 000 parties prenantes à utiliser la plateforme, ce qui leur a permis de bénéficier d’informations gratuites et multilingues. La plateforme Access2Markets a été régulièrement mise à jour afin de la rendre encore plus rationalisée, conviviale et utile pour les PME européennes qui souhaitent se développer à l’échelle internationale. Elle comprend désormais également de nouvelles statistiques sur les services.
+[FR-69] Le commerce international présente divers avantages pour l’économie, les entreprises et les consommateurs. Les données de 2023 ont montré que si environ 95 % des entreprises exportant depuis l’UE étaient des PME, la valeur de leurs exportations ne représentait que 30 % du total des exportations. En 2024, la Commission a de nouveau intensifié ses efforts pour aider les PME à obtenir une plus grande dimension internationale.
+[FR-70] Réseau Entreprise Europe
+[FR-71] Le réseau Entreprise Europe (EEN) soutient les PME ayant des ambitions internationales, y compris les jeunes pousses et les entreprises en expansion. Il propose des services de partenariat commercial, un soutien à l’entrée sur le marché et à l’importation/exportation, ainsi qu’une orientation réglementaire.
+[FR-72] À cette fin, le réseau EEN a coopéré étroitement avec les points de contact établis sur les marchés internationaux présentant un intérêt majeur pour les PME de l’UE, notamment le Japon, la Corée du Sud, Singapour, le Viêt Nam, l’Inde, le Canada, le Chili, le Royaume-Uni et les États-Unis.
+[FR-73] Le 30 septembre 2024, une invitation ouverte a été publiée pour renforcer le réseau EEN et l’étendre à d’autres pays tiers stratégiques. L’objectif de l’invitation ouverte était d’ajouter de nouvelles organisations de soutien aux entreprises au réseau EEN, appelées «partenaires du réseau international», et de tirer parti de leur expérience sur le terrain.
+[FR-74] En décembre 2024, le réseau EEN a adressé une enquête en ligne à ses conseillers fournissant des services d’internationalisation aux entreprises locales. Les principales conclusions de l’enquête sont les suivantes.
+[FR-75] En 2024, le réseau EEN a soutenu et accueilli des webinaires promouvant les accords commerciaux de l’UE diffusés sur YouTube, y compris des webinaires sur ce qui suit:
+[FR-76] Les résultats concrets du travail effectué par les conseillers commerciaux du réseau EEN et des exemples de la manière dont ils ont aidé les PME de l’UE à saisir des opportunités commerciales liées aux ALE sont disponibles sur le site internet du réseau EEN.
+[FR-77] Journées de l’accès au marché
+[FR-78] La Commission, en coopération avec les États membres, a continué d’organiser des journées de l’accès aux marchés. Ces événements, organisés dans différents pays de l’UE, ont contribué à sensibiliser davantage les entreprises, aux niveaux national et local, aux avantages des accords commerciaux de l’UE. En 2024, des journées de l’accès aux marchés se sont tenues en France, en Autriche, en Allemagne, en Belgique, aux Pays-Bas et en Hongrie. Le responsable européen du respect des règles du commerce a participé à ces événements, qui ont réuni près de 700 parties prenantes pour discuter des défis spécifiques liés à l’accès aux marchés des pays tiers et des avantages concurrentiels des accords commerciaux.
+[FR-79] Étude de la stratégie de l’UE en faveur de l’internationalisation des PME
+[FR-80] Le 3 février 2025, la Commission a publié une étude sur la stratégie de l’UE en faveur de l’internationalisation des PME. L’étude a cartographié et analysé les mesures de soutien existantes au niveau national et de l’UE, et a recensé les lacunes, les chevauchements et les améliorations potentielles. Elle a formulé des recommandations en vue d’une utilisation plus efficace des ressources nationales et européennes existantes. Les résultats de l’étude ont été présentés lors d’un atelier qui s’est tenu le 7 février 2025. La Commission travaille actuellement à la mise en œuvre des principales recommandations de l’étude.
+[FR-81] Mise en œuvre des chapitres relatifs aux PME dans les accords commerciaux de l’UE
+[FR-82] Accord économique et commercial global (AECG) UE-Canada. En décembre 2024, à la suite de discussions régulières entre leurs points de contact respectifs pour les PME, l’UE et le Canada sont convenus d’un plan d’action triennal (2025-2027) pour mettre en œuvre la recommandation de l’AECG sur les PME.
+[FR-83] Accord de partenariat économique (APE) UE-Japon. Le 20 septembre 2024, les points de contact pour les PME de l’UE et du Japon ont tenu leur quatrième réunion dans le cadre de l’APE, qui a été suivie d’une réunion distincte le 11 novembre 2024 à Bruxelles. Les deux parties ont fait état de leurs dernières initiatives visant à mettre en œuvre les dispositions relatives à l’échange d’informations dans le cadre de l’APE et d’autres activités visant à encourager davantage de PME à tirer parti de l’APE. Le rapport d’activité conjoint des points de contact pour les PME est disponible en ligne. En outre, le Centre de coopération industrielle UE-Japon a continué de jouer un rôle essentiel dans le soutien aux PME. Des exemples de PME de l’UE ayant réussi à entrer sur le marché japonais sont disponibles en ligne.
+[FR-84] ALE UE-Nouvelle-Zélande. À la suite de l’entrée en vigueur de l’ALE UE-Nouvelle-Zélande le 1er mai 2024, les points de contact pour les PME de l’UE et de la Nouvelle-Zélande ont tenu leur première réunion le 11 décembre 2024. Ils ont discuté des progrès accomplis dans la mise en œuvre des engagements en matière d’échange d’informations au titre du chapitre consacré aux PME, des sujets d’intérêt pour les réunions futures et de la manière de structurer les travaux futurs.
+[FR-85] Organisation mondiale du commerce (OMC)
+[FR-86] En 2024, l’UE a contribué au développement du Global Trade Helpdesk, une initiative menée conjointement par l’OMC, le Centre du commerce international et la Conférence des Nations unies sur le commerce et le développement afin de simplifier les études de marché en rassemblant les informations commerciales et relatives aux entreprises au sein d’un portail en ligne unique. L’UE a participé à la 13e conférence ministérielle de l’OMC, qui s’est tenue entre le 26 février et le 2 mars 2024 à Abou Dhabi. Lors de cette conférence, deux documents intitulés «Accès au financement pour les micro, petites et moyennes entreprises (MPME) dirigées par des femmes: un recueil des initiatives d’inclusion financière» et «Un recueil des dispositions spéciales pour les MPME dans les programmes relatifs aux opérateurs économiques agréés (OEA)» ont été publiés, avec des contributions importantes de l’UE.
+[FR-87] Au cours de l’année 2024, l’UE a également participé aux quatre réunions du groupe de travail informel de l’OMC sur les MPME, composé de 103 pays, au cours desquelles elle a présenté aux membres de l’OMC le réseau EEN, la plateforme en ligne TRACES pour la certification sanitaire animale et végétale et les mesures prises pour mettre en œuvre le paquet MPME de décembre 2020.
+[FR-88] En 2024, un mélange de tensions géopolitiques persistantes, de fluctuations économiques et de changements dans les politiques commerciales a de plus en plus façonné le paysage commercial mondial. Les pays et les blocs commerciaux se sont efforcés de trouver un équilibre entre la protection des industries nationales et la promotion d’un système commercial libre et équitable.
+[FR-89] Les restrictions à l’importation, les prescriptions relatives à la teneur en éléments locaux, les pratiques discriminatoires et, plus généralement, les mesures de remplacement des importations (par exemple, les licences non automatiques pour toute une série d’importations), en particulier dans le voisinage méridional, mais aussi en Asie, sont devenues l’instrument de politique industrielle privilégié par certains des partenaires commerciaux de l’UE.
+[FR-90] Les entreprises de l’UE ont continué d’être confrontées à des mesures restrictives à l’exportation ciblant les matières premières (critiques) afin de créer un espace politique pour le développement et la transformation industriels, prises en particulier par les pays partenaires d’Asie du Sud-Est (par exemple, l’interdiction d’exporter du minerai de nickel par l’Indonésie), d’Extrême-Orient (par exemple, les restrictions chinoises sur les exportations de terres rares) ou d’Afrique subsaharienne (par exemple, le Ghana et la Tanzanie ou, plus récemment, des interdictions d’exportation de lithium imposées par la Namibie et le Zimbabwe), mais aussi par les États-Unis pour restreindre l’accès à l’exportation de semi-conducteurs avancés pour plus de 120 pays, dont certains États membres de l’UE.
+[FR-91] L’importance de s’attaquer aux obstacles au commerce et de prendre des mesures protectionnistes a de nouveau été mise en évidence et a continué de susciter des inquiétudes dans la mesure où 23 nouveaux obstacles ont été enregistrés au total. La majorité de ces obstacles étaient des mesures sanitaires et phytosanitaires (neuf nouveaux obstacles), suivies par des obstacles techniques au commerce (cinq nouveaux obstacles) et des obstacles à la fourniture de services (quatre nouveaux obstacles).
+[FR-92] Au total, 410 obstacles à l’accès aux marchés dans 67 pays tiers ont été enregistrés dans la base de données Access2Markets de la Commission à la fin de l’année 2024. Cela représente 13 obstacles de moins par rapport aux 423 obstacles enregistrés à la fin de l’année 2023. Cette réduction reflète, comme les années précédentes, la mise en œuvre d’une stratégie à deux volets: premièrement, collaborer de manière proactive avec les pays partenaires pour éliminer les obstacles au commerce qui affectent les exportateurs de l’UE et, deuxièmement, procéder régulièrement à des examens internes afin de supprimer les entrées obsolètes qui ne représentent plus de véritables problèmes d’accès au marché.
+[FR-93] En ce qui concerne la répartition géographique, le plus grand nombre d’obstacles à l’accès au marché en 2024 a été enregistré en Russie (32), en Inde (31) et en Chine (30), suivis par les États-Unis (24), le Brésil (18) et l’Indonésie (18). Cette tendance générale est globalement conforme à celle de 2023, bien que l’ordre des trois principaux pays ait changé, la Russie et l’Inde dépassant la Chine. Le Brésil et l’Indonésie présentaient à nouveau le même nombre d’obstacles. Parmi les autres pays tiers comptant 10 obstacles ou plus figuraient la Corée du Sud (17), la Turquie (14), la Malaisie, l’Australie et l’Algérie (11 chacune), ainsi que le Mexique, la Thaïlande et le Maroc (10 chacun). Comme le montre la figure 6 ci-dessous, 63 % des obstacles au commerce ont été imposés par des partenaires commerciaux non préférentiels.
+[FR-94] Figure 6: répartition des obstacles enregistrés par type d’accord
+[FR-95] Comme le montre la figure 7 ci-dessous, les mesures sanitaires et phytosanitaires (SPS) représentaient la plus grande catégorie d’obstacles en 2024, avec 93 obstacles, soit 23 % de l’ensemble des obstacles enregistrés, comme en 2024. Les obstacles techniques au commerce (OTC) représentaient la deuxième catégorie la plus importante, avec 79 obstacles, tandis que les droits de douane, les équivalents tarifaires et les restrictions quantitatives représentaient 65 obstacles. Les trois principales catégories combinées représentaient 58 % de l’ensemble des obstacles au commerce actifs à la fin de 2024.
+[FR-96] Figure 7: types d’obstacles enregistrés à la fin de l’année 2024
+[FR-97] En ce qui concerne les tendances, l’année 2024 a connu une forte baisse dans deux catégories spécifiques: les droits de douane et les restrictions quantitatives, qui ont vu le nombre d’obstacles chuter de 70 à 65, et les taxes et restrictions à l’exportation, qui ont chuté de 20 à 16. Les mesures SPS ont également poursuivi leur trajectoire descendante, enregistrant une réduction cumulée de près de 15 % depuis 2020, consolidant ainsi une tendance à la baisse sur cinq ans. De même, les droits de douane, les restrictions quantitatives et les procédures administratives ont diminué de 17 % au cours de la même période. Les obstacles liés aux marchés publics ont enregistré une baisse de 4 % par rapport à 2020.
+[FR-98] Le nombre d’obstacles dans toutes les autres catégories est resté globalement stable par rapport aux chiffres de fin 2020.
+[FR-99] En 2024, le nombre d’obstacles nouvellement enregistrés a encore augmenté par rapport à 2023, tout en restant nettement inférieur aux niveaux d’avant la pandémie de COVID-19. Au total, 23 nouveaux obstacles ont été enregistrés en 2024, contre 16 en 2023.
+[FR-100] Catégorie
+[FR-101] 2020
+[FR-102] 2021
+[FR-103] 2022
+[FR-104] 2023
+[FR-105] 2024
+[FR-106] SPS
+[FR-107] 13
+[FR-108] 2
+[FR-109] 3
+[FR-110] 3
+[FR-111] 9
+[FR-112] OTC
+[FR-113] 5
+[FR-114] 6
+[FR-115] 2
+[FR-116] 3
+[FR-117] 5
+[FR-118] Mesures tarifaires et équivalents et restrictions quantitatives
+[FR-119] 5
+[FR-120] 2
+[FR-121] 3
+[FR-122] 4
+[FR-123] 2
+[FR-124] Procédures administratives
+[FR-125] 5
+[FR-126] 1
+[FR-127] 0
+[FR-128] 4
+[FR-129] 2
+[FR-130] Services et investissements
+[FR-131] 4
+[FR-132] 1
+[FR-133] 0
+[FR-134] 0
+[FR-135] 4
+[FR-136] Autres mesures55
+[FR-137] 4
+[FR-138] 2
+[FR-139] 0
+[FR-140] 0
+[FR-141] 0
+[FR-142] DPI
+[FR-143] 1
+[FR-144] 0
+[FR-145] 2
+[FR-146] 0
+[FR-147] 1
+[FR-148] Marchés publics
+[FR-149] 3
+[FR-150] 2
+[FR-151] 0
+[FR-152] 0
+[FR-153] 0
+[FR-154] Taxes et restrictions à l’exportation
+[FR-155] 1
+[FR-156] 0
+[FR-157] 0
+[FR-158] 2
+[FR-159] 0
+[FR-160] Total général
+[FR-161] 41
+[FR-162] 16
+[FR-163] 10
+[FR-164] 16
+[FR-165] 23
+[FR-166] La plus forte augmentation provient des mesures SPS, pour lesquelles neuf nouveaux obstacles ont été enregistrés, soit plus qu’aucune autre des trois années précédentes. Les OTC ont également augmenté pour atteindre cinq nouveaux obstacles enregistrés, contre trois en 2023. En revanche, les droits de douane, les équivalents tarifaires et les restrictions quantitatives sont tombés à deux, contre quatre en 2023. Quatre nouveaux obstacles ont été enregistrés dans la catégorie des services et des investissements après une absence d’enregistrement dans cette catégorie au cours des deux années précédentes.
+[FR-167] En 2024, comme le montre le tableau ci-dessous, l’agriculture et la pêche sont restées les secteurs les plus touchés, avec 10 nouveaux obstacles, soit plus du double du nombre enregistré en 2023. Les services ont également connu une augmentation avec quatre nouvelles mesures, contre une seule l’année précédente. De nouveaux obstacles ont également été enregistrés dans des secteurs précédemment non touchés tels que les cosmétiques, l’électronique, le bois/le papier, le textile/le cuir et la céramique/le verre. En revanche, les mesures horizontales sont tombées à zéro.
+[FR-168] Type de secteur
+[FR-169] Nouveaux obstacles
+[FR-170] 2022
+[FR-171] Nouveaux obstacles
+[FR-172] 2023
+[FR-173] Nouveaux obstacles 2024
+[FR-174] Agriculture & pêche
+[FR-175] 5
+[FR-176] 4
+[FR-177] 10
+[FR-178] Horizontaux
+[FR-179] 3
+[FR-180] 5
+[FR-181] 0
+[FR-182] Vins et spiritueux
+[FR-183] 1
+[FR-184] 1
+[FR-185] 1
+[FR-186] Autres branches d’activité
+[FR-187] 1
+[FR-188] 1
+[FR-189] 0
+[FR-190] Automobile
+[FR-191] 0
+[FR-192] 2
+[FR-193] 0
+[FR-194] Produits pharmaceutiques
+[FR-195] 0
+[FR-196] 2
+[FR-197] 2
+[FR-198] Exploitation minière
+[FR-199] 0
+[FR-200] 1
+[FR-201] 0
+[FR-202] Services
+[FR-203] 0
+[FR-204] 1
+[FR-205] 4
+[FR-206] Céramique et verre
+[FR-207] 0
+[FR-208] 0
+[FR-209] 1
+[FR-210] Produits cosmétiques
+[FR-211] 0
+[FR-212] 0
+[FR-213] 2
+[FR-214] Électronique
+[FR-215] 0
+[FR-216] 0
+[FR-217] 1
+[FR-218] Bois, papier et pâte à papier
+[FR-219] 0
+[FR-220] 0
+[FR-221] 1
+[FR-222] Textiles et cuir
+[FR-223] 0
+[FR-224] 0
+[FR-225] 1
+[FR-226] Total
+[FR-227] 10
+[FR-228] 16
+[FR-229] 23
+[FR-230] La figure 8 ci-dessous montre la répartition géographique des nouveaux obstacles au commerce en 2024. Le voisinage méridional a de nouveau enregistré le plus grand nombre de nouveaux obstacles au commerce, avec huit obstacles. Il a été suivi de près par l’Asie du Sud et du Sud-Est, l’Australie et la Nouvelle-Zélande, qui ont enregistré six nouveaux obstacles.
+[FR-231] Figure 8: répartition géographique des nouveaux obstacles au commerce en 2024
+[FR-232] C. Obstacles supprimés en 2024
+[FR-233] En 2024, des progrès ont été accomplis dans la lutte contre les obstacles au commerce, avec 44 obstacles totalement ou partiellement supprimés dans 27 pays partenaires. Ces progrès ont été atteints grâce à une combinaison de contacts diplomatiques et d’une utilisation efficace des mécanismes institutionnels dans le cadre des accords commerciaux bilatéraux et au sein de l’OMC.
+[FR-234] Dans tous les cas, la Commission a coopéré étroitement avec les États membres et les parties prenantes de l’UE dans le cadre du partenariat pour l’accès aux marchés, dans le cadre duquel se tiennent des réunions mensuelles du comité consultatif sur l’accès aux marchés, qui réunit la Commission, les États membres et les associations professionnelles de l’UE. Les délégations de l’UE dans les pays partenaires ont joué un rôle clé dans la lutte contre les obstacles au commerce, en tirant parti de leur expertise sur le terrain et en facilitant l’accès direct aux autorités des pays partenaires. Le Comité de la politique commerciale du Conseil s’est également penché régulièrement sur les questions de mise en œuvre et d’application, y compris en ce qui concerne les obstacles propres à chaque pays.
+[FR-235] La plupart des obstacles supprimés (48 %) étaient liés au secteur de l’agriculture et de la pêche. En outre, 14 % des affaires portaient sur des questions transsectorielles touchant des produits provenant de plus d’une industrie.
+[FR-236] Figure 9: nombre d’obstacles supprimés par secteur (2024)
+[FR-237] Une fois de plus, la majorité des obstacles supprimés concernaient des mesures SPS, avec 21 obstacles supprimés en 2024 et des réussites similaires enregistrées au cours des sept premiers mois de 2025. La prévention et la suppression totale ou partielle de ces obstacles, obtenues en étroite coopération avec les conseillers commerciaux des États membres et avec les associations sectorielles concernées, ont eu une incidence positive directe sur le secteur alimentaire européen, comme le montrent les exemples suivants.
+[FR-238] Cinq des obstacles levés en 2024 étaient des OTC, tandis que sept autres concernaient les tarifs, les équivalents tarifaires ou les restrictions quantitatives. La suppression de ces obstacles a contribué à réduire les coûts et à améliorer l’accès au marché pour les exportateurs de l’UE. Voici quelques exemples d’obstacles supprimés.
+[FR-239] En 2024, des progrès satisfaisants ont également été accomplis dans la lutte contre les restrictions à l’exportation.
+[FR-240] Si la plupart des obstacles continuent d’être supprimés au moyen de discussions bilatérales avec le partenaire commercial par l’intermédiaire de comités de l’ALE ou de comités de l’OMC, il reste nécessaire, dans certains cas, de recourir à des procédures formelles de règlement des différends, soit dans le cadre d’un accord bilatéral, soit dans le cadre de l’OMC. Pour ce dernier cas, il demeure donc essentiel de préserver la capacité de statuer sur les différends entre les membres de l’OMC.
+[FR-241] En particulier, l’arrangement multipartite concernant une procédure arbitrale d’appel provisoire (AMPA) ainsi que les accords d’arbitrage ad hoc ont contribué à conserver la procédure de règlement des différends à l’OMC, malgré le fait que l’organe d’appel de l’OMC ne fonctionne pas depuis 2019, en raison du blocage par les États-Unis des nominations de ses membres. L’AMPA garantit à ses participants l’accès à un système opérationnel de règlement des différends au sein de l’OMC et garantit que les règles peuvent être appliquées et que les différends commerciaux peuvent être tranchés, sans faire appel «dans le vide». Suite à l’adhésion du Paraguay, de la Malaisie et du Royaume-Uni lors du premier semestre 2025, l’AMPA couvre désormais 57 des 166 membres de l’OMC (en comptant les États membres de l’UE), ce qui représente 57 % du commerce mondial. L’AMPA a été mis en place en 2020 et s’est révélé efficace pour garantir le règlement ordonné des différends.
+[FR-242] Au moment de la rédaction du présent rapport, aucun recours «dans le vide» n’avait été formé dans le cadre d’un différend entre les participants à l’AMPA. La première décision au titre de l’AMPA a été rendue en décembre 2022 dans une affaire introduite par l’UE (DS591, Colombie — Frites congelées).
+[FR-243] Le 22 avril 2025, l’UE a également formé un recours dans le cadre de l’AMPA dans l’affaire DS611 (Chine — Injonctions antipoursuites). Le 21 juillet, l’arbitre d’appel de l’OMC a annulé des conclusions importantes du groupe spécial initial et a convenu avec l’UE que la politique de la Chine en matière d’injonctions antipoursuites était incompatible avec l’accord sur les ADPIC. Il s’agit d’une victoire importante pour les entreprises de haute technologie établies dans l’UE, dont les résultats de recherche étaient compromis par les politiques chinoises en question. Elle garantit aux entreprises européennes la possibilité de continuer à défendre leur propriété intellectuelle devant les tribunaux européens.
+[FR-244] Le règlement des différends reste une voie importante pour l’action répressive de l’UE. Il s’agit d’une approche bien établie et fondée sur des règles en matière de règlement des différends, qui apporte sécurité juridique et prévisibilité aux opérateurs, aux entreprises et aux gouvernements.
+[FR-245] Au total, cinq nouveaux différends ont été ouverts entre juin 2024 et juillet 2025, comme indiqué ci-dessous.
+[FR-246] Lorsque l’UE est confrontée à des tactiques dilatoires ou que des pays partenaires ne respectent pas les conclusions des groupes d’experts, la Commission peut activer des procédures de conformité, comme cela a été fait dans l’affaire DS577 (États-Unis — Olives mûres). Les États-Unis n’ayant pas mis en œuvre les conclusions du rapport du groupe spécial du 14 mars 2024, l’UE a, le 14 novembre 2024, demandé à l’organe de règlement des différends de l’OMC d’autoriser l’institution de contre-mesures conformément à l’article 22.2 du mémorandum d’accord sur le règlement des différends (MRD). À la suite de la demande d’arbitrage présentée par les États-Unis sur le niveau des contre-mesures proposées par l’UE, un groupe spécial de l’OMC a été créé le 29 novembre 2024 et la procédure est actuellement en cours.
+[FR-247] Enfin, la Commission a poursuivi ses efforts visant à faire appliquer intégralement les décisions des groupes spéciaux en faveur de l’UE. Pour ce faire, elle exploite pleinement les possibilités offertes par le mécanisme de règlement des différends de l’OMC. En novembre 2024, la Commission a lancé une consultation, dans le cadre de son règlement d’application renforcé, sur l’effet que les droits de douane incompatibles avec les règles de l’OMC appliqués par l’Inde sur certains biens des TIC produit sur les entités touchées par les mesures indiennes ou par d’éventuelles mesures de politique commerciale de l’UE prises en réaction.
+[FR-248] Le guichet unique de la Commission est une plateforme centralisée permettant aux entreprises, aux associations professionnelles et aux autres parties prenantes de l’UE de signaler efficacement les obstacles au commerce. Il prévoit un processus rationalisé d’évaluation des plaintes et a à ce jour reçu plus de 180 plaintes externes depuis son lancement il y a cinq ans. La grande majorité (environ 97 %) concerne des questions d’accès au marché, tandis que 3 % concernent le commerce et le développement durable (CDD). En 2024, le guichet unique s’est une fois encore avéré être un instrument efficace.
+[FR-249] Guichet unique: comment fonctionne-t-il?
+[FR-250] Les plaintes peuvent être soumises au moyen de formulaires en ligne spécifiques disponibles sur la plateforme Access2Markets. Il existe un formulaire pour les questions d’accès au marché et un autre pour les questions relatives au commerce et au développement durable et au système de préférences généralisées (SPG). Ces formulaires visent à fournir à la direction générale du commerce et de la sécurité économique (DG TRADE) de la Commission européenne des informations suffisantes pour procéder à une évaluation préliminaire et déterminer la ligne de conduite appropriée.
+[FR-251] En décembre 2023, la DG TRADE a mis à jour et rationalisé davantage les lignes directrices opérationnelles relatives au guichet unique, en introduisant un délai indicatif de 120 jours ouvrables pour le traitement des plaintes liées au commerce et au développement durable/au SPG.
+[FR-252] Pour préciser les choses, des réunions de prénotification peuvent être organisées avec les plaignants potentiels et des discussions de suivi peuvent avoir lieu une fois que les plaintes ont été soumises. La Commission peut également, si nécessaire, déposer une plainte de sa propre initiative (d’office).
+[FR-253] En 2024, le guichet unique a reçu 43 plaintes concernant des obstacles rencontrés dans 24 pays partenaires, situés dans toutes les régions géographiques. Comme les années précédentes, le plus grand nombre de plaintes (environ un tiers) concernait la région comprenant le voisinage méridional, le Moyen-Orient, la Turquie, la Russie et l’Asie centrale. Vient ensuite la région comprenant l’Asie du Sud et du Sud-Est, l’Australie et la Nouvelle-Zélande, qui représentent 28 % des plaintes. L’Europe et le voisinage oriental représentent près d’un cinquième de l’ensemble des plaintes. À elles trois, ces régions représentaient près de 78 % de l’ensemble des plaintes reçues en 2024.
+[FR-254] Figure 10: plaintes soumises au guichet unique en 2024, par région
+[FR-255] En 2024, le guichet unique a reçu des plaintes d’un large éventail de parties prenantes. La grande majorité a été introduite par des entreprises de l’UE, avec 25 plaintes déposées par des entreprises individuelles, 10 par des associations professionnelles européennes et trois par des associations professionnelles nationales. Quatre autres plaintes ont été introduites par les États membres de l’UE. Cela concorde avec la tendance générale observée depuis le lancement du guichet unique. À ce jour, 89 % de l’ensemble des plaintes externes émanent d’entreprises de l’UE, dont 52 % d’entreprises individuelles, 29 % d’associations au niveau de l’UE et 8 % d’associations nationales. Les États membres représentent les 10 % restants.
+[FR-256] À ce jour, 48 % de l’ensemble des plaintes présentées concernaient le recensement d’obstacles au commerce nouveaux ou existants.
+[FR-257] Toutes les plaintes reçues en 2024 n’ont pas conduit à la conclusion de l’existence d’un obstacle au commerce. En outre, certaines plaintes n’ont pas été traitées car elles n’ont pas été soumises au guichet unique par des parties prenantes de l’UE ou d’autres organismes habilités à soumettre des plaintes conformément aux lignes directrices opérationnelles. Un certain nombre de plaintes n’ont pas été traitées plus avant parce que le guichet unique n’a pas reçu suffisamment d’informations pour procéder à une évaluation. En outre, certaines plaintes concernaient des États membres de l’UE et ne relevaient donc pas du champ d’application du guichet unique. Enfin, certaines plaintes n’ont pas été enregistrées en tant qu’obstacles au commerce, étant donné que l’évaluation préliminaire par le guichet unique n’a mis au jour aucune preuve d’infraction. Ces plaintes ont été classées sans suite.
+[FR-258] Un exemple pratique: l’Argentine et les carreaux en céramique
+[FR-259] Plainte: à la fin de l’année 2023, le guichet unique a reçu une plainte concernant une résolution introduite par l’Argentine établissant un nouveau système de certification à l’importation pour les carreaux en céramique produits sur le marché intérieur et importés.
+[FR-260] Problème signalé: le système imposait aux fabricants de faire procéder à une évaluation de la conformité externe par l’Institut argentin de normalisation et de certification (IRAM) avant de pouvoir mettre leurs produits sur le marché. Cette mesure a été considérée comme un obstacle inutile pour les fabricants de l’UE, qui fabriquent déjà leurs carreaux conformément à une norme d’autocertification acceptée au niveau mondial qui ne requiert pas d’évaluation externe de la conformité. Le système imposait donc une charge économique/administrative importante aux entreprises de l’UE désireuses d’entrer en concurrence sur le marché argentin.
+[FR-261] Mesures prises: à la suite des efforts conjoints de la Commission, de différents États membres et de la délégation de l’UE à Buenos Aires, une réunion s’est tenue en mars 2024 avec le secrétaire argentin au commerce, qui a reconnu que la résolution faisait peser une charge excessive sur les producteurs et faisait courir au consommateur final argentin le risque de devoir payer des prix plus élevés pour les carreaux en céramique.
+[FR-262] Solution: le 30 août 2024, une nouvelle résolution (236/2024) a été publiée, qui supprime les exigences applicables aux importateurs. À la place, les entreprises qui sont tenues de certifier les importations de matériaux de construction (y compris les carreaux en céramique) seront autorisées à présenter une déclaration sous serment de conformité avec la certification internationale, qui sera considérée comme équivalente à la certification par l’IRAM. La suppression de cet obstacle est estimée valoir environ 16 millions d’EUR par an pour les exportateurs de carreaux en céramique de l’UE vers l’Argentine.
+[FR-263] Albanie, Arménie, Australie, Bosnie-Herzégovine, Canada, Chili, Colombie, Costa Rica, Équateur, El Salvador, Géorgie, Guatemala, Honduras, Hong Kong, Islande, Irak, Israël, Japon, Kazakhstan, Corée du Sud, Kosovo, Liechtenstein, Mexique, Moldavie, Monténégro, Aruba, Nouvelle-Zélande, Nicaragua, Macédoine du Nord, Norvège, Panama, Pérou, Serbie, Singapour, Suisse, Taïwan, Ukraine, Royaume-Uni, États-Unis et Viêt Nam.

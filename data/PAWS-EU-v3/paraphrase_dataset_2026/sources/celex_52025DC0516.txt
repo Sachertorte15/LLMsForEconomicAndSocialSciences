@@ -1,0 +1,1120 @@
+# RELEASE celex_52025DC0516
+
+## EN  http://publications.europa.eu/resource/cellar/0c92e747-992c-11f0-97c8-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS Progress report on the implementation of the 2021-2027 Connecting Europe Facility for the years 2021-2024
+[EN-00] (heading) Progress report on the implementation of the 2021-2027 Connecting Europe Facility for the years 2021-2024
+[EN-01] Article 22(4) of Regulation (EU) 2021/1153 establishing the Connecting Europe Facility (CEF) for the 2021-2027 period requires the Commission to present progress reports that include information on the implementation of the CEF and clarify whether the different sectors are on track. The CEF Regulation was adopted in July 2021, six months after the start of the 2021-2027 Multiannual Financial Framework (MFF), and this first progress report will cover the years 2021-2024.
+[EN-02] Transport:
+[EN-03] Energy:
+[EN-04] The CEF strand dedicated to the energy sector (CEF Energy) aims to develop projects of common interest and projects of mutual interest under the trans-European networks for Energy (TEN-E) policy in order to further integrate the internal energy market, increase interoperability of networks across borders and sectors, facilitate decarbonisation of the economy, and to ensure security of supply. CEF Energy should also facilitate cross-border energy cooperation, including for renewable energy projects. CEF Energy has a budget of EUR 5.8 billion for 2021-2027.
+[EN-05] The first multiannual work programme for CEF Energy was adopted in August 2021. It was amended in October 2022 in the wake of Russia’s war of aggression against Ukraine to provide technical assistance for additional studies necessary for accelerating the synchronisation of the electricity system of the Baltic States with the continental European network.
+[EN-06] The revised Regulation on trans-European energy infrastructure (TEN-E) entered into force in 2022. It lays down guidelines for the trans-European energy network policy and the selection procedure for projects of common interest (PCIs) within the EU and projects of mutual interest (PMIs) with non-EU countries. These infrastructure PCIs and PMIs are one of the two categories of projects that are eligible for CEF Energy funding (the other category being cross-border projects in the field of renewable energy).
+[EN-07] This revision aligned the TEN-E Regulation with the EU climate neutrality objective for 2050, restricting the eligibility of gas infrastructure projects to those needed to end the energy isolation of Cyprus and Malta. It also introduced new project categories: offshore electricity grids, hydrogen projects and electrolysers. In light of the revision, a new PCI and PMI list was adopted in November 2023, identifying the selected projects in the new categories and making them eligible to apply for the CEF as of 2024.
+[EN-08] A new multiannual work programme for 2024-2027 was adopted in February 2024.
+[EN-09] Digital:
+[EN-10] With a budget of around EUR 1.6 billion, the objectives of the CEF Digital sector are to contribute to the deployment of safe and secure very high-capacity digital networks and 5G systems, to increase the resilience and capacity of the digital backbone networks on EU territories by linking them to neighbouring territories and to foster the digitalisation of transport and energy networks. CEF Digital (2021-2027) has different objectives and a greater budget than its predecessor CEF Telecom (2014-2020). CEF Digital focuses on grants for the deployment of digital connectivity infrastructure of pan-European relevance, while CEF Telecom had allocated EUR 117 million to financial instruments supporting broadband infrastructure deployment, EUR 130 million to WiFi4EU, and the rest of the budget to digital services (around EUR 900 million).
+[EN-11] The first CEF Digital multiannual work programme , covering the calls for 2021-2023, was adopted in December 2021 and amended in April 2023 to take account of changes in stakeholder preparedness and demand and the latest developments in policy priorities. The second CEF Digital multiannual work programme (2024-2027) was adopted in October 2024.
+[EN-12] Transport:
+[EN-13] Part of the CEF Transport budget is allocated to the Alternative Fuels Infrastructure Facility (AFIF), which was set up as a blending instrument combining CEF grants with financial instruments provided by national promotional or commercial banks. With a budget of EUR 2.3 billion, the AFIF is dedicated to infrastructure for alternative fuels like electric charging points, shore-side electricity for ships at berth, hydrogen refuelling stations etc. The AFIF 2021 rolling call for proposals (with five cut-off dates) closed at the end of 2023.
+[EN-14] The second AFIF rolling call with the remaining budget of EUR 1 billion was launched in February 2024, with three cut-off dates every six months until the beginning of 2026. The first cut-off date was September 2024. For this cut-off, EUR 421 million were awarded to 39 selected proposals.
+[EN-15] Table 1: CEF Transport calls for proposals 2021-2023
+[EN-16] Proposals
+[EN-17] Budget
+[EN-18] Oversubscription rate*
+[EN-19] Envelope
+[EN-20] Eligible
+[EN-21] Successful
+[EN-22] Indicative
+[EN-23] Requested
+[EN-24] Allocated
+[EN-25] General
+[EN-26] 909
+[EN-27] 299
+[EN-28] 8.5 billion
+[EN-29] 30.7 billion
+[EN-30] 9.5 billion
+[EN-31] 3.6
+[EN-32] Cohesion
+[EN-33] 214
+[EN-34] 109
+[EN-35] 8.8 billion
+[EN-36] 19.6 billion
+[EN-37] 9 billion
+[EN-38] 2.2
+[EN-39] AFIF
+[EN-40] 191
+[EN-41] 167
+[EN-42] 1.9 billion
+[EN-43] 2 billion
+[EN-44] 1.7 billion
+[EN-45] 1
+[EN-46] Military mobility
+[EN-47] 186
+[EN-48] 95
+[EN-49] 1.7 billion
+[EN-50] 5 billion
+[EN-51] 1.7 billion
+[EN-52] 2.9
+[EN-53] Grand total
+[EN-54] 1 454
+[EN-55] 631
+[EN-56] 20.3 billion
+[EN-57] 56.8 billion
+[EN-58] 21.5 billion
+[EN-59] 2.8
+[EN-60] (*) Oversubscription rate: requested funding divided by the call’s indicative budget.
+[EN-61] Energy:
+[EN-62] The CEF Energy budget is allocated through different calls: (i) the call for energy infrastructure projects (originally only for PCIs, but PMIs have been eligible since 2024), and (ii) the calls for cross-border cooperation in renewable energy (CB RES), which include a call for preparatory studies and a call for technical studies and works.
+[EN-63] The CEF PCI call has taken place yearly, with an indicative budget of EUR 785 million for 2021, EUR 800 million for 2022, EUR 750 million for 2023 and EUR 850 million for 2024. The CEF PCI calls have registered high subscription rates and resulted in grants worth 95% of the calls’ indicative budgets awarded to suitable funding proposals.
+[EN-64] Proposals
+[EN-65] Budget
+[EN-66] Oversubscription rate*
+[EN-67] Year
+[EN-68] Eligible
+[EN-69] Successful
+[EN-70] Indicative
+[EN-71] Requested
+[EN-72] Allocated
+[EN-73] 2021
+[EN-74] 11
+[EN-75] 5
+[EN-76] 785 million
+[EN-77] 1.3 billion
+[EN-78] 1 billion
+[EN-79] 1.66
+[EN-80] 2022
+[EN-81] 19
+[EN-82] 8
+[EN-83] 800 million
+[EN-84] 1.3 billion
+[EN-85] 601 million
+[EN-86] 1.68
+[EN-87] 2023
+[EN-88] 11
+[EN-89] 8
+[EN-90] 750 million
+[EN-91] 1.3 billion
+[EN-92] 566 million
+[EN-93] 1.67
+[EN-94] 2024
+[EN-95] 70
+[EN-96] 41
+[EN-97] 850 million
+[EN-98] 3.1 billion
+[EN-99] 1.25 billion
+[EN-100] 3.67
+[EN-101] Grand total
+[EN-102] 111
+[EN-103] 21
+[EN-104] 3.2 billion
+[EN-105] 7 billion
+[EN-106] 3.5 billion
+[EN-107] 2.20
+[EN-108] (*) Oversubscription rate: requested funding divided by the call’s indicative budget.
+[EN-109] The 2021 call allocated a higher amount than initially envisioned in the call’s indicative budget. While the subsequent calls for proposals in 2022 and 2023 were oversubscribed, the Commission allocated slightly lower amounts than the initial call budgets. This is due to the strict selection of projects taking into account the maturity and hence the likelihood of their realisation, the relevance of proposals submitted with regard to the award criteria, and the justification of funding needs (existence of a financing gap that could not be closed without CEF funding).
+[EN-110] The 2024 call, with an indicative budget of EUR 850 million, opened in April 2024 and closed in October 2024, resulting in the allocation of EUR 1 250 million to 41 of the 70 eligible proposals.
+[EN-111] Cross-border renewable energy calls (CB RES)
+[EN-112] Five CB RES calls have been organised since 2021: three calls for preparatory studies (2021, 2022, 2023) and two calls for technical studies and works (2022, 2023). For preparatory studies, the first call had a rather low subscription rate, related to the novelty of the programme window. The funding ratio significantly improved in the next two years, although it is still modest, reflecting the process of building up a pipeline of projects that fit the criteria.
+[EN-113] Proposals
+[EN-114] Budget
+[EN-115] Oversubscription rate*
+[EN-116] Year
+[EN-117] Eligible
+[EN-118] Successful
+[EN-119] Indicative
+[EN-120] Requested
+[EN-121] Allocated
+[EN-122] 2021
+[EN-123] 3
+[EN-124] 2
+[EN-125] 1 million
+[EN-126] 473 944
+[EN-127] 298 944
+[EN-128] 0.5
+[EN-129] 2022
+[EN-130] 5
+[EN-131] 3
+[EN-132] 31 million
+[EN-133] 44 million
+[EN-134] 22 million
+[EN-135] 1.42
+[EN-136] 2023
+[EN-137] 10
+[EN-138] 9
+[EN-139] 51 million
+[EN-140] 74 million
+[EN-141] 68 million
+[EN-142] 1.45
+[EN-143] Grand total
+[EN-144] 18
+[EN-145] 14
+[EN-146] 83 million
+[EN-147] 118 million
+[EN-148] 91 million
+[EN-149] 1.43
+[EN-150] (*) Oversubscription rate: requested funding divided by the call’s indicative budget.
+[EN-151] A third CB RES call for technical studies and works, with an indicative budget of EUR 80 million, opened in October 2024 and closed in January 2025. The CB RES calls for preparatory studies were discontinued in 2024.
+[EN-152] Digital:
+[EN-153] The first three calls (2021, 2022, 2023) covered the topics of backbone connectivity for Digital Global Gateways, 5G and Edge Cloud for Smart Communities, 5G coverage along transport corridors and backbone networks for pan-European cloud federations. Those calls revealed high demand for certain topics (submarine cables), and lower demand for others (such as 5G corridors, due to current lack of market readiness). This led to dynamic adaptation of the work programme and of resource allocation by focusing resources on resilient, high-capacity and sovereign connectivity within the EU and internationally. This was valuable input for the second CEF Digital work programme (2024-2027).
+[EN-154] Table 4: CEF Digital calls 2021-2023
+[EN-155] Proposals
+[EN-156] Budget
+[EN-157] Oversubscription rate*
+[EN-158] Year
+[EN-159] Eligible
+[EN-160] Successful
+[EN-161] Indicative
+[EN-162] Requested
+[EN-163] Allocated
+[EN-164] 2021
+[EN-165] 51
+[EN-166] 38
+[EN-167] 258 million
+[EN-168] 555 million
+[EN-169] 151 million
+[EN-170] 2.15
+[EN-171] 2022
+[EN-172] 63
+[EN-173] 38
+[EN-174] 277 million
+[EN-175] 923 million
+[EN-176] 260 million
+[EN-177] 3.33
+[EN-178] 2023
+[EN-179] 70
+[EN-180] 52
+[EN-181] 241 million
+[EN-182] 578 million
+[EN-183] 273 million
+[EN-184] 2.39
+[EN-185] Grand total
+[EN-186] 184
+[EN-187] 128
+[EN-188] 776 million
+[EN-189] 2.056 billion
+[EN-190] 684 million
+[EN-191] 2.64
+[EN-192] (*) Oversubscription rate: requested funding divided by the call’s indicative budget.
+[EN-193] Transport:
+[EN-194] Under Article 3(2)(a)(i) of the CEF Regulation, CEF Transport must contribute to the development of an efficient, interconnected and multimodal trans-European transport network and of infrastructure for smart, interoperable, sustainable, inclusive, accessible, safe and secure mobility.
+[EN-195] Article 4(1) of this Regulation states that the CEF must contribute 60% of its financial budget to climate objectives. CEF Transport has exceeded this target since 79% of its funding is dedicated to sustainable transport. It has invested in electrified railway infrastructure including associated signalling subsystems (ERTMS), in inland waterways and multimodal transport, and in the deployment of infrastructure for zero-emission vehicles. The CEF is also funding compensatory measures for infrastructure projects (reforestation, specific infrastructure allowing natural habitat continuity or corridors for the safe crossing of animals). Furthermore, the 2023 call for proposals introduced an element of ‘climate proofing’ that integrates climate change mitigation and adaptation measures in the development of infrastructure projects.
+[EN-196] Investments per transport mode
+[EN-197] The CEF programme has financed European transport infrastructure with more than EUR 21 billion between 2021 and 2024. The bulk of this investment is in rail projects, which received more than EUR 15 billion. Investments in this category range from the construction and upgrade of railway tracks to the deployment of the European railway traffic management system (ERTMS).
+[EN-198] Additionally, CEF Transport supports improvements in waterborne transport, with more than EUR 2 billion allocated to maritime and inland ports, inland waterways, digitalisation (vessel traffic monitoring and information systems - VTMIS and river information services - RIS), and terminal upgrades. CEF Transport also funds road projects, such as constructing and upgrading TEN-T roads, and the development of safe and secure parking areas and intelligent transport systems (ITS). Under air transport, CEF finances air traffic management (single European sky air traffic management research - SESAR) and airport upgrades (under military mobility). Furthermore, CEF Transport supports infrastructure improvements across all modes to facilitate the mobility of military assets. Finally, EUR 1.38 billion is allocated to alternative fuel infrastructure, the largest share going to road vehicle charging, followed by vessels and stationary aircrafts.
+[EN-199] AF Air (96)
+[EN-200] AF Waterborne (185)
+[EN-201] AF Road (1,103)
+[EN-202] Rail (including ERTMS, Military Mobility)
+[EN-203] Waterborne (including RIS, VTMIS and Military Mobility)
+[EN-204] Road (including ITS, Military Mobility)
+[EN-205] Air (including ATM, Military Mobility)
+[EN-206] Alternative fuels (AF)
+[EN-207] Most of the CEF funding (80%) is allocated to projects on the TEN-T Core network, 13% goes to the comprehensive network and 7% goes to projects that cannot be linked to a specific part of the TEN-T network but are still important for its completion (e.g. SESAR, ITS, ERTMS on-board components etc.).
+[EN-208] Cross-border connectivity
+[EN-209] CEF Transport supports cross-border connectivity for seamless travel in the EU, with 78% of CEF Transport funding going to projects addressing cross-border or missing links, ensuring multimodality, installing alternative fuel infrastructure and harmonising traffic management systems. This also included funding for five flagship cross-border projects (Lyon-Turin Tunnel, Brenner Base Tunnel, Fehmarn Belt Tunnel, Rail Baltica, Seine-Escaut/Scheldt) and their access routes.
+[EN-210] EUR 16.6 billion
+[EN-211] out of the total CEF Transport budget of EUR 21.2 billion
+[EN-212] Most cross-border projects improve or establish rail connections, but the CEF also supports inland waterway connections and a few road sections. For example, a major bottleneck on the Danube in the Rhine/Meuse-Main-Danube corridor between Straubing and Vilshofen in southern Germany received CEF support for increasing the fairway depth and capacity.
+[EN-213] Infrastructure for alternative fuels
+[EN-214] CEF Transport supports the deployment of alternative fuel infrastructure with more than EUR 1.38 billion, mainly going to projects deploying charging stations on TEN-T roads and electric charging points. It also finances the installation of shore-side electricity for ships at berth, the electrification of airport ground operations, and hydrogen refuelling stations.
+[EN-215] Since 2021, around 1 500 supply points for alternative fuels have been put into operation along the trans-European transport network, mainly for light-duty vehicles. We expect that the projects selected so far will install more than 25 000 supply points for light-duty vehicles and almost 2 000 supply points for heavy-duty vehicles. The portfolio of alternative fuel projects will also contribute to the decarbonisation of operations in 63 European airports and to the deployment of onshore power charging for vessels in 28 European ports.
+[EN-216] Alternative fuel supply for stationary aircrafts
+[EN-217] EU countries (incl. overseas territories)
+[EN-218] Alternative fuel supply for road users, Electricity
+[EN-219] non-EU countries
+[EN-220] Alternative fuel supply for road users, Hydrogen
+[EN-221] Alternative fuel supply for maritime/inland waterway users
+[EN-222] TEN-T Roads
+[EN-223] Cartography: CINEA, June 2025
+[EN-224] © EuroGeographics for the administrative boundaries
+[EN-225] Digitalisation of transport
+[EN-226] CEF Transport supports the digitalisation of European transport with specific calls for proposals focusing on smart and interoperable mobility, under the general and cohesion envelope. Following these calls, 93 projects received more than EUR 1.4 billion of funding. Almost half of this amount went to ERTMS projects (46%), followed by SESAR (23%) and ITS (17%) projects. Projects involving the remaining systems (e.g. electronic freight transport information (eFTI), RIS, the European maritime single window environment (EMSWe), and VTMIS accounted for 13%.
+[EN-227] Safer transport
+[EN-228] CEF Transport supports road safety through the construction of safe and secure parking areas, the removal of level crossings, the improvement of road alignments for safety reasons and the deployment of ITS. A total of 58 projects on road safety receive EUR 3 billion.
+[EN-229] Military mobility
+[EN-230] One of the specific objectives of CEF Transport is to adapt parts of the TEN-T network for dual-use, improving both civilian and military mobility. This should allow for large-scale movements of military personnel and equipment across the EU at short notice in the event of crises. Under the three calls for military mobility (2021/2022/2023) a total of 95 projects were selected in 21 Member States. They are fairly balanced geographically across the EU with a good density of projects on the Eastern flank. 45% of this funding went to railway projects (e.g. to upgrade rail bridges, construct low-speed track sections for longer and heavier trains, increase the minimum height of tunnels), 34% to road projects (e.g. to upgrade road stretches and bridges), 7% to airport projects (e.g. to increase operational capabilities and accessibility), and the remaining funding went to projects in ports and terminals (e.g. to increase capacity and connectivity).
+[EN-231] The CEF allows for financing of synergetic elements pertaining to another CEF sector (up to 20% of eligible costs). For CEF Transport synergetic elements, mostly concerning energy-related infrastructure, are financed in 34 projects receiving EUR 64 million in CEF funding. For example, 20 projects plan to install hydrogen refuelling stations and electrolysers, while 8 projects plan to install solar panels in airports, ports and rail-road terminals.
+[EN-232] CEF Transport also works in complementarity with Horizon Europe, for example for greening airports. While CEF supports infrastructure for alternative fuels and access by public transport, Horizon Europe funds innovative energy efficient or new digital and automated solutions for airport operations.
+[EN-233] Energy:
+[EN-234] Since 2021, the PCI calls have received proposals from five different types of project categories (electricity, gas, CO2 transport infrastructure, smart electricity grids, hydrogen and electrolysers).
+[EN-235] In the 2021 call, electricity was the most significant project category, with three grants for works accounting for 92% of the EU funding allocated. In the 2022 call, electricity was again the most significant category accounting for 52% of EU funding allocated (64% when counted in combination with electricity smart grids). In the 2023 call, CO2 transport infrastructure was the biggest category accounting for 80% of the EU funding allocated. In the 2024 call, electricity (including offshore grids, storage) was again the most significant category accounting for 57% of the EU funding allocated (59% when counted in combination with electricity smart grids).
+[EN-236] Smart Grids
+[EN-237] Electricity transmission
+[EN-238] CO2 network
+[EN-239] Hydrogen &
+[EN-240] Electrolysers
+[EN-241] Works
+[EN-242] 21 Actions
+[EN-243] €3 billion
+[EN-244] 1 Action
+[EN-245] €19.6 million
+[EN-246] 21 Actions
+[EN-247] €258 million
+[EN-248] 14 Actions
+[EN-249] €91 million
+[EN-250] EU funding
+[EN-251] 76 Actions
+[EN-252] €3.5 billion
+[EN-253] Studies
+[EN-254] 55 Actions
+[EN-255] €481 million
+[EN-256] CB RES
+[EN-257] Gas
+[EN-258] 2 Actions
+[EN-259] €40.9 million
+[EN-260] 12 Actions
+[EN-261] €50.2 million
+[EN-262] 21 Actions
+[EN-263] €865 million
+[EN-264] 8 Actions
+[EN-265] €781.1 million
+[EN-266] 13 Actions
+[EN-267] €83.3 million
+[EN-268] 4 Actions
+[EN-269] €209 million
+[EN-270] 3 Actions
+[EN-271] €206 million
+[EN-272] 1 Action
+[EN-273] €2.8 million
+[EN-274] 21 Actions
+[EN-275] €258 million
+[EN-276] 4 Actions
+[EN-277] €148 million
+[EN-278] 3 Actions
+[EN-279] €128.6 million
+[EN-280] 7 Actions
+[EN-281] €67 million
+[EN-282] 5 Actions
+[EN-283] €1.9 billion
+[EN-284] 12 Actions
+[EN-285] €2 billion
+[EN-286] Electricity and smart electricity grids
+[EN-287] The CEF supported 16 electricity projects, amounting to over EUR 2 billion. Notable projects that received grants for works include: the EuroAsia interconnector between Greece and Cyprus (EUR 658 million, 2021), additional infrastructure elements necessary for the synchronisation of the Baltic States with the continental electricity system (EUR 166 million, 2021), the ELMED interconnector between Sicily and Tunisia (EUR 308 million, 2022), and the Bornholm Energy Island (EUR 645 million, 2024).
+[EN-288] The CEF also supported four electricity smart grids actions in four different PCIs, amounting to EUR 209 million. The largest grant for works was of EUR 100 million for the digitalisation of the energy distribution networks in Bavaria and Czechia.
+[EN-289] Carbon dioxide network
+[EN-290] The CEF supported 21 CO2 transport infrastructure projects amounting to EUR 864 million. The largest grant for works was of EUR 161 million for phase I of the Dunkirk CO2 Hub.
+[EN-291] CEF funding of critical cross-border infrastructure for CO2 networks and storage works very much in complementarity with Horizon Europe that supports research projects to explore the feasibility of new technologies for industrial carbon management and to demonstrate the viability of technologies from technological and economic points of view.
+[EN-292] Natural gas
+[EN-293] The CEF supported four gas projects amounting to EUR 148 million. The largest grant for works was of EUR 78 million for gas storage in Bulgaria. Overall, while natural gas projects made up a significant share of the funding awarded under the CEF I programme (EUR 1 454 million), their share decreased under CEF II, mainly because they are no longer eligible for CEF Energy funding following the revision of the TEN-E Regulation.
+[EN-294] Hydrogen
+[EN-295] The CEF supported 21 hydrogen projects – all for studies – amounting to EUR 258 million. The largest grant amounting to EUR 33 million was for the Spanish Hydrogen Backbone project.
+[EN-296] Cross-border renewables
+[EN-297] CEF Energy financially supports five cross-border renewable energy projects, which involve eight different Member States, and four other projects that do not have the CB RES status with preparatory studies. By 2024, EUR 91 million in funding was granted to 14 projects, including 12 technical and preparatory studies and two works. The projects cover a variety of renewable energy technologies, such as offshore and onshore wind energy or solar photovoltaics, and energy applications, such as district heating or renewable hydrogen production.
+[EN-298] For CEF Energy, synergetic elements mostly concern transport infrastructure, such as quays and ship loading installations. With the increasing maturity of energy infrastructure categories covered by the new TEN-E Regulation, notably smart electricity and hydrogen grids, further synergies with the transport and digital strands are expected. In the cross-border renewables sector, emerging projects focus on entire hydrogen value chains from generation to utilisation in sectors like industry and transport.
+[EN-299] Digital:
+[EN-300] By addressing projects of common interest and focusing on cross-border interconnections, CEF Digital acts as a catalyst for the EU-wide digital connectivity ecosystem. Following the first three calls, CEF Digital currently funds 117 projects covering the main topics set out below, for a total budget of over EUR 640 million.
+[EN-301] Backbone connectivity for Digital Global Gateways
+[EN-302] CEF Digital supports the deployment of new backbone networks or significant upgrade of existing networks, including submarine cables within and between Member States and between the EU and non-EU countries. Since 2021, the CEF Digital strand has been providing financial support to 51 Digital Global Gateways projects for a total of EUR 420 million.
+[EN-303] These projects significantly contribute to boosting global connections between Europe and Africa (e.g. the Medusa Africa or Canalink-Morocco projects), the Middle East (e.g. the BlueMed East project) and Asia (Arctic connectivity), and to consolidating the connections between Member States in the Mediterranean, the Atlantic, the Baltic Sea and Continental Europe (including Central and Eastern Europe). These projects also support connectivity in Europe’s outermost regions and overseas countries and territories, like in the Pacific Ocean (e.g. the NUANUA project), the Caribbean (e.g. the BCA project), the Canary Islands (e.g. the PENCAN-X project) and the Azores-Madeira area (e.g. the Atlantic CAM project).
+[EN-304] All beneficiaries of these CEF grants are EU-controlled entities and the cables that will be deployed are built with secure technology. Besides guaranteeing the secure transmission of terabytes of data per second, almost all the funded cables include smart technologies, which act as large geographical sensors to monitor nearby activities, acting as early warning systems to protect the infrastructure itself.
+[EN-305] The second CEF Digital work programme for 2024-2027 provides an additional EUR 542 million to co-fund backbone connectivity projects. The EU’s total investment in these critical infrastructures over the current financial framework will amount to almost EUR 1 billion.
+[EN-306] Canary Islands
+[EN-307] Caribbean
+[EN-308] Greenland
+[EN-309] EU countries Associated countries
+[EN-310] Work Not subsidised Study
+[EN-311] South Pacific
+[EN-312] West Africa
+[EN-313] Map 2: CEF Digital Global Gateway projects
+[EN-314] 5G systems in areas where socio-economic drivers are located
+[EN-315] Since 2021, CEF Digital has been providing financial support of a total of EUR 128 million to 41 projects for the rapid deployment and take up of 5G for Smart Communities. The funded projects integrate 5G infrastructure with edge cloud computing, focusing on standalone 5G, enabling innovative use cases such as remote surgery, virtual reality for learning, drone-based monitoring and more.
+[EN-316] EU countries Associated countries
+[EN-317] Map 3: Projects 5G for Smart Communities
+[EN-318] 5G coverage along major transport corridors
+[EN-319] Since 2021, CEF Digital has been providing financial support to 25 projects (works and studies) for uninterrupted 5G coverage along cross-border transport corridors for a total of EUR 93 million. Twelve of those projects deploy standalone 5G infrastructure along cross-border corridors of the TEN-T, such as highways, railways, or maritime paths, thus ensuring seamless interoperability of national 5G systems. 5G corridor infrastructure will enable a broad range of connected and automated mobility services for vehicles, drivers, passengers, and other relevant players.
+[EN-320] Work Study EU countries Associated countries Maritime connection
+[EN-321] Map 4: Projects for 5G coverage along major transport routes
+[EN-322] 5G corridor projects along the main TEN-T corridors are a good example for synergies between the different CEF strands. The CEF Digital strand also supports the deployment of cross-border digital infrastructure (i) to accelerate the digitalisation of the energy and transport sectors by enhancing interoperability and standardisation (operational digital platforms - ODPs) and (ii) to trigger a public-private partnership ‘virtuous’ circle of investment. The 2022 ODP call funded a coordination and support project that is preparing the ground for a works project in the second CEF Digital multiannual work programme for 2024-2027.
+[EN-323] During the last years, the CEF instrument has proven its flexibility to react to unforeseen challenges and crisis. With Russia’s unprovoked war of aggression, Ukraine and Moldova requested formal association with the CEF programme (agreements signed on 9 May and 6 June 2023). This allows beneficiaries from those countries to participate independently in CEF calls and to be observers in the CEF Committee meetings. The EU has suspended their national financial contributions for EU programmes for as long as the financial challenges caused by the war remain for both countries.
+[EN-324] Transport:
+[EN-325] After Russia’s invasion of Ukraine started in February 2022, the allocation of the military mobility envelope has been fast-tracked as much as possible. The Commission accelerated the evaluation of the first military mobility call for proposals in 2021 (which was open for applications until January 2022), then immediately launched the second military mobility call in May 2022 (four months earlier than planned). The remaining budget was frontloaded, with the last call for proposals launched in May 2023. Consequently, the EUR 1.7 billion military mobility envelope was absorbed in only two and a half years. Over the course of the three calls for proposals, the oversubscription rate rose continuously from 1.2 for the 2021 call to 4.7 in the last 2023 call, which also indicates rising investment needs for dual-use infrastructure.
+[EN-326] Oversubscription
+[EN-327] CEF funding
+[EN-328] Available budget
+[EN-329] Requested funding
+[EN-330] May 2023-Sep 2023
+[EN-331] 3rd MILMOB call
+[EN-332] May 2022-Sep 2022
+[EN-333] 2nd MILMOB call
+[EN-334] Sep 2021-Jan 2022
+[EN-335] 1st MILMOB call
+[EN-336] CEF Transport also proved its agile nature by accommodating critical needs that emerged at the EU external borders with Ukraine and Moldova. CEF Transport funding is supporting the ‘Solidarity Lanes’ initiative and contributing to establishing alternative routes for transporting goods to and from both Ukraine and Moldova after the blockade of Ukrainian ports. In total (following the 2022 and 2023 calls for proposals), CEF Transport has provided around EUR 1.5 billion of funding to projects improving the solidarity lanes and ensuring that Ukraine and Moldova are better connected with their neighbouring EU Member States (Poland, Slovakia, Hungary, Romania). These projects should enhance capacity and access to key road and rail TEN-T border crossing points by extending and upgrading infrastructure, improving parking areas, transhipment facilities and equipment. Support to Ukraine also includes projects for the development of the European standard (UIC) gauge in Ukraine to improve its rail connections with neighbouring Member States. The first results can already be seen on the ground.
+[EN-337] Energy:
+[EN-338] The COVID-19 pandemic and the Russian invasion of Ukraine have also impacted the implementation of CEF-funded energy projects, due to the sharp increase in energy prices, significant cost increases, and supply shortages in components for infrastructure projects. This has resulted in delays for some projects, notably related to the need to implement alternative technical solutions and provide additional funding.
+[EN-339] In May 2022, in reaction to the Russian invasion, the Commission adopted its REPowerEU plan, leading to the adoption of several pieces of legislation intended to reduce dependency on Russian fossil fuels, diversify gas supply sources, reduce energy consumption, and accelerate the roll-out of renewable energy sources.
+[EN-340] While the current CEF Regulation and the revised TEN-E Regulation came into force before the REPowerEU plan, they are aligned with its objectives. Since 2013, projects funded by CEF Energy have contributed to integrating the EU energy market by strengthening cross-border connections and increasing the security of supply. In 2021, 2022 and 2023, grants were allocated for works in the area of gas storage that will address concerns about the security of gas supply in southeast Europe, which is the region most directly impacted by Russian supply cuts.
+[EN-341] The revised TEN-E Regulation excludes fossil fuel infrastructure categories from eligibility for PCI status and includes new infrastructure categories that are key for decarbonisation, notably hydrogen projects and offshore electricity grids. The cross-border projects in the field of renewable energy contribute to the cost-effective deployment of additional renewable energy capacities which help reduce EU’s fossil fuel dependence.
+[EN-342] Digital:
+[EN-343] As set out in the scope of the projects of common interest in the digital sector, the CEF can help extend and strengthen digital connectivity between the EU and its neighbours. The East West Gate project (funded under the second call for proposals) will enable the provision of digital services to Ukraine and directly increase communication possibilities and capacity both with Ukraine and between EU countries.
+[EN-344] In the context of the Russian war of aggression to Ukraine and the conflicts and instability in the Middle East, it has become imperative to increase the resilience and the redundancy of the digital infrastructure connecting Europe to Asia. The CEF has already funded three cable deployment projects in the Arctic region, namely Far North Fiber, Polar Connect and TUSASS CONNECT. These projects are part of the Artic connectivity vision, which will eventually lead to an alternative route between Europe and Asia.
+[EN-345] Several projects funded under the CEF Digital strand enhance digital connectivity across Europe and with neighbouring regions, including North Africa and Eastern European countries (Ukraine and Moldova), reflecting a broader geopolitical strategy to strengthen Europe’s digital resilience, foster economic integration and promote regional stability. By extending high-capacity networks and aligning digital standards, the programme acts as a countermeasure to external influences, establishing control over critical digital infrastructures.
+[EN-346] CEF Digital also plays an important role in creating digital connectivity alternatives, reinforcing the resilience of communication networks and exploring routes able to bypass traditional overused chokepoints like the Suez Canal.
+[EN-347] Last but not least, the strict eligibility requirements in CEF Digital, concerning the project promoters and the equipment deployed, contributes to the security and reliability of the critical digital communications infrastructure funded.
+[EN-348] The midterm review of the current MFF concluded in 2024 did not result in any changes to the CEF budget of all three sectors. However, the different sectoral programmes still saw some changes to their budgets compared to the reference amounts in the legal base, as described below.
+[EN-349] To make the CEF funds allocated and projects supported more visible and transparent, CINEA launched a public dashboard in January 2023. This dashboard covers all the projects and programmes that CINEA manages, including those it manages for CEF Transport and CEF Energy. This tool allows everyone to find up-to-date information about the projects, their funding and beneficiaries, and graphs to visualise the data. CINEA has also published two interactive publications showcasing the programme’s achievements since 2014, one for CEF Transport and one for CEF Energy, as well as a dedicated publication on the Baltic Synchronisation.
+[EN-350] More information on the budgetary implementation of the CEF can also be found on the Commission’s performance portal. This information is based on the programme performance statements submitted every year by each programme.
+[EN-351] The first grant agreements of this MFF were signed in 2022 after the first CEF Transport call launched in 2021. Since projects for studies run for two to three years and projects for construction works run for four to five years, most CEF Transport projects are still in their early stages. More than 600 projects are currently ongoing. Only a few small projects (23) are already finalised (e.g. alternative fuels infrastructure, safe and secure parking areas). So far, projects are progressing as expected and in line with their respective grant agreements. Possible delays might only appear in the coming years.
+[EN-352] Energy:
+[EN-353] CEF Energy’s commitment appropriations for 2021-2023 initially totalled EUR 2 397 million, including EUR 5.9 million in revenues assigned from the previous CEF 2014-2020 recovery orders in 2021.
+[EN-354] Grants awarded on the basis of the calls for proposals for PCIs and CB RES projects in 2021-2024 totalled EUR 3 542 million, with the 2024 CB RES calls still pending.
+[EN-355] EUR 430 million was transferred from the CEF Energy commitment appropriations for the year 2023 to CEF Transport. This shows that CEF budget is being used between the three sectors in the most efficient way. In 2023, the CEF Energy strand still had a limited portfolio of projects that had been awarded funding and some of which had faced implementation delays. At the same time, CEF Transport was frontloading its budget and could use the transferred budget under the 2023 CEF Transport calls.
+[EN-356] The transferred budget will be returned to CEF Energy as of 2025 and is expected to be committed in the following years, as major investment needs are expected in the new energy infrastructure categories (notably offshore grids and hydrogen). The results of the 2024 CEF call for PCIs and PMIs confirmed this: the grants awarded total EUR 1 250 million, and offshore grids and hydrogen projects comprise 24 of the 41 proposals selected (amounting to EUR 947 million or 76% of the funding allocated).
+[EN-357] Digital:
+[EN-358] EUR 150 million of the reference amount in the legal base for CEF Digital was transferred to the Chips Act and EUR 110 million of the reference amount was transferred to the Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²) initiative (for 2024-2027).
+[EN-359] The start of the CEF Digital implementation was somewhat delayed, because of certain delays in adoption, the novelty of the programme, and the innovative character of certain topics (e.g. 5G for connected and automated mobility). Accordingly, Call 1 projects started in January 2023, Call 2 projects started in the beginning of 2024, Call 3 projects started by the beginning of 2025, and Call 4 projects are expected to start by early 2026.
+[EN-360] The three calls under the 2021-2023 work programme followed the ‘one per year’ planning schedule, with very good overall budgetary commitments in line with financial allocations, particularly for submarine cable projects submitted under the Digital Global Gateways call.
+[EN-361] While the first project results will be available only starting from 2025, the current portfolio of projects can be considered as being on track. After the initial three calls, CEF Digital is currently funding 117 projects covering its main topics, with a total budget exceeding EUR 640 million.
+[EN-362] The entire budget for the CEF Transport strand will be committed in 2025 and no further calls are planned under the current MFF, unless there are some limited reflows of funds not used by the projects.
+[EN-363] The projects selected in the CEF Transport calls all have a high EU added value and should contribute to the completion of the TEN-T network. At the same time, investment needs for the TEN-T network remain high. According to the position paper of the TEN-T Coordinators from April 2024, the total investment needed to complete the core and extended core TEN-T network is EUR 845 billion over the next 15 years. This number takes account of all the new requirements added during the revision of the TEN-T Regulation. For projects with the highest EU added value alone, the remaining amount to be invested is estimated at around EUR 210 billion.
+[EN-364] The current geopolitical context requires us to invest as fast as possible in military mobility projects that increase the capacity for large-scale movements of troops and heavy material at short notice. Such projects should be implemented in a coordinated manner between Member States to allow for seamless cross-border mobility.
+[EN-365] For the CEF Energy strand, the Commission will continue organising calls for proposals for PCIs and PMIs and for cross-border renewable projects until 2027, and the entire budget is expected to be committed by the end of the programme. The high EU added value of CEF Energy projects comes from their contributions to the integration of the internal energy markets, to the security of energy supply, and to the decarbonisation of the energy system.
+[EN-366] According to a study of investment needs published in January 2025, the investment needs for cross-border electricity projects and offshore connections alone will total EUR 130 billion over 2024-2040. Cross-border cooperation projects in the field of renewable energy (CB RES projects) are key to leveraging asymmetries of generation and demand potential, and are already essential for Member States where all possibilities for a domestically focused deployment have been exhausted. EU support is instrumental in facilitating such projects, which entail intensive capital expenditures and a greater level of complexity and risks, for instance due to the difficulty of finding cost-benefit sharing agreements between Member States.
+[EN-367] The second CEF Digital work programme (2024-2027) builds on the results and lessons learned with the implementation of the first work programme (2021-2023) and on the evolving policy priorities in the area of digital connectivity infrastructure. CEF Digital will continue supporting the backbone connectivity and 5G topics mentioned above, with some adaptations for the 5G related calls, which are now integrated into ‘5G large-scale pilots’ (starting with Call 4, opened on 22 October 2024).
+[EN-368] The planned distribution of the EUR 865 million budget available for 2024-2027 prioritises increasing the capacity, resilience and security of EU cross-border connectivity, with EUR 542 million in funding for global gateways or submarine cables. Another priority is continuing the deployment of state-of-the-art connectivity for advanced and innovative applications, with EUR 205 million for 5G pilots. EUR 90 million has been earmarked for the deployment of cross-border quantum communication links between Member States.
+[EN-369] Work on the interim evaluation of the 2021-2027 CEF is ongoing, to analyse the CEF programme in more depth. A support study has been tendered and in November 2024 the Commission published the ‘Monitoring and Evaluation Framework’ (SWD(2024) 276).
+
+## DE  http://publications.europa.eu/resource/cellar/0c92e747-992c-11f0-97c8-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) Fortschrittsbericht über die Umsetzung der Fazilität „Connecting Europe“ 2021-2027 für die Jahre 2021-2024
+[DE-01] Nach Artikel 22 Absatz 4 der Verordnung (EU) 2021/1153 zur Schaffung der Fazilität „Connecting Europe“ (CEF) für den Zeitraum 2021-2027 ist die Kommission verpflichtet, Fortschrittsberichte mit Informationen über die Durchführung der CEF vorzulegen und dabei darzulegen, inwieweit die Durchführung in den verschiedenen Sektoren planmäßig verläuft. Die CEF-Verordnung wurde im Juli 2021, sechs Monate nach Beginn des mehrjährigen Finanzrahmens (MFR) für den Zeitraum 2021-2027, erlassen. Dieser erste Fortschrittsbericht umfasst die Jahre 2021-2024.
+[DE-02] Verkehr:
+[DE-03] Energie:
+[DE-04] Der dem Energiesektor gewidmete CEF-Teilbereich (CEF-Energie) zielt darauf ab, Vorhaben von gemeinsamem Interesse und Vorhaben von gegenseitigem Interesse im Rahmen der Politik der transeuropäischen Energienetze (TEN-E) zu entwickeln, um den Energiebinnenmarkt weiter zu integrieren, die grenz- und sektorübergreifende Interoperabilität der Netze zu verbessern, die Dekarbonisierung der Wirtschaft zu fördern und die Versorgungssicherheit zu gewährleisten. Mit der CEF-Energie soll ferner die grenzüberschreitende Zusammenarbeit im Energiebereich gefördert werden, auch durch Projekte im Bereich der erneuerbaren Energien. Die Mittel der CEF-Energie belaufen sich auf 5,8 Mrd. EUR für den Zeitraum 2021-2027.
+[DE-05] Das erste mehrjährige Arbeitsprogramm für die CEF-Energie wurde im August 2021 angenommen. Es wurde im Oktober 2022 im Zuge des russischen Angriffskriegs gegen die Ukraine geändert, um technische Unterstützung für zusätzliche Studien bereitzustellen, die für die Beschleunigung der Synchronisierung des Stromsystems der baltischen Staaten mit dem kontinentaleuropäischen Netz erforderlich sind.
+[DE-06] Die überarbeitete Verordnung über die transeuropäische Energieinfrastruktur (TEN-E) trat 2022 in Kraft. Sie enthält Leitlinien für die Politik im Bereich der transeuropäischen Energienetze und das Auswahlverfahren für Vorhaben von gemeinsamem Interesse innerhalb der EU und Vorhaben von gegenseitigem Interesse mit Drittländern. Diese Vorhaben von gemeinsamem Interesse und Vorhaben von gegenseitigem Interesse im Bereich Infrastruktur sind eine der beiden Kategorien von Vorhaben, die für eine Finanzierung im Rahmen der CEF-Energie in Betracht kommen (die andere Kategorie bezieht sich auf grenzüberschreitende Vorhaben im Bereich der erneuerbaren Energien).
+[DE-07] Mit dieser Überarbeitung wurde die TEN-E-Verordnung mit dem EU-Ziel der Klimaneutralität bis 2050 in Einklang gebracht und die Förderfähigkeit von Gasinfrastrukturvorhaben auf solche Vorhaben beschränkt, die zur Beendigung der Isolation Zyperns und Maltas im Bereich Energie erforderlich sind. Darüber hinaus wurden neue Kategorien von Vorhaben eingeführt: Offshore-Stromnetze, Wasserstoffvorhaben und Elektrolyseure. Vor dem Hintergrund der Überarbeitung wurde im November 2023 eine neue Liste mit Vorhaben von gemeinsamen Interesse und Vorhaben von gegenseitigem Interesse angenommen, in der die ausgewählten Vorhaben in den neuen Kategorien aufgeführt sind, sodass sie ab 2024 im Rahmen der CEF förderfähig sind.
+[DE-08] Im Februar 2024 wurde ein neues mehrjähriges Arbeitsprogramm für 2024-2027 angenommen.
+[DE-09] Digitales:
+[DE-10] Mit Mitteln in Höhe von rund 1,6 Mrd. EUR bestehen die Ziele des Sektors CEF-Digital darin, zur Einführung sicherer und geschützter digitaler Netze mit sehr hoher Kapazität und 5G-Systemen beizutragen, die Resilienz und Kapazität digitaler Backbone-Netze in den Gebieten der EU durch deren Anbindung an benachbarte Gebiete zu steigern und die Digitalisierung der Verkehrs- und Energienetze zu fördern. Die CEF-Digital (2021-2027) hat andere Ziele und verfügt über mehr Mittel als das Vorläuferprogramm CEF-Telekommunikation (2014-2020). Der Schwerpunkt der CEF-Digital liegt auf Finanzhilfen für den Auf- und Ausbau digitaler Vernetzungsinfrastrukturen von gesamteuropäischer Bedeutung, während im Rahmen der CEF-Telekommunikation 117 Mio. EUR für Finanzierungsinstrumente zur Förderung des Ausbaus der Breitbandinfrastruktur, 130 Mio. EUR für WiFi4EU und der Rest der Mittel für digitale Dienste (rund 900 Mio. EUR) zugewiesen wurden.
+[DE-11] Das erste mehrjährige Arbeitsprogramm der CEF-Digital , das die Aufforderungen zur Einreichung von Vorschlägen 2021-2023 umfasst, wurde im Dezember 2021 angenommen und im April 2023 geändert, um Veränderungen bei der Vorsorge und Nachfrage der Interessenträger sowie den jüngsten Entwicklungen bei den politischen Prioritäten Rechnung zu tragen. Das zweite mehrjährige Arbeitsprogramm der CEF-Digital (2024-2027) wurde im Oktober 2024 angenommen.
+[DE-12] Verkehr:
+[DE-13] Ein Teil der Mittel für die CEF-Verkehr wird der Infrastrukturfazilität für alternative Kraftstoffe (AFIF) zugewiesen, die als Mischfinanzierungsinstrument eingerichtet wurde, bei dem Finanzhilfen der CEF mit Finanzinstrumenten von nationalen Förder- oder Geschäftsbanken kombiniert werden. Die für die Infrastruktur für alternative Kraftstoffe wie elektrische Ladepunkte, landseitige Stromversorgung für Schiffe am Liegeplatz, Wasserstofftankstellen usw. bestimmte AFIF ist mit Mitteln in Höhe von 2,3 Mrd. EUR ausgestattet. Die fortlaufende Aufforderung zur Einreichung von Vorschlägen 2021 im Rahmen der AFIF (mit fünf Stichtagen) endete Ende 2023.
+[DE-14] Die zweite fortlaufende Aufforderung zur Einreichung von Vorschlägen im Rahmen der AFIF mit verbleibenden Mitteln in Höhe von 1 Mrd. EUR wurde im Februar 2024 mit drei Stichtagen alle sechs Monate bis Anfang 2026 veröffentlicht. Der erste Stichtag war September 2024. Für diesen Stichtag wurden 421 Mio. EUR an 39 ausgewählte Vorschläge vergeben.
+[DE-15] Tabelle 1: Aufforderungen zur Einreichung von Vorschlägen im Rahmen der CEF-Verkehr 2021-2023
+[DE-16] Vorschläge
+[DE-17] Mittel
+[DE-18] Überzeichnungsrate*
+[DE-19] Mittelausstattung
+[DE-20] Förderfähig
+[DE-21] Erfolgreich
+[DE-22] Veranschlagt
+[DE-23] Beantragt
+[DE-24] Zugewiesen
+[DE-25] Allgemein
+[DE-26] 909
+[DE-27] 299
+[DE-28] 8,5 Mrd.
+[DE-29] 30,7 Mrd.
+[DE-30] 9,5 Mrd.
+[DE-31] 3,6
+[DE-32] Kohäsion
+[DE-33] 214
+[DE-34] 109
+[DE-35] 8,8 Mrd.
+[DE-36] 19,6 Mrd.
+[DE-37] 9 Mrd.
+[DE-38] 2,2
+[DE-39] AFIF
+[DE-40] 191
+[DE-41] 167
+[DE-42] 1,9 Mrd.
+[DE-43] 2 Mrd.
+[DE-44] 1,7 Mrd.
+[DE-45] 1
+[DE-46] Militärische Mobilität
+[DE-47] 186
+[DE-48] 95
+[DE-49] 1,7 Mrd.
+[DE-50] 5 Mrd.
+[DE-51] 1,7 Mrd.
+[DE-52] 2,9
+[DE-53] Gesamtsumme
+[DE-54] 1 454
+[DE-55] 631
+[DE-56] 20,3 Mrd.
+[DE-57] 56,8 Mrd.
+[DE-58] 21,5 Mrd.
+[DE-59] 2,8
+[DE-60] (*) Überzeichnungsrate: beantragte Mittel geteilt durch die veranschlagten Mittel der Aufforderung zur Einreichung von Vorschlägen.
+[DE-61] Energie:
+[DE-62] Die Mittel der CEF-Energie werden über verschiedene Aufforderungen zur Einreichung von Vorschlägen zugewiesen: i) die Aufforderung zur Einreichung von Vorschlägen für Energieinfrastrukturvorhaben (ursprünglich nur für Vorhaben von gemeinsamem Interesse, aber seit 2024 sind auch Vorhaben von gegenseitigem Interesse förderfähig) und ii) die Aufforderungen zur Einreichung von Vorschlägen für grenzüberschreitende Zusammenarbeit im Bereich der erneuerbaren Energien (CB RES), die eine Aufforderung zur Einreichung von Vorschlägen für vorbereitende Studien und eine Aufforderung zur Einreichung von Vorschlägen für technische Studien und Arbeiten umfassen.
+[DE-63] Die Aufforderung zur Einreichung von Vorschlägen für Vorhaben von gemeinsamem Interesse im Rahmen der CEF wurde jährlich mit veranschlagten Mitteln von 785 Mio. EUR für 2021, 800 Mio. EUR für 2022, 750 Mio. EUR für 2023 und 850 Mio. EUR für 2024 durchgeführt. Bei den Aufforderungen zur Einreichung von Vorschlägen für Vorhaben von gemeinsamem Interesse im Rahmen der CEF wurden hohe Zeichnungsraten verbucht und Finanzhilfen in Höhe von 95 % der für Aufforderungen zur Einreichung von Vorschlägen veranschlagten Mittel für geeignete Finanzierungsvorschläge vergeben.
+[DE-64] Vorschläge
+[DE-65] Mittel
+[DE-66] Überzeichnungsrate*
+[DE-67] Jahr
+[DE-68] Förderfähig
+[DE-69] Erfolgreich
+[DE-70] Veranschlagt
+[DE-71] Beantragt
+[DE-72] Zugewiesen
+[DE-73] 2021
+[DE-74] 11
+[DE-75] 5
+[DE-76] 785 Mio.
+[DE-77] 1,3 Mrd.
+[DE-78] 1 Mrd.
+[DE-79] 1,66
+[DE-80] 2022
+[DE-81] 19
+[DE-82] 8
+[DE-83] 800 Mio.
+[DE-84] 1,3 Mrd.
+[DE-85] 601 Mio.
+[DE-86] 1,68
+[DE-87] 2023
+[DE-88] 11
+[DE-89] 8
+[DE-90] 750 Mio.
+[DE-91] 1,3 Mrd.
+[DE-92] 566 Mio.
+[DE-93] 1,67
+[DE-94] 2024
+[DE-95] 70
+[DE-96] 41
+[DE-97] 850 Mio.
+[DE-98] 3,1 Mrd.
+[DE-99] 1,25 Mrd.
+[DE-100] 3,67
+[DE-101] Gesamtsumme
+[DE-102] 111
+[DE-103] 21
+[DE-104] 3,2 Mrd.
+[DE-105] 7 Mrd.
+[DE-106] 3,5 Mrd.
+[DE-107] 2,20
+[DE-108] (*) Überzeichnungsrate: beantragte Mittel geteilt durch die veranschlagten Mittel der Aufforderung zur Einreichung von Vorschlägen.
+[DE-109] Im Rahmen der Aufforderung zur Einreichung von Vorschlägen 2021 wurde ein höherer Betrag zugewiesen als ursprünglich in den veranschlagten Mitteln für die Aufforderung vorgesehen. Die nachfolgenden Aufforderungen zur Einreichung von Vorschlägen in den Jahren 2022 und 2023 waren zwar überzeichnet, die Kommission wies jedoch etwas niedrigere Beträge als die ursprünglich vorgesehen Mittel für die Aufforderungen zu. Dies ist auf die strenge Auswahl der Vorhaben zurückzuführen, bei der die Ausgereiftheit und damit die Wahrscheinlichkeit ihrer Umsetzung, die Relevanz der eingereichten Vorschläge im Hinblick auf die Gewährungskriterien und die Begründung des Finanzbedarfs (Bestehen einer Finanzlücke, die ohne CEF-Mittel nicht geschlossen werden könnte) berücksichtigt werden.
+[DE-110] Die Aufforderung zur Einreichung von Vorschlägen 2024 mit veranschlagten Mitteln von 850 Mio. EUR wurde im April 2024 veröffentlicht und im Oktober 2024 abgeschlossen und führte zur Zuweisung von 1,25 Mrd. EUR für 41 der 70 förderfähigen Vorschläge.
+[DE-111] Aufforderungen zur Einreichung von Vorschlägen für grenzüberschreitende Projekte im Bereich erneuerbare Energien (CB RES)
+[DE-112] Seit 2021 wurden fünf Aufforderungen zur Einreichung von Vorschlägen für CB RES durchgeführt: drei Aufforderungen zur Einreichung von Vorschlägen für vorbereitende Studien (2021, 2022, 2023) und zwei Aufforderungen zur Einreichung von Vorschlägen für technische Studien und Arbeiten (2022, 2023). Bei der ersten Aufforderung zur Einreichung von Vorschlägen für vorbereitende Studien war die Zeichnungsrate aufgrund der Neuheit des Programmfensters relativ niedrig. In den folgenden zwei Jahren verbesserte sich die Finanzierungsquote deutlich, wenngleich sie nach wie vor gering ist, was den Prozess des Aufbaus einer Pipeline von Vorhaben widerspiegelt, die den Kriterien entsprechen.
+[DE-113] Vorschläge
+[DE-114] Mittel
+[DE-115] Überzeichnungsrate*
+[DE-116] Jahr
+[DE-117] Förderfähig
+[DE-118] Erfolgreich
+[DE-119] Veranschlagt
+[DE-120] Beantragt
+[DE-121] Zugewiesen
+[DE-122] 2021
+[DE-123] 3
+[DE-124] 2
+[DE-125] 1 Mio.
+[DE-126] 473 944
+[DE-127] 298 944
+[DE-128] 0,5
+[DE-129] 2022
+[DE-130] 5
+[DE-131] 3
+[DE-132] 31 Mio.
+[DE-133] 44 Mio.
+[DE-134] 22 Mio.
+[DE-135] 1,42
+[DE-136] 2023
+[DE-137] 10
+[DE-138] 9
+[DE-139] 51 Mio.
+[DE-140] 74 Mio.
+[DE-141] 68 Mio.
+[DE-142] 1,45
+[DE-143] Gesamtsumme
+[DE-144] 18
+[DE-145] 14
+[DE-146] 83 Mio.
+[DE-147] 118 Mio.
+[DE-148] 91 Mio.
+[DE-149] 1,43
+[DE-150] (*) Überzeichnungsrate: beantragte Mittel geteilt durch die veranschlagten Mittel der Aufforderung zur Einreichung von Vorschlägen.
+[DE-151] Eine dritte Aufforderung zur Einreichung von Vorschlägen für technische Studien und Arbeiten im Bereich CB RES mit veranschlagten Mitteln von 80 Mio. EUR wurde im Oktober 2024 veröffentlicht und im Januar 2025 abgeschlossen. Die Aufforderungen zur Einreichung von Vorschlägen für vorbereitende Studien im Bereich CB RES wurden 2024 eingestellt.
+[DE-152] Digitales:
+[DE-153] Die ersten drei Aufforderungen zur Einreichung von Vorschlägen (2021, 2022, 2023) betrafen die Themen Backbone-Konnektivität für Digital Global Gateways, 5G und Edge-Cloud für intelligente Gemeinschaften, 5G-Abdeckung entlang von Verkehrskorridoren und Backbone-Netze für paneuropäische Cloud-Verbünde. Bei diesen Aufforderungen zur Einreichung von Vorschlägen war bei bestimmten Themen eine hohe Nachfrage (Seekabel) und bei anderen Themen eine geringe Nachfrage (z. B. 5G-Korridore, aufgrund der derzeitigen mangelnden Marktreife) zu verzeichnen. Dies führte zu einer dynamischen Anpassung des Arbeitsprogramms und der Mittelzuweisung, indem der Schwerpunkt der Ressourcen auf eine widerstandsfähige, leistungsfähige und souveräne Konnektivität innerhalb der EU und auf internationaler Ebene gelegt wurde. Dies war ein wertvoller Beitrag zum zweiten Arbeitsprogramm der CEF-Digital (2024-2027).
+[DE-154] Tabelle 4: Aufforderungen zur Einreichung von Vorschlägen im Rahmen der CEF-Digital 2021-2023
+[DE-155] Vorschläge
+[DE-156] Mittel
+[DE-157] Überzeichnungsrate*
+[DE-158] Jahr
+[DE-159] Förderfähig
+[DE-160] Erfolgreich
+[DE-161] Veranschlagt
+[DE-162] Beantragt
+[DE-163] Zugewiesen
+[DE-164] 2021
+[DE-165] 51
+[DE-166] 38
+[DE-167] 258 Mio.
+[DE-168] 555 Mio.
+[DE-169] 151 Mio.
+[DE-170] 2,15
+[DE-171] 2022
+[DE-172] 63
+[DE-173] 38
+[DE-174] 277 Mio.
+[DE-175] 923 Mio.
+[DE-176] 260 Mio.
+[DE-177] 3,33
+[DE-178] 2023
+[DE-179] 70
+[DE-180] 52
+[DE-181] 241 Mio.
+[DE-182] 578 Mio.
+[DE-183] 273 Mio.
+[DE-184] 2,39
+[DE-185] Gesamtsumme
+[DE-186] 184
+[DE-187] 128
+[DE-188] 776 Mio.
+[DE-189] 2,056 Mrd.
+[DE-190] 684 Mio.
+[DE-191] 2,64
+[DE-192] (*) Überzeichnungsrate: beantragte Mittel geteilt durch die veranschlagten Mittel der Aufforderung zur Einreichung von Vorschlägen.
+[DE-193] Verkehr:
+[DE-194] Nach Artikel 3 Absatz 2 Buchstabe a Ziffer i der CEF-Verordnung muss die CEF-Verkehr zur Entwicklung eines effizienten, miteinander verbundenen und multimodalen transeuropäischen Verkehrsnetzes und einer Infrastruktur für eine intelligente, interoperable, nachhaltige, inklusive, barrierefreie, sichere und geschützte Mobilität beitragen.
+[DE-195] Nach Artikel 4 Absatz 1 dieser Verordnung muss die CEF 60 % ihrer Mittelausstattung zur Verwirklichung von Klimaschutzzielen einsetzen. Die CEF-Verkehr hat dieses Ziel übertroffen, da 79 % ihrer Mittel für den nachhaltigen Verkehr vorgesehen sind. Die Investitionen betreffen elektrifizierte Eisenbahninfrastruktur, einschließlich zugehörige Teilsysteme für die Signalgebung (ERTMS), Binnenwasserstraßen und multimodalen Verkehr sowie den Aufbau der Infrastruktur für emissionsfreie Fahrzeuge. Mit der CEF werden auch Ausgleichsmaßnahmen für Infrastrukturprojekte (Wiederaufforstung, spezifische Infrastruktur zur Erhaltung natürlicher Lebensräume oder Korridore für sichere Wildtierübergänge) finanziert. Darüber hinaus wurde mit der Aufforderung zur Einreichung von Vorschlägen 2023 ein Element der „Sicherung der Klimaverträglichkeit“ eingeführt, bei dem Maßnahmen zum Klimaschutz und zur Anpassung an den Klimawandel in die Entwicklung von Infrastrukturprojekten einbezogen werden.
+[DE-196] Investitionen nach Verkehrsträgern
+[DE-197] Im Rahmen des CEF-Programms wurden zwischen 2021 und 2024 mehr als 21 Mrd. EUR in die europäische Verkehrsinfrastruktur investiert. Der Großteil dieser Investitionen entfällt auf Eisenbahnprojekte, für die mehr als 15 Mrd. EUR bereitgestellt wurden. Die Investitionen in dieser Kategorie reichen vom Bau und Ausbau von Eisenbahnstrecken bis hin zur Einführung des Europäischen Eisenbahnverkehrsleitsystems (ERTMS).
+[DE-198] Darüber hinaus werden durch die CEF-Verkehr Verbesserungen in der Schifffahrt unterstützt, wobei mehr als 2 Mrd. Euro für See- und Binnenhäfen, Binnenwasserstraßen, Digitalisierung (Überwachungs- und Informationssysteme für den Schiffsverkehr – VTMIS und Binnenschifffahrtsinformationsdienste – RIS) und die Modernisierung von Terminals bereitgestellt werden. Im Rahmen der CEF-Verkehr werden auch Straßenprojekte wie der Bau und Ausbau von TEN-V-Straßen sowie die Entwicklung sicherer und gesicherter Parkflächen und intelligenter Verkehrssysteme (IVS) finanziert. Im Bereich des Luftverkehrs werden mit der CEF das Flugverkehrsmanagement (Forschung zum Flugverkehrsmanagement für den einheitlichen europäischen Luftraum – SESAR) und der Ausbau von Flughäfen (im Rahmen der militärischen Mobilität) finanziert. Darüber hinaus werden durch die CEF-Verkehr Infrastrukturverbesserungen bei allen Verkehrsträgern unterstützt, um die Mobilität militärischer Mittel zu fördern. Schließlich werden 1,38 Mrd. EUR für die Infrastruktur für alternative Kraftstoffe bereitgestellt, wobei der größte Anteil auf das straßenseitige Aufladen von Fahrzeugen entfällt, gefolgt von Schiffen und stationären Luftfahrzeugen.
+[DE-199] AF Luft (96)
+[DE-200] AF Schifffahrt (185)
+[DE-201] AF Straße (1 103)
+[DE-202] Schiene (einschl. ERTMS, Militärische Mobilität)
+[DE-203] Schifffahrt (einschl. RIS, VTMIS und Militärische Mobilität)
+[DE-204] Straße (einschl. IVS, Militärische Mobilität)
+[DE-205] Luft (einschl. ATM, Militärische Mobilität)
+[DE-206] Alternative Kraftstoffe (Alternative Fuels, AF)
+[DE-207] Der Großteil der CEF-Mittel (80 %) wird Projekten im TEN-V-Kernnetz zugewiesen, 13 % fließen in das Gesamtnetz und 7 % in Projekte, die nicht mit einem bestimmten Teil des TEN-V-Netzes verbunden werden können, aber dennoch wichtig für dessen Fertigstellung sind (z. B. SESAR, IVS, fahrzeugseitige ERTMS-Komponenten usw.).
+[DE-208] Grenzüberschreitende Verbindungen
+[DE-209] Mit der CEF-Verkehr werden grenzüberschreitende Verbindungen für nahtloses Reisen in der EU unterstützt, wobei 78 % der Mittel aus der CEF-Verkehr für Projekte verwendet werden, die grenzüberschreitende oder fehlende Verbindungen betreffen, um Multimodalität sicherzustellen, Infrastrukturen für alternative Kraftstoffe einzurichten und Verkehrsmanagementsysteme zu harmonisieren. Dazu gehörten auch die Finanzierung von fünf grenzüberschreitenden Vorzeigeprojekten (Lyon-Turin-Tunnel, Brenner-Basistunnel, Fehmarnbelttunnel, Rail Baltica, Seine-Escaut/Scheldt) und deren Anschlussstrecken.
+[DE-210] 16,6 Mrd. EUR
+[DE-211] des gesamten Budgets für CEF-Verkehr von 21,2 Mrd. EUR
+[DE-212] Die meisten grenzüberschreitenden Projekte zielen darauf ab, Eisenbahnverbindungen zu verbessern oder einzurichten, mit der CEF werden jedoch auch Binnenwasserstraßenverbindungen und einige Straßenabschnitte unterstützt. So erhielt beispielsweise ein großer Engpass an der Donau im Korridor Rhein/Maas-Main-Donau zwischen Straubing und Vilshofen in Süddeutschland Mittel aus der CEF zur Verbesserung der Fahrwassertiefe und Erhöhung der Kapazität.
+[DE-213] Infrastruktur für alternative Kraftstoffe
+[DE-214] Die CEF-Verkehr unterstützt den Aufbau einer Infrastruktur für alternative Kraftstoffe mit mehr als 1,38 Mrd. EUR hauptsächlich für Projekte zur Errichtung von Ladestationen auf TEN-V-Straßen und elektrischen Ladepunkten. Darüber hinaus werden damit die Einrichtung von landseitiger Stromversorgung für Schiffe am Liegeplatz, die Elektrifizierung des Bodenbetriebs von Flughäfen und Wasserstofftankstellen finanziert.
+[DE-215] Seit 2021 wurden rund 1 500 Versorgungsstellen für alternative Kraftstoffe entlang des transeuropäischen Verkehrsnetzes in Betrieb genommen, hauptsächlich für leichte Nutzfahrzeuge. Wir gehen davon aus, dass im Rahmen der bisher ausgewählten Projekte mehr als 25 000 Versorgungsstellen für leichte Nutzfahrzeuge und fast 2 000 Versorgungsstellen für schwere Nutzfahrzeuge eingerichtet werden. Das Portfolio von Projekten für alternative Kraftstoffe wird auch zur Dekarbonisierung des Betriebs auf 63 europäischen Flughäfen und zum Aufbau von Onshore-Ladestationen für Schiffe in 28 europäischen Häfen beitragen.
+[DE-216] Versorgung stationärer Luftfahrzeuge mit alternativen Kraftstoffen
+[DE-217] EU-Länder (einschl. Überseegebiete)
+[DE-218] Versorgung von Straßenverkehrsteilnehmern mit alternativen Kraftstoffen, Strom
+[DE-219] Nicht-EU-Länder
+[DE-220] Versorgung von Straßenverkehrsteilnehmern mit alternativen Kraftstoffen, Wasserstoff
+[DE-221] Versorgung der See- und Binnenschifffahrt mit alternativen Kraftstoffen
+[DE-222] TEN-V Straßen
+[DE-223] Kartographie: CINEA, Juni 2025
+[DE-224] © EuroGeographics für die Verwaltungsgrenzen.
+[DE-225] Digitalisierung des Verkehrs
+[DE-226] Mit der CEF-Verkehr wird die Digitalisierung des europäischen Verkehrs durch spezifische Aufforderungen zur Einreichung von Vorschlägen mit Schwerpunkt auf intelligenter und interoperabler Mobilität im Rahmen der allgemeinen Mittelausstattung und der Kohäsionsmittel unterstützt. Im Anschluss an diese Aufforderungen zur Einreichung von Vorschlägen erhielten 93 Projekte mehr als 1,4 Mrd. EUR an Finanzmitteln. Fast die Hälfte dieses Betrags ging an ERTMS-Projekte (46 %), gefolgt von SESAR- (23 %) und IVS-Projekten (17 %). Auf Projekte, die die übrigen Systeme betreffen (z. B. elektronische Frachtbeförderungsinformationen (eFTI), RIS, das europäische Umfeld zentraler Meldeportale für den Seeverkehr (EMSWe) und VTMIS) entfielen 13 %.
+[DE-227] Höhere Verkehrssicherheit
+[DE-228] Im Rahmen der CEF-Verkehr wird die Straßenverkehrssicherheit durch den Bau sicherer und gesicherter Parkflächen, die Beseitigung höhengleicher Bahnübergänge, die Verbesserung der Straßentrassen aus Sicherheitsgründen und die Einführung von IVS unterstützt. Insgesamt 58 Projekte zur Straßenverkehrssicherheit erhalten 3 Mrd. EUR.
+[DE-229] Militärische Mobilität
+[DE-230] Eines der spezifischen Ziele der CEF-Verkehr ist mit Blick auf eine bessere zivile als auch militärische Mobilität die Anpassung von Teilen des TEN-V für die Doppelnutzung. Dadurch sollen im Krisenfall kurzfristig Bewegungen von Streitkräften und militärischer Ausrüstung in großem Maßstab in der gesamten EU ermöglicht werden. Im Rahmen der drei Aufforderungen zur Einreichung von Vorschlägen für militärische Mobilität (2021/2022/2023) wurden insgesamt 95 Projekte in 21 Mitgliedstaaten ausgewählt. Sie sind geografisch ziemlich ausgewogen in der EU verteilt, mit einer hohen Dichte an Projekten an der Ostflanke. 45 % dieser Mittel flossen in Eisenbahnprojekte (z. B. zum Ausbau von Eisenbahnbrücken, zum Bau von Niedriggeschwindigkeitsstrecken für längere und schwerere Züge, zur Erhöhung der Mindesthöhe von Tunneln), 34 % in Straßenprojekte (z. B. zum Ausbau von Straßenabschnitten und Brücken), 7 % in Flughafenprojekte (z. B. zur Verbesserung der betrieblichen Kapazitäten und der Zugänglichkeit) und die verbleibenden Mittel in Projekte in Häfen und Terminals (z. B. zur Erhöhung der Kapazität und der Anbindung).
+[DE-231] Die CEF ermöglicht die Finanzierung von Synergieelementen, die zu einem anderen CEF-Sektor gehören (bis zu 20 % der förderfähigen Kosten). Für die Synergieelemente im Rahmen der CEF-Verkehr, die hauptsächlich energiebezogene Infrastrukturen betreffen, werden 34 Projekte finanziert, die 64 Mio. EUR an CEF-Mitteln erhalten. So sind bei 20 Projekten die Einrichtung von Wasserstofftankstellen und Elektrolyseuren geplant, während bei acht Projekten die Installation von Solarpaneelen in Flughäfen, Häfen und Schienen-Straßen-Terminals vorgesehen sind.
+[DE-232] Die CEF-Verkehr ergänzt auch „Horizont Europa“, z. B. für die Ökologisierung von Flughäfen. Während mit der CEF die Infrastruktur für alternative Kraftstoffe und die Anbindung mit öffentlichen Verkehrsmitteln unterstützt werden, werden im Rahmen von „Horizont Europa“ innovative energieeffiziente oder neue digitale und automatisierte Lösungen für den Flughafenbetrieb finanziert.
+[DE-233] Energie:
+[DE-234] Seit 2021 sind im Rahmen der Aufforderungen zur Einreichung von Vorschlägen für Vorhaben von gemeinsamem Interesse Vorschläge von fünf Arten von Projektkategorien eingegangen (Strom, Gas, CO2-Verkehrsinfrastruktur, intelligente Stromnetze, Wasserstoff und Elektrolyseure).
+[DE-235] Bei der Aufforderung zur Einreichung von Vorschlägen 2021 war der Bereich Strom die wichtigste Projektkategorie, wobei drei Finanzhilfen für Arbeiten 92 % der zugewiesenen EU-Mittel ausmachten. Bei der Aufforderung zur Einreichung von Vorschlägen 2022 war der Bereich Strom erneut die wichtigste Kategorie, auf die 52 % der zugewiesenen EU-Mittel entfielen (64 % in Kombination mit intelligenten Stromnetzen). Bei der Aufforderung zur Einreichung von Vorschlägen 2023 war der Bereich CO2-Verkehrsinfrastruktur die größte Kategorie, auf die 80 % der zugewiesenen EU-Mittel entfielen. Bei der Aufforderung zur Einreichung von Vorschlägen 2024 war der Bereich Strom (einschließlich Offshore-Netze, Speicherung) erneut die wichtigste Kategorie, auf die 57 % der zugewiesenen EU-Mittel entfielen (59 % in Kombination mit intelligenten Stromnetzen).
+[DE-236] Wasserstoff &
+[DE-237] Elektrolyseure
+[DE-238] Stromübertragung
+[DE-239] Intelligente Stromnetze
+[DE-240] CO2-Netz
+[DE-241] 8 Aktionen
+[DE-242] 781,1 Mio. EUR
+[DE-243] Arbeiten
+[DE-244] 21 Aktionen
+[DE-245] 3 Mrd. EUR
+[DE-246] 1 Aktion
+[DE-247] 19,6 Mio. EUR
+[DE-248] 21 Aktionen
+[DE-249] 258 Mio. EUR
+[DE-250] 14 Aktionen
+[DE-251] 91 Mio. EUR
+[DE-252] EU-Finanzierung
+[DE-253] 76 Aktionen
+[DE-254] 3,5 Mrd. EUR
+[DE-255] Studien
+[DE-256] 55 Aktionen
+[DE-257] 481 Mio. EUR
+[DE-258] CB RES
+[DE-259] Erdgas
+[DE-260] 2 Aktionen
+[DE-261] 40,9 Mio. EUR
+[DE-262] 12 Aktionen
+[DE-263] 50,2 Mio. EUR
+[DE-264] 21 Aktionen
+[DE-265] 865 Mio. EUR
+[DE-266] 13 Aktionen
+[DE-267] 83,3 Mio. EUR
+[DE-268] 4 Aktionen
+[DE-269] 209 Mio. EUR
+[DE-270] 3 Aktionen
+[DE-271] 206 Mio. EURion
+[DE-272] 1 Aktion
+[DE-273] 2,8 Mio. EUR
+[DE-274] 21 Aktionen
+[DE-275] 258 Mio. EUR
+[DE-276] 4 Aktionen
+[DE-277] 148 Mio. EUR
+[DE-278] 3 Aktionen
+[DE-279] 128,6 Mio. EUR
+[DE-280] 7 Aktionen
+[DE-281] 67 Mio. EUR
+[DE-282] 5 Aktionen
+[DE-283] 1,9 Mrd. EUR
+[DE-284] 12 Aktionen
+[DE-285] 2 Mrd. EUR
+[DE-286] Strom und intelligente Stromnetze
+[DE-287] Im Rahmen der CEF wurden 16 Stromprojekte in Höhe von über 2 Mrd. EUR unterstützt. Zu den bemerkenswerten Projekten, die Finanzhilfen für Arbeiten erhielten, gehören: die EuroAsia-Verbindungsleitung zwischen Griechenland und Zypern (658 Mio. EUR, 2021), zusätzliche Infrastrukturelemente, die für die Synchronisierung des Stromnetzes der baltischen Staaten mit dem kontinentalen Stromnetz erforderlich sind (166 Mio. EUR, 2021), die ELMED-Verbindungsleitung zwischen Sizilien und Tunesien (308 Mio. EUR, 2022) und die Energieinsel Bornholm (645 Mio. EUR, 2024).
+[DE-288] Darüber hinaus wurden im Rahmen der CEF vier Maßnahmen für intelligente Stromnetze in vier verschiedenen Vorhaben von gemeinsamem Interesse mit 209 Mio. EUR unterstützt. Die größte Finanzhilfe für Arbeiten belief sich auf 100 Mio. EUR für die Digitalisierung der Energieverteilungsnetze in Bayern und Tschechien.
+[DE-289] CO2-Netz
+[DE-290] Im Rahmen der CEF wurden 21 CO2-Verkehrsinfrastrukturprojekte in Höhe von 864 Mio. EUR unterstützt. Die größte Finanzhilfe für Arbeiten belief sich auf 161 Mio. EUR für Phase I des CO2-Hubs in Dünkirchen.
+[DE-291] Die Finanzierung kritischer grenzüberschreitender Infrastruktur für CO2-Netze und -Speicherung aus der CEF erfolgt in hohem Maße ergänzend zu „Horizont Europa“, mit dem Forschungsprojekte unterstützt werden, um die Durchführbarkeit neuer Technologien für das industrielle CO2-Management zu prüfen und die wirtschaftliche Tragfähigkeit von Technologien aus technologischer und wirtschaftlicher Sicht zu demonstrieren.
+[DE-292] Erdgas
+[DE-293] Im Rahmen der CEF wurden vier Gasprojekte in Höhe von 148 Mio. EUR unterstützt. Die größte Finanzhilfe für Arbeiten belief sich auf 78 Mio. EUR für die Gasspeicherung in Bulgarien. Insgesamt machten Erdgasprojekte zwar einen erheblichen Teil der im Rahmen des CEF-I-Programms gewährten Mittel (1 454 Mio. EUR) aus, ihr Anteil ging jedoch im Rahmen der CEF II zurück, hauptsächlich weil sie nach der Überarbeitung der TEN-E-Verordnung nicht mehr für eine Finanzierung im Rahmen der CEF-Energie in Betracht kommen.
+[DE-294] Wasserstoff
+[DE-295] Im Rahmen der CEF wurden 21 Wasserstoffprojekte – alle für Studien – in Höhe von 258 Mio. EUR unterstützt. Die größte Finanzhilfe in Höhe von 33 Mio. EUR wurde für das spanische Backbone-Wasserstoffprojekt gewährt.
+[DE-296] Grenzüberschreitende Projekte im Bereich erneuerbare Energien
+[DE-297] Im Rahmen der CEF-Energie werden fünf grenzüberschreitende Projekte im Bereich der erneuerbaren Energien, an denen acht verschiedene Mitgliedstaaten beteiligt sind, und vier weitere Projekte, die nicht den Status eines CB RES haben, mit vorbereitenden Studien finanziell unterstützt. Bis 2024 wurden Mittel in Höhe von 91 Mio. EUR für 14 Projekte bereitgestellt, darunter 12 technische und vorbereitende Studien und zwei Arbeiten. Die Projekte decken eine Vielzahl von Technologien für erneuerbare Energien wie Offshore- und Onshore-Windenergie oder Photovoltaik sowie Energieanwendungen wie Fernwärme oder die Erzeugung von erneuerbarem Wasserstoff ab.
+[DE-298] Im Rahmen der CEF-Energie betreffen Synergieelemente hauptsächlich die Verkehrsinfrastruktur wie Kais und Schiffsladeanlagen. Mit der zunehmenden Reife der Kategorien im Bereich der Energieinfrastrukturen, die unter die neue TEN-E-Verordnung fallen, insbesondere intelligente Strom- und Wasserstoffnetze, sind weitere Synergien mit den Teilbereichen Verkehr und Digitales zu erwarten. Der Schwerpunkt von grenzüberschreitenden Projekten im Bereich erneuerbare Energien liegt auf neuen Projekten für ganze Wasserstoffwertschöpfungsketten von der Erzeugung bis zur Nutzung in Sektoren wie Industrie und Verkehr.
+[DE-299] Digitales:
+[DE-300] Durch die Förderung von Vorhaben von gemeinsamem Interesse und die Konzentration auf grenzüberschreitende Verbindungen wirkt die CEF-Digital als Katalysator für das EU-weite Ökosystem der digitalen Konnektivität. Im Anschluss an die ersten drei Aufforderungen zur Einreichung von Vorschlägen werden im Rahmen der CEF-Digital derzeit 117 Projekte zu den nachstehend aufgeführten Hauptthemen mit einer Mittelausstattung von insgesamt über 640 Mio. EUR finanziert.
+[DE-301] Backbone-Konnektivität für Digital Global Gateways
+[DE-302] Mit der CEF-Digital wird der Aufbau neuer Backbone-Netze oder der erhebliche Ausbau bestehender Netze einschließlich Seekabel innerhalb und zwischen den Mitgliedstaaten sowie zwischen der EU und Drittländern unterstützt. Seit 2021 werden im Rahmen des Teilbereichs CEF-Digital 51 Projekte im Bereich Digital Global Gateways mit insgesamt 420 Mio. EUR finanziell unterstützt.
+[DE-303] Diese Projekte tragen erheblich dazu bei, die globalen Verbindungen zwischen Europa und Afrika (z. B. die Projekte Medusa Africa oder Canalink-Marokko), dem Nahen Osten (z. B. das Projekt BlueMed East) und Asien (arktische Konnektivität) zu stärken und die Verbindungen zwischen den Mitgliedstaaten im Mittelmeerraum, im Atlantik, in der Ostsee und in Kontinentaleuropa (einschließlich Mittel- und Osteuropa) zu festigen. Diese Projekte unterstützen auch die Konnektivität in Gebieten in äußerster Randlage und den überseeischen Ländern und Gebieten wie im Pazifik (z. B. NUANUA-Projekt), in der Karibik (z. B. BCA-Projekt), auf den Kanarischen Inseln (z. B. PENCAN-X-Projekt) und im Gebiet Azoren-Madeira (z. B. das Projekt Atlantic CAM).
+[DE-304] Alle Empfänger von CEF-Finanzhilfen sind von der EU kontrollierte Einrichtungen, und die Kabel, die eingesetzt werden, sind mit sicherer Technologie gebaut. Neben der Gewährleistung der sicheren Übertragung von Terabytes an Daten pro Sekunde enthalten fast alle finanzierten Kabel intelligente Technologien, die als große geografische Sensoren zur Überwachung von Aktivitäten in der Nähe fungieren und als Frühwarnsysteme zum Schutz der Infrastruktur selbst dienen.
+[DE-305] Im zweiten Arbeitsprogramm der CEF-Digital für den Zeitraum 2024-2027 werden zusätzliche 542 Mio. EUR für die Kofinanzierung von Projekten zur Backbone-Konnektivität bereitgestellt. Die Gesamtinvestitionen der EU in diese kritischen Infrastrukturen belaufen sich im Rahmen des derzeitigen Finanzrahmens auf fast 1 Mrd. EUR.
+[DE-306] EU-Länder Assoziierte Länder
+[DE-307] Kanarische Inseln
+[DE-308] Karibik
+[DE-309] Grönland
+[DE-310] Arbeit Nicht subventioniert Studie
+[DE-311] Südpazifik
+[DE-312] Westafrika
+[DE-313] Karte 2: CEF-Digital-Projekte im Bereich Global Gateway
+[DE-314] 5G-Systeme in Gebieten, in denen sozioökonomische Schwerpunkte angesiedelt sind
+[DE-315] Seit 2021 wird im Rahmen der CEF-Digital finanzielle Unterstützung in Höhe von insgesamt 128 Mio. EUR für 41 Projekte für den raschen Aufbau und die Nutzung von 5G für intelligente Städte und Gemeinden bereitgestellt. Die geförderten Projekte integrieren die 5G-Infrastruktur mit Edge-Cloud-Computing, wobei der Schwerpunkt auf eigenständigem 5G liegt als Voraussetzung für innovative Anwendungsfälle wie beispielsweise Fernchirurgie, virtuelle Realität für das Lernen, drohnenbasierte Überwachung.
+[DE-316] EU-Länder Assoziierte Länder
+[DE-317] Karte 3: Projekte im Bereich 5G für intelligente Städte und Gemeinden
+[DE-318] 5G-Abdeckung entlang wichtiger Verkehrskorridore
+[DE-319] Seit 2021 werden im Rahmen der CEF-Digital Projekte (Arbeiten und Studien) für eine lückenlose 5G-Abdeckung entlang grenzüberschreitender Verkehrskorridore in Höhe von insgesamt 93 Mio. EUR finanziell unterstützt. In zwölf dieser Projekte wird eine eigenständige 5G-Infrastruktur entlang grenzüberschreitender TEN-V-Korridore wie Autobahnen, Eisenbahnen oder Seewege eingerichtet und so eine nahtlose Interoperabilität der nationalen 5G-Systeme gewährleistet. Die 5G-Korridorinfrastruktur wird ein breites Spektrum vernetzter und automatisierter Mobilitätsdienste für Fahrzeuge, Fahrer, Passagiere und andere relevante Akteure ermöglichen.
+[DE-320] Arbeit Studie EU-Länder Assoziierte Länder Seeverkehrsstrecken
+[DE-321] Karte 4: Projekte im Bereich 5G-Abdeckung entlang wichtiger Verkehrsrouten
+[DE-322] Projekte zu 5G-Korridoren entlang der wichtigsten TEN-V-Korridore sind ein gutes Beispiel für Synergien zwischen den verschiedenen CEF-Teilbereichen. Im Rahmen des Teilbereichs CEF-Digital wird auch der Aufbau grenzüberschreitender digitaler Infrastruktur unterstützt, um i) die Digitalisierung des Energie- und Verkehrssektors durch die Verbesserung der Interoperabilität und Standardisierung zu beschleunigen (operative digitale Plattformen – ODP) und ii) einen positiven Investitionskreislauf zwischen öffentlich-privaten Partnerschaften auszulösen. Mit der Aufforderung zur Einreichung von Vorschlägen 2022 im Bereich ODP wurde ein Koordinierungs- und Unterstützungsprojekt finanziert, mit dem der Weg für ein Projekt im Rahmen des zweiten mehrjährigen Arbeitsprogramms der CEF-Digital für den Zeitraum 2024-2027 geebnet wird.
+[DE-323] In den letzten Jahren hat sich das CEF-Instrument als flexibel erwiesen, um auf unvorhergesehene Herausforderungen und Krisen zu reagieren. Nach dem grundlosen Angriffskrieg Russlands haben die Ukraine und Moldau eine förmliche Assoziierung mit dem CEF-Programm beantragt (die Vereinbarungen wurden am 9. Mai und 6. Juni 2023 unterzeichnet). Dadurch können Begünstigte aus diesen Ländern unabhängig an Aufforderungen zur Einreichung von Vorschlägen der CEF und als Beobachter an den Sitzungen des CEF-Ausschusses teilnehmen. Die EU hat ihre nationalen Finanzbeiträge für EU-Programme ausgesetzt, solange die durch den Krieg verursachten finanziellen Herausforderungen für beide Länder fortbestehen.
+[DE-324] Verkehr:
+[DE-325] Nach dem Einmarsch Russlands in die Ukraine im Februar 2022 wurde die Zuweisung der Mittelausstattung für die militärische Mobilität so weit wie möglich beschleunigt. Die Kommission beschleunigte die Bewertung der ersten Aufforderung zur Einreichung von Vorschlägen für militärische Mobilität im Jahr 2021 (die bis Januar 2022 eingereicht werden konnten), veröffentlichte dann im Mai 2022 unmittelbar die zweite Aufforderung zur Einreichung von Vorschlägen für militärische Mobilität (vier Monate früher als geplant). Die verbleibenden Mittel wurden vorgezogen, wobei die letzte Aufforderung zur Einreichung von Vorschlägen im Mai 2023 veröffentlicht wurde. Folglich wurde die Mittelausstattung für militärische Mobilität in Höhe von 1,7 Mrd. EUR in nur zweieinhalb Jahren ausgeschöpft. Im Laufe der drei Aufforderungen zur Einreichung von Vorschlägen stieg die Überzeichnungsrate kontinuierlich von 1,2 für die Aufforderung zur Einreichung von Vorschlägen 2021 auf 4,7 in der letzten Aufforderung zur Einreichung von Vorschlägen 2023, was auch auf einen steigenden Investitionsbedarf für Infrastruktur mit Doppelnutzung hindeutet.
+[DE-326] Mai 2022-Sep 2022
+[DE-327] 2. MILMOB-Aufforderung
+[DE-328] Überzeichnung
+[DE-329] CEF-Mittel
+[DE-330] Verfügbare Mittel
+[DE-331] Beantragte Mittel
+[DE-332] Mai 2023-Sep 2023
+[DE-333] 3. MILMOB-Aufforderung
+[DE-334] Sep 2021-Jan 2022
+[DE-335] 1. MILMOB-Aufforderung
+[DE-336] Auch die CEF-Verkehr hat ihre Flexibilität bewiesen, indem dem kritischen Bedarf an den EU-Außengrenzen zur Ukraine und Moldau Rechnung getragen wurde. Die CEF-Verkehr unterstützt die Initiative „Solidaritätskorridore“ und hat nach der Blockade der ukrainischen Häfen dazu beigetragen, alternative Routen für den Gütertransport von und nach der Ukraine und Moldau einzurichten. Insgesamt wurden (im Anschluss an die Aufforderungen zur Einreichung von Vorschlägen 2022 und 2023) im Rahmen der CEF-Verkehr rund 1,5 Mrd. EUR an Mitteln für Projekte bereitgestellt, die die Solidaritätskorridore verbessern und sicherstellen, dass die Ukraine und Moldau besser mit ihren benachbarten EU-Mitgliedstaaten (Polen, Slowakei, Ungarn, Rumänien) verbunden sind. Diese Projekte sollen die Kapazität und den Zugang zu wichtigen TEN-V-Grenzübergangsstellen im Straßen- und Schienenverkehr durch den Ausbau und die Modernisierung der Infrastruktur, die Verbesserung von Parkflächen, Umschlaganlagen und -ausrüstung erhöhen. Zur Unterstützung der Ukraine gehören auch Projekte zur Entwicklung der europäischen Nennspurweite (UIC) in der Ukraine, um deren Eisenbahnverbindungen mit den benachbarten Mitgliedstaaten zu verbessern. Die ersten Ergebnisse sind bereits vor Ort zu sehen.
+[DE-337] Energie:
+[DE-338] Die COVID-19-Pandemie und der Einmarsch Russlands in die Ukraine haben sich aufgrund des starken Anstiegs der Energiepreise, erheblicher Kostensteigerungen und Lieferengpässen bei Komponenten für Infrastrukturprojekte auch auf die Umsetzung von Energieprojekten ausgewirkt, die durch die CEF finanziert werden. Einige Projekte haben sich dadurch verzögert, insbesondere im Zusammenhang mit der Notwendigkeit, alternative technische Lösungen umzusetzen und zusätzliche Mittel bereitzustellen.
+[DE-339] Im Mai 2022 nahm die Kommission als Reaktion auf den russischen Einmarsch ihren REPowerEU-Plan an, der zum Erlass mehrerer Rechtsvorschriften führte, mit denen die Abhängigkeit von fossilen Brennstoffen aus Russland verringert, die Gasversorgungsquellen diversifiziert, der Energieverbrauch gesenkt und der Ausbau erneuerbarer Energiequellen beschleunigt werden sollen.
+[DE-340] Die derzeitige CEF-Verordnung und die überarbeitete TEN-E-Verordnung traten zwar vor dem REPowerEU-Plan in Kraft, sind aber auf dessen Ziele abgestimmt. Seit 2013 tragen im Rahmen der CEF-Energie finanzierte Projekte zur Integration des EU-Energiemarkts bei, indem sie grenzüberschreitende Verbindungen stärken und die Versorgungssicherheit erhöhen. In den Jahren 2021, 2022 und 2023 wurden Finanzhilfen für Arbeiten im Bereich der Gasspeicherung gewährt, mit denen Probleme im Zusammenhang mit der Gasversorgungssicherheit in Südosteuropa beseitigt werden sollen, der Region, die am unmittelbarsten von den Lieferkürzungen Russlands betroffen ist.
+[DE-341] In der überarbeiteten TEN-E-Verordnung können Infrastrukturkategorien im Bereich fossile Brennstoffe nicht mehr als Vorhaben von gemeinsamen Interesse eingestuft werden; dort sind neue Infrastrukturkategorien enthalten, die für die Dekarbonisierung von entscheidender Bedeutung sind, insbesondere Wasserstoffvorhaben und Offshore-Stromnetze. Die grenzüberschreitenden Projekte im Bereich der erneuerbaren Energien tragen zum kosteneffizienten Aufbau zusätzlicher Kapazitäten für erneuerbare Energien bei, um so die Abhängigkeit der EU von fossilen Brennstoffen zu verringern.
+[DE-342] Digitales:
+[DE-343] Wie im Anwendungsbereich der Vorhaben von gemeinsamem Interesse im Sektor Digitales dargelegt, kann die CEF dazu beitragen, die digitale Konnektivität zwischen der EU und ihren Nachbarn auszubauen und zu stärken. Das Projekt East West Gate (finanziert im Rahmen der zweiten Aufforderung zur Einreichung von Vorschlägen) wird die Bereitstellung digitaler Dienste für die Ukraine ermöglichen und die Kommunikationsmöglichkeiten und -kapazitäten sowohl mit der Ukraine als auch zwischen den EU-Ländern unmittelbar verbessern.
+[DE-344] Vor dem Hintergrund des russischen Angriffskriegs gegen die Ukraine und der Konflikte und der Instabilität im Nahen Osten ist es unerlässlich geworden, die Resilienz und Redundanz der digitalen Infrastruktur zu erhöhen, die Europa mit Asien verbindet. Im Rahmen der CEF wurden bereits drei Kabelausbauprojekte in der Arktis finanziert, nämlich Far North Fiber, Polar Connect und TUSASS CONNECT. Diese Projekte sind Teil der Vision der arktischen Konnektivität, die letztlich zu einer alternativen Route zwischen Europa und Asien führen wird.
+[DE-345] Mehrere Projekte, die im Rahmen des Teilbereichs CEF-Digital finanziert werden, verbessern die digitale Konnektivität in ganz Europa und mit benachbarten Regionen, darunter Nordafrika und osteuropäische Länder (Ukraine und Moldau), und stehen im Einklang mit einer umfassenderen geopolitischen Strategie, die darauf abzielt, die digitale Resilienz Europas zu stärken, die wirtschaftliche Integration zu fördern und die regionale Stabilität zu verbessern. Durch den Ausbau von Netzen mit hoher Kapazität und die Angleichung digitaler Standards stellt das Programm eine Gegenmaßnahme gegen äußere Einflüsse dar und gewährleistet die Kontrolle über kritische digitale Infrastrukturen.
+[DE-346] Die CEF-Digital spielt auch eine wichtige Rolle bei der Schaffung von Alternativen für die digitale Konnektivität, der Stärkung der Resilienz der Kommunikationsnetze und der Erkundung von Routen, mit denen traditionelle überlastete Engpässe wie der Suezkanal umgangen werden können.
+[DE-347] Nicht zuletzt tragen die strengen Anforderungen der Förderfähigkeit im Rahmen der CEF-Digital in Bezug auf die Projektträger und die eingesetzte Ausrüstung zur Sicherheit und Zuverlässigkeit der finanzierten kritischen digitalen Kommunikationsinfrastruktur bei.
+[DE-348] Die 2024 abgeschlossene Halbzeitüberprüfung des derzeitigen MFR führte in allen drei Sektoren zu keinen Änderungen der CEF-Mittelausstattung. Allerdings wurde die Mittelausstattung der verschiedenen sektoralen Programme gegenüber den in der Rechtsgrundlage festgelegten Referenzbeträgen wie nachstehend beschrieben geändert.
+[DE-349] Um die zugewiesenen CEF-Mittel und die geförderten Projekte sichtbarer und transparenter zu machen, hat die CINEA im Januar 2023 ein öffentliches Dashboard eingerichtet. Dieses Dashboard umfasst alle Projekte und Programme, die von der CINEA verwaltet werden, einschließlich derjenigen, die sie für die CEF-Verkehr und CEF-Energie verwaltet. Mit diesem Tool können aktuelle Informationen über die Projekte, ihre Finanzierung und die Begünstigten sowie Grafiken zur Visualisierung der Daten abgerufen werden. Die CINEA hat außerdem zwei interaktive Veröffentlichungen – eine für die CEF-Verkehr und eine für die CEF-Energie – veröffentlicht, in denen die Erfolge des Programms seit 2014 vorgestellt werden, sowie eine spezielle Veröffentlichung zum Vorhaben zur Synchronisierung des Stromnetzes der baltischen Staaten.
+[DE-350] Weitere Informationen über den Haushaltsvollzug der CEF sind auch auf dem Leistungsportal der Kommission zu finden. Diese Informationen beruhen auf den Leistungsberichten des Programms, die jedes Jahr von jedem Programm vorgelegt werden.
+[DE-351] Die ersten Finanzhilfevereinbarungen dieses MFR wurden 2022 nach der ersten Aufforderung zur Einreichung von Vorschlägen für die CEF-Verkehr im Jahr 2021 unterzeichnet. Da Studienprojekte zwei bis drei Jahre und Projekte für Bauarbeiten vier bis fünf Jahre dauern, befinden sich die meisten Projekte der CEF-Verkehr noch in der Anfangsphase. Derzeit werden mehr als 600 Projekte durchgeführt. Nur wenige kleine Projekte (23) sind bereits abgeschlossen (z. B. Infrastruktur für alternative Kraftstoffe, sichere und gesicherte Parkflächen). Bislang verlaufen die Projekte wie erwartet und im Einklang mit den jeweiligen Finanzhilfevereinbarungen. Mögliche Verzögerungen könnten sich erst in den kommenden Jahren ergeben.
+[DE-352] Energie:
+[DE-353] Die Mittel für Verpflichtungen der CEF-Energie für den Zeitraum 2021-2023 beliefen sich ursprünglich auf 2,397 Mrd. EUR, einschließlich 5,9 Mio. EUR an zweckgebundenen Einnahmen aus früheren Einziehungsanordnungen der CEF 2014-2020 im Jahr 2021.
+[DE-354] Die Finanzhilfen, die auf der Grundlage der Aufforderungen zur Einreichung von Vorschlägen für Vorhaben von gemeinsamem Interesse und CB-RES-Projekten im Zeitraum 2021-2024 gewährt wurden, beliefen sich auf insgesamt 3,542 Mrd. EUR, wobei die Aufforderungen zur Einreichung von Vorschlägen 2024 für CB RES noch ausstehen.
+[DE-355] 430 Mio. EUR wurden von den Mitteln für Verpflichtungen der CEF-Energie für das Jahr 2023 auf die CEF-Verkehr übertragen. Dies zeigt, dass die CEF-Mittel zwischen den drei Sektoren auf möglichst effiziente Weise eingesetzt werden. Im Jahr 2023 verfügte der Teilbereich CEF-Energie noch immer über ein begrenztes Portfolio von Projekten, für die Fördermittel gewährt worden waren, und bei einigen dieser Projekte kam es zu Verzögerungen bei der Durchführung. Gleichzeitig wurden die Mittel der CEF-Verkehr vorgezogen, und die übertragenen Mittel konnten im Rahmen der Aufforderungen zur Einreichung von Vorschlägen der CEF-Verkehr 2023 verwendet werden.
+[DE-356] Die übertragenen Mittel werden ab 2025 an die CEF-Energie zurückgeführt und dürften in den kommenden Jahren gebunden werden, da mit einem großen Investitionsbedarf in den neuen Energieinfrastrukturkategorien (insbesondere Offshore-Netze und Wasserstoff) gerechnet wird. Die Ergebnisse der CEF-Aufforderung zur Einreichung von Vorschlägen 2024 für Vorhaben von gemeinsamem Interesse und Vorhaben von gegenseitigem Interesse bestätigten dies: Die gewährten Finanzhilfen belaufen sich auf insgesamt 1,250 Mrd. EUR, und Offshore-Netze und Wasserstoffprojekte umfassen 24 der 41 ausgewählten Vorschläge (947 Mio. EUR bzw. 76 % der zugewiesenen Mittel).
+[DE-357] Digitales:
+[DE-358] 150 Mio. EUR des Referenzbetrags in der Rechtsgrundlage für die CEF-Digital wurden auf das Chip-Gesetz übertragen, und 110 Mio. EUR des Referenzbetrags wurden auf die Initiative „Infrastructure for Resilience, Interconnectivity and Security by Satellite “ (IRIS2, Infrastruktur für Resilienz, Interkonnektivität und Sicherheit durch Satelliten) (für den Zeitraum 2024-2027) übertragen.
+[DE-359] Der Beginn der Umsetzung der CEF-Digital hat sich aufgrund bestimmter Verzögerungen bei der Annahme, der Neuheit des Programms und des innovativen Charakters bestimmter Themen (z. B. 5G für vernetzte und automatisierte Mobilität) etwas verzögert. Dementsprechend begannen Projekte der Aufforderung 1 zur Einreichung von Vorschlägen im Januar 2023, Projekte der Aufforderung 2 zur Einreichung von Vorschlägen Anfang 2024, Projekte der Aufforderung 3 zur Einreichung von Vorschlägen Anfang 2025, und Projekte der Aufforderung 4 zur Einreichung von Vorschlägen sollen Anfang 2026 beginnen.
+[DE-360] Die drei Aufforderungen zur Einreichung von Vorschlägen im Rahmen des Arbeitsprogramms für den Zeitraum 2021-2023 folgten dem Zeitplan „eine pro Jahr“ mit insgesamt sehr guten Mittelbindungen im Einklang mit den Finanzzuweisungen, insbesondere für Seekabelprojekte, die im Rahmen der Aufforderung zur Einreichung von Vorschlägen für Digital Global Gateways eingereicht wurden.
+[DE-361] Während die ersten Projektergebnisse erst ab 2025 vorliegen werden, kann das derzeitige Projektportfolio als planmäßig betrachtet werden. Nach den ersten drei Aufforderungen zur Einreichung von Vorschlägen werden im Rahmen der CEF-Digital derzeit 117 Projekte zu ihren Hauptthemen mit einer Mittelausstattung von über 640 Mio. EUR finanziert.
+[DE-362] Die gesamten Mittel für den Teilbereich CEF-Verkehr werden 2025 gebunden, und im Rahmen des derzeitigen MFR sind keine weiteren Aufforderungen zur Einreichung von Vorschlägen vorgesehen, es sei denn, es gibt begrenzte Rückflüsse von Mitteln, die nicht für die Projekte verwendet wurden.
+[DE-363] Die im Rahmen der Aufforderungen zur Einreichung von Vorschlägen für die CEF-Verkehr ausgewählten Projekte haben einen hohen EU-Mehrwert und dürften zur Vollendung des TEN-V-Netzes beitragen. Gleichzeitig ist der Investitionsbedarf für das TEN-V-Netz nach wie vor hoch. Dem Positionspapier der TEN-V-Koordinatoren vom April 2024 zufolge belaufen sich die zur Vollendung des TEN-V-Kernnetzes und des erweiterten TEN-V-Kernnetzes erforderlichen Investitionen in den nächsten 15 Jahren auf insgesamt 845 Mrd. EUR. In diesem Betrag sind alle neuen Anforderungen, die bei der Überarbeitung der TEN-V-Verordnung hinzugekommen sind, berücksichtigt. Allein für Projekte mit dem höchsten EU-Mehrwert wird der verbleibende Investitionsbetrag auf rund 210 Mrd. EUR geschätzt.
+[DE-364] Angesichts des derzeitigen geopolitischen Kontexts müssen wir so schnell wie möglich in Projekte der militärischen Mobilität investieren, die kurzfristig die Kapazitäten für Bewegungen von Streitkräften und schwerem Material in großem Maßstab erhöhen. Diese Projekte sollten von den Mitgliedstaaten koordiniert durchgeführt werden, um eine nahtlose grenzüberschreitende Mobilität zu ermöglichen.
+[DE-365] Für den Teilbereich CEF-Energie wird die Kommission bis 2027 weiterhin Aufforderungen zur Einreichung von Vorschlägen für Vorhaben von gemeinsamem Interesse und Vorhaben von gegenseitigem Interesse sowie für grenzüberschreitende Projekte im Bereich erneuerbare Energien organisieren, wobei die gesamten Mittel voraussichtlich bis zum Ende des Programms gebunden sein werden. Der hohe EU-Mehrwert der Projekte der CEF-Energie ergibt sich aus ihrem Beitrag zur Integration der Energiebinnenmärkte, zur Energieversorgungssicherheit und zur Dekarbonisierung des Energiesystems.
+[DE-366] Einer im Januar 2025 veröffentlichten Studie über den Investitionsbedarf zufolge wird sich dieser allein für grenzüberschreitende Stromprojekte und Offshore-Verbindungen im Zeitraum 2024-2040 auf 130 Mrd. EUR belaufen. Grenzüberschreitende Kooperationsprojekte im Bereich der erneuerbaren Energien (CB-RES-Projekte) sind von entscheidender Bedeutung, um Asymmetrien zwischen Erzeugung und Nachfragepotenzial zu nutzen, und sind bereits jetzt unverzichtbar für Mitgliedstaaten, in denen alle Möglichkeiten für einen rein innerstaatlichen Ausbau ausgeschöpft sind. Die Unterstützung durch die EU trägt entscheidend dazu bei, solche Projekte zu erleichtern, die hohe Investitionsausgaben und ein höheres Maß an Komplexität und Risiken mit sich bringen, beispielsweise weil es schwierig ist, Vereinbarungen über die Aufteilung der Kosten und Vorteile zwischen den Mitgliedstaaten zu finden.
+[DE-367] Das zweite Arbeitsprogramm der CEF-Digital (2024-2027) baut auf den Ergebnissen und Erkenntnissen aus der Umsetzung des ersten Arbeitsprogramms (2021-2023) und auf den sich wandelnden politischen Prioritäten im Bereich der digitalen Konnektivitätsinfrastruktur auf. Im Rahmen der CEF-Digital werden weiterhin die vorstehend genannten Themen im Zusammenhang mit Backbone-Konnektivität und 5G unterstützt, wobei einige Anpassungen für die Aufforderungen zur Einreichung von Vorschlägen für 5G vorgenommen werden, die nun in „groß angelegten 5G-Pilotprojekten“ integriert sind (beginnend mit der Aufforderung 4 zur Einreichung von Vorschlägen, die am 22. Oktober 2024 begann).
+[DE-368] Bei der geplanten Aufteilung der für 2024-2027 zur Verfügung stehenden Finanzmittel in Höhe von 865 Mio. EUR werden die Kapazitäten, die Resilienz und die Sicherheit der grenzüberschreitenden Netzanbindung in der EU verbessert, wobei 542 Mio. EUR für Global Gateways oder Seekabel bereitgestellt werden. Eine weitere Priorität ist die Fortsetzung des Aufbaus modernster Konnektivität für fortschrittliche und innovative Anwendungen mit 205 Mio. EUR für 5G-Pilotprojekte. 90 Mio. EUR sind für den Aufbau grenzüberschreitender Quantenkommunikationsverbindungen zwischen den Mitgliedstaaten vorgesehen.
+[DE-369] Die Arbeiten an der Zwischenbewertung der CEF für den Zeitraum 2021-2027 sind im Gange, um das CEF-Programm eingehender zu analysieren. Eine Begleitstudie wurde ausgeschrieben, und im November 2024 veröffentlichte die Kommission das Dokument „Monitoring and Evaluation Framework“ (Überwachungs- und Bewertungsrahmen)(SWD(2024) 276).
+
+## FR  http://publications.europa.eu/resource/cellar/0c92e747-992c-11f0-97c8-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) Rapport sur l’état d’avancement de la mise en œuvre du mécanisme pour l’interconnexion en Europe 2021-2027 pour la période 2021-2024
+[FR-01] L’article 22, paragraphe 4, du règlement (UE) 2021/1153 établissant le mécanisme pour l’interconnexion en Europe (MIE) pour la période 2021-2027 impose à la Commission de présenter des rapports sur les progrès accomplis contenant des informations sur la mise en œuvre du MIE et de préciser si les différents secteurs sont sur la bonne voie. Le règlement MIE a été adopté en juillet 2021, six mois après le début du cadre financier pluriannuel (CFP) 2021-2027, et ce premier rapport sur les progrès accomplis couvrira les années 2021-2024.
+[FR-02] Transports
+[FR-03] Énergie
+[FR-04] Le volet du MIE consacré au secteur de l’énergie (MIE - Énergie) vise à développer des projets d’intérêt commun et des projets d’intérêt mutuel dans le cadre de la politique relative aux réseaux transeuropéens d’énergie (RTE-E) afin de poursuivre l’intégration du marché intérieur de l’énergie, d’accroître l’interopérabilité des réseaux par-delà les frontières et les secteurs, de faciliter la décarbonation de l’économie et de garantir la sécurité de l’approvisionnement. Le MIE - Énergie devrait également faciliter la coopération transfrontière dans le domaine de l’énergie, y compris pour les projets dans le domaine des énergies renouvelables. Le MIE - Énergie dispose d’un budget de 5,8 milliards d’EUR pour la période 2021-2027.
+[FR-05] Le premier programme de travail pluriannuel pour le MIE - Énergie a été adopté en août 2021. Il a été modifié en octobre 2022 à la suite de la guerre d’agression menée par la Russie contre l’Ukraine afin de fournir une assistance technique pour des études supplémentaires nécessaires afin d’accélérer la synchronisation du système électrique des États baltes avec le réseau européen continental.
+[FR-06] Le règlement révisé relatif aux infrastructures énergétiques transeuropéennes (RTE-E) est entré en vigueur en 2022. Il établit des orientations pour la politique relative au réseau transeuropéen d’énergie et la procédure de sélection des projets d’intérêt commun (PIC) au sein de l’UE et des projets d’intérêt mutuel (PIM) avec des pays tiers. Ces PIC et PIM en matière d’infrastructures sont l’une des deux catégories de projets pouvant bénéficier d’un financement au titre du MIE - Énergie (l’autre catégorie étant les projets transfrontières dans le domaine des énergies renouvelables).
+[FR-07] Cette révision a aligné le règlement RTE-E sur l’objectif de neutralité climatique de l’UE pour 2050, limitant l’éligibilité des projets d’infrastructures de gaz à ceux nécessaires pour mettre fin à l’isolement énergétique de Chypre et de Malte. Elle a également introduit de nouvelles catégories de projets: réseaux électriques en mer, projets d’hydrogène et électrolyseurs. À la lumière de cette révision, une nouvelle liste de PIC et de PIM a été adoptée en novembre 2023, recensant les projets sélectionnés dans les nouvelles catégories et les rendant éligibles au titre du MIE à partir de 2024.
+[FR-08] Un nouveau programme de travail pluriannuel pour la période 2024-2027 a été adopté en février 2024.
+[FR-09] Numérique
+[FR-10] Doté d’un budget d’environ 1,6 milliard d’EUR, le MIE - Numérique a pour objectif de contribuer au déploiement de réseaux numériques à très haute capacité et de systèmes 5G répondant aux impératifs de sûreté et de sécurité, de renforcer la résilience et les capacités des réseaux numériques dorsaux sur les territoires de l’UE en les reliant aux territoires voisins et de favoriser la numérisation des réseaux de transport et d’énergie. Le MIE - Numérique (2021-2027) poursuit des objectifs différents et dispose d’un budget plus important que son prédécesseur, le MIE - Réseaux de télécommunications (2014-2020). Le MIE - Numérique met l’accent sur les subventions pour le déploiement d’infrastructures de connectivité numérique d’intérêt paneuropéen, tandis que le MIE - Réseaux de télécommunications avait alloué 117 millions d’EUR aux instruments financiers soutenant le déploiement des infrastructures à haut débit, 130 millions d’EUR à WiFi4EU et le reste du budget aux services numériques (environ 900 millions d’EUR).
+[FR-11] Le premier programme de travail pluriannuel du MIE - Numérique , couvrant les appels pour 2021-2023, a été adopté en décembre 2021 et modifié en avril 2023 pour tenir compte de l’évolution de la préparation et de la demande des parties prenantes et des dernières évolutions des priorités stratégiques. Le deuxième programme de travail pluriannuel du MIE - Numérique (2024-2027) a été adopté en octobre 2024.
+[FR-12] Transports
+[FR-13] Une partie du budget du MIE - Transports est allouée au mécanisme pour une infrastructure pour carburants alternatifs (AFIF), qui a été mis en place sous la forme d’un instrument mixte combinant des subventions au titre du MIE et des instruments financiers fournis par des banques nationales de développement ou commerciales. Doté d’un budget de 2,3 milliards d’EUR, l’AFIF est consacré aux infrastructures pour carburants alternatifs tels que les points de recharge électrique, l’électricité à quai pour les navires amarrés, les stations de ravitaillement en hydrogène, etc. L’appel à propositions glissant de 2021 pour l’AFIF (avec cinq dates butoirs) a été clôturé à la fin de 2023.
+[FR-14] Le deuxième appel glissant pour l’AFIF, doté du budget restant de 1 milliard d’EUR, a été lancé en février 2024, avec trois dates butoirs tous les six mois jusqu’à début 2026. La première date butoir était fixée au mois de septembre 2024. Pour cette date butoir, 421 millions d’EUR ont été attribués à 39 propositions sélectionnées.
+[FR-15] Tableau 1: Appels à propositions MIE - Transports 2021-2023
+[FR-16] Propositions
+[FR-17] Budget
+[FR-18] Taux de surparticipation*
+[FR-19] Enveloppe
+[FR-20] Éligibles
+[FR-21] Sélectionnées
+[FR-22] Indicatif
+[FR-23] Demandé
+[FR-24] Alloué
+[FR-25] Général
+[FR-26] 909
+[FR-27] 299
+[FR-28] 8,5 milliards
+[FR-29] 30,7 milliards
+[FR-30] 9,5 milliards
+[FR-31] 3,6
+[FR-32] Cohésion
+[FR-33] 214
+[FR-34] 109
+[FR-35] 8,8 milliards
+[FR-36] 19,6 milliards
+[FR-37] 9 milliards
+[FR-38] 2,2
+[FR-39] AFIF
+[FR-40] 191
+[FR-41] 167
+[FR-42] 1,9 milliard
+[FR-43] 2 milliards
+[FR-44] 1,7 milliard
+[FR-45] 1
+[FR-46] Mobilité militaire
+[FR-47] 186
+[FR-48] 95
+[FR-49] 1,7 milliard
+[FR-50] 5 milliards
+[FR-51] 1,7 milliard
+[FR-52] 2,9
+[FR-53] Total général
+[FR-54] 1 454
+[FR-55] 631
+[FR-56] 20,3 milliards
+[FR-57] 56,8 milliards
+[FR-58] 21,5 milliards
+[FR-59] 2,8
+[FR-60] (*) Taux de surparticipation: le financement demandé divisé par le budget indicatif de l’appel.
+[FR-61] Énergie
+[FR-62] Le budget du MIE - Énergie est alloué au moyen de différents appels: i) l’appel visant à soutenir les projets d’infrastructures énergétiques (à l’origine uniquement pour les PIC, mais les PIM sont éligibles depuis 2024), et ii) les appels visant à soutenir la coopération transfrontière dans le domaine des énergies renouvelables (CB RES), qui comprennent un appel visant à soutenir des études préparatoires et un appel visant à soutenir des études et travaux techniques.
+[FR-63] L’appel à propositions pour les PIC au titre du MIE a été lancé chaque année, avec un budget indicatif de 785 millions d’EUR pour 2021, de 800 millions d’EUR pour 2022, de 750 millions d’EUR pour 2023 et de 850 millions d’EUR pour 2024. Les appels à proposition pour les PIC au titre du MIE ont enregistré des taux de participation élevés et ont donné lieu à des subventions d’une valeur de 95 % des budgets indicatifs alloués aux propositions de financement acceptables.
+[FR-64] Propositions
+[FR-65] Budget
+[FR-66] Taux de surparticipation*
+[FR-67] Année
+[FR-68] Éligibles
+[FR-69] Sélectionnées
+[FR-70] Indicatif
+[FR-71] Demandé
+[FR-72] Alloué
+[FR-73] 2021
+[FR-74] 11
+[FR-75] 5
+[FR-76] 785 millions
+[FR-77] 1,3 milliard
+[FR-78] 1 milliard
+[FR-79] 1,66
+[FR-80] 2022
+[FR-81] 19
+[FR-82] 8
+[FR-83] 800 millions
+[FR-84] 1,3 milliard
+[FR-85] 601 millions
+[FR-86] 1,68
+[FR-87] 2023
+[FR-88] 11
+[FR-89] 8
+[FR-90] 750 millions
+[FR-91] 1,3 milliard
+[FR-92] 566 millions
+[FR-93] 1,67
+[FR-94] 2024
+[FR-95] 70
+[FR-96] 41
+[FR-97] 850 millions
+[FR-98] 3,1 milliards
+[FR-99] 1,25 milliard
+[FR-100] 3,67
+[FR-101] Total général
+[FR-102] 111
+[FR-103] 21
+[FR-104] 3,2 milliards
+[FR-105] 7 milliards
+[FR-106] 3,5 milliards
+[FR-107] 2,20
+[FR-108] (*) Taux de surparticipation: le financement demandé divisé par le budget indicatif de l’appel.
+[FR-109] L’appel de 2021 a alloué un montant plus élevé que celui initialement prévu dans le budget indicatif de l’appel. Alors que les appels à propositions ultérieurs en 2022 et 2023 ont fait l’objet d’une surparticipation, la Commission a alloué des montants légèrement inférieurs aux budgets des appels initiaux. Cela s’explique par la stricte sélection des projets sur la base de la maturité et, partant, de la probabilité de leur réalisation, de la pertinence des propositions soumises au regard des critères d’attribution et de la justification des besoins de financement (existence d’un déficit de financement qui ne pourrait être comblé sans un financement au titre du MIE).
+[FR-110] L’appel de 2024, doté d’un budget indicatif de 850 millions d’EUR, a été lancé en avril 2024 et clôturé en octobre 2024, avec une allocation de 1 250 millions d’EUR en faveur de 41 des 70 propositions éligibles.
+[FR-111] Appels à la coopération transfrontière dans le domaine des énergies renouvelables (CB RES)
+[FR-112] Cinq appels CB RES ont été organisés depuis 2021: trois appels visant à soutenir des études préparatoires (2021, 2022, 2023) et deux appels visant à soutenir des études et des travaux techniques (2022, 2023). Pour les études préparatoires, le premier appel présentait un taux de participation relativement faible, lié à la nouveauté de ce volet du programme. Le ratio de financement s’est considérablement amélioré au cours des deux années suivantes, bien qu’il reste modeste, à l’image du processus de constitution d’une réserve de projets répondant aux critères.
+[FR-113] Propositions
+[FR-114] Budget
+[FR-115] Taux de surparticipation*
+[FR-116] Année
+[FR-117] Éligibles
+[FR-118] Sélectionnées
+[FR-119] Indicatif
+[FR-120] Demandé
+[FR-121] Alloué
+[FR-122] 2021
+[FR-123] 3
+[FR-124] 2
+[FR-125] 1 million
+[FR-126] 473 944
+[FR-127] 298 944
+[FR-128] 0,5
+[FR-129] 2022
+[FR-130] 5
+[FR-131] 3
+[FR-132] 31 millions
+[FR-133] 44 millions
+[FR-134] 22 millions
+[FR-135] 1,42
+[FR-136] 2023
+[FR-137] 10
+[FR-138] 9
+[FR-139] 51 millions
+[FR-140] 74 millions
+[FR-141] 68 millions
+[FR-142] 1,45
+[FR-143] Total général
+[FR-144] 18
+[FR-145] 14
+[FR-146] 83 millions
+[FR-147] 118 millions
+[FR-148] 91 millions
+[FR-149] 1,43
+[FR-150] (*) Taux de surparticipation: le financement demandé divisé par le budget indicatif de l’appel.
+[FR-151] Un troisième appel CB RES pour des études et des travaux techniques, doté d’un budget indicatif de 80 millions d’EUR, a été lancé en octobre 2024 et clôturé en janvier 2025. Les appels CB RES visant à soutenir des études préparatoires ont été abandonnés en 2024.
+[FR-152] Numérique
+[FR-153] Les trois premiers appels (2021, 2022 et 2023) ont porté sur les thèmes suivants: connectivité dorsale pour les passerelles numériques mondiales, 5G et informatique en nuage de périphérie pour des communautés intelligentes, couverture 5G le long des corridors de transport et réseaux dorsaux pour les fédérations paneuropéennes d’informatique en nuage. Ces appels ont révélé une forte demande pour certains sujets (câbles sous-marins) et une baisse de la demande pour d’autres (tels que les corridors 5G, en raison du manque actuel de préparation du marché). Cela a conduit à une adaptation dynamique du programme de travail et de l’allocation des ressources, recentrées sur une connectivité résiliente, à haute capacité et souveraine au sein de l’UE et au niveau international. Des informations précieuses ont ainsi été fournies pour le deuxième programme de travail au titre du MIE - Numérique (2024-2027).
+[FR-154] Tableau 4: Appels au titre du MIE - Numérique pour la période 2021-2023
+[FR-155] Propositions
+[FR-156] Budget
+[FR-157] Taux de surparticipation*
+[FR-158] Année
+[FR-159] Éligibles
+[FR-160] Sélectionnées
+[FR-161] Indicatif
+[FR-162] Demandé
+[FR-163] Alloué
+[FR-164] 2021
+[FR-165] 51
+[FR-166] 38
+[FR-167] 258 millions
+[FR-168] 555 millions
+[FR-169] 151 millions
+[FR-170] 2,15
+[FR-171] 2022
+[FR-172] 63
+[FR-173] 38
+[FR-174] 277 millions
+[FR-175] 923 millions
+[FR-176] 260 millions
+[FR-177] 3,33
+[FR-178] 2023
+[FR-179] 70
+[FR-180] 52
+[FR-181] 241 millions
+[FR-182] 578 millions
+[FR-183] 273 millions
+[FR-184] 2,39
+[FR-185] Total général
+[FR-186] 184
+[FR-187] 128
+[FR-188] 776 millions
+[FR-189] 2,056 milliards
+[FR-190] 684 millions
+[FR-191] 2,64
+[FR-192] (*) Taux de surparticipation: le financement demandé divisé par le budget indicatif de l’appel.
+[FR-193] Transports
+[FR-194] En vertu de l’article 3, paragraphe 2, point a) i), du règlement MIE, le MIE - Transports doit contribuer au développement d’un réseau transeuropéen de transport et d’infrastructures efficaces, interconnectés et multimodaux favorisant une mobilité intelligente, interopérable, durable, inclusive, accessible et répondant aux impératifs de sûreté et de sécurité.
+[FR-195] L’article 4, paragraphe 1, du règlement dispose que le MIE doit contribuer à hauteur de 60 % de son budget financier à la réalisation des objectifs en matière de climat. Le MIE - Transports a dépassé cet objectif, étant donné que 79 % de son financement est consacré au transport durable. Il a investi dans l’infrastructure ferroviaire électrifiée, y compris les sous-systèmes de signalisation associés (ERTMS), dans les voies navigables intérieures et le transport multimodal, ainsi que dans le déploiement d’infrastructures pour les véhicules à émissions nulles. Le MIE finance également des mesures compensatoires pour des projets d’infrastructure (reboisement, infrastructures spécifiques permettant la continuité des habitats naturels ou couloirs pour la traversée en toute sécurité des animaux). En outre, l’appel à propositions de 2023 a introduit un élément d’«adaptation au changement climatique» qui intègre des mesures d’atténuation du changement climatique et d’adaptation à celui-ci dans le développement de projets d’infrastructure.
+[FR-196] Investissements par mode de transport
+[FR-197] Le programme MIE a financé les infrastructures de transport européennes à hauteur de plus de 21 milliards d’EUR entre 2021 et 2024. L’essentiel de ces investissements concerne des projets ferroviaires, qui ont reçu plus de 15 milliards d’EUR. Les investissements dans cette catégorie vont de la construction et de la modernisation des voies ferrées au déploiement du système européen de gestion du trafic ferroviaire (ERTMS).
+[FR-198] En outre, le MIE - Transports soutient l’amélioration du transport par voie d’eau, avec plus de 2 milliards d’EUR alloués aux ports maritimes et intérieurs, aux voies navigables intérieures, à la numérisation (systèmes de suivi du trafic des navires et d’information — VTMIS — et services d’information fluviale — SIF) et à la modernisation des terminaux. Le MIE - Transports finance également des projets routiers, tels que la construction et la modernisation des routes du RTE-T, ainsi que le développement d’aires de stationnement sûres et sécurisées et de systèmes de transport intelligents (STI). Dans le domaine du transport aérien, le MIE finance la gestion du trafic aérien (Système européen de nouvelle génération pour la gestion du trafic aérien — SESAR) et la modernisation des aéroports (dans le cadre de la mobilité militaire). En outre, le MIE - Transports soutient l’amélioration des infrastructures dans tous les modes de transport afin de faciliter la mobilité des moyens militaires. Enfin, 1,38 milliard d’EUR sont alloués aux infrastructures pour carburants alternatifs, la part la plus importante étant consacrée à la recharge des véhicules routiers, suivie par les navires et les aéronefs en stationnement.
+[FR-199] CA Air (96)
+[FR-200] CA Eau (185)
+[FR-201] CA Route (1,103)
+[FR-202] Rail (y compris ERTMS, mobilité militaire)
+[FR-203] Eau (y compris SIF, VTMIS et mobilité militaire)
+[FR-204] Route (y compris STI, mobilité militaire)
+[FR-205] Route (y compris STI, mobilité militaire)
+[FR-206] Carburants alternatifs (CA):
+[FR-207] La majeure partie du financement du MIE (80 %) est allouée à des projets sur le réseau central RTE-T, 13 % au réseau global et 7 % à des projets qui ne peuvent pas être reliés à une partie spécifique du réseau RTE-T, mais qui restent importants pour son achèvement (par exemple SESAR, STI, composants embarqués de l’ERTMS, etc.).
+[FR-208] Connectivité transfrontière
+[FR-209] Le MIE - Transports soutient la connectivité transfrontière pour des déplacements fluides dans l’UE, 78 % du financement du MIE dans le domaine des transports étant consacré à des projets visant à combler les chaînons transfrontières ou manquants, à garantir la multimodalité, à installer des infrastructures pour carburants alternatifs et à harmoniser les systèmes de gestion du trafic. Il a également financé cinq projets transfrontières phares (tunnel Lyon-Turin, tunnel de base du Brenner, tunnel de Fehmarn Belt, Rail Baltica, Seine-Escaut) et leurs voies d’accès.
+[FR-210] 16,6 milliards d’EUR
+[FR-211] sur le budget total du MIE - Transports, qui s’élève à 21,2 milliards d’EUR
+[FR-212] La plupart des projets transfrontières améliorent les connexions ferroviaires ou en ouvrent de nouvelles, mais le MIE soutient également les connexions par voies navigables intérieures et quelques tronçons routiers. Par exemple, un important goulet d’étranglement sur le Danube dans le corridor Rhin/Meuse-Main-Danube entre Straubing et Vilshofen, dans le sud de l’Allemagne, a bénéficié d’un soutien du MIE pour accroître la profondeur et la capacité du chenal.
+[FR-213] Infrastructures pour carburants alternatifs
+[FR-214] Le MIE - Transports soutient le déploiement d’infrastructures pour carburants alternatifs à hauteur de plus de 1,38 milliard d’EUR, principalement en faveur de projets de déploiement de stations de recharge sur les routes du RTE-T et de points de recharge électrique. Il finance également l’installation d’électricité à quai pour les navires amarrés, l’électrification des opérations aéroportuaires au sol et les stations de ravitaillement en hydrogène.
+[FR-215] Depuis 2021, environ 1 500 points d’approvisionnement en carburants alternatifs ont été mis en service le long du réseau transeuropéen de transport, principalement pour les véhicules utilitaires légers. Les projets sélectionnés jusqu’à présent devraient permettre d’installer plus de 25 000 points d’approvisionnement pour les véhicules utilitaires légers et près de 2 000 points d’approvisionnement pour les véhicules utilitaires lourds. Le portefeuille de projets relatifs aux carburants alternatifs contribuera également à la décarbonation des activités dans 63 aéroports européens et au déploiement de la recharge électrique à quai pour les navires dans 28 ports européens.
+[FR-216] Fourniture de carburants alternatifs aux aéronefs en stationnement
+[FR-217] Pays de l’UE (y compris les territoires d’outre-mer)
+[FR-218] Fourniture de carburants alternatifs aux usagers de la route, électricité
+[FR-219] Pays non membres de l’UE
+[FR-220] Fourniture de carburants alternatifs aux usagers de la route, hydrogène
+[FR-221] Fourniture de carburants alternatifs aux usagers de la navigation maritime et fluviale
+[FR-222] Routes du RTE-T
+[FR-223] Cartographie: CINEA, June 2025
+[FR-224] © Eurogeographics pour les frontières administratives.
+[FR-225] Numérisation des transports
+[FR-226] Le MIE - Transports soutient la numérisation des transports européens au moyen d’appels à propositions spécifiques axés sur la mobilité intelligente et interopérable, dans le cadre de l’enveloppe générale et de cohésion. À la suite de ces appels, 93 projets ont bénéficié d’un financement de plus de 1,4 milliard d’EUR. Près de la moitié de ce montant a été allouée aux projets ERTMS (46 %), suivis par les projets SESAR (23 %) et STI (17 %). Les projets concernant les autres systèmes [par exemple, les informations électroniques relatives au transport de marchandises (eFTI), les SIF, le système de guichet unique maritime européen (EMSWe) et les VTMIS] représentaient 13 %.
+[FR-227] Des transports plus sûrs
+[FR-228] Le MIE - Transports soutient la sécurité routière au moyen de la construction d’aires de stationnement sûres et sécurisées, de l’élimination des passages à niveau, de l’amélioration du tracé des routes pour des raisons de sécurité et du déploiement de STI. Au total, 58 projets dans le domaine de la sécurité routière reçoivent 3 milliards d’EUR.
+[FR-229] Mobilité militaire
+[FR-230] L’un des objectifs spécifiques du MIE - Transports est d’adapter certaines parties du réseau RTE-T au double usage, en améliorant la mobilité tant civile que militaire. Cela devrait permettre des mouvements à grande échelle de personnel et d’équipements militaires dans l’ensemble de l’UE dans un bref délai en cas de crise. Dans le cadre des trois appels visant à soutenir la mobilité militaire (2021/2022/2023), 95 projets au total ont été sélectionnés dans 21 États membres. Ils sont relativement bien répartis sur le plan géographique dans l’ensemble de l’UE, avec une bonne densité de projets sur le flanc oriental. Près de la moitié (45 %) de ce financement est consacrée à des projets ferroviaires (par exemple, la modernisation des ponts ferroviaires, la construction de tronçons de voies à faible vitesse pour des trains plus longs et plus lourds, l’augmentation de la hauteur minimale des tunnels), 34 % à des projets routiers (par exemple, pour moderniser les tronçons routiers et les ponts), 7 % à des projets aéroportuaires (par exemple, pour accroître les capacités opérationnelles et l’accessibilité) et le reste a été consacré à des projets dans les ports et les terminaux (par exemple, pour accroître la capacité et la connectivité).
+[FR-231] Le MIE permet de financer les éléments synergiques relevant d’un autre secteur du MIE (jusqu’à 20 % des coûts éligibles). En ce qui concerne les éléments synergiques du MIE - Transports, principalement les infrastructures liées à l’énergie, ils sont financés dans le cadre de 34 projets qui bénéficient d’un financement de 64 millions d’EUR au titre du MIE. Par exemple, 20 projets prévoient l’installation de stations de ravitaillement en hydrogène et d’électrolyseurs, tandis que 8 projets prévoient l’installation de panneaux solaires dans les aéroports, les ports et les terminaux rail-route.
+[FR-232] Le MIE - Transports fonctionne également en complémentarité avec Horizon Europe, par exemple en ce qui concerne l’écologisation des aéroports. Alors que le MIE soutient les infrastructures pour carburants alternatifs et l’accès aux transports publics, Horizon Europe finance des solutions innovantes en matière d’efficacité énergétique ou de nouvelles solutions numériques et automatisées pour les opérations aéroportuaires.
+[FR-233] Énergie
+[FR-234] Depuis 2021, les appels à PIC ont donné lieu à des propositions relevant de cinq types de projets différents (électricité, gaz, infrastructures de transport de CO2, réseaux électriques intelligents, hydrogène et électrolyseurs).
+[FR-235] Dans l’appel de 2021, l’électricité constituait la catégorie de projets la plus représentée, avec trois subventions pour des travaux représentant 92 % des fonds alloués par l’UE. Dans l’appel de 2022, l’électricité constituait une nouvelle fois la catégorie la plus représentée, avec 52 % des fonds alloués par l’UE (64 % lorsqu’ils étaient comptabilisés avec les réseaux électriques intelligents). Dans l’appel de 2023, les infrastructures de transport de CO2 constituaient la catégorie la plus représentée, avec 80 % des fonds alloués par l’UE. Dans l’appel de 2024, l’électricité constituait une nouvelle fois la catégorie la plus représentée, avec 57 % des fonds alloués par l’UE (59 % lorsqu’ils étaient comptabilisés avec les réseaux électriques intelligents).
+[FR-236] Réseaux électriques intelligents
+[FR-237] Hydrogène et
+[FR-238] électrolyseurs
+[FR-239] Transport d’électricité
+[FR-240] 21 actions
+[FR-241] 258 millions d’EUR
+[FR-242] Financements européens
+[FR-243] 76 actions
+[FR-244] 3,5 milliards d’EUR
+[FR-245] 21 actions
+[FR-246] 865 millions d’EUR
+[FR-247] 4 actions
+[FR-248] 209 millions d’EUR
+[FR-249] 4 actions
+[FR-250] 148 millions d’EUR
+[FR-251] 12 actions
+[FR-252] 2 milliards d’EUR
+[FR-253] 3 actions
+[FR-254] 206 millions d’EUR
+[FR-255] 2 actions
+[FR-256] 40,9 millions d’EUR
+[FR-257] 8 actions
+[FR-258] 781,1 millions d’EUR
+[FR-259] 5 actions
+[FR-260] 1,9 milliard d'EUR
+[FR-261] 3 actions
+[FR-262] 128,6 millions d’EUR
+[FR-263] 1 action
+[FR-264] 2,8 millions d’EUR
+[FR-265] 1 action
+[FR-266] 19,6 millions d’EUR
+[FR-267] 7 actions
+[FR-268] 67 millions d’EUR
+[FR-269] Réseau CO2
+[FR-270] Travaux
+[FR-271] 21 actions
+[FR-272] 3 milliards d’EUR
+[FR-273] 14 actions
+[FR-274] 91 millions d’EUR
+[FR-275] Études
+[FR-276] 55 actions
+[FR-277] 481 millions d’EUR
+[FR-278] CB RES
+[FR-279] Gaz
+[FR-280] 12 actions
+[FR-281] 50,2 millions d’EUR
+[FR-282] 13 actions
+[FR-283] 83,3 millions d’EUR
+[FR-284] 21 actions
+[FR-285] 258 millions d’EUR
+[FR-286] Électricité et réseaux électriques intelligents
+[FR-287] Le MIE a soutenu 16 projets dans le domaine de l’électricité, pour un montant de plus de 2 milliards d’EUR. Parmi les projets notables ayant bénéficié de subventions pour des travaux figurent: l’interconnexion EuroAsia entre la Grèce et Chypre (658 millions d’EUR, 2021), les éléments d’infrastructure supplémentaires nécessaires à la synchronisation des États baltes avec le réseau électrique continental (166 millions d’EUR, 2021), l’interconnexion ELMED entre la Sicile et la Tunisie (308 millions d’EUR, 2022) et l’île d’énergie de Bornholm (645 millions d’EUR, 2024).
+[FR-288] Le MIE a également soutenu quatre actions en faveur des réseaux électriques intelligents dans quatre PIC différents, pour un montant de 209 millions d’EUR. La subvention la plus importante pour des travaux s’élevait à 100 millions d’EUR et a permis de financer la numérisation des réseaux de distribution d’énergie en Bavière et en Tchéquie.
+[FR-289] Réseau de dioxyde de carbone
+[FR-290] Le MIE a soutenu 21 projets d’infrastructures de transport de CO2 pour un montant de 864 millions d’EUR. La subvention la plus importante pour des travaux s’élevait à 161 millions d’EUR pour la phase I du centre CO2 de Dunkerque.
+[FR-291] Le financement au titre du MIE d’infrastructures transfrontières critiques pour les réseaux et le stockage du CO2 est très complémentaire d’Horizon Europe, qui soutient des projets de recherche visant à étudier la faisabilité de nouvelles technologies de gestion industrielle du carbone et à démontrer la viabilité des technologies d’un point de vue technologique et économique.
+[FR-292] Gaz naturel
+[FR-293] Le MIE a soutenu quatre projets liés au gaz pour un montant de 148 millions d’EUR. La subvention la plus importante pour des travaux s’est élevée à 78 millions d’EUR pour le stockage de gaz en Bulgarie. Dans l’ensemble, alors que les projets relatifs au gaz naturel représentaient une part importante du financement accordé au titre du programme MIE I (1 454 millions d’EUR), leur part a diminué dans le cadre du MIE II, principalement parce qu’ils ne sont plus éligibles à un financement au titre du MIE - Énergie à la suite de la révision du règlement RTE-E.
+[FR-294] Hydrogène
+[FR-295] Le MIE a soutenu 21 projets dans le domaine de l’hydrogène, tous destinés à des études, pour un montant de 258 millions d’EUR. La subvention la plus importante, d’un montant de 33 millions d’EUR, a été accordée au projet espagnol Hydrogen Backbone.
+[FR-296] Énergies renouvelables transfrontières
+[FR-297] Le MIE - Énergie soutient financièrement cinq projets transfrontières dans le domaine des énergies renouvelables, qui concernent huit États membres différents, et quatre autres projets qui n’ont pas le statut de CB RES concernant des études préparatoires. En 2024, un financement de 91 millions d’EUR avait été accordé à 14 projets, dont 12 études techniques et préparatoires et deux travaux. Les projets couvrent toute une série de technologies liées aux énergies renouvelables, telles que l’énergie éolienne en mer et terrestre ou l’énergie solaire photovoltaïque, et des applications énergétiques, telles que le chauffage urbain ou la production d’hydrogène renouvelable.
+[FR-298] Pour le MIE - Énergie, les éléments synergiques concernent principalement les infrastructures de transport, telles que les quais et les installations de chargement des navires. Compte tenu de la maturité croissante des catégories d’infrastructures énergétiques couvertes par le nouveau règlement RTE-E, notamment les réseaux intelligents d’électricité et d’hydrogène, de nouvelles synergies avec les volets «Transports» et «Numérique» sont attendues. Dans le secteur des énergies renouvelables transfrontières, les projets émergents se concentrent sur l’ensemble des chaînes de valeur de l’hydrogène, de la production à l’utilisation dans des secteurs tels que l’industrie et les transports.
+[FR-299] Numérique
+[FR-300] En abordant les projets d’intérêt commun et en mettant l’accent sur les interconnexions transfrontières, le MIE - Numérique sert de catalyseur pour l’écosystème de connectivité numérique à l’échelle de l’UE. À la suite des trois premiers appels, le MIE - Numérique finance actuellement 117 projets couvrant les principaux thèmes exposés ci-dessous, pour un budget total de plus de 640 millions d’EUR.
+[FR-301] Connectivité dorsale pour les passerelles numériques mondiales
+[FR-302] Le MIE - Numérique soutient le déploiement de nouveaux réseaux dorsaux ou la mise à niveau significative des réseaux existants, y compris les câbles sous-marins au sein des États membres et entre ceux-ci, ainsi qu’entre l’UE et les pays tiers. Depuis 2021, le MIE - Numérique apporte un soutien financier à 51 projets de passerelles numériques mondiales pour un montant total de 420 millions d’EUR.
+[FR-303] Ces projets contribuent de manière significative à renforcer les connexions mondiales entre l’Europe et l’Afrique (par exemple, les projets Medusa Africa ou Canalink-Maroc), le Moyen-Orient (par exemple, le projet BlueMed East) et l’Asie (connectivité arctique) et à consolider les connexions entre les États membres de la Méditerranée, de l’Atlantique, de la mer Baltique et de l’Europe continentale (y compris l’Europe centrale et orientale). Ces projets soutiennent également la connectivité dans les régions ultrapériphériques et les pays et territoires d’outre-mer de l’Europe, comme dans l’océan Pacifique (par exemple, le projet NUANUA), les Caraïbes (par exemple, le projet BCA), les îles Canaries (par exemple, le projet PENCAN-X) et la zone Açores-Madère (par exemple, le projet CAM Atlantique).
+[FR-304] Tous les bénéficiaires de ces subventions au titre du MIE sont des entités contrôlées par l’UE et les câbles qui seront déployés sont construits à l’aide d’une technologie sécurisée. En plus de garantir la transmission sécurisée de téraoctets de données par seconde, presque tous les câbles financés comprennent des technologies intelligentes, qui font office de grands capteurs géographiques pour surveiller les activités à proximité, agissant en tant que systèmes d’alerte précoce pour protéger l’infrastructure elle-même.
+[FR-305] Le deuxième programme de travail du MIE - Numérique pour la période 2024-2027 prévoit un montant supplémentaire de 542 millions d’EUR pour cofinancer des projets de connectivité dorsale. L’investissement total de l’UE dans ces infrastructures critiques au titre du cadre financier actuel s’élèvera à près de 1 milliard d’EUR.
+[FR-306] Îles Canaries
+[FR-307] Caraïbes
+[FR-308] Groenland
+[FR-309] Pays de l’UE Pays associés
+[FR-310] Travaux Non subventionné Études
+[FR-311] Pacifique Sud
+[FR-312] Afrique de l’Ouest
+[FR-313] Carte 2: Projets «Global Gateway» du MIE - Numérique
+[FR-314] Systèmes 5G dans les zones où se trouvent les acteurs socio-économiques
+[FR-315] Depuis 2021, le MIE - Numérique apporte un soutien financier d’un montant total de 128 millions d’EUR à 41 projets pour le déploiement et l’adoption rapides de la 5G pour les communautés intelligentes. Les projets financés intègrent l’infrastructure 5G avec l’informatique en nuage de périphérie, en mettant l’accent sur la 5G autonome, permettant des cas d’utilisation innovants tels que la chirurgie à distance, l’apprentissage par réalité virtuelle, la surveillance par drones, etc.
+[FR-316] Pays de l’UE Pays associés
+[FR-317] Carte 3: Projets 5G pour des communautés intelligentes
+[FR-318] Couverture 5G le long des grands corridors de transport
+[FR-319] Depuis 2021, le MIE - Numérique apporte un soutien financier à 25 projets (travaux et études) en faveur d’une couverture 5G ininterrompue le long des corridors de transport transfrontières, pour un montant total de 93 millions d’EUR. Douze de ces projets déploient des infrastructures 5G autonomes le long des corridors transfrontières du RTE-T, tels que des autoroutes, des chemins de fer ou des voies maritimes, garantissant ainsi une interopérabilité harmonieuse des systèmes 5G nationaux. Les infrastructures du corridor 5G permettront un large éventail de services de mobilité connectée et automatisée pour les véhicules, les conducteurs, les passagers et les autres acteurs concernés.
+[FR-320] Travaux Études Pays de l’UE Pays associés Connexion maritime
+[FR-321] Carte 4: Projets de couverture 5G le long des grands axes de transport
+[FR-322] Les projets de corridors 5G le long des principaux corridors RTE-T constituent un bon exemple de synergies entre les différents volets du MIE. Le MIE - Numérique soutient également le déploiement d’infrastructures numériques transfrontières i) afin d’accélérer la numérisation des secteurs de l’énergie et des transports en renforçant l’interopérabilité et la normalisation (plateformes numériques opérationnelles - PNO) et ii) afin de déclencher un cercle d’investissements vertueux de partenariat public-privé. L’appel de 2022 en faveur de PNO a permis de financer un projet de coordination et de soutien qui prépare le terrain pour un projet de travaux dans le cadre du deuxième programme de travail pluriannuel du MIE - Numérique pour la période 2024-2027.
+[FR-323] Au cours des dernières années, l’instrument MIE a démontré qu’il était capable de réagir à des difficultés et à des crises imprévues. Face à la guerre d’agression non provoquée menée par la Russie, l’Ukraine et la Moldavie ont demandé d’être formellement associées au programme MIE (accords signés le 9 mai et le 6 juin 2023). Ces accords permettent aux bénéficiaires de ces pays de participer de manière indépendante aux appels au titre du MIE et d’être observateurs dans les réunions du comité du MIE. L’UE a suspendu leurs contributions financières nationales aux programmes de l’UE aussi longtemps que ces deux pays connaîtront des difficultés financières causées par la guerre.
+[FR-324] Transports
+[FR-325] Après le début de l’invasion de l’Ukraine par la Russie en février 2022, la libération des fonds consacrés à la mobilité militaire a été accélérée autant que possible. La Commission a accéléré l’évaluation du premier appel à propositions pour la mobilité militaire en 2021 (qui était ouvert aux propositions jusqu’en janvier 2022), puis a immédiatement lancé le deuxième appel à propositions pour la mobilité militaire en mai 2022 (quatre mois plus tôt que prévu). Le budget restant a été concentré en début de période, le dernier appel à propositions ayant été lancé en mai 2023. Par conséquent, l’enveloppe de 1,7 milliard d’EUR consacrée à la mobilité militaire a été absorbée en deux ans et demi seulement. Au cours des trois appels à propositions, le taux de surparticipation n’a cessé d’augmenter, passant de 1,2 pour l’appel de 2021 à 4,7 lors du dernier appel de 2023, ce qui indique également une augmentation des besoins d’investissement pour les infrastructures à double usage.
+[FR-326] Surparticipation
+[FR-327] Financement du MIE
+[FR-328] Budget disponible
+[FR-329] Financement demandé
+[FR-330] Mai 2023-Sep 2023
+[FR-331] 3e appel MILMOB
+[FR-332] Mai 2022-Sep 2022
+[FR-333] 2e appel MILMOB
+[FR-334] Sep 2021-Jan 2022
+[FR-335] 1er appel MILMOB
+[FR-336] Le MIE - Transports a également fait preuve de souplesse en s’adaptant aux besoins critiques qui sont apparus aux frontières extérieures de l’UE avec l’Ukraine et la Moldavie. Le financement du MIE - Transports soutient l’initiative «corridors de solidarité» et contribue à la mise en place d’itinéraires alternatifs pour le transport de marchandises à destination et en provenance de l’Ukraine et de la Moldavie après le blocus des ports ukrainiens. Au total (à la suite des appels à propositions de 2022 et 2023), le MIE - Transports a fourni environ 1,5 milliard d’EUR de financement à des projets visant à améliorer les corridors de solidarité et à faire en sorte que l’Ukraine et la Moldavie soient mieux connectées avec leurs voisins membres de l’UE (Pologne, Slovaquie, Hongrie, Roumanie). Ces projets devraient renforcer les capacités et améliorer l’accès aux principaux points de passage frontaliers routiers et ferroviaires du RTE-T en élargissant et en modernisant les infrastructures et en améliorant les aires de stationnement, les installations de transbordement et les équipements. Le soutien à l’Ukraine comprend également des projets visant à développer l’écartement de voie standard européen (UIC) en Ukraine afin d’améliorer ses liaisons ferroviaires avec les États membres voisins. Les premiers résultats sont déjà visibles sur le terrain.
+[FR-337] Énergie
+[FR-338] La pandémie de COVID-19 et l’invasion de l’Ukraine par la Russie ont également eu des répercussions sur la mise en œuvre de projets énergétiques financés par le MIE, en raison de la forte hausse des prix de l’énergie, des augmentations significatives des coûts et des pénuries d’approvisionnement en composants pour les projets d’infrastructure. Cela a entraîné des retards dans certains projets, notamment en raison de la nécessité de mettre en œuvre d’autres solutions techniques et de fournir un financement supplémentaire.
+[FR-339] En mai 2022, en réaction à l’invasion russe, la Commission a adopté son plan REPowerEU, qui a conduit à l’adoption de plusieurs actes législatifs visant à réduire la dépendance à l’égard des combustibles fossiles russes, à diversifier les sources d’approvisionnement en gaz, à réduire la consommation d’énergie et à accélérer le déploiement des sources d’énergie renouvelables.
+[FR-340] Bien que l’actuel règlement MIE et le règlement RTE-E révisé soient entrés en vigueur avant le plan REPowerEU, ils sont alignés sur ses objectifs. Depuis 2013, les projets financés par le MIE - Énergie ont contribué à l’intégration du marché de l’énergie de l’UE en renforçant les connexions transfrontières et en améliorant la sécurité de l’approvisionnement. En 2021, 2022 et 2023, des subventions ont été octroyées pour des travaux dans le domaine du stockage de gaz qui répondront aux préoccupations relatives à la sécurité de l’approvisionnement en gaz en Europe du Sud-Est, qui est la région la plus directement touchée par les ruptures de l’approvisionnement russe.
+[FR-341] Le règlement RTE-E révisé exclut les catégories d’infrastructures de combustibles fossiles de l’éligibilité au statut de PIC et inclut de nouvelles catégories d’infrastructures qui sont essentielles pour la décarbonation, notamment les projets relatifs à l’hydrogène et les réseaux électriques en mer. Les projets transfrontières dans le domaine des énergies renouvelables contribuent au déploiement rentable de capacités supplémentaires en matière d’énergies renouvelables qui contribuent à réduire la dépendance de l’UE à l’égard des combustibles fossiles.
+[FR-342] Numérique
+[FR-343] Comme indiqué dans le champ d’application des projets d’intérêt commun dans le secteur numérique, le MIE peut contribuer à étendre et à renforcer la connectivité numérique entre l’UE et ses voisins. Le projet East West Gate (financé dans le cadre du deuxième appel à propositions) permettra la fourniture de services numériques à l’Ukraine et augmentera directement les possibilités et les capacités de communication tant avec l’Ukraine qu’entre les pays de l’UE.
+[FR-344] Dans le contexte de la guerre d’agression menée par la Russie contre l’Ukraine et des conflits et de l’instabilité au Moyen-Orient, il est devenu impératif d’accroître la résilience et la redondance de l’infrastructure numérique reliant l’Europe à l’Asie. Le MIE a déjà financé trois projets de déploiement de câbles dans la région arctique, à savoir Far North Fiber, Polar Connect et TUSASS CONNECT. Ces projets s’inscrivent dans le cadre de la vision de la connectivité arctique, qui aboutira à terme à une autre route entre l’Europe et l’Asie.
+[FR-345] Plusieurs projets financés au titre du MIE - Numérique renforcent la connectivité numérique dans toute l’Europe et avec les régions voisines, y compris l’Afrique du Nord et les pays d’Europe orientale (Ukraine et Moldavie), reflétant une stratégie géopolitique plus large visant à renforcer la résilience numérique de l’Europe, à favoriser l’intégration économique et à promouvoir la stabilité régionale. En étendant les réseaux à haute capacité et en alignant les normes numériques, le programme sert de contre-mesure aux influences extérieures, en établissant un contrôle sur les infrastructures numériques critiques.
+[FR-346] Le MIE - Numérique joue également un rôle important dans la création d’alternatives en matière de connectivité numérique, en renforçant la résilience des réseaux de communication et en explorant des voies permettant de contourner les goulets d’étranglement traditionnels surexploités tels que le canal de Suez.
+[FR-347] Dernier point, mais non des moindres, les exigences strictes d’éligibilité dans le cadre du MIE - Numérique, en ce qui concerne les promoteurs de projets et les équipements déployés, contribuent à la sécurité et à la fiabilité des infrastructures de communications numériques critiques financées.
+[FR-348] L’examen à mi-parcours du CFP actuel, conclu en 2024, n’a entraîné aucune modification du budget du MIE pour les trois secteurs. Toutefois, les différents programmes sectoriels ont encore connu des changements de leurs budgets par rapport aux montants de référence figurant dans la base juridique, comme décrit ci-dessous.
+[FR-349] Afin de rendre les fonds alloués au titre du MIE et les projets soutenus plus visibles et transparents, la CINEA a lancé un tableau de bord public en janvier 2023. Ce tableau de bord couvre tous les projets et programmes gérés par la CINEA, y compris ceux qu’elle gère pour le MIE - Transports et le MIE - Énergie. Cet outil permet à chacun de trouver des informations actualisées sur les projets, leur financement et leurs bénéficiaires, ainsi que des graphiques permettant de visualiser les données. La CINEA a également publié deux publications interactives présentant les réalisations du programme depuis 2014, l’une pour le MIE - Transports et l’autre pour le MIE - Énergie, ainsi qu’une publication consacrée à la Synchronisation de la Baltique.
+[FR-350] De plus amples informations sur l’exécution budgétaire du MIE sont également disponibles sur le portail de la Commission consacré à la performance. Ces informations se fondent sur les fiches de performance du programme présentées chaque année par chaque programme.
+[FR-351] Les premières conventions de subvention au titre de ce CFP ont été signées en 2022 après le premier appel au titre du MIE - Transports lancé en 2021. Étant donné que les projets d’études ont une durée de deux à trois ans et que les projets de construction ont une durée de quatre à cinq ans, la plupart des projets relevant du MIE - Transports en sont encore à leurs débuts. Plus de 600 projets sont en cours. Seuls quelques petits projets (23) sont déjà terminés (par exemple, des infrastructures pour carburants alternatifs, des aires de stationnement sûres et sécurisées). Jusqu’à présent, les projets progressent comme prévu et conformément à leurs conventions de subvention respectives. D’éventuels retards ne pourraient apparaître que dans les années à venir.
+[FR-352] Énergie
+[FR-353] Les crédits d’engagement du MIE - Énergie pour la période 2021-2023 s’élevaient initialement à 2 397 millions d’EUR, dont 5,9 millions d’EUR de recettes affectées provenant des ordres de recouvrement de 2021 du précédent MIE 2014-2020.
+[FR-354] Les subventions octroyées sur la base des appels à propositions pour les projets PIC et CB RES au cours de la période 2021-2024 se sont élevées à 3 542 millions d’EUR, les appels CB RES de 2024 étant toujours en cours.
+[FR-355] Un montant de 430 millions d’EUR a été transféré des crédits d’engagement du MIE - Énergie pour l’année 2023 au MIE - Transports. Cela montre que le budget du MIE est utilisé de la manière la plus efficace entre les trois secteurs. En 2023, le MIE - Énergie disposait encore d’un portefeuille limité de projets qui avaient bénéficié d’un financement et certains d’entre eux avaient connu des retards de mise en œuvre. Dans le même temps, le MIE - Transports a concentré son budget en début de période et a pu utiliser le budget transféré dans le cadre des appels à propositions lancés en 2023 au titre du MIE - Transports.
+[FR-356] Le budget transféré sera restitué au MIE - Énergie à partir de 2025 et devrait être engagé dans les années à venir, étant donné que d’importants besoins d’investissement sont attendus dans les nouvelles catégories d’infrastructures énergétiques (notamment les réseaux en mer et l’hydrogène). Les résultats de l’appel 2024 pour les PIC et les PIM au titre du MIE le confirment: les subventions octroyées s’élèvent au total à 1 250 millions d’EUR, et les projets relatifs aux réseaux en mer et à l’hydrogène sont au cœur de 24 des 41 propositions sélectionnées (pour un montant de 947 millions d’EUR, soit 76 % du financement alloué).
+[FR-357] Numérique
+[FR-358] 150 millions d’EUR du montant de référence inscrit dans la base juridique du MIE - Numérique ont été transférés au règlement sur les semi-conducteurs et 110 millions d’EUR du montant de référence ont été transférés à l’initiative «Infrastructures pour la résilience, l’interconnexion et la sécurité par satellite» (IRIS2) (pour la période 2024-2027).
+[FR-359] Le lancement de la mise en œuvre du MIE - Numérique a été quelque peu retardé, en raison de certains retards dans l’adoption, de la nouveauté du programme et du caractère innovant de certains thèmes (par exemple, la 5G pour la mobilité connectée et automatisée). En conséquence, les projets de l’appel 1 ont débuté en janvier 2023, les projets de l’appel 2 ont débuté début 2024, les projets de l’appel 3 ont débuté début 2025 et les projets de l’appel 4 devraient commencer début 2026.
+[FR-360] Les trois appels au titre du programme de travail 2021-2023 suivaient le calendrier de planification «un par an», avec de très bons engagements budgétaires globaux conformes aux dotations financières, en particulier pour les projets de câbles sous-marins présentés dans le cadre de l’appel visant à soutenir les passerelles numériques mondiales.
+[FR-361] Si les premiers résultats des projets ne seront disponibles qu’à partir de 2025, le portefeuille actuel de projets peut être considéré comme étant sur la bonne voie. Après les trois appels initiaux, le MIE - Numérique finance actuellement 117 projets couvrant ses principaux thèmes, pour un budget total supérieur à 640 millions d’EUR.
+[FR-362] La totalité du budget au titre du MIE - Transports sera engagée en 2025 et aucun autre appel n’est prévu au titre du CFP actuel, sauf en cas de réinjection («reflow») de certains fonds non utilisés par les projets.
+[FR-363] Les projets sélectionnés dans le cadre des appels au titre du MIE - Transports présentent tous une forte valeur ajoutée européenne et devraient contribuer à l’achèvement du réseau RTE-T. Dans le même temps, les besoins d’investissement pour le réseau RTE-T restent élevés. Selon le document de prise de position des coordinateurs RTE-T d’avril 2024, l’investissement total nécessaire pour achever le réseau central et le réseau central étendu du RTE-T s’élève à 845 milliards d’EUR au cours des quinze prochaines années. Ce nombre tient compte de toutes les nouvelles exigences ajoutées lors de la révision du règlement RTE-T. Pour les seuls projets présentant la plus forte valeur ajoutée européenne, le montant restant à investir est estimé à environ 210 milliards d’EUR.
+[FR-364] Le contexte géopolitique actuel nous oblige à investir le plus rapidement possible dans des projets de mobilité militaire qui augmentent la capacité de mouvements à grande échelle de troupes et de matériel lourd à bref délai. Ces projets devraient être mis en œuvre de manière coordonnée entre les États membres afin de permettre une mobilité transfrontière fluide.
+[FR-365] En ce qui concerne le MIE - Énergie, la Commission continuera d’organiser des appels à propositions visant à soutenir les PIC et les PIM, ainsi que les projets transfrontières dans le domaine des énergies renouvelables jusqu’en 2027, et l’intégralité du budget devrait être engagée d’ici la fin du programme. La forte valeur ajoutée européenne des projets relevant du MIE - Énergie provient de leurs contributions à l’intégration des marchés intérieurs de l’énergie, à la sécurité de l’approvisionnement énergétique et à la décarbonation du système énergétique.
+[FR-366] Selon une étude des besoins d’investissement publiée en janvier 2025, les besoins d’investissement pour les projets transfrontières d’électricité et les connexions en mer s’élèveront à eux seuls à 130 milliards d’EUR sur la période 2024-2040. Les projets de coopération transfrontière dans le domaine des énergies renouvelables (projets «CB RES») sont cruciaux pour tirer parti des asymétries du potentiel de production et de demande et sont déjà essentiels pour les États membres dans lesquels toutes les possibilités de déploiement ciblé sur le plan national ont été épuisées. Le soutien de l’UE est essentiel pour faciliter de tels projets, qui demandent des dépenses en capital élevées et présentent un niveau plus élevé de complexité et de risques, par exemple en raison de la difficulté pour les États membres de s’entendre sur le partage des coûts et des avantages.
+[FR-367] Le deuxième programme de travail du MIE - Numérique (2024-2027) s’appuie sur les résultats et les enseignements tirés de la mise en œuvre du premier programme de travail (2021-2023) et sur l’évolution des priorités stratégiques dans le domaine des infrastructures de connectivité numérique. Le MIE - Numérique continuera de soutenir la connectivité dorsale et les thèmes de la 5G susmentionnés, avec quelques adaptations pour les appels liés à la 5G, qui sont désormais intégrés dans des «projets pilotes à grande échelle pour la 5G» (à commencer par l’appel 4, ouvert le 22 octobre 2024).
+[FR-368] La répartition prévue du budget de 865 millions d’EUR disponible pour la période 2024-2027 donne la priorité à l’augmentation de la capacité, de la résilience et de la sécurité de la connectivité transfrontière de l’UE, avec un financement de 542 millions d’EUR pour les passerelles ou câbles sous-marins mondiaux. Une autre priorité consiste à poursuivre le déploiement d’une connectivité de pointe pour des applications avancées et innovantes, avec 205 millions d’EUR pour les projets pilotes 5G. Un montant de 90 millions d’EUR a été affecté au déploiement de liaisons transfrontières de communication quantique entre les États membres.
+[FR-369] Les travaux relatifs à l’évaluation intermédiaire du MIE pour la période 2021-2027 sont en cours, afin d’analyser le programme du MIE de manière plus approfondie. Une étude d’appui a fait l’objet d’un appel d’offres et, en novembre 2024, la Commission a publié le «cadre de suivi et d’évaluation» [SWD(2024) 276].

@@ -1,0 +1,643 @@
+# RELEASE celex_52025XX04091
+
+## EN  http://publications.europa.eu/resource/cellar/309c93bc-6370-11f0-bf4e-01aa75ed71a1
+TITLE: Activity report of the Supervisory Committee of OLAF – 2024
+[EN-00] (heading) ACTIVITY REPORT OF THE SUPERVISORY COMMITTEE OF OLAF – 2024
+[EN-01] (heading) Committee members
+[EN-02] Mr Angelo Maria Quaglini
+[EN-03] Chair of the Supervisory Committee of OLAF
+[EN-04] Committee member since 23 September 2022
+[EN-05] Judge of the Court of Auditors, Italy.
+[EN-06] Mr Dušan Sterle
+[EN-07] Committee member since 28 March 2022
+[EN-08] Minister Counsellor, Ministry of Foreign and European Affairs, Slovenia.
+[EN-09] Former Director of the Budget Supervision Office of the Republic of Slovenia, Ministry of Finance, Slovenia.
+[EN-10] Ms Marita Salgrāve
+[EN-11] Committee member since 23 September 2022
+[EN-12] Manager, INTOSAI IDI, Professional and Relevant Supreme Audit Institutions.
+[EN-13] Former Council Member and Audit Director, Supreme Audit Institution, Latvia.
+[EN-14] Former Executive Director of the Central Finance and Contracting Agency, Ministry of Finance, Latvia.
+[EN-15] Ms Teresa Anjinho
+[EN-16] Committee member from 23 September 2022 to 7 February 2025
+[EN-17] Former Deputy Ombudsman and Independent Human Rights Expert, Portugal.
+[EN-18] Mr Thierry Cretin
+[EN-19] Committee member from 9 September 2022 to 22 July 2024
+[EN-20] Former French member of the judiciary (investigating judge, deputy public prosecutor, chief prosecutor). Former director of both DG Justice and Consumers and DG Migration and Home Affairs of the European Commission.
+[EN-21] (heading) Foreword
+[EN-22] The year 2024 was a highly productive year for the Supervisory Committee of the European Anti-Fraud Office (OLAF). The Committee addressed four detailed opinions to the Director-General of OLAF, including two opinions on OLAF’s powers to carry out internal investigations. The Committee was also consulted and made its observations on a revised draft of OLAF’s Guidelines on Investigation Procedures (GIPs), as required by Article 17(8) of the Regulation (EU, Euratom) No 883/2013 (OLAF Regulation). The Committee was able to perform its monitoring tasks with a high degree of efficiency and dedication.
+[EN-23] In February 2024, the Committee issued its first opinion on OLAF’s complementary investigations. The opinion focused on complementary investigations carried out by OLAF since June 2021, when the European Public Prosecutor’s Office (EPPO) became operational. It was intended to provide a better understanding of how OLAF’s cooperation with the EPPO is developing. In its conclusions, the Committee commended both the EPPO and OLAF for their genuine efforts to make this new mechanism a success in the fight against fraud. The Committee issued two recommendations to OLAF on making its cooperation and exchanges with the EPPO more transparent and strengthening relevant good administrative practice. Given the evolving nature of complementary investigations, the Committee also monitored 52 complementary OLAF investigations conducted in 2024 and how its recommendations had been implemented. This annual report provides further insights into the conduct of such investigations and their role as an essential tool in the cooperation between the two main pillars of the EU’s anti-fraud architecture, OLAF and the EPPO.
+[EN-24] In May 2024, the Committee adopted an opinion on OLAF’s preliminary draft budget for 2025. In this opinion, it was noted that OLAF’s preliminary budget for 2025 had increased by 5 % compared to 2024. The Committee concluded that the proposed increases in certain single budget lines were justified and in line with the Commission’s guidelines for drawing up its draft budget for 2025. The Committee also emphasised the importance of maintaining OLAF’s capacity for on-the-spot inspections and its information and communication technology budget. The opinion also highlighted the need for sufficient human resources and welcomed the additional resources allocated for OLAF’s role under the Ukraine facility.
+[EN-25] Two other opinions addressed legal issues around OLAF’s investigative competence. In Opinion No 4/2024 the Committee examined whether OLAF has the power to investigate MEPs and members of institutions, bodies, offices and agencies (IBOAs) for serious offences related to the discharge of their professional duties, even when the offences do not appear to affect the financial interests of the EU. The Committee concluded that the Dalli judgment had established that OLAF does have competence to conduct this kind of internal investigations and that this competence stems directly from Article 1(4) of the OLAF Regulation. The Committee considered that the forthcoming revision of the OLAF Regulation would be an opportune moment to fully align Article 1(4) of the Regulation with the Court’s judgment in the Dalli case. This would provide greater clarity and remove doubts as to OLAF’s competence to conduct internal investigations into members of IBOAs that do not affect the EU’s financial interests.
+[EN-26] The second opinion, which was formally adopted in January 2025, focused on OLAF’s role and powers in investigating inappropriate behaviour and harassment within IBOAs. The Committee examined 20 harassment cases which OLAF had dismissed (investigations not opened) over the last five years (2018-2023) as well as 9 investigations into harassment which were completed during the same period. The aim of the opinion was to assess whether OLAF was the right body to conduct such investigations and the ‘added value’ that OLAF’s interventions provide.
+[EN-27] The Committee continued and completed the analysis of the draft GIPs. The Committee formally adopted its opinion in November 2024. In the Committee’s view, the revision of the GIPs is a very important task for OLAF as it should lead to the adoption of updated, detailed, clear and comprehensive guidelines. The Committee’s recommendations focused on ensuring the following principles are complied with: (i) reasonable time and continuous conduct of investigations; (ii) a clear decision-making process; (iii) the application of procedural guarantees; (iv) transparency; and (v) equal treatment of individuals during investigations. The Committee thanks OLAF for the constructive and transparent dialogue. However, it is concerned by the announcement in early 2025 that the adoption of the final version of the GIPs had been postponed. The Committee deems this delay unjustified, given the significant progress already achieved by OLAF and the considerable time and effort already invested, by OLAF and all stakeholders who have contributed valuable input to the revision.
+[EN-28] The Committee continued to monitor the duration of OLAF investigation, the results of which are included in this annual report.
+[EN-29] It should also be noted that in July 2024, a member of the Committee resigned, and the Committee continued its activity with four members until December 2024.
+[EN-30] As a final remark, I would like, on behalf of the members, to thank the Director-General of OLAF for his open and constructive approach and exchanges with the Committee, and also to acknowledge the valuable support that the members of the Secretariat, acting under the management of its head, provided to the Committee.
+[EN-31] (heading) Table of Contents
+[EN-32] (heading) 1. The Committee in a nutshell
+[EN-33] 1.
+[EN-34] 2.
+[EN-35] 3.
+[EN-36] 4.
+[EN-37] 5.
+[EN-38] (i)
+[EN-39] there is no external interference in OLAF’s investigative function;
+[EN-40] (ii)
+[EN-41] all relevant decisions of the Director-General are adopted according to the principles of legality and impartiality and comply with the Charter of Fundamental Rights of the European Union and the procedural guarantees (5).
+[EN-42] 6.
+[EN-43] (heading) 2. Monitoring activities
+[EN-44] 7.
+[EN-45] (heading) 2.1 Opinion 1/2024 on OLAF and EPPO complementary investigations and the annual follow-up exercise
+[EN-46] 8.
+[EN-47] 9.
+[EN-48] 10.
+[EN-49] 11.
+[EN-50] (heading) OLAF’s complementary investigations in 2024
+[EN-51] 12.
+[EN-52] 13.
+[EN-53] (heading) Analysis
+[EN-54] 14.
+[EN-55] 15.
+[EN-56] 16.
+[EN-57] 17.
+[EN-58] (heading) First recommendation: use of forms
+[EN-59] 18.
+[EN-60] 19.
+[EN-61] 20.
+[EN-62] (heading) Second recommendation: follow-up on this procedure in GIPs
+[EN-63] 21.
+[EN-64] 22.
+[EN-65] Duration
+[EN-66] 23.
+[EN-67] 24.
+[EN-68] 25.
+[EN-69] 26.
+[EN-70] 27.
+[EN-71] (heading) 2.2 Monitoring OLAF’s budget and resources: Opinion No 2/2024 – OLAF’s preliminary draft budget for 2025
+[EN-72] 28.
+[EN-73] 29.
+[EN-74] 30.
+[EN-75] 31.
+[EN-76] 32.
+[EN-77] 33.
+[EN-78] 34.
+[EN-79] (heading) 2.3 Opinion 3/2024 – OLAF’s Guidelines on Investigation Procedures (GIPs)
+[EN-80] 35.
+[EN-81] 36.
+[EN-82] 37.
+[EN-83] 38.
+[EN-84] 39.
+[EN-85] 40.
+[EN-86] 41.
+[EN-87] 42.
+[EN-88] (i)
+[EN-89] Duration of investigations. The Committee addressed various aspects, including: investigation planning; unjustified periods of inactivity; continuous conduct of investigations; mechanisms to scrutinise the duration of investigations; obligation to report to the Committee; and a reasonable period for investigation, which should be proportionate to the complexity and the circumstances of the case;
+[EN-90] (ii)
+[EN-91] Independence of the OLAF Director-General and the decision-making process. The recommendations were concerned with structuring the rules and describing the principles governing transparency, documentation, consultation and collaboration throughout the decision-making process, with specific attention paid to the delegation of powers and hierarchical responsibilities;
+[EN-92] (iii)
+[EN-93] Scope of investigations, in the light of the right of defence and the decision-making process. The recommendations mainly address the need to justify any change in the scope of an investigation and to subject any change in scope to the same rules of evaluation as those required for the opening of an investigation;
+[EN-94] (iv)
+[EN-95] Notion of ‘sufficient suspicion’ to open an investigation, with specific attention paid to the various sources of incoming information and to the activities during the selection process;
+[EN-96] (v)
+[EN-97] Principle of equal treatment in the conduct of the investigation. This is mainly to incorporate the principle of thorough investigation into the GIPs and to address the issue of the criteria used to determine whether a person can be considered a ‘person concerned’;
+[EN-98] (vi)
+[EN-99] Respect for everyone’s ‘private life’ and ‘telephone conversations’;
+[EN-100] (vii)
+[EN-101] Right to legal certainty, with particular emphasis on the classification of investigations and cases;
+[EN-102] (viii)
+[EN-103] Internal advisory and control procedure and the need to strengthen it.
+[EN-104] 43.
+[EN-105] 44.
+[EN-106] 45.
+[EN-107] 46.
+[EN-108] 47.
+[EN-109] 48.
+[EN-110] (heading) 2.4 Opinion No 4/2024 - OLAF’s power to conduct internal investigations: the case of members of EU institutions
+[EN-111] 49.
+[EN-112] 50.
+[EN-113] (heading) OLAF’s powers to carry out internal investigations for non-PIF-related matters
+[EN-114] 51.
+[EN-115] 52.
+[EN-116] 53.
+[EN-117] (heading) Code of Conduct for Members of the European Parliament
+[EN-118] 54.
+[EN-119] 55.
+[EN-120] 56.
+[EN-121] 57.
+[EN-122] (heading) The Statute and Protocol No 7 on the privileges and immunities of the European Union (25)
+[EN-123] 58.
+[EN-124] 59.
+[EN-125] (heading) Interinstitutional Agreement of 1999 and Decisions taken by each institution, body, office or agency of the EU on OLAF’s internal investigations
+[EN-126] 60.
+[EN-127] 61.
+[EN-128] 62.
+[EN-129] 63.
+[EN-130] (heading) 2.5 Draft Opinion on OLAF’s internal investigations of harassment within the EU institutions, bodies, offices and agencies (IBOAs)
+[EN-131] 64.
+[EN-132] 65.
+[EN-133] 66.
+[EN-134] 67.
+[EN-135] 68.
+[EN-136] 69.
+[EN-137] 70.
+[EN-138] 71.
+[EN-139] 72.
+[EN-140] 73.
+[EN-141] (heading) 2.6 Monitoring the duration of OLAF’s investigations
+[EN-142] 74.
+[EN-143] 75.
+[EN-144] 76.
+[EN-145] 77.
+[EN-146] 78.
+[EN-147] (heading) 2.6.1 Reports of investigations lasting over 12 months received by the Committee in 2024
+[EN-148] 79.
+[EN-149] 80.
+[EN-150] (heading) Figure 1: 333 lengthy cases reported in 2024
+[EN-151] (heading) Figure 2: Sectoral breakdown of lengthy cases reported in 2024
+[EN-152] (heading) 2.6.2 Monitoring of OLAF investigations lasting more than 36 months in 2024
+[EN-153] 81.
+[EN-154] 82.
+[EN-155] 83.
+[EN-156] Continuity of investigative activities. The intensity of investigative activities was carefully reviewed throughout the duration of each case. The Committee verified the reasons provided by OLAF in its 12-month reports against the case files and analysed the continuity of activities between the reporting periods. Particular attention was given to any breaks in investigative activities lasting longer than three months. Justifications were looked for in the case file (either explicitly stated or otherwise inferable) (33). The Committee also focused on the OLAF Review Team’s assessment of the continuity of investigations (34).
+[EN-157] Investigation planning and operational prioritisation. The Committee reviewed OLAF’s internal practice for managing the duration of investigations, with particular emphasis on planning and operational prioritisation. The Committee assessed whether a consistent and uniform approach was adopted across all OLAF units (35). The Committee also considered whether investigations exceeding 36 months were given operational priority by OLAF’s management, with the clear objective of expediting their completion (36).
+[EN-158] Proportionality and effectiveness. The Committee also conducted a preliminary assessment of the proportionality of the duration of each investigation, evaluating whether the duration was justified based on the circumstances of the case. Furthermore, the Supervisory Committee assessed whether the remedial measures proposed were meaningful and apt in addressing the reasons for non-completion.
+[EN-159] 84.
+[EN-160] (heading) Reporting
+[EN-161] 85.
+[EN-162] 86.
+[EN-163] 87.
+[EN-164] (heading) Continuity of investigations
+[EN-165] (heading) a. Breaks in investigative activities
+[EN-166] 88.
+[EN-167] 89.
+[EN-168] 90.
+[EN-169] 91.
+[EN-170] 92.
+[EN-171] (heading) b. Opinions of the Review Team
+[EN-172] 93.
+[EN-173] 94.
+[EN-174] (heading) Investigation planning and prioritisation
+[EN-175] 95.
+[EN-176] 96.
+[EN-177] 97.
+[EN-178] 98.
+[EN-179] 99.
+[EN-180] 100.
+[EN-181] 101.
+[EN-182] (heading) 2.7 Committee monitoring of individual complaints submitted to OLAF
+[EN-183] 102.
+[EN-184] 103.
+[EN-185] 104.
+[EN-186] 105.
+[EN-187] (heading) 3. Cooperation
+[EN-188] (heading) 3.1 Cooperation with OLAF
+[EN-189] 106.
+[EN-190] 107.
+[EN-191] 108.
+[EN-192] (heading) 3.2 Relations with stakeholders
+[EN-193] 109.
+[EN-194] 110.
+[EN-195] 111.
+[EN-196] (heading) 4. Administration and resources
+[EN-197] (heading) 4.1 Supervisory Committee working methods
+[EN-198] 112.
+[EN-199] 113.
+[EN-200] (heading) 4.2 The Secretariat
+[EN-201] 114.
+[EN-202] 115.
+[EN-203] 116.
+[EN-204] 117.
+[EN-205] 118.
+[EN-206] (heading) 4.3 Budget matters
+[EN-207] 119.
+[EN-208] 120.
+[EN-209] ELI: http://data.europa.eu/eli/C/2025/4091/oj
+[EN-210] ISSN 1977-091X (electronic edition)
+
+## DE  http://publications.europa.eu/resource/cellar/309c93bc-6370-11f0-bf4e-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) TÄTIGKEITSBERICHT DES ÜBERWACHUNGSAUSSCHUSSES DES OLAF — 2024
+[DE-01] (heading) Ausschussmitglieder
+[DE-02] Angelo Maria Quaglini
+[DE-03] Vorsitzender des OLAF-Überwachungsausschusses
+[DE-04] Ausschussmitglied seit dem 23. September 2022
+[DE-05] Richter am Rechnungshof, Italien.
+[DE-06] Dušan Sterle
+[DE-07] Ausschussmitglied seit dem 28. März 2022
+[DE-08] Gesandter-Botschaftsrat, Ministerium für auswärtige und europäische Angelegenheiten, Slowenien.
+[DE-09] Vormaliger Direktor der Haushaltskontrollbehörde der Republik Slowenien, Finanzministerium, Slowenien.
+[DE-10] Marita Salgrāve
+[DE-11] Ausschussmitglied seit dem 23. September 2022
+[DE-12] Leiterin, INTOSAI IDI, professionelle und einschlägige Oberste Rechnungskontrollbehörden.
+[DE-13] Vormaliges Ratsmitglied und Rechnungsprüfungsleiterin, Oberste Rechnungskontrollbehörde, Lettland.
+[DE-14] Vormalige Exekutivdirektorin der Zentralen Finanzierungs- und Vergabeagentur, Finanzministerium, Lettland.
+[DE-15] Teresa Anjinho
+[DE-16] Ausschussmitglied vom 23. September 2022 bis zum 7. Februar 2025
+[DE-17] Vormalige stellvertretende Ombudsfrau und unabhängige Menschenrechtsexpertin, Portugal.
+[DE-18] Thierry Cretin
+[DE-19] Ausschussmitglied vom 9. September 2022 bis zum 22. Juli 2024
+[DE-20] Vormaliges französisches Mitglied aus dem Richterstand (Ermittlungsrichter, Staatsanwaltssubstitut, Oberstaatsanwalt). Vormaliger Direktor der GD Justiz und Verbraucher sowie der GD Migration und Inneres der Europäischen Kommission.
+[DE-21] (heading) Vorwort
+[DE-22] 2024 war für den Überwachungsausschuss des Europäischen Amtes für Betrugsbekämpfung (OLAF) ein sehr produktives Jahr. Der Ausschuss richtete vier ausführliche Stellungnahmen an den Generaldirektor des OLAF, darunter zwei Stellungnahmen zu den Befugnissen des OLAF zur Durchführung interner Untersuchungen. Der Ausschuss wurde außerdem zu einem überarbeiteten Entwurf der OLAF-Leitlinien für Untersuchungsverfahren konsultiert und legte hierzu seine Stellungnahme vor, wie in Artikel 17 Absatz 8 der Verordnung (EU, Euratom) Nr. 883/2013 (OLAF-Verordnung) festgelegt. Der Ausschuss konnte seine Überwachungsaufgaben mit einem hohen Maß an Effizienz und Einsatz durchführen.
+[DE-23] Im Februar 2024 gab der Ausschuss seine erste Stellungnahme zu den ergänzenden Untersuchungen des OLAF ab. Der Schwerpunkt der Stellungnahme lag auf ergänzenden Untersuchungen, die das OLAF seit Juni 2021, als die Europäische Staatsanwaltschaft (EUStA) ihre Tätigkeit aufnahm, durchgeführt hat. Sie sollte zu einem besseren Verständnis der Entwicklung der Zusammenarbeit des OLAF mit der EUStA führen. In seinen Schlussfolgerungen lobte der Ausschuss sowohl die EUStA als auch das OLAF für ihre ernsthaften Bemühungen, mit diesem neuen Mechanismus Erfolge bei der Betrugsbekämpfung zu erzielen. Der Ausschuss richtete zwei Empfehlungen an das OLAF, und zwar dahin gehend, dass dieses seine Zusammenarbeit und seinen Austausch mit der EUStA transparenter gestalten und die einschlägige gute Verwaltungspraxis stärken solle. Angesichts der Weiterentwicklung der ergänzenden Untersuchungen überwachte der Ausschuss auch 52 ergänzende OLAF-Untersuchungen, die 2024 durchgeführt wurden, und prüfte, wie seine Empfehlungen umgesetzt wurden. Dieser Jahresbericht bietet weitere Einblicke in die Durchführung solcher Untersuchungen und ihre Rolle als wesentliches Instrument für die Zusammenarbeit zwischen den beiden Hauptsäulen der Betrugsbekämpfungsarchitektur der EU, dem OLAF und der EUStA.
+[DE-24] Im Mai 2024 nahm der Ausschuss eine Stellungnahme zum Haushaltsplanvorentwurf des OLAF für 2025 an. In dieser Stellungnahme wurde festgehalten, dass der vorläufige Haushaltsplan des OLAF für 2025 gegenüber 2024 um 5 % gestiegen ist. Der Ausschuss kam zu dem Schluss, dass die vorgeschlagenen Aufstockungen bei bestimmten einzelnen Haushaltslinien gerechtfertigt sind und mit den Leitlinien der Kommission für die Aufstellung des Entwurfs des Haushaltsplans für 2025 im Einklang stehen. Der Ausschuss betonte ferner, wie wichtig es ist, die Kapazitäten des OLAF für Vor-Ort-Kontrollen und seinen Haushalt für Informations- und Kommunikationstechnologie aufrechtzuerhalten. In der Stellungnahme wurde auch auf die Notwendigkeit ausreichender personeller Ressourcen hingewiesen und wurde es begrüßt, dass dem OLAF im Rahmen der Ukraine-Fazilität zusätzliche Mittel zugewiesen werden.
+[DE-25] In zwei weiteren Stellungnahmen ging es um rechtliche Fragen im Zusammenhang mit der Untersuchungsbefugnis des OLAF. In seiner Stellungnahme Nr. 4/2024 prüfte der Ausschuss, ob das OLAF befugt ist, MdEP und Mitglieder von Organen, Einrichtungen und sonstigen Stellen wegen schwerer Straftaten im Zusammenhang mit der Erfüllung ihrer beruflichen Pflichten zu untersuchen, auch wenn die Straftaten nicht die finanziellen Interessen der EU zu beeinträchtigen scheinen. Der Ausschuss kam zu dem Schluss, dass mit dem Dalli-Urteil festgestellt wurde, dass das OLAF für interne Untersuchungen dieser Art zuständig ist und dass sich diese Zuständigkeit unmittelbar aus Artikel 1 Absatz 4 der OLAF-Verordnung ergibt. Der Ausschuss war der Auffassung, dass die bevorstehende Überarbeitung der OLAF-Verordnung ein geeigneter Zeitpunkt wäre, um Artikel 1 Absatz 4 der OLAF-Verordnung vollständig mit dem Urteil des Gerichtshofs in der Rechtssache Dalli in Einklang zu bringen. Dies würde größere Klarheit schaffen und Zweifel an der Zuständigkeit des OLAF für die Durchführung interner Untersuchungen gegen Mitglieder von Organen, Einrichtungen und sonstigen Stellen in Fällen ausräumen, in denen die finanziellen Interessen der EU nicht beeinträchtigt sind.
+[DE-26] Bei der zweiten Stellungnahme, die im Januar 2025 förmlich angenommen wurde, lag der Schwerpunkt auf der Rolle und den Befugnissen des OLAF bei der Untersuchung von unangemessenem Verhalten und Belästigung innerhalb der Organe, Einrichtungen und sonstigen Stellen. Der Ausschuss prüfte 20 Fälle von Belästigung, die das OLAF in den letzten fünf Jahren (2018-2023) nicht angenommen hatte (keine Untersuchung eingeleitet), sowie neun Untersuchungen zu Belästigung, die im selben Zeitraum abgeschlossen wurden. Zweck der Stellungnahme war es, zu beurteilen, ob das OLAF die richtige Stelle für die Durchführung solcher Untersuchungen ist und welchen „Mehrwert“ Maßnahmen des OLAF bieten.
+[DE-27] Der Ausschuss setzte die Analyse der Entwürfe der Leitlinien für Untersuchungsverfahren fort und schloss sie ab. Der Ausschuss hat seine Stellungnahme im November 2024 förmlich angenommen. Nach Ansicht des Ausschusses ist die Überarbeitung der Leitlinien für Untersuchungsverfahren eine sehr wichtige Aufgabe in Bezug auf das OLAF, da dadurch die Leitlinien aktualisiert, klargestellt sowie klarer und umfassender formuliert werden sollen. Der Schwerpunkt der Empfehlungen des Ausschusses lag auf der Einhaltung der folgenden Grundsätze: i) angemessene Dauer und kontinuierliche Durchführung von Untersuchungen, ii) klare Beschlussfassungsverfahren, iii) Anwendung der Verfahrensgarantien, iv) Transparenz, v) Gleichbehandlung der Einzelpersonen während der Ermittlungen. Der Ausschuss dankt dem OLAF für die konstruktiven und transparenten Gespräche. Bedenken hat er jedoch bezüglich der Ankündigung Anfang 2025, dass die Annahme der endgültigen Fassung der Leitlinien für Untersuchungsverfahren verschoben wurde. Der Ausschuss hält diese Verzögerung angesichts der erheblichen Fortschritte, die das OLAF bereits erzielt hat, sowie der beträchtlichen Zeit und Anstrengungen, die das OLAF und alle Interessenträger, die wertvolle Beiträge zu der Überarbeitung geleistet haben, bereits investiert haben, für nicht gerechtfertigt.
+[DE-28] Der Ausschuss überwachte weiterhin die Dauer der OLAF-Untersuchung, deren Ergebnisse in diesem Jahresbericht enthalten sind.
+[DE-29] Es ist auch festzuhalten, dass ein Ausschussmitglied im Juli 2024 zurückgetreten ist und der Ausschuss seine Tätigkeit mit vier Mitgliedern bis Dezember 2024 fortgesetzt hat.
+[DE-30] Abschließend möchte ich dem Generaldirektor des OLAF im Namen der Mitglieder für seine offene und konstruktive Haltung und den Austausch mit dem Ausschuss danken und auch die wertvolle Unterstützung würdigen, die die Mitglieder des Sekretariats unter der Leitung seines Direktors dem Ausschuss geleistet haben.
+[DE-31] (heading) Inhalt
+[DE-32] (heading) 1. Der Ausschuss im Überblick
+[DE-33] 1.
+[DE-34] 2.
+[DE-35] 3.
+[DE-36] 4.
+[DE-37] 5.
+[DE-38] (i)
+[DE-39] dass keine Einflussnahme von außen in die Untersuchungstätigkeit des OLAF besteht und
+[DE-40] (ii)
+[DE-41] dass alle einschlägigen Beschlüsse des Generaldirektors nach den Grundsätzen der Rechtmäßigkeit und Unparteilichkeit gefasst werden und mit der Charta der Grundrechte der Europäischen Union und den Verfahrensgarantien im Einklang stehen (5).
+[DE-42] 6.
+[DE-43] (heading) 2. Überwachungstätigkeiten
+[DE-44] 7.
+[DE-45] (heading) 2.1 Stellungnahme 1/2024 zu ergänzenden Untersuchungen des OLAF und der EUStA und die jährlichen Folgemaßnahmen
+[DE-46] 8.
+[DE-47] 9.
+[DE-48] 10.
+[DE-49] 11.
+[DE-50] (heading) Ergänzende Untersuchungen des OLAF im Jahr 2024
+[DE-51] 12.
+[DE-52] 13.
+[DE-53] (heading) Analyse
+[DE-54] 14.
+[DE-55] 15.
+[DE-56] 16.
+[DE-57] 17.
+[DE-58] (heading) Erste Empfehlung: Verwendung von Formularen
+[DE-59] 18.
+[DE-60] 19.
+[DE-61] 20.
+[DE-62] (heading) Zweite Empfehlung: Folgemaßnahmen zu diesem Verfahren in den Leitlinien für Untersuchungsverfahren
+[DE-63] 21.
+[DE-64] 22.
+[DE-65] Dauer
+[DE-66] 23.
+[DE-67] 24.
+[DE-68] 25.
+[DE-69] 26.
+[DE-70] 27.
+[DE-71] (heading) 2.2 Überwachung des Haushalts und der Ressourcen des OLAF: Stellungnahme Nr. 2/2024 — Haushaltsplanvorentwurf 2025 des OLAF
+[DE-72] 28.
+[DE-73] 29.
+[DE-74] 30.
+[DE-75] 31.
+[DE-76] 32.
+[DE-77] 33.
+[DE-78] 34.
+[DE-79] (heading) 2.3 Stellungnahme 3/2024 — Leitlinien des OLAF für Untersuchungsverfahren (GIPs)
+[DE-80] 35.
+[DE-81] 36.
+[DE-82] 37.
+[DE-83] 38.
+[DE-84] 39.
+[DE-85] 40.
+[DE-86] 41.
+[DE-87] 42.
+[DE-88] (i)
+[DE-89] Dauer der Untersuchungen. Der Ausschuss befasste sich mit verschiedenen Aspekten, unter anderem: Planung der Untersuchung; ungerechtfertigte Zeiten der Untätigkeit; kontinuierliche Durchführung der Untersuchungen; Mechanismen zur Kontrolle der Dauer der Untersuchungen; Berichterstattungspflicht gegenüber dem Ausschuss und einer angemessenen Untersuchungsfrist, die in einem angemessenen Verhältnis zur Komplexität und den Umständen des Falles stehen sollte;
+[DE-90] (ii)
+[DE-91] Unabhängigkeit des Generaldirektors des OLAF und Beschlussfassungsverfahren. Die Empfehlungen betrafen die Strukturierung der Regeln und die Beschreibung der Grundsätze für Transparenz, Dokumentation, Konsultation und Zusammenarbeit während des gesamten Beschlussfassungsverfahrens unter besonderer Berücksichtigung der Befugnisübertragung und der hierarchischen Zuständigkeiten;
+[DE-92] (iii)
+[DE-93] Umfang der Untersuchungen unter Berücksichtigung der Verteidigungsrechte und des Beschlussfassungsverfahrens. Die Empfehlungen beziehen sich hauptsächlich auf die Notwendigkeit, jede Änderung des Umfangs der Untersuchungen zu begründen und jede Änderung des Umfangs denselben Bewertungsregeln zu unterwerfen, die für die Einleitung einer Untersuchung erforderlich sind;
+[DE-94] (iv)
+[DE-95] Begriff des „hinreichenden Verdachts“ für die Einleitung einer Untersuchung unter besonderer Berücksichtigung der verschiedenen Quellen der eingehenden Informationen und der Tätigkeiten während des Auswahlverfahrens;
+[DE-96] (v)
+[DE-97] Grundsatz der Gleichbehandlung bei der Durchführung der Untersuchung. Dabei geht es in erster Linie darum, den Grundsatz der gründlichen Untersuchung in den Leitlinien für Untersuchungsverfahren zu verankern und sich mit der Frage auseinanderzusetzen, anhand welcher Kriterien festgestellt werden kann, ob eine Person als „betroffene Person“ betrachtet werden kann;
+[DE-98] (vi)
+[DE-99] Achtung des „Privatlebens“ und der „Telefongespräche“ aller;
+[DE-100] (vii)
+[DE-101] Recht auf Rechtssicherheit, mit besonderem Schwerpunkt auf der Einstufung von Untersuchungen und Fällen;
+[DE-102] (viii)
+[DE-103] Internes Beratungs- und Kontrollverfahren und Notwendigkeit seiner Stärkung.
+[DE-104] 43.
+[DE-105] 44.
+[DE-106] 45.
+[DE-107] 46.
+[DE-108] 47.
+[DE-109] 48.
+[DE-110] (heading) 2.4 Stellungnahme Nr. 4/2024 — Befugnis des OLAF zur Durchführung interner Untersuchungen: der Fall der Mitglieder der EU-Organe
+[DE-111] 49.
+[DE-112] 50.
+[DE-113] (heading) Befugnisse des OLAF zur Durchführung interner Untersuchungen in nicht mit dem Schutz der finanziellen Interessen in Zusammenhang stehenden Angelegenheiten
+[DE-114] 51.
+[DE-115] 52.
+[DE-116] 53.
+[DE-117] (heading) Verhaltenskodex für Mitglieder des Europäischen Parlaments
+[DE-118] 54.
+[DE-119] 55.
+[DE-120] 56.
+[DE-121] 57.
+[DE-122] (heading) Satzung und Protokoll Nr. 7 über die Vorrechte und Befreiungen der Europäischen Union (25)
+[DE-123] 58.
+[DE-124] 59.
+[DE-125] (heading) Interinstitutionelle Vereinbarung von 1999 und Beschlüsse der Organe, Einrichtungen und sonstigen Stellen der EU über die internen Untersuchungen des OLAF
+[DE-126] 60.
+[DE-127] 61.
+[DE-128] 62.
+[DE-129] 63.
+[DE-130] (heading) 2.5 Entwurf einer Stellungnahme zu den internen Untersuchungen des OLAF wegen Belästigung in den Organen, Einrichtungen und sonstigen Stellen der EU
+[DE-131] 64.
+[DE-132] 65.
+[DE-133] 66.
+[DE-134] 67.
+[DE-135] 68.
+[DE-136] 69.
+[DE-137] 70.
+[DE-138] 71.
+[DE-139] 72.
+[DE-140] 73.
+[DE-141] (heading) 2.6 Überwachung der Dauer der vom OLAF durchgeführten Untersuchungen
+[DE-142] 74.
+[DE-143] 75.
+[DE-144] 76.
+[DE-145] 77.
+[DE-146] 78.
+[DE-147] (heading) 2.6.1 Berichte über länger als 12 Monate andauernde Untersuchungen, die 2024 beim Ausschuss eingegangen sind
+[DE-148] 79.
+[DE-149] 80.
+[DE-150] (heading) Abbildung 1: 333 langwierige Fälle im Jahr 2024 gemeldet
+[DE-151] (heading) Abbildung 2: Sektorspezifische Aufschlüsselung der 2024 gemeldeten langwierigen Fälle
+[DE-152] (heading) 2.6.2 Überwachung von OLAF-Untersuchungen mit einer Dauer von mehr als 36 Monaten im Jahr 2024
+[DE-153] 81.
+[DE-154] 82.
+[DE-155] 83.
+[DE-156] Kontinuität der Untersuchungstätigkeiten. Die Intensität der Ermittlungstätigkeiten wurde über die gesamte Dauer des jeweiligen Falls sorgfältig überprüft. Der Ausschuss überprüfte die vom OLAF in seinen 12-Monats-Berichten angeführten Gründe anhand der Fallakten und analysierte die Kontinuität der Tätigkeiten zwischen den Berichtszeiträumen. Besondere Aufmerksamkeit galt Unterbrechungen von Untersuchungstätigkeiten, die länger als drei Monate dauerten. In der Verfahrensakte wurden Begründungen gesucht (entweder ausdrücklich angegeben oder anderweitig erschließbar) (33). Der Ausschuss konzentrierte sich auch auf die Bewertung der Kontinuität der Untersuchungen durch das OLAF-Überprüfungsteam (34).
+[DE-157] Ermittlungsplanung und operative Prioritätensetzung. Der Ausschuss überprüfte die interne Praxis des OLAF bei der Verwaltung der Dauer von Untersuchungen mit besonderem Schwerpunkt auf der Planung und der operativen Prioritätensetzung. Der Ausschuss prüfte, ob in allen OLAF-Referaten ein kohärenter und einheitlicher Ansatz verfolgt wurde (35). Der Ausschuss hat auch geprüft, ob Untersuchungen, die länger als 36 Monate dauerten, von der Leitung des OLAF mit dem klaren Ziel, sie zügig abzuschließen, Priorität erhalten haben (36).
+[DE-158] Verhältnismäßigkeit und Wirksamkeit. Darüber hinaus führte der Ausschuss eine vorläufige Bewertung der Verhältnismäßigkeit der Dauer jeder Untersuchung durch, um zu bewerten, ob die Dauer den Umständen des Falls angemessen war. Außerdem bewertete der Überwachungsausschuss, ob die vorgeschlagenen Abhilfemaßnahmen sinnvoll und geeignet waren, um die Gründe für den nicht erfolgten Abschluss zu beseitigen.
+[DE-159] 84.
+[DE-160] (heading) Berichterstattung
+[DE-161] 85.
+[DE-162] 86.
+[DE-163] 87.
+[DE-164] (heading) Kontinuität der Untersuchungen
+[DE-165] (heading) a. Unterbrechungen bei den Ermittlungstätigkeiten
+[DE-166] 88.
+[DE-167] 89.
+[DE-168] 90.
+[DE-169] 91.
+[DE-170] 92.
+[DE-171] (heading) b. Stellungnahmen des Überprüfungsteams
+[DE-172] 93.
+[DE-173] 94.
+[DE-174] (heading) Ermittlungsplanung und Prioritätensetzung
+[DE-175] 95.
+[DE-176] 96.
+[DE-177] 97.
+[DE-178] 98.
+[DE-179] 99.
+[DE-180] 100.
+[DE-181] 101.
+[DE-182] (heading) 2.7 Überwachung der beim OLAF eingereichten Einzelbeschwerden durch den Ausschuss
+[DE-183] 102.
+[DE-184] 103.
+[DE-185] 104.
+[DE-186] 105.
+[DE-187] (heading) 3 Zusammenarbeit
+[DE-188] (heading) 3.1 Zusammenarbeit mit dem OLAF
+[DE-189] 106.
+[DE-190] 107.
+[DE-191] 108.
+[DE-192] (heading) 3.2 Beziehungen zu den Beteiligten
+[DE-193] 109.
+[DE-194] 110.
+[DE-195] 111.
+[DE-196] (heading) 4 Verwaltung und Mittelausstattung
+[DE-197] (heading) 4.1 Arbeitsweise des Überwachungsausschusses
+[DE-198] 112.
+[DE-199] 113.
+[DE-200] (heading) 4.2 Das Sekretariat
+[DE-201] 114.
+[DE-202] 115.
+[DE-203] 116.
+[DE-204] 117.
+[DE-205] 118.
+[DE-206] (heading) 4.3 Haushalt
+[DE-207] 119.
+[DE-208] 120.
+[DE-209] ELI: http://data.europa.eu/eli/C/2025/4091/oj
+[DE-210] ISSN 1977-088X (electronic edition)
+
+## FR  http://publications.europa.eu/resource/cellar/309c93bc-6370-11f0-bf4e-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) RAPPORT D’ACTIVITÉ DU COMITÉ DE SURVEILLANCE DE L’OLAF — 2024
+[FR-01] (heading) Membres du comité
+[FR-02] Angelo Maria Quaglini
+[FR-03] Président du comité de surveillance de l’OLAF
+[FR-04] Membre du comité depuis le 23 septembre 2022
+[FR-05] Juge à la Cour des comptes, Italie
+[FR-06] Dušan Sterle
+[FR-07] Membre du comité depuis le 28 mars 2022
+[FR-08] Ministre conseiller au ministère des affaires étrangères et européennes, Slovénie.
+[FR-09] Ancien directeur du bureau de contrôle budgétaire de la République de Slovénie, ministère des finances, Slovénie
+[FR-10] Marita Salgrāve
+[FR-11] Membre du comité depuis le 23 septembre 2022
+[FR-12] Directrice, Initiative de développement de l’INTOSAI (IDI), institutions supérieures de contrôle professionnelles et pertinentes
+[FR-13] Ancienne membre du conseil et directrice de l’audit, Organe suprême d’audit, Lettonie
+[FR-14] Ancienne directrice exécutive de l’agence centrale des finances et des contrats, ministère des finances, Lettonie
+[FR-15] Teresa Anjinho
+[FR-16] Membre du comité du 23 septembre 2022 au 7 février 2025
+[FR-17] Ancienne médiatrice adjointe et experte indépendante en droits de l’homme, Portugal
+[FR-18] Thierry Cretin
+[FR-19] Membre du comité du 9 septembre 2022 au 22 juillet 2024
+[FR-20] Ancien membre du corps judiciaire français (juge d’instruction, procureur adjoint, procureur général). Ancien directeur de la DG Justice et consommateurs et de la DG Migration et affaires intérieures de la Commission européenne
+[FR-21] (heading) Avant-propos
+[FR-22] L’année 2024 a été très productive pour le comité de surveillance de l’Office européen de lutte antifraude (OLAF). Le comité a adressé quatre avis détaillés au directeur général de l’OLAF, dont deux avis relatifs aux pouvoirs de l’OLAF quant à la conduite d’enquêtes internes. Le comité a également été consulté et a formulé ses observations sur un projet révisé de lignes directrices sur les procédures d’enquête (LDPE) de l’OLAF, conformément à l’article 17, paragraphe 8, du règlement (UE, Euratom) no 883/2013 (ci-après le «règlement relatif à l’OLAF»). Le comité a été en mesure d’accomplir ses tâches de contrôle avec un degré élevé d’efficacité et de dévouement.
+[FR-23] En février 2024, le comité a rendu son premier avis sur les enquêtes complémentaires menées par l’OLAF. Cet avis portait sur les enquêtes complémentaires menées par l’OLAF depuis juin 2021, date à laquelle le Parquet européen est devenu opérationnel. Il visait à mieux comprendre l’évolution de la coopération de l’OLAF avec le Parquet européen. Dans ses conclusions, le comité a salué les réels efforts consentis par le Parquet européen et l’OLAF pour assurer la réussite de ce nouveau mécanisme de lutte contre la fraude. Le comité a adressé deux recommandations à l’OLAF en vue de rendre sa coopération et ses échanges avec le Parquet européen plus transparents et de renforcer les bonnes pratiques administratives pertinentes. Compte tenu du caractère évolutif des enquêtes complémentaires, le comité a également assuré le suivi de 52 enquêtes complémentaires menées par l’OLAF en 2024 et examiné la manière dont ses recommandations ont été mises en œuvre. Le présent rapport annuel donne des informations supplémentaires sur le déroulement des enquêtes complémentaires et sur leur rôle essentiel dans la coopération entre les deux principaux piliers de l’architecture antifraude de l’UE, à savoir l’OLAF et le Parquet européen.
+[FR-24] En mai 2024, le comité a rendu un avis sur l’avant-projet de budget de l’OLAF pour l’exercice 2025. Dans cet avis, il était indiqué que l’avant-projet de budget de l’OLAF pour 2025 avait augmenté de 5 % par rapport à 2024. Le comité a conclu que les augmentations proposées pour certaines lignes budgétaires étaient justifiées et conformes aux orientations de la Commission pour l’élaboration de son projet de budget pour l’exercice 2025. Le comité a également insisté sur l’importance de maintenir la capacité de l’OLAF à effectuer des contrôles sur place et de maintenir son budget consacré aux technologies de l’information et de la communication. Dans son avis, le comité a également souligné la nécessité de disposer de ressources humaines suffisantes et s’est félicité des ressources supplémentaires allouées au rôle de l’OLAF dans le cadre de la facilité pour l’Ukraine.
+[FR-25] Deux autres avis portaient sur des questions juridiques relatives à la compétence d’enquête de l’OLAF. Dans son avis no 4/2024, le comité a examiné si l’OLAF avait le pouvoir d’enquêter sur les députés au Parlement européen et sur les membres des institutions, organes ou organismes de l’Union pour des infractions graves liées à l’exercice de leurs activités professionnelles, même lorsque les infractions ne semblent pas porter atteinte aux intérêts financiers de l’UE. Le comité a conclu que l’arrêt Dalli avait établi que l’OLAF était compétent pour mener ce type d’enquête interne et que cette compétence découlait directement de l’article 1er, paragraphe 4, du règlement relatif à l’OLAF. Le comité a estimé que la prochaine révision du règlement relatif à l’OLAF serait le moment opportun pour aligner pleinement l’article 1er, paragraphe 4, du règlement sur l’arrêt rendu par le Tribunal dans l’affaire Dalli. La clarification ainsi apportée permettrait de lever toute ambiguïté quant à la compétence de l’OLAF pour mener des enquêtes internes sur les membres des institutions, organes ou organismes de l’Union, même lorsque les infractions ne portent pas atteinte aux intérêts financiers de l’UE.
+[FR-26] Le deuxième avis, qui a été formellement adopté en janvier 2025, mettait l’accent sur le rôle et les pouvoirs de l’OLAF dans les enquêtes sur les comportements inappropriés et le harcèlement au sein des institutions, organes ou organismes de l’Union. Le comité a examiné 20 affaires de harcèlement que l’OLAF avait rejetées (enquêtes non ouvertes) au cours des cinq dernières années (2018-2023) ainsi que 9 enquêtes sur des faits de harcèlement qui ont été achevées au cours de la même période. L’objectif de l’avis était d’évaluer si l’OLAF était l’organe approprié pour mener de telles enquêtes et si ses interventions apportaient une «valeur ajoutée».
+[FR-27] Le comité a poursuivi et complété l’analyse des projets de LDPE. Le comité a formellement adopté son avis en novembre 2024. Pour le comité, la révision des LDPE est une tâche très importante pour l’OLAF, car elle devrait conduire à l’adoption de lignes directrices actualisées, détaillées, claires et complètes. Les recommandations du comité visent essentiellement à garantir le respect des principes suivants: i) un délai raisonnable et la conduite continue des enquêtes; ii) un processus décisionnel clair; iii) l’application des garanties de procédure; iv) la transparence; et v) l’égalité de traitement des personnes au cours des enquêtes. Le comité remercie l’OLAF pour le dialogue constructif et la transparence de leurs échanges. Il se dit toutefois préoccupé par l’annonce, au début de l’année 2025, du report de l’adoption de la version finale des LDPE. Le comité estime que ce retard est injustifié, compte tenu des progrès importants déjà accomplis par l’OLAF et du temps et des efforts considérables déjà consacrés à cette révision par l’OLAF et toutes les parties prenantes qui ont apporté une contribution précieuse.
+[FR-28] Le comité a continué de procéder au contrôle de la durée des enquêtes de l’OLAF, dont les résultats figurent dans le présent rapport annuel.
+[FR-29] Il convient également de noter qu’en juillet 2024, un membre du comité a démissionné et que le comité a poursuivi ses activités avec quatre membres jusqu’en décembre 2024.
+[FR-30] En conclusion, je tiens, au nom des membres, à remercier le directeur général de l’OLAF pour son approche et ses échanges ouverts et constructifs avec le comité et à souligner le soutien précieux apporté au comité par les membres du secrétariat, sous la direction de son chef.
+[FR-31] (heading) Table des matières
+[FR-32] (heading) 1. Le comité en bref
+[FR-33] 1.
+[FR-34] 2.
+[FR-35] 3.
+[FR-36] 4.
+[FR-37] 5.
+[FR-38] i)
+[FR-39] à ce qu’il n’y ait pas d’ingérence externe dans la fonction d’enquête de l’OLAF;
+[FR-40] ii)
+[FR-41] à ce que toutes les décisions pertinentes du directeur général soient adoptées conformément aux principes de légalité et d’impartialité et soient conformes à la charte des droits fondamentaux de l’Union européenne et aux garanties de procédure (5).
+[FR-42] 6.
+[FR-43] (heading) 2. Activités de suivi
+[FR-44] 7.
+[FR-45] (heading) 2.1. Avis no 1/2024 sur les enquêtes complémentaires de l’OLAF et du Parquet européen et l’exercice de suivi annuel
+[FR-46] 8.
+[FR-47] 9.
+[FR-48] 10.
+[FR-49] 11.
+[FR-50] (heading) Enquêtes complémentaires de l’OLAF en 2024
+[FR-51] 12.
+[FR-52] 13.
+[FR-53] (heading) Analyse
+[FR-54] 14.
+[FR-55] 15.
+[FR-56] 16.
+[FR-57] 17.
+[FR-58] (heading) Première recommandation: utilisation des formulaires
+[FR-59] 18.
+[FR-60] 19.
+[FR-61] 20.
+[FR-62] (heading) Deuxième recommandation: suivi de cette procédure dans les LDPE
+[FR-63] 21.
+[FR-64] 22.
+[FR-65] Durée
+[FR-66] 23.
+[FR-67] 24.
+[FR-68] 25.
+[FR-69] 26.
+[FR-70] 27.
+[FR-71] (heading) 2.2. Contrôle du budget et des ressources de l’OLAF: avis no 2/2024 sur l’avant-projet de budget de l’OLAF pour 2025
+[FR-72] 28.
+[FR-73] 29.
+[FR-74] 30.
+[FR-75] 31.
+[FR-76] 32.
+[FR-77] 33.
+[FR-78] 34.
+[FR-79] (heading) 2.3. Avis no 3/2024 — Lignes directrices de l’OLAF sur les procédures d’enquête (LDPE)
+[FR-80] 35.
+[FR-81] 36.
+[FR-82] 37.
+[FR-83] 38.
+[FR-84] 39.
+[FR-85] 40.
+[FR-86] 41.
+[FR-87] 42.
+[FR-88] i)
+[FR-89] la durée des enquêtes. Le comité s’est penché sur différents aspects, notamment: la planification des enquêtes; les périodes d’inactivité injustifiées; la conduite continue des enquêtes; des mécanismes de contrôle de la durée des enquêtes; l’obligation de faire rapport au comité; et un délai raisonnable d’enquête, qui devrait être proportionné à la complexité et aux circonstances de l’affaire;
+[FR-90] ii)
+[FR-91] l’indépendance du directeur général de l’OLAF et du processus décisionnel. Les recommandations portaient sur la structuration des règles et la description des principes régissant la transparence, la documentation, la consultation et la collaboration tout au long du processus décisionnel, en accordant une attention particulière à la délégation des pouvoirs et des responsabilités hiérarchiques;
+[FR-92] iii)
+[FR-93] la portée des enquêtes, compte tenu des droits de la défense et du processus décisionnel. Les recommandations portent principalement sur la nécessité de justifier toute modification de la portée d’une enquête et de soumettre toute modification de cette nature aux mêmes règles d’évaluation que celles requises pour l’ouverture d’une enquête;
+[FR-94] iv)
+[FR-95] la notion de «soupçon suffisant» pour ouvrir une enquête, en accordant une attention particulière aux différentes sources d’informations reçues et aux activités menées au cours du processus de sélection;
+[FR-96] v)
+[FR-97] le principe d’égalité de traitement dans la conduite de l’enquête. Il s’agit principalement d’intégrer le principe d’une enquête approfondie dans les LDPE et d’aborder la question des critères utilisés pour déterminer si une personne peut être considérée comme une «personne concernée»;
+[FR-98] vi)
+[FR-99] le respect de la «vie privée» et des «conversations téléphoniques» de chacun;
+[FR-100] vii)
+[FR-101] le droit à la sécurité juridique, en mettant particulièrement l’accent sur la classification des enquêtes et des affaires;
+[FR-102] viii)
+[FR-103] la procédure interne de consultation et de contrôle et la nécessité de la renforcer.
+[FR-104] 43.
+[FR-105] 44.
+[FR-106] 45.
+[FR-107] 46.
+[FR-108] 47.
+[FR-109] 48.
+[FR-110] (heading) 2.4. Avis no 4/2024 — Pouvoir de l’OLAF de mener des enquêtes internes: le cas des membres des institutions de l’UE
+[FR-111] 49.
+[FR-112] 50.
+[FR-113] (heading) Pouvoirs de l’OLAF pour mener des enquêtes internes sur des questions non liées à la PIF
+[FR-114] 51.
+[FR-115] 52.
+[FR-116] 53.
+[FR-117] (heading) Code de conduite des députés au Parlement européen
+[FR-118] 54.
+[FR-119] 55.
+[FR-120] 56.
+[FR-121] 57.
+[FR-122] (heading) Le statut et le protocole no 7 sur les privilèges et immunités de l’Union européenne (25) .
+[FR-123] 58.
+[FR-124] 59.
+[FR-125] (heading) Accord interinstitutionnel de 1999 et décisions prises par chaque institution, organe ou organisme de l’UE sur les enquêtes internes de l’OLAF
+[FR-126] 60.
+[FR-127] 61.
+[FR-128] 62.
+[FR-129] 63.
+[FR-130] (heading) 2.5. Projet d’avis sur les enquêtes internes de l’OLAF concernant le harcèlement au sein des institutions, organes ou organismes de l’Union
+[FR-131] 64.
+[FR-132] 65.
+[FR-133] 66.
+[FR-134] 67.
+[FR-135] 68.
+[FR-136] 69.
+[FR-137] 70.
+[FR-138] 71.
+[FR-139] 72.
+[FR-140] 73.
+[FR-141] (heading) 2.6. Contrôle de la durée des enquêtes de l’OLAF
+[FR-142] 74.
+[FR-143] 75.
+[FR-144] 76.
+[FR-145] 77.
+[FR-146] 78.
+[FR-147] (heading) 2.6.1. Rapports concernant les enquêtes d’une durée supérieure à douze mois reçus par le comité en 2024
+[FR-148] 79.
+[FR-149] 80.
+[FR-150] (heading) Graphique 1 — 333 affaires de longue durée signalées en 2024
+[FR-151] (heading) Graphique 2 — Ventilation sectorielle des affaires de longue durée signalées en 2024
+[FR-152] (heading) 2.6.2. Suivi des enquêtes de l’OLAF d’une durée supérieure à 36 mois en 2024
+[FR-153] 81.
+[FR-154] 82.
+[FR-155] 83.
+[FR-156] Continuité des activités d’enquête. L’intensité des activités d’enquête a été soigneusement examinée pendant toute la durée de chaque affaire. Le comité a vérifié les raisons fournies par l’OLAF dans ses rapports de douze mois au regard des dossiers et a analysé la continuité des activités entre les périodes de référence. Une attention particulière a été accordée à toute interruption des activités d’enquête d’une durée supérieure à trois mois. Des justifications (explicitement mentionnées ou implicites) ont été recherchées dans le dossier (33). Le comité s’est également concentré sur l’appréciation, par l’équipe d’évaluation de l’OLAF, de la continuité des enquêtes (34).
+[FR-157] Planification des enquêtes et hiérarchisation des priorités opérationnelles. Le comité a examiné la pratique interne de l’OLAF en matière de gestion de la durée des enquêtes, en s’attachant en particulier à la planification et à la hiérarchisation des priorités opérationnelles. Le comité a évalué si une approche cohérente et uniforme avait été adoptée dans toutes les unités de l’OLAF (35). Le comité a également examiné si la direction de l’OLAF accordait une priorité opérationnelle aux enquêtes d’une durée supérieure à 36 mois, l’objectif clair étant d’accélérer leur clôture (36).
+[FR-158] Proportionnalité et efficacité. Le comité a également procédé à un examen préliminaire de la proportionnalité de la durée de chaque enquête, en évaluant si cette durée était justifiée au regard des circonstances de l’espèce. En outre, le comité de surveillance a évalué si les mesures correctives proposées étaient pertinentes et aptes à remédier aux causes ayant empêché la clôture de l’enquête.
+[FR-159] 84.
+[FR-160] (heading) Établissement des rapports
+[FR-161] 85.
+[FR-162] 86.
+[FR-163] 87.
+[FR-164] (heading) Continuité des enquêtes
+[FR-165] (heading) a) Interruption des activités d’enquête
+[FR-166] 88.
+[FR-167] 89.
+[FR-168] 90.
+[FR-169] 91.
+[FR-170] 92.
+[FR-171] (heading) b) Avis de l’équipe d’examen
+[FR-172] 93.
+[FR-173] 94.
+[FR-174] (heading) Planification et hiérarchisation des enquêtes
+[FR-175] 95.
+[FR-176] 96.
+[FR-177] 97.
+[FR-178] 98.
+[FR-179] 99.
+[FR-180] 100.
+[FR-181] 101.
+[FR-182] (heading) 2.7. Examen par le comité des plaintes individuelles soumises à l’OLAF
+[FR-183] 102.
+[FR-184] 103.
+[FR-185] 104.
+[FR-186] 105.
+[FR-187] (heading) 3. Coopération
+[FR-188] (heading) 3.1. Coopération avec l’OLAF
+[FR-189] 106.
+[FR-190] 107.
+[FR-191] 108.
+[FR-192] (heading) 3.2. Relations avec les parties prenantes
+[FR-193] 109.
+[FR-194] 110.
+[FR-195] 111.
+[FR-196] (heading) 4. Administration et ressources
+[FR-197] (heading) 4.1. Méthodes de travail du comité de surveillance
+[FR-198] 112.
+[FR-199] 113.
+[FR-200] (heading) 4.2. Le secrétariat
+[FR-201] 114.
+[FR-202] 115.
+[FR-203] 116.
+[FR-204] 117.
+[FR-205] 118.
+[FR-206] (heading) 4.3. Questions budgétaires
+[FR-207] 119.
+[FR-208] 120.
+[FR-209] ELI: http://data.europa.eu/eli/C/2025/4091/oj
+[FR-210] ISSN 1977-0936 (electronic edition)

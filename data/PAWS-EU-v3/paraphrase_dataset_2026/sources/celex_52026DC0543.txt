@@ -1,0 +1,445 @@
+# RELEASE celex_52026DC0543
+
+## EN  http://publications.europa.eu/resource/cellar/b7d2abb9-c238-11f1-988f-01aa75ed71a1
+TITLE: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the Common Provisioning Fund in 2025
+[EN-00] (heading) on the Common Provisioning Fund in 2025
+[EN-01] Table of Contents
+[EN-02] INTRODUCTION
+[EN-03] This is the fifth annual report on the common provisioning fund (CPF) ( ), covering the period from 1 January 2025 to 31 December 2025. It outlines the key developments related to the functioning of the CPF in 2025 and presents the main financial and risk parameters and the fund’s annual performance. It also presents the results of the Commission’s actions to enhance the fund’s longer-term performance by introducing a diversified investment universe.
+[EN-04] The CPF was established under Article 215(1) of Regulation (EU, Euratom) 2024/2509 of the European Parliament and of the Council of 23 September 2024 on the financial rules applicable to the general budget of the Union (recast).It holds all provisions set aside by the EU budget or contributed by participating Member States to cover the risk of losses on operations guaranteed by the internal ( ) and external ( ) guarantees implemented by the European Union. In addition to budgetary guarantees, provisions are held in the CPF in respect of most of the macro-financial assistance (MFA) loans to third counties ( ). The provisions held in the CPF constitute the capital reserve from which funds are drawn to meet guarantee calls on supported operations and other outflows.
+[EN-05] The CPF became operational in January 2021. At the end of 2025, its net assets value stood at EUR 27.2 billion, making it the largest investment portfolio directly managed by the Commission.
+[EN-06] The CPF successfully navigated market volatility in 2025, maintaining balanced exposure across asset classes, while its diversification into equities further enhanced overall performance. Overall, the portfolio achieved an absolute return of 3.85%. Following the results recorded in 2023 (+5.21%) and 2024 (+3.57%), which had offset the losses incurred by the fund in 2022 (a year marked by the steepest global bond sell-off in half a century), the 2025 performance further strengthened the fund’s loss-absorbing capacity.
+[EN-07] Looking ahead, there is heightened uncertainty linked to geopolitical developments. Nevertheless, the current elevated level of yields provides a favourable foundation for medium-term performance.
+[EN-08] This report focuses on issues related to the management of CPF assets. The evolution of contingent liabilities arising from budgetary guarantees and EU lending, against which CPF assets are held as provisions, is discussed in a separate report drawn up pursuant to Article 256 of the Financial Regulation.
+[EN-09] Part 1: Key milestones in 2025
+[EN-10] 1.1. General overview
+[EN-11] As in previous years, the fund was managed in line with its established governance structure ( ) and procedures, without any operational incidents.
+[EN-12] As at 31 December 2025, the value of net assets ( ) was EUR 27.2 billion, representing an increase of EUR 4.0 billion since the end of 2024 (an increase of approx. 17% over the year). In 2025 the CPF received EUR 3.1 billion in net contributions from the EU budget or contributions from participating Member States and European Free Trade Association (EFTA) countries. The remainder of the increase in portfolio value (EUR 0.9 billion) mainly came from the increased market value of existing assets.
+[EN-13] Figure 1: Evolution of the CPF’s net asset value (EUR billion)
+[EN-14] More information on the financial statements is available in the staff working document accompanying this report.
+[EN-15] 1.2. Compartment structure
+[EN-16] While the assets of the CPF are managed in a single portfolio in accordance with a common investment policy, these provisioning resources are accounted for in different compartments.
+[EN-17] Specifically, the provisioning held by the CPF is earmarked per budgetary guarantee/financial assistance programme (or for the Member States that contribute the provisioning for their InvestEU compartment) in line with their respective legal frameworks ( ). The amounts assigned to each budgetary guarantee are booked in distinct compartments to allow the tracking of provisioning levels against those set by the legal basis establishing the guarantee. If provisions fall below certain levels, replenishments can be funded from the budgets of the respective programmes.
+[EN-18] In 2025, one new InvestEU Member State compartment ( ) was added.
+[EN-19] On 31 December 2025, the CPF was composed of 19 compartments, with 17 of them fully operational and containing funds. The remaining compartments will be activated on receipt of the first inflows.
+[EN-20] Table 1: CPF compartments as at 31.12.2025
+[EN-21] Compartment
+[EN-22] Market value in EUR as of 31.12.2025
+[EN-23] Compartments opened in 2021
+[EN-24] EFSI
+[EN-25] 9 175 239 371
+[EN-26] GFEA ( )
+[EN-27] 3 354 171 333
+[EN-28] EFSD ( )
+[EN-29] 792 918 308
+[EN-30] InvestEU ( )
+[EN-31] 7 124 578 871
+[EN-32] Compartments opened in 2022
+[EN-33] EFSD+
+[EN-34] 3 582 508 961
+[EN-35] Post-2020 MFA
+[EN-36] 228 000 668
+[EN-37] Exceptional MFA Ukraine ( )
+[EN-38] 511 348 526
+[EN-39] Post-2020 Euratom loans
+[EN-40] -
+[EN-41] Repurposed ELM loans Ukraine
+[EN-42] -
+[EN-43] InvestEU Guarantee Romania
+[EN-44] 242 559 639
+[EN-45] InvestEU Guarantee Czech Republic
+[EN-46] 60 345 721
+[EN-47] InvestEU Guarantee Finland
+[EN-48] 51 912 990
+[EN-49] InvestEU Guarantee Greece
+[EN-50] 379 824 566
+[EN-51] InvestEU Blending Operations
+[EN-52] 710 676 831
+[EN-53] Compartments opened in 2023
+[EN-54] InvestEU Guarantee Bulgaria
+[EN-55] 132 950 691
+[EN-56] InvestEU Guarantee Malta
+[EN-57] 9 716 815
+[EN-58] Compartments opened in 2024
+[EN-59] Ukraine Guarantee
+[EN-60] 613 877 445
+[EN-61] InvestEU Guarantee Spain
+[EN-62] 144 964 526
+[EN-63] Compartments opened in 2025
+[EN-64] InvestEU Guarantee Portugal
+[EN-65] 50 022 110
+[EN-66] TOTAL
+[EN-67] 27 165 617 372
+[EN-68] Figure 2: CPF compartments size as at 31.12.2025
+[EN-69] 1.3. Guarantee calls and payment claims
+[EN-70] The payment of guarantee calls and other claims is facilitated by a separate liquidity buffer, as provided for in the CPF asset management guidelines (AMGs) ( ). The liquidity buffer is made up of limited reserves of cash held at the Commission’s Central Treasury to cover the cash outflows expected to materialise over a three-month period based on notifications from implementing partners.
+[EN-71] At the start of 2025, the buffer had a balance of EUR 202 million. During the year it received inflows resulting from CPF redemptions amounting to EUR 569 million, while a net amount (guarantee calls net of recoveries) of nearly EUR 576 million was paid out in 2025 ( ). As a result, at the end of 2025 the liquidity buffer’s balance stood at EUR 195 million.
+[EN-72] The 2025 guarantee calls ( ) and other demands ( ) on the provisioning resources held by the CPF compartments are summarised below:
+[EN-73] Table 2: CPF outflows in 2025, detailed overview (guarantee calls net of recoveries)
+[EN-74] Compartment
+[EN-75] in EUR million
+[EN-76] Nature of outflow
+[EN-77] EFSD
+[EN-78] 7.37
+[EN-79] guarantee calls
+[EN-80] EFSD+
+[EN-81] 1.19
+[EN-82] guarantee calls
+[EN-83] GFEA (Total: EUR -0.26 million)
+[EN-84] -1.13
+[EN-85] recoveries
+[EN-86] 0.88
+[EN-87] legal expenses
+[EN-88] EFSI
+[EN-89] 295.98
+[EN-90] guarantee calls, administrative fees, funding costs, recovery costs and value adjustments
+[EN-91] InvestEU EU
+[EN-92] 170.79
+[EN-93] guarantee calls, administrative fees, funding costs and value adjustments
+[EN-94] InvestEU Blending
+[EN-95] 71.65
+[EN-96] guarantee calls, administrative fees, funding costs and value adjustments
+[EN-97] InvestEU Romania
+[EN-98] 11.05
+[EN-99] guarantee calls, administrative fees
+[EN-100] InvestEU Greece
+[EN-101] 10.47
+[EN-102] guarantee calls, administrative fees
+[EN-103] InvestEU Malta
+[EN-104] 0.53
+[EN-105] administrative fees
+[EN-106] InvestEU Bulgaria
+[EN-107] 0.26
+[EN-108] guarantee calls
+[EN-109] InvestEU Spain
+[EN-110] 7.39
+[EN-111] administrative fees
+[EN-112] Total outflows
+[EN-113] 576.41
+[EN-114] Figure 3: 2025 CPF outflows (EUR million)
+[EN-115] 1.4. Effective provisioning rate
+[EN-116] Article 216 of the Financial Regulation provides that the provisioning of budgetary guarantees and financial assistance to third countries in the CPF will be based on the effective provisioning rate (EPR) as defined in that Article. The EPR takes account of the fact that the pooled management of the CPF – as opposed to the management of separate guarantee funds – could result in potential diversification, if calls on the different compartments are not correlated in time or intensity.
+[EN-117] The EPR is the ratio between
+[EN-118] By law, the EPR should be set at between 95% and 100%, with a figure below 100% reflecting some diversification effects. As a result of (i) calculations based on the established methodology ( ), (ii) the prevailing macroeconomic and geopolitical uncertainties (some of the CPF compartments being highly dependent on the evolution of the situation in Ukraine), and (iii) the absence of any observed diversification between calls on the provisions of the different compartments, the Commission proposed that the EPR for 2025 remain at 100%. This approach was confirmed in the adopted 2025 Annual Budget.
+[EN-119] Part 2: Investment strategy, portfolio composition and performance
+[EN-120] The general principles and considerations informing the investment strategy are established by the CPF asset management guidelines and further described in the first annual report for 2021 ( ). Based on the conservative approach enshrined in its asset management guidelines, the CPF is managed in a way that should, at a minimum, deliver capital preservation over its investment horizon (estimated at about 9 years) ( ).
+[EN-121] 2.1. Composition and characteristics of the portfolio
+[EN-122] Reflecting its prudent investment policy, the bulk of the assets in which the CPF invests are highly rated and liquid fixed-income securities, such as bonds and bills issued by governments, supranationals, state agencies and corporates. While most of these are euro-denominated, the portfolio also includes a small allocation to USD-denominated bonds (mostly US Treasuries); the related currency risk is hedged.
+[EN-123] Following a modification of the asset management guidelines in 2022, the portfolio also holds a modest investment in exchange-traded funds tracking a broad index of European equities, to provide additional diversification and growth opportunities for the CPF.
+[EN-124] As shown in Figure 4, at the end of 2025, the CPF portfolio was well diversified across the different asset classes.
+[EN-125] The two biggest allocations were to bonds issued by sovereigns, supranationals and agencies (SSAs – 45%) and covered bonds (23%).
+[EN-126] USD-denominated investments represented 4% of the portfolio’s market value ( ), with currency risk hedged using forward contracts .
+[EN-127] The portfolio has multiple layers of liquidity, as the bulk of its assets across maturities can be readily liquidated if needed to meet guarantee calls. Moreover, as at December 2025, about 10% of the portfolio consisted of short-term liquid assets ( ), providing an additional source of ready-to-hand liquidity, in addition to the abovementioned liquidity buffer that is held at the Commission’s Central Treasury (see Section 1.3).
+[EN-128] The credit quality of the CPF portfolio was high, with an average rating of A, suggesting a negligible default probability ( ). Over 37% of the portfolio was invested in AAA securities ( ), with the rest distributed across the investment-grade scale.
+[EN-129] Equity represented about 7% of the portfolio’s market value at the end of 2025 ( ). This allocation contributed significantly to the overall positive portfolio performance, accounting for 1.4% of the total annual return of 3.85%. Figure 4: CPF portfolio allocation at year-end (2025)
+[EN-130] 2.2. Environmental, social and governance (ESG) footprint
+[EN-131] In 2025 the ESG footprint ( ) of the portfolio increased further, with the share of ESG-labelled bonds ( ) reaching 17%, compared to 16% in 2024. The proactive approach to ESG investing favours ESG-labelled bonds, provided they align with risk management criteria and overall investment strategy.
+[EN-132] 2.3. CPF performance in 2025
+[EN-133] In 2025, trade negotiations, inflation dynamics and central bank actions were among the key drivers of market developments (see box below). Despite the market volatility induced mainly by trade negotiations, financial markets were supported by the gradual reduction in European Central Bank (ECB) rates, combined with robust economic growth and resilient labour markets, and this had a positive impact on the valuation of the CPF portfolio. Against this background, the CPF achieved an annual return of +3.85%, exceeding its portfolio benchmark ( ) (+3.65%).
+[EN-134] Market developments in 2025
+[EN-135] Financial markets in 2025 were largely shaped by the trajectory of inflation, central bank policy decisions and geopolitical developments. Other major themes included the evolution and implementation of the US administration’s foreign and trade policy agenda, as well as the reform of Germany’s debt brake, which allowed higher borrowing.
+[EN-136] In Europe, at the beginning of the year, markets were pricing between four and five interest-rate cuts by the ECB, as inflation was steadily moving towards the target level of 2%. The ECB followed through with a series of rate cuts, starting the year with four consecutive reductions that brought its key policy rates to around 2%. During this period, headline inflation fell from an annual high of 2.5% in January to a low of 1.9% in May, before stabilising close to 2% for the remainder of the year.
+[EN-137] The German 10-year government bond yield (Bund) began the year at 2.37% (almost its lowest point of the year) and increased to the upper end of its range in March, reaching 2.89% following the announcement of reforms to Germany’s debt brake. Defence spending above 1% of GDP and a EUR 500 billion infrastructure and climate fund were exempted from the rule, allowing the government to borrow significantly more. This sharp increase in Bund yields was partially reversed in April after the US administration announced new trade tariffs affecting several trading partners. The move unsettled markets and prompted a decline in Bund yields as investors sought the safety of assets. As the year progressed, tariffs affecting the EU and several other countries were subsequently negotiated down and economic data remained resilient. Bund yields gradually increased again, closing the year at 2.85%.
+[EN-138] In the United States, headline inflation started the year at around 3%, before easing to 2.3% in April, as energy prices fell. During this period, the Federal Reserve left its policy rate unchanged at a target range of 4.25%–4.50%. The tariff announcements in April contributed to renewed inflation concerns. Energy prices increased, and services inflation remained elevated, pushing headline inflation back to around 3% by September. By that time, the labour market showed signs of softening, prompting the Federal Reserve to lower its policy rate by a cumulative 0.75 percentage points over the final three meetings of the year, bringing the target range to 3.50%–3.75%. By year-end, headline inflation had moderated to 2.7%. The yield on the 10-year US Treasury peaked in January 2025 at 4.80% before gradually decreasing to close the year at 4.14%.
+[EN-139] Economic growth in both the United States and the European Union remained resilient, despite earlier inflationary pressures and elevated interest rates. The US economy maintained solid momentum, supported by consumer spending and investment, notably related to artificial intelligence, while the EU experienced a gradual recovery as energy pressures eased and domestic demand improved. Overall, both economies continued to expand, while inflation gradually moved closer to target levels.
+[EN-140] Equity markets also performed strongly during the year, with several major indices reaching new all-time highs. The STOXX Europe 600 index rose by 16.7%, while the US S&P 500 index increased by 16.4%.
+[EN-141] CONCLUSIONS
+[EN-142] In 2025, the CPF posted a solid absolute return of +3.85% (2024: +3.57%), outperforming its benchmark which returned +3.65%. In absolute terms, the fund’s return translated to an economic profit for 2025 of EUR 927 million (2024: EUR 755 million), further boosting its financial robustness and loss-absorption capacity. Although geopolitical uncertainties impact the outlook, the current level of yields offers a favourable foundation for returns over the medium term.
+[EN-143] The CPF broadened its strategy in 2023 by progressively integrating a modest investment allocation to exchange-traded funds tracking pan-European equity indices. However, the bulk of the portfolio remains invested in highly rated and liquid fixed income investments.
+[EN-144] Overall, the CPF remains strategically positioned to navigate volatility, meet any guarantee calls in full and in time, and pursue long-term stability, consistent with its investment objectives.
+
+## DE  http://publications.europa.eu/resource/cellar/b7d2abb9-c238-11f1-988f-01aa75ed71a1
+TITLE: 
+[DE-00] (heading) über den gemeinsamen Dotierungsfonds 2025
+[DE-01] Inhaltsverzeichnis
+[DE-02] EINFÜHRUNG
+[DE-03] Bei diesem Bericht handelt es sich um den fünften Jahresbericht über den gemeinsamen Dotierungsfonds für den Zeitraum vom 1. Januar 2025 bis zum 31. Dezember 2025. Er gibt einen Überblick über die wichtigsten Entwicklungen bei der Funktionsweise des gemeinsamen Dotierungsfonds im Jahr 2025, die wichtigsten Finanz- und Risikoparameter sowie die Jahreswertentwicklung des Fonds. Ferner werden die Ergebnisse der Maßnahmen vorgestellt, die die Kommission ergriffen hat, um die längerfristige Wertentwicklung des Fonds durch die Einführung eines diversifizierten Anlageuniversums zu verbessern.
+[DE-04] Der gemeinsame Dotierungsfonds wurde gemäß Artikel 215 Absatz 1 der Verordnung (EU, Euratom) 2024/2509 des Europäischen Parlaments und des Rates vom 23. September 2024 über die Haushaltsordnung für den Gesamthaushaltsplan der Union (Neufassung) eingerichtet und umfasst alle Dotierungen, die im EU-Haushalt vorgesehen sind oder von den teilnehmenden Mitgliedstaaten zur Deckung des Verlustrisikos bei Transaktionen, die durch die von der Europäischen Union umgesetzten internen und externen Garantien abgesichert werden, geleistet werden. Zusätzlich zu den Haushaltsgarantien werden im gemeinsamen Dotierungsfonds Mittel für die meisten Makrofinanzhilfedarlehen an Drittländer gehalten. Die im gemeinsamen Dotierungsfonds gehaltenen Dotierungen bilden die Kapitalrücklage, aus der Mittel entnommen werden, um Garantieabrufe für unterstützte Transaktionen und sonstige Abflüsse zu decken.
+[DE-05] Der gemeinsame Dotierungsfonds ist seit Januar 2021 funktionsfähig. Ende 2025 belief sich sein Nettovermögen auf 27,2 Mrd. EUR, womit er das größte von der Kommission direkt verwaltete Anlageportfolio darstellt.
+[DE-06] Der gemeinsame Dotierungsfonds war dank seines nach wie vor ausgewogenen Engagements in allen Anlageklassen gegen die Marktvolatilität 2025 gewappnet; die Diversifizierung in Aktien wiederum kam der Gesamtperformance zusätzlich zugute. Insgesamt erzielte das Portfolio eine absolute Rendite von 3,85 %. Nachdem die Fondsverluste aus dem Jahr 2022, das von den weltweit stärksten Anleiheverkäufen seit einem halben Jahrhundert geprägt war, durch die Anstiege der Jahre 2023 und 2024 (um 5,21 % bzw. 3,57 %) ausgeglichen worden waren, wurde die Verlustabsorptionsfähigkeit des Fonds durch die Wertentwicklung im Jahr 2025 weiter gestärkt.
+[DE-07] Künftig ist mit einer erhöhten Unsicherheit aufgrund der geopolitischen Entwicklungen zu rechnen. Dennoch bietet das derzeit hohe Renditeniveau eine günstige Grundlage für die mittelfristige Wertentwicklung.
+[DE-08] Im Mittelpunkt dieses Berichts stehen Fragen im Zusammenhang mit der Verwaltung der Vermögenswerte des gemeinsamen Dotierungsfonds. Die Entwicklung der Eventualverbindlichkeiten aus Haushaltsgarantien und EU-Darlehen, zu deren Deckung die Vermögenswerte des gemeinsamen Dotierungsfonds als Rückstellungen gehalten werden, wird in einem gesonderten Bericht gemäß Artikel 256 der Haushaltsordnung erörtert.
+[DE-09] Teil 1: Die wichtigsten Meilensteine im Jahr 2025
+[DE-10] 1.1. Allgemeiner Überblick
+[DE-11] Wie in den Vorjahren wurde der Fonds im Einklang mit seiner etablierten Governance-Struktur und den bewährten Verfahren und ohne operative Vorfälle verwaltet.
+[DE-12] Zum 31. Dezember 2025 belief sich der Wert des Nettovermögens auf 27,2 Mrd. EUR, was einem Anstieg um 4,0 Mrd. EUR gegenüber Ende 2024 (bzw. einem Anstieg um rund 17 % im Laufe des Jahres) entspricht. 2025 flossen dem gemeinsamen Dotierungsfonds Nettobeiträge in Höhe von 3,1 Mrd. EUR aus dem EU-Haushalt oder in Form von Beiträgen von teilnehmenden Mitgliedstaaten und EFTA-Ländern zu. Der verbleibende Anstieg des Portfoliowerts (um 0,9 Mio. EUR) ist in erster Linie auf den gestiegenen Marktwert bestehender Vermögenswerte zurückzuführen.
+[DE-13] Abbildung 1: Entwicklung des Nettovermögenswerts des gemeinsamen Dotierungsfonds (in Mrd. EUR)
+[DE-14] Die diesem Bericht beigefügte Arbeitsunterlage der Kommissionsdienststellen enthält weitere Informationen zu den Jahresabschlüssen.
+[DE-15] 1.2. Komponentenstruktur
+[DE-16] Während die Vermögenswerte des gemeinsamen Dotierungsfonds gemäß einer gemeinsamen Anlagepolitik in einem einzigen Portfolio verwaltet werden, werden die Mittel, mit denen der Fonds ausgestattet wird, in verschiedenen Komponenten gehalten.
+[DE-17] Die im gemeinsamen Dotierungsfonds gehaltenen Mittel sind eigens für einzelne Haushaltsgarantien/Finanzhilfeprogramme (oder für die Mitgliedstaaten, die zur Dotierung ihrer InvestEU-Komponente beitragen) vorgesehen, je nachdem, was in deren jeweiligem Rechtsrahmen festgelegt ist . Die den einzelnen Haushaltsgarantien zugewiesenen Beträge werden in unterschiedlichen Komponenten verbucht, damit die Höhe der aktuellen Dotierung anhand des in der jeweiligen Rechtsgrundlage für die Garantie festgelegten Betrags nachverfolgt werden kann. Fallen Dotierungen unter ein bestimmtes Niveau, können aus den Mittelausstattungen der jeweiligen Programme Nachschussfinanzierungen geleistet werden.
+[DE-18] 2025 wurde eine neue Mitgliedstaaten-Komponente von InvestEU hinzugefügt .
+[DE-19] Am 31. Dezember 2025 bestand der gemeinsame Dotierungsfonds aus 19 Komponenten, von denen 17 voll funktionsfähig waren und Mittel enthielten. Die übrigen Komponenten werden bei Eingang der ersten Zuflüsse aktiviert.
+[DE-20] Tabelle 1: Komponenten des gemeinsamen Dotierungsfonds zum 31.12.2025
+[DE-21] Komponente
+[DE-22] Marktwert in EUR zum 31.12.2025
+[DE-23] Im Jahr 2021 eröffnete Komponenten
+[DE-24] EFSI
+[DE-25] 9 175 239 371
+[DE-26] GFEA
+[DE-27] 3 354 171 333
+[DE-28] EFSD
+[DE-29] 792 918 308
+[DE-30] InvestEU
+[DE-31] 7 124 578 871
+[DE-32] Im Jahr 2022 eröffnete Komponenten
+[DE-33] EFSD+
+[DE-34] 3 582 508 961
+[DE-35] Makrofinanzhilfe (MFA) nach 2020
+[DE-36] 228 000 668
+[DE-37] Außerordentliche Makrofinanzhilfe Ukraine
+[DE-38] 511 348 526
+[DE-39] Euratom-Darlehen nach 2020
+[DE-40] -
+[DE-41] Umgewidmete EIB-Darlehen Ukraine
+[DE-42] -
+[DE-43] InvestEU-Garantie Rumänien
+[DE-44] 242 559 639
+[DE-45] InvestEU-Garantie Tschechische Republik
+[DE-46] 60 345 721
+[DE-47] InvestEU-Garantie Finnland
+[DE-48] 51 912 990
+[DE-49] InvestEU-Garantie Griechenland
+[DE-50] 379 824 566
+[DE-51] InvestEU-Mischfinanzierungen
+[DE-52] 710 676 831
+[DE-53] Im Jahr 2023 eröffnete Komponenten
+[DE-54] InvestEU-Garantie Bulgarien
+[DE-55] 132 950 691
+[DE-56] InvestEU-Garantie Malta
+[DE-57] 9 716 815
+[DE-58] Im Jahr 2024 eröffnete Komponenten
+[DE-59] Garantie für die Ukraine
+[DE-60] 613 877 445
+[DE-61] InvestEU-Garantie Spanien
+[DE-62] 144 964 526
+[DE-63] Im Jahr 2025 eröffnete Komponenten
+[DE-64] InvestEU-Garantie Portugal
+[DE-65] 50 022 110
+[DE-66] INSGESAMT
+[DE-67] 27 165 617 372
+[DE-68] Abbildung 2: Volumen der Komponenten des gemeinsamen Dotierungsfonds zum 31.12.2025
+[DE-69] 1.3. Abrufe von Garantien und Zahlungsanträge
+[DE-70] Die Leistung abgerufener Garantien und die Begleichung sonstiger Zahlungsanträge wird unterstützt durch einen separaten Liquiditätspuffer im Sinne der Leitlinien für die Verwaltung des Vermögens des gemeinsamen Dotierungsfonds . Der Liquiditätspuffer besteht aus begrenzten Barreserven, die bei der zentralen Kassenmittelverwaltung der Kommission gehalten werden, um die auf der Grundlage von Mitteilungen der Durchführungspartner über einen Zeitraum von drei Monaten erwarteten Mittelabflüsse zu decken.
+[DE-71] Anfang 2025 umfasste der Liquiditätspuffer 202 Mio. EUR. Im Laufe des Jahres waren Mittelzuflüsse in Höhe von 569 Mio. EUR zu verzeichnen, die aus Rücknahmen von Anteilen am gemeinsamen Dotierungsfonds stammten, während 2025 ein Nettobetrag von knapp 576 Mio. EUR ausgezahlt wurde (Abruf von Garantien abzüglich Einziehungen) . In der Folge belief sich der Saldo des Liquiditätspuffers Ende 2025 auf 195 Mio. EUR.
+[DE-72] Die Garantieabrufe 2025 und andere Inanspruchnahmen der von den Komponenten des gemeinsamen Dotierungsfonds gehaltenen Dotierungsmittel sind nachstehend zusammengefasst:
+[DE-73] Tabelle 2: Abflüsse aus dem gemeinsamen Dotierungsfonds im Jahr 2025, detaillierter Überblick (Abruf von Garantien abzüglich Einziehungen)
+[DE-74] Komponente
+[DE-75] in Mio. EUR
+[DE-76] Art des Abflusses
+[DE-77] EFSD
+[DE-78] 7,37
+[DE-79] Abrufe von Garantien
+[DE-80] EFSD+
+[DE-81] 1,19
+[DE-82] Abrufe von Garantien
+[DE-83] GFEA (insgesamt -0,26 Mio. EUR)
+[DE-84] -1,13
+[DE-85] Einziehungen
+[DE-86] 0,88
+[DE-87] Kosten für Streitsachen
+[DE-88] EFSI
+[DE-89] 295,98
+[DE-90] Abrufe von Garantien, Verwaltungsgebühren, Finanzierungskosten, Beitreibungskosten und Wertberichtigungen
+[DE-91] InvestEU EU
+[DE-92] 170,79
+[DE-93] Abrufe von Garantien, Verwaltungsgebühren, Finanzierungskosten und Wertberichtigungen
+[DE-94] InvestEU-Mischfinanzierungen
+[DE-95] 71,65
+[DE-96] Abrufe von Garantien, Verwaltungsgebühren, Finanzierungskosten und Wertberichtigungen
+[DE-97] InvestEU Rumänien
+[DE-98] 11,05
+[DE-99] Abrufe von Garantien, Verwaltungsgebühren
+[DE-100] InvestEU Griechenland
+[DE-101] 10,47
+[DE-102] Abrufe von Garantien, Verwaltungsgebühren
+[DE-103] InvestEU Malta
+[DE-104] 0,53
+[DE-105] Verwaltungsgebühren
+[DE-106] InvestEU Bulgarien
+[DE-107] 0,26
+[DE-108] Abrufe von Garantien
+[DE-109] InvestEU Spanien
+[DE-110] 7,39
+[DE-111] Verwaltungsgebühren
+[DE-112] Abflüsse insgesamt
+[DE-113] 576,41
+[DE-114] Abbildung 3: Abflüsse aus dem gemeinsamen Dotierungsfonds 2025 (in Mio. EUR)
+[DE-115] 1.4. Effektive Dotierungsquote
+[DE-116] Laut Artikel 216 der Haushaltsordnung beruht die Dotierung von Haushaltsgarantien und des finanziellen Beistands für Drittländer im gemeinsamen Dotierungsfonds auf einer effektiven Dotierungsquote, die in dem genannten Artikel festgelegt ist. In der effektiven Dotierungsquote wird berücksichtigt, dass die gemeinsame Verwaltung des gemeinsamen Dotierungsfonds – im Gegensatz zur Verwaltung getrennter Garantiefonds – möglicherweise zu einer Diversifizierung führt, wenn die Abrufe für die verschiedenen Komponenten in zeitlicher Hinsicht oder im Hinblick auf ihren Umfang nicht korrelieren.
+[DE-117] Die effektive Dotierungsquote ist der Quotient zwischen
+[DE-118] Nach dem Gesetz sollte die effektive Dotierungsquote auf einen Wert zwischen 95 % und 100 % festgelegt werden, wobei eine Zahl von weniger als 100 % gewisse Diversifizierungseffekte anzeigt. i) Nach Berechnungen auf der Grundlage der etablierten Methodik , ii) angesichts der vorherrschenden makroökonomischen und geopolitischen Unsicherheiten (einige der Komponenten des gemeinsamen Dotierungsfonds sind in hohem Maße von der Entwicklung der Lage in der Ukraine abhängig) und iii) mangels beobachtbarer Diversifinzierung der Abrufe von Mitteln verschiedener Komponenten schlug die Kommission vor, die effektive Dotierungsquote für 2025 bei 100 % zu belassen. Dieser Ansatz wurde im angenommenen Jahreshaushalt 2025 bestätigt.
+[DE-119] Teil 2: Anlagestrategie, Portfoliozusammensetzung und Wertentwicklung
+[DE-120] Die allgemeinen Grundsätze und Erwägungen, die in die Anlagestrategie einfließen, werden in den Leitlinien für die Verwaltung des Vermögens des gemeinsamen Dotierungsfonds festgelegt und im ersten Jahresbericht für 2021 näher beschrieben. Auf der Grundlage des in den Leitlinien für die Verwaltung des Vermögens des gemeinsamen Dotierungsfonds verankerten konservativen Ansatzes wird der gemeinsame Dotierungsfonds so verwaltet, dass über seinen Anlagehorizont (geschätzt auf rund neun Jahre) zumindest die Kapitalerhaltung gesichert ist .
+[DE-121] 2.1. Zusammensetzung und Eigenschaften des Portfolios
+[DE-122] Entsprechend seiner umsichtigen Anlagepolitik investiert der gemeinsame Dotierungsfonds vornehmlich in hochliquide festverzinsliche Wertpapiere mit hohem Rating wie Staatsanleihen, Anleihen supranationaler Einrichtungen und staatlicher Stellen sowie Unternehmensanleihen. Wenngleich die meisten davon auf Euro lauten, umfasst das Portfolio auch in geringem Maße auf USD lautende Anleihen (zumeist US-Staatsanleihen); das damit verbundene Währungsrisiko wird abgesichert.
+[DE-123] Im Anschluss an die Änderung der Leitlinien für die Vermögensverwaltung 2022 wird ein geringer Anteil des Portfoliovermögens auch in börsengehandelte Fonds angelegt, die einen breiten Index europäischer Aktien nachbilden, wodurch der gemeinsame Dotierungsfonds zusätzliche diversifiziert wird und mehr Wachstumschancen wahrnehmen kann.
+[DE-124] Wie aus Abbildung 4 hervorgeht, war das Portfolio des gemeinsamen Dotierungsfonds Ende 2025 über die verschiedenen Anlageklassen hinweg gut diversifiziert.
+[DE-125] Die beiden größten Anlagekategorien waren mit 45 % Staatsanleihen, Anleihen supranationaler Organisationen und Anleihen öffentlicher Agenturen (SSA) und mit 23 % gedeckte Schuldverschreibungen.
+[DE-126] Auf USD lautende Anlagen machten 4 % des Marktwerts des Portfolios aus , wobei das Währungsrisiko über Terminkontrakte abgesichert wurde .
+[DE-127] Das Portfolio verfügt über mehrere Liquiditätsebenen, da der Großteil seiner Vermögenswerte unabhängig vom Laufzeitensegment leicht liquidiert werden kann, wenn dies zur Erfüllung von Garantieabrufen erforderlich ist. Darüber hinaus bestanden im Dezember 2025 rund 10 % des Portfolios aus kurzfristigen liquiden Vermögenswerten , die zusätzlich zu dem oben genannten Liquiditätspuffer, der bei der zentralen Kassenmittelverwaltung der Kommission gehalten wird, eine weitere Quelle unmittelbar verfügbarer Liquidität darstellen (siehe Abschnitt 1.3).
+[DE-128] Das Portfolio des gemeinsamen Dotierungsfonds wies mit einem durchschnittlichen Rating von A, das auf eine vernachlässigbare Ausfallwahrscheinlichkeit schließen lässt, eine hohe Bonität auf . Über 37 % des Portfolios waren in AAA-Wertpapiere investiert, der Rest verteilte sich auf die verbleibende Investment-Grade-Skala.
+[DE-129] Ende 2025 machten Aktien rund 7 % des Marktwerts des Portfolios aus . Die Jahresgesamtrendite lag bei 3,85 %; 1,4 % dieser insgesamt positiven Wertentwicklung waren auf Aktien zurückzuführen. Abbildung 4: Portfoliozuweisung des gemeinsamen Dotierungsfonds zum Jahresende (2025)
+[DE-130] 2.2. Profil im Hinblick auf ökologische, soziale und governancebezogene Aspekte („ESG-Fußabdruck“)
+[DE-131] 2025 stieg der ESG-Fußabdruck des Portfolios weiter an, wobei der Anteil von ESG-gekennzeichneten Anleihen von 16 % im Jahr 2024 auf 17 % stieg. Bei dem proaktiven Ansatz für ESG-Investitionen werden ESG-gekennzeichnete Anleihen bevorzugt, sofern sie mit den Risikomanagementkriterien und der allgemeinen Anlagestrategie übereinstimmen.
+[DE-132] 2.3. Wertentwicklung des gemeinsamen Dotierungsfonds im Jahr 2025
+[DE-133] 2025 wurde die Marktentwicklung vor allem von handelspolitischen Verhandlungen, der Inflationsdynamik und Maßnahmen der Zentralbanken beeinflusst (siehe Kasten unten). Einerseits verursachten vor allem Handelsverhandlungen volatile Kurse, andererseits wurden die Finanzmärkte durch die allmähliche Senkung des Leitzinses der Europäischen Zentralbank (EZB) sowie das solide Wirtschaftswachstum und die robusten Arbeitsmärkte gestützt, was sich positiv auf die Bewertung des Portfolios des gemeinsamen Dotierungsfonds auswirkte. Vor diesem Hintergrund erzielte der gemeinsame Dotierungsfonds eine jährliche Rendite von +3,85 % und übertraf damit seine Portfolio-Benchmark (+3,65 %).
+[DE-134] Marktentwicklungen im Jahr 2025
+[DE-135] Die Finanzmärkte standen 2025 weitgehend unter dem Eindruck der Inflationsentwicklung, der geldpolitischen Entscheidungen der Zentralbanken und der geopolitischen Entwicklungen. Weitere wichtige Einflussfaktoren waren die Entwicklung und Umsetzung der außen- und handelspolitischen Agenda der US-Regierung sowie die Reform der Schuldenbremse Deutschlands, die eine höhere Kreditaufnahme ermöglichte.
+[DE-136] In Europa rechneten die Märkte zu Jahresbeginn mit vier bis fünf Zinssenkungen durch die EZB, da sich die Inflation kontinuierlich dem Zielniveau von 2 % annäherte. Die EZB senkte ihre wichtigsten Leitzinsen im Zuge vier aufeinanderfolgender Zinssenkungen zu Jahresbeginn auf rund 2 %. In diesem Zeitraum sank die Gesamtinflation von ihrem Jahreshöchststand von 2,5 % im Januar auf einen Tiefstand von 1,9 % im Mai, bevor sie sich im restlichen Jahresverlauf auf knapp 2 % einpendelte.
+[DE-137] Die Rendite zehnjähriger deutscher Bundesanleihen lag zu Beginn des Jahres bei 2,37 % (und damit fast auf ihrem niedrigsten Stand des Jahres) und stieg aufgrund der Ankündigung der Reform der Schuldenbremse im März auf 2,89 %. Verteidigungsausgaben von über 1 % des BIP und ein Sondervermögen für Infrastruktur- und Klimaausgaben in Höhe von 500 Mrd. EUR wurden von der Regel ausgenommen, sodass die Bundesregierung für diese Zwecke künftig deutlich mehr Mittel aufnehmen kann. Auf diesen rapiden Anstieg der Renditen von Bundesanleihen folgte im April teilweise wieder ein Rückgang, nachdem die US-Regierung neue Handelszölle angekündigt hatte, von denen mehrere Handelspartner betroffen waren. Diese Entwicklungen sorgten an den Märkten für Unruhe und befeuerten die Nachfrage nach sicheren Anleihen, sodass die Rendite von Bundesanleihen in der Folge sank. Im Laufe des Jahres gingen die Zölle, die sich negativ auf die EU und mehrere Länder außerhalb der EU auswirkten, aufgrund von Verhandlungen wieder zurück, was sich in robusteren Wirtschaftsdaten niederschlug. Die Bundesrenditen stiegen allmählich wieder an und lagen zum Jahresende bei 2,85 %.
+[DE-138] In den Vereinigten Staaten lag die Gesamtinflation zu Beginn des Jahres bei rund 3 %, bevor sie im April aufgrund sinkender Energiepreise wieder auf 2,3 % zurückging. In diesem Zeitraum beließ die US-Notenbank ihren Leitzins unverändert bei einer Zielspanne von 4,25 % bis 4,50 %. Die Zollankündigungen vom April verursachten erneut Besorgnis in Bezug auf die Inflation. Die Energiepreise stiegen an und auch die Teuerung bei Dienstleistungen war nach wie vor hoch, sodass die Gesamtinflation bis September wieder auf rund 3 % stieg. Zu diesem Zeitpunkt ließ der Arbeitsmarkt eine Abschwächung erkennen, was die US-Notenbank veranlasste, ihren Leitzins in den letzten drei Sitzungen des Jahres um insgesamt 0,75 Prozentpunkte auf eine Zielspanne von 3,50 % bis 3,75 % zu senken. Zum Jahresende hatte sich die Gesamtinflation auf 2,7 % abgeschwächt. Die Rendite zehnjähriger US-Staatsanleihen erreichte im Januar 2025 mit 4,80 % ihren Höchststand, bevor sie schrittweise zurückging und zum Jahresende bei 4,14 % lag.
+[DE-139] Sowohl in den Vereinigten Staaten als auch in der Europäischen Union war das Wirtschaftswachstum trotz des früheren Inflationsdrucks und der hohen Zinssätze anhaltend robust. Die US-Wirtschaft setzte dank Konsum und Investitionen, insbesondere im Zusammenhang mit künstlicher Intelligenz, ihren dynamischen Wachstumskurs fort, während es in der EU aufgrund des nachlassenden Preisdrucks im Energiebereich und einer verbesserten Binnennachfrage zu einer allmählichen Erholung kam. Insgesamt wuchsen beide Volkswirtschaften weiter, während sich die Inflation allmählich den Zielwerten annäherte.
+[DE-140] Auch die Aktienmärkte verzeichneten im Jahresverlauf eine kräftige Entwicklung und mehrere wichtige Indizes erklommen neue Allzeithochs. Der STOXX Europe 600-Index stieg um 16,7 %, der US-amerikanische S&P 500 um 16,4 %.
+[DE-141] SCHLUSSFOLGERUNGEN
+[DE-142] 2025 verzeichnete der gemeinsame Dotierungsfonds eine solide absolute Rendite von + 3,85 % (2024: + 3,57 %) und übertraf somit seine Benchmark, die um + 3,65 % zulegte. In absoluten Zahlen führte die Rendite des Fonds zu einem wirtschaftlichen Gewinn für 2025 in Höhe von 927 Mio. EUR (2024: 755 Mio. EUR), wodurch dessen finanzielle Solidität und seine Verlustabsorptionsfähigkeit weiter gestärkt wurden. Auch wenn die geopolitischen Unsicherheiten die Aussichten eintrüben, bietet das derzeitige Renditeniveau eine günstige Grundlage für die mittelfristige Renditeentwicklung.
+[DE-143] Der gemeinsame Dotierungsfonds erweiterte seine Strategie im Jahr 2023, indem schrittweise ein geringer Anteil von Fondsmitteln in börsengehandelte Fonds investiert wurde, die europaweite Aktienindizes abbilden. Der Großteil des Portfolios ist jedoch nach wie vor in liquiden festverzinslichen Anlagen mit hoher Bewertung angelegt.
+[DE-144] Insgesamt ist der gemeinsame Dotierungsfonds nach wie vor strategisch gut positioniert, um der Volatilität zu trotzen, alle Abrufe von Garantien vollständig und rechtzeitig zu erfüllen und langfristige Stabilität im Einklang mit seinen Investitionszielen zu erreichen.
+
+## FR  http://publications.europa.eu/resource/cellar/b7d2abb9-c238-11f1-988f-01aa75ed71a1
+TITLE: 
+[FR-00] (heading) sur le fonds commun de provisionnement en 2025
+[FR-01] Table DES MATIÈRES
+[FR-02] INTRODUCTION
+[FR-03] Le présent rapport est le cinquième rapport annuel sur le fonds commun de provisionnement (FCP) , couvrant la période allant du 1er janvier 2025 au 31 décembre 2025. Il présente les principales évolutions liées au fonctionnement du FCP en 2025 ainsi que les principaux paramètres financiers et de risque et les performances annuelles du fonds. Il présente également les résultats des mesures que la Commission a prises en vue d’améliorer les performances à plus long terme du fonds en créant un univers d’investissement diversifié.
+[FR-04] Établi en vertu de l’article 215, paragraphe 1, du règlement (UE, Euratom) 2024/2509 du Parlement européen et du Conseil du 23 septembre 2024 relatif aux règles financières applicables au budget général de l’Union (refonte), le FCP détient l’ensemble des provisions réservées par le budget de l’Union ou versées par les États membres participants pour couvrir le risque de pertes sur les opérations bénéficiant des garanties internes et externes mises en œuvre par l’Union européenne. Outre les garanties budgétaires, des provisions sont détenues dans le FCP pour la plupart des prêts accordés à des pays tiers au titre de l’assistance macrofinancière (AMF) . Les provisions détenues dans le FCP constituent la réserve de capital sur laquelle sont prélevés les fonds permettant de faire face aux appels à garantie sur les opérations soutenues et aux autres sorties de trésorerie.
+[FR-05] Le FCP est devenu opérationnel en janvier 2021. À la fin de 2025, sa valeur d’actif net s’élevait à 27,2 milliards d’EUR, ce qui en fait le plus important portefeuille d’investissement géré directement par la Commission.
+[FR-06] Le FCP a réussi à faire face à la volatilité du marché en 2025 en maintenant une exposition équilibrée entre différentes catégories d’actifs, tandis que sa diversification en actions a encore amélioré ses performances globales. Dans l’ensemble, le portefeuille a enregistré un rendement absolu de 3,85 %. Après les résultats enregistrés en 2023 (+ 5,21 %) et 2024 (+ 3,57 %), qui avaient compensé les pertes subies par le fonds en 2022 (année marquée par la plus forte vente d’obligations au niveau mondial depuis un demi-siècle), les performances de 2025 ont encore renforcé la capacité d’absorption des pertes du fonds.
+[FR-07] À l’avenir, il faudra compter sur une incertitude accrue en raison des évolutions géopolitiques. Toutefois, le niveau actuellement élevé des rendements constitue une bonne base pour les performances à moyen terme.
+[FR-08] Le présent rapport porte sur les enjeux liés à la gestion des actifs du FCP. L’évolution des passifs éventuels découlant de garanties budgétaires et de prêts de l’Union pour lesquels des actifs du FCP sont détenus à titre de provisions est examinée dans un rapport distinct établi conformément à l’article 256 du règlement financier.
+[FR-09] PartIE 1: FAITS MARQUANTS EN 2025
+[FR-10] 1.1. Aperçu général
+[FR-11] Comme les années précédentes, le fonds a été géré conformément à sa structure de gouvernance et aux procédures établies, sans incident opérationnel.
+[FR-12] Au 31 décembre 2025, la valeur d’actif net s’élevait à 27,2 milliards d’EUR, ce qui représente une hausse de 4,0 milliards d’EUR par rapport à fin 2024 (soit une augmentation de quelque 17 % sur un an). En 2025, le FCP a reçu 3,1 milliards d’EUR de contributions nettes provenant du budget de l’Union ou de contributions des États membres participants et des pays de l’Association européenne de libre-échange (AELE). L’augmentation restante de la valeur du portefeuille (0,9 milliard d’EUR) provient, pour l’essentiel, de la hausse de la valeur de marché des actifs existants.
+[FR-13] Figure 1: évolution de la valeur d’actif net du FCP (en Mrd EUR)
+[FR-14] De plus amples informations sur les états financiers sont disponibles dans le document de travail des services de la Commission accompagnant le présent rapport.
+[FR-15] 1.2. Structure des compartiements
+[FR-16] Bien que les actifs du FCP soient gérés dans le cadre d'un portefeuille unique conformément à une politique d’investissement commune, ces ressources de provisionnement sont comptabilisées dans différents compartiments.
+[FR-17] Plus précisément, les provisions détenues par le FCP sont affectées par garantie budgétaire/programme d’assistance financière (ou aux États membres qui contribuent au provisionnement de leur compartiment InvestEU), conformément à leurs cadres juridiques respectifs . Les montants affectés à chaque garantie budgétaire sont inscrits dans des compartiments distincts afin de permettre le suivi des niveaux de provisionnement par rapport à ceux fixés par la base juridique établissant la garantie. Si les provisions tombent sous certains niveaux, des reconstitutions peuvent être financées à partir des enveloppes budgétaires des programmes concernés.
+[FR-18] En 2025, un nouveau compartiment «État membre» d’InvestEU a été ajouté.
+[FR-19] Au 31 décembre 2025, le FCP se composait de 19 compartiments, dont 17 étaient pleinement opérationnels et dotés de ressources. Les autres compartiments seront activés lors de la réception des premières entrées de fonds.
+[FR-20] Tableau 1: compartiments du FCP au 31 décembre 2025
+[FR-21] Compartiment
+[FR-22] Valeur de marché en EUR au 31 décembre 2025
+[FR-23] Compartiments ouverts en 2021
+[FR-24] EFSI
+[FR-25] 9 175 239 371
+[FR-26] FGAE
+[FR-27] 3 354 171 333
+[FR-28] FEDD
+[FR-29] 792 918 308
+[FR-30] InvestEU
+[FR-31] 7 124 578 871
+[FR-32] Compartiments ouverts en 2022
+[FR-33] FEDD+
+[FR-34] 3 582 508 961
+[FR-35] AMF postérieure à 2020
+[FR-36] 228 000 668
+[FR-37] AMF exceptionnelle à l'Ukraine
+[FR-38] 511 348 526
+[FR-39] Prêts Euratom postérieurs à 2020
+[FR-40] –
+[FR-41] Prêts MPE réaffectés à l'Ukraine
+[FR-42] –
+[FR-43] Garantie InvestEU Roumanie
+[FR-44] 242 559 639
+[FR-45] Garantie InvestEU Tchéquie
+[FR-46] 60 345 721
+[FR-47] Garantie InvestEU Finlande
+[FR-48] 51 912 990
+[FR-49] Garantie InvestEU Grèce
+[FR-50] 379 824 566
+[FR-51] Opérations de mixage InvestEU
+[FR-52] 710 676 831
+[FR-53] Compartiments ouverts en 2023
+[FR-54] Garantie InvestEU Bulgarie
+[FR-55] 132 950 691
+[FR-56] Garantie InvestEU Malte
+[FR-57] 9 716 815
+[FR-58] Compartiments ouverts en 2024
+[FR-59] Garantie pour l’Ukraine
+[FR-60] 613 877 445
+[FR-61] Garantie InvestEU Espagne
+[FR-62] 144 964 526
+[FR-63] Compartiments ouverts en 2025
+[FR-64] Garantie InvestEU Portugal
+[FR-65] 50 022 110
+[FR-66] TOTAL
+[FR-67] 27 165 617 372
+[FR-68] Figure 2: taille des compartiments du FCP au 31 décembre 2025
+[FR-69] 1.3. Appels à garantie et demandes de paiement
+[FR-70] Les paiements consécutifs aux appels à garantie et autres demandes de paiement sont facilités par un coussin de liquidité distinct, conformément aux lignes directrices pour la gestion des actifs du FCP . Ce coussin de liquidité est constitué d’un montant minimal de réserves de trésorerie, détenues auprès de la trésorerie centrale de la Commission et destinées à couvrir les sorties de trésorerie qui devraient se matérialiser sur un horizon de trois mois, d’après les notifications reçues des partenaires chargés de la mise en œuvre.
+[FR-71] Au début de l’année 2025, le coussin s'élevait à 202 millions d’EUR. Dans le courant de l’année, il a bénéficié d’entrées de trésorerie découlant de remboursements au FCP à hauteur de 569 millions d’EUR, alors qu’un montant net (appels à garantie nets de recouvrements) de près de 576 millions d’EUR a été versé en 2025 . En conséquence, à la fin de 2025, le coussin de liquidité s’élevait à 195 millions d’EUR.
+[FR-72] Les appels à garantie et les autres demandes de paiement de 2025 sur les provisions détenues dans les compartiments du FCP sont résumés ci-dessous:
+[FR-73] Tableau 2: sorties de trésorerie du FCP en 2025, aperçu détaillé (appels à garantie nets de recouvrements)
+[FR-74] Compartiment
+[FR-75] (en Mio EUR)
+[FR-76] Nature de la sortie de trésorerie
+[FR-77] FEDD
+[FR-78] 7,37
+[FR-79] appels à garantie
+[FR-80] FEDD+
+[FR-81] 1,19
+[FR-82] appels à garantie
+[FR-83] FGAE (Total: -0,26 million d’EUR)
+[FR-84] -1,13
+[FR-85] recouvrements
+[FR-86] 0,88
+[FR-87] frais de contentieux
+[FR-88] EFSI
+[FR-89] 295,98
+[FR-90] appels à garantie, frais administratifs, coûts de financement, frais de recouvrement et corrections de valeur
+[FR-91] InvestEU «UE»
+[FR-92] 170,79
+[FR-93] appels à garantie, frais administratifs, coûts de financement et corrections de valeur
+[FR-94] Mixage InvestEU
+[FR-95] 71,65
+[FR-96] appels à garantie, frais administratifs, coûts de financement et corrections de valeur
+[FR-97] InvestEU Roumanie
+[FR-98] 11,05
+[FR-99] appels à garantie, frais administratifs
+[FR-100] InvestEU Grèce
+[FR-101] 10,47
+[FR-102] appels à garantie, frais administratifs
+[FR-103] InvestEU Malte
+[FR-104] 0,53
+[FR-105] frais administratifs
+[FR-106] InvestEU Bulgarie
+[FR-107] 0,26
+[FR-108] appels à garantie
+[FR-109] InvestEU Espagne
+[FR-110] 7,39
+[FR-111] frais administratifs
+[FR-112] Total des sorties de trésorerie
+[FR-113] 576,41
+[FR-114] Figure 3: sorties de trésorerie du FCP en 2025 (en Mio EUR)
+[FR-115] 1.4. Taux de provisionnement effectif
+[FR-116] L’article 216 du règlement financier prévoit que le provisionnement des garanties budgétaires et de l’assistance financière aux pays tiers dans le FCP est fondé sur le taux de provisionnement effectif (TPE) tel que défini dans ledit article. Le TPE tient compte de la diversification potentielle que permet la gestion groupée du FCP (par opposition à la gestion distincte de différents fonds de garantie) si les appels aux différents compartiments ne sont pas corrélés dans le temps ou dans leur intensité.
+[FR-117] Le TPE est le rapport entre
+[FR-118] La législation prévoit que le TPE devrait être fixé entre 95 % et 100 %, un taux inférieur à 100 % reflétant un effet de diversification. Sur la base i) de calculs fondés sur la méthode établie , ii) des incertitudes macroéconomiques et géopolitiques actuelles (certains compartiments du FCP étant fortement tributaires de l’évolution de la situation en Ukraine) et iii) de l’absence de diversification observée entre les appels sur les provisions des différents compartiments, la Commission a proposé de maintenir le TPE à 100 % pour 2025. Cette approche a été confirmée dans le budget annuel adopté pour 2025.
+[FR-119] PartIE 2: stratégie d’investissement, composition du portefeuille et performance
+[FR-120] Les principes généraux et les considérations qui sous-tendent la stratégie d’investissement sont établis par les lignes directrices pour la gestion des actifs du FCP et décrits plus en détail dans le premier rapport annuel relatif à 2021 . Suivant l’approche prudente prévue dans lesdites lignes directrices, le FCP est géré de manière à garantir au moins la préservation du capital sur son horizon d’investissement (estimé à environ 9 ans) .
+[FR-121] 2.1. Composition et caractéristiques du portefeuille
+[FR-122] Conformément à la politique d’investissement prudente du fonds, la majeure partie des actifs dans lesquels le FCP investit sont des titres à revenu fixe très bien notés et liquides, tels que des obligations et des bons du trésor émis par des gouvernements, des entités supranationales, des agences d’État et des entreprises. Si la plupart de ces titres sont libellés en euros, une petite partie du portefeuille comprend également des obligations libellées en dollars des États-Unis (principalement des bons du Trésor américain); le risque de change correspondant est couvert.
+[FR-123] À la suite d’une modification des lignes directrices pour la gestion des actifs en 2022, le portefeuille comprend également un investissement modeste dans des fonds cotés suivant un indice large d’actions européennes, de façon à offrir des possibilités supplémentaires de diversification et de croissance au FCP.
+[FR-124] Comme le montre la figure 4, à la fin de 2025, le portefeuille du FCP était bien diversifié entre différentes catégories d’actifs.
+[FR-125] Les deux principales catégories d’actifs étaient les obligations émises par des entités souveraines et supranationales et des agences (45 %) et les obligations garanties (23 %).
+[FR-126] Les investissements libellés en dollars des États-Unis représentaient 4 % de la valeur de marché du portefeuille , le risque de change étant couvert par des contrats à terme (forwards) .
+[FR-127] Le portefeuille présente plusieurs couches de liquidité, étant donné que la majeure partie de ses actifs, quelle que soit l’échéance, peut être facilement liquidée si cela est nécessaire pour répondre aux appels à garantie. Par ailleurs, à la date de décembre 2025, environ 10 % du portefeuille se composaient d’actifs liquides à court terme , qui constituent une source supplémentaire de liquidités rapidement mobilisables, en plus du coussin de liquidité susmentionné qui est détenu auprès de la trésorerie centrale de la Commission (voir la section 1.3).
+[FR-128] La qualité de crédit du portefeuille du FCP était élevée, avec une notation moyenne de A, suggérant une faible probabilité de défaut . Plus de 37 % du portefeuille étaient investis dans des titres notés AAA , le reste étant réparti sur toute l’échelle de notation de la catégorie investissement.
+[FR-129] Les instruments de capitaux propres représentaient environ 7 % de la valeur de marché du portefeuille à la fin de 2025 . Cette catégorie d’actifs a contribué de manière significative aux performances globalement positives du portefeuille, puisqu’elle a représenté 1,4 % du rendement annuel total de 3,85 %. Figure 4: allocation du portefeuille du FCP à la fin de l’année (2025)
+[FR-130] 2.2. Empreinte environnementale, sociale et de gouvernance (ESG)
+[FR-131] En 2025, l’empreinte ESG du portefeuille s’est encore améliorée, la part des obligations portant un label ESG atteignant 17 %, contre 16 % en 2024. L’approche proactive concernant les investissements ESG favorise les obligations portant un label ESG, à condition que celles-ci soient conformes aux critères de gestion des risques et à la stratégie d’investissement globale.
+[FR-132] 2.3. Performances du FCP en 2025
+[FR-133] En 2025, les négociations commerciales, la dynamique de l’inflation et les actions des banques centrales ont compté parmi les principaux moteurs des évolutions des marchés (voir encadré ci-dessous). Malgré la volatilité due principalement aux négociations commerciales, les marchés financiers ont été soutenus par la baisse progressive des taux de la Banque centrale européenne (BCE), conjuguée à une croissance économique vigoureuse et à des marchés du travail résilients, ce qui a eu une incidence positive sur la valorisation du portefeuille du FCP. Dans ce contexte, le FCP a dégagé un rendement annuel de + 3,85 %, supérieur à l’indice de référence de son portefeuille (+ 3,65 %).
+[FR-134] Évolutions des marchés en 2025
+[FR-135] En 2025, l'évolution des marchés financiers a été largement déterminée par la trajectoire de l’inflation, les décisions des banques centrales et les évolutions géopolitiques. Les autres facteurs importants ont notamment été l’évolution et la mise en œuvre du programme de politique étrangère et commerciale de l’administration américaine, ainsi que la réforme du frein à l’endettement de l’Allemagne, qui a permis un recours accru à l’emprunt.
+[FR-136] En Europe, les marchés tablaient au début de l’année sur quatre à cinq baisses des taux d’intérêt par la BCE, étant donné que l’inflation se rapprochait progressivement du niveau cible de 2 %. De fait, la BCE a procédé à une série de baisses de taux, en commençant l’année par quatre assouplissements consécutifs, qui ont porté ses taux directeurs à environ 2 %. Au cours de cette période, l’inflation globale est passée d’un pic annuel de 2,5 % en janvier à un niveau plancher de 1,9 % en mai, avant de se stabiliser aux alentours de 2 % pendant le reste de l’année.
+[FR-137] Le rendement des obligations d’État allemandes à 10 ans (Bund) a entamé l'année à 2,37 % (pratiquement son niveau le plus bas de 2025), puis a progressé pour atteindre le haut de sa fourchette en mars, à 2,89 %, à la suite de l’annonce de réformes du frein à l’endettement de l’Allemagne. Les dépenses de défense supérieures à 1 % du PIB et le fonds pour les infrastructures et le climat, doté de 500 milliards d’EUR, ont été exemptés de cette règle, autorisant le gouvernement à recourir bien plus largement à l’emprunt. Cette forte hausse des rendements du Bund s’est partiellement inversée en avril après que l’administration américaine a annoncé l’instauration de nouveaux droits de douane touchant plusieurs partenaires commerciaux. Cette mesure a perturbé les marchés et entraîné une baisse des rendements du Bund, les investisseurs étant à la recherche d’actifs sûrs. En cours d’année, les droits de douane affectant les pays de l’UE et plusieurs autres pays ont été négociés à la baisse, et les données économiques sont restées résilientes. Les rendements du Bund ont de nouveau augmenté de manière graduelle, clôturant l’année à 2,85 %.
+[FR-138] Aux États-Unis, alors qu’elle s'établissait à environ 3 % en début d’année, l’inflation globale est retombée à 2,3 % en avril, sous l’effet de la baisse des prix de l’énergie. Au cours de cette période, la Réserve fédérale a maintenu son taux directeur inchangé dans une fourchette cible comprise entre 4,25 % et 4,50 %. Les annonces relatives aux droits de douane en avril ont ravivé les inquiétudes en matière d’inflation. Les prix de l’énergie ont augmenté et l’inflation des services est restée élevée, ramenant l’inflation globale aux alentours de 3 % en septembre. À ce moment, le marché du travail a montré des signes de ralentissement, ce qui a incité la Réserve fédérale à abaisser son taux directeur de 0,75 point de pourcentage au total lors des trois dernières réunions de l’année, portant la fourchette cible entre 3,50 % et 3,75 %. En fin d’année, l’inflation globale avait ralenti pour s’établir à 2,7 %. Le rendement des obligations souveraines américaines à 10 ans a atteint son plus haut niveau en janvier 2025, à 4,80 %, avant de refluer progressivement pour clôturer l’année à 4,14 %.
+[FR-139] La croissance économique aux États-Unis et dans l’Union européenne est restée résiliente, malgré les tensions inflationnistes antérieures et le niveau élevé des taux d’intérêt. L’économie américaine a continué d’afficher une dynamique solide, qui a été soutenue par les dépenses de consommation et les investissements liés notamment à l’intelligence artificielle, tandis que l’UE a connu une reprise progressive à mesure que les pressions sur l’énergie s’atténuaient et que la demande intérieure s’améliorait. Globalement, les deux économies ont poursuivi leur croissance, tandis que l’inflation s’est progressivement rapprochée des niveaux cibles.
+[FR-140] Les marchés des actions ont également enregistré de bons résultats au cours de l’année, plusieurs des principaux indices atteignant de nouveaux sommets historiques. L’indice STOXX Europe 600 a progressé de 16,7 %, tandis que l’indice S&P 500 aux États-Unis a grimpé de 16,4 %.
+[FR-141] CONCLUSION
+[FR-142] En 2025, le FCP a affiché un rendement absolu robuste de + 3,85 % (2024: + 3,57 %), dépassant sa référence, dont le rendement a été de + 3,65 %. En termes absolus, le rendement du fonds s’est traduit par un bénéfice économique pour 2025 de 927 millions d’EUR (2024: 755 millions d’EUR), ce qui renforce encore sa solidité financière et sa capacité d’absorption des pertes. Bien que les incertitudes géopolitiques aient une incidence sur les perspectives, le niveau actuel des rendements offre une bonne base pour les rendements à moyen terme.
+[FR-143] Le FCP a élargi sa stratégie en 2023 en y intégrant progressivement une modeste part d’investissements dans des fonds cotés suivant des indices d’actions paneuropéens. Toutefois, la majeure partie du portefeuille reste investie dans des placements à revenu fixe très bien notés et liquides.
+[FR-144] Dans l’ensemble, le FCP reste stratégiquement positionné pour faire face à la volatilité, répondre aux appels à garantie dans leur intégralité et en temps voulu et assurer la stabilité à long terme, conformément à ses objectifs d’investissement.

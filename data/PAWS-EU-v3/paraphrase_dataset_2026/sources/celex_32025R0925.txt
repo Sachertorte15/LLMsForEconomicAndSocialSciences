@@ -1,0 +1,919 @@
+# RELEASE celex_32025R0925
+
+## EN  http://publications.europa.eu/resource/celex/32025R0925
+TITLE: Regulation (EU) 2025/925 of the European Parliament and of the Council of 7 May 2025 on a Border Regions’ instrument for development and growth (BRIDGEforEU)
+[EN-00] (heading) REGULATION (EU) 2025/925 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+[EN-01] (heading) of 7 May 2025
+[EN-02] (heading) on a Border Regions’ instrument for development and growth (BRIDGEforEU)
+[EN-03] THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union, and in particular the third paragraph of Article 175 thereof,
+[EN-05] Having regard to the proposal from the European Commission,
+[EN-06] After transmission of the draft legislative act to the national parliaments,
+[EN-07] Having regard to the opinions of the European Economic and Social Committee (1),
+[EN-08] Having regard to the opinions of the Committee of the Regions (2),
+[EN-09] Acting in accordance with the ordinary legislative procedure (3),
+[EN-10] Whereas:
+[EN-11] (1)
+[EN-12] In order to achieve the objectives referred to in Article 174 of the Treaty on the Functioning of the European Union (TFEU), Article 175, third paragraph, TFEU provides for the possibility of adopting specific actions outside the Funds referred to in Article 175, first paragraph, TFEU. Furthermore, territorial cooperation contributes to the objectives referred to in Article 174 TFEU. It is therefore appropriate to adopt the measures that are necessary to improve the conditions for the implementation of territorial cooperation actions.
+[EN-13] (2)
+[EN-14] Article 174, third paragraph, TFEU recognises that certain challenges are faced by cross-border regions and provides that the Union is to pay particular attention to those regions, when developing and pursuing actions leading to the strengthening of the Union’s economic, social and territorial cohesion.
+[EN-15] (3)
+[EN-16] The Commission communication of 20 September 2017 entitled ‘Boosting growth and cohesion in EU border regions’ acknowledged the progress made so far in transforming such regions from mainly peripheral areas into areas of growth and opportunities, but also highlighted the legal and other obstacles that persist in those regions, in particular obstacles related to health services, labour regulation, taxes and business development, and obstacles linked to differences in national legal frameworks and administrative cultures. Neither European territorial cooperation funding, provided in particular in the context of the ‘Interreg’ programmes established under Regulation (EU) 2021/1059 of the European Parliament and of the Council (4), nor the institutional support to cooperation by the European groupings of territorial cooperation (‘EGTCs’) established by Regulation (EC) No 1082/2006 of the European Parliament and of the Council (5) or by the b-solutions initiative launched in 2018 by the Commission is sufficient to address resolving some of the administrative and legal obstacles which hamper effective cooperation.
+[EN-17] (4)
+[EN-18] Cross-border regions are at risk of being disproportionately affected in times of crisis. During the COVID-19 pandemic, the negative economic impact on cross-border regions due to border-related measures taken by Member States was more than double the average impact on all the Union’s regions in terms of GDP loss. That experience reinforces the need to provide for a means to address cross-border obstacles.
+[EN-19] (5)
+[EN-20] Barriers and discrepancies of a legal or administrative nature that arise at the internal borders of the Union and potentially undermine cross-border interaction and the development of cross-border regions are difficult for the Member States to address alone. Consequently, finding a way to resolve those obstacles should be facilitated by piloting a clear and comprehensive framework at Union level that allows Member States to cooperate and coordinate their efforts. Recourse to the framework established under this Regulation should be optional for Member States.
+[EN-21] (6)
+[EN-22] Where Member States decide to have recourse to that framework, they should be bound by common standards.
+[EN-23] (7)
+[EN-24] In its assessment of data from the period 2014-2019, the relevant European Added Value Assessment study by the European Parliamentary Research Service found that resolving cross-border obstacles would bring significant benefits for NUTS 3 border regions and to the entire Union economy. More precisely, the total gross value added (GVA) benefit of resolving all legal and administrative barriers would yield approximately EUR 457 billion per year, representing 3,8 % of total 2019 EU GVA. Resolving 20 % of cross-border obstacles for all border regions would result in a total GVA benefit of EUR 123 billion per year, representing approximately 1 % of total 2019 EU GVA, as well as an employment benefit of 1 million jobs representing approximately 0,5 % of total employment at Union level.
+[EN-25] (8)
+[EN-26] Even though several legal tools to resolve cross-border obstacles already exist at inter-governmental, national, regional and local level in certain regions of the Union, they do not cover all border regions in the Union nor do they necessarily address issues related to the development and strengthening of territorial cohesion in a consistent manner. This Regulation complements the existing tools by way of an additional framework established by Union law which includes the Cross-Border Facilitation Tool.
+[EN-27] (9)
+[EN-28] In order to make it easier to handle files concerning cross-border obstacles, Member States that have decided to apply the framework should establish one or more cross-border coordination points, covering one or more border regions of those Member States. Such cross-border coordination points should be responsible for receiving cross-border files and informing initiators. The cross-border coordination points should liaise with the Commission and support its coordination role. Member States should decide in accordance with their own legal, administrative and institutional framework whether the cross-border coordination point should be entrusted with additional tasks, such as the assessment of cross-border files, or whether those tasks should be dealt with by a competent authority.
+[EN-29] (10)
+[EN-30] Where a Member State does not establish a cross-border coordination point, it should submit information on the relevant authority to the Commission. It should be possible for that relevant authority to be contacted and to receive information from a cross-border coordination point of a neighbouring Member State handling a cross-border file. Where a relevant authority is contacted by a cross-border coordination point of a neighbouring Member State handling a cross-border file or receives information from such a cross-border coordination point, it should not give rise to an obligation under this Regulation for the relevant authority to resolve a cross-border obstacle. In particular, that authority should not be required to examine the file or to respond to the initiator.
+[EN-31] (11)
+[EN-32] In order to support the establishment of cross-border coordination points, Member States could decide to allocate European Regional Development Fund resources under Interreg programmes pursuant to Article 14, paragraph 4, point (b), of Regulation (EU) 2021/1059 and European Regional Development Fund or Cohesion Fund resources, as appropriate, under the Investment for jobs and growth goal pursuant to Article 3, paragraph 4, point (c), of Regulation (EU) 2021/1058 of the European Parliament and of the Council (6).
+[EN-33] (12)
+[EN-34] The application of this Regulation should be without prejudice to the application of national law or international agreements between Member States providing for equivalent procedures.
+[EN-35] (13)
+[EN-36] Despite the fact that maritime border regions are different in nature from land border regions, due to more limited possibilities for cross-border interactions, this Regulation should also apply to maritime border regions. Where a Member State has both land and maritime borders with other Member States and decides to establish one or more cross-border coordination points, that Member State should not be required to establish a cross-border coordination point for a maritime border shared with another Member State. Member States which only have maritime borders with other Member States should not be required to establish a cross-border coordination point nor to submit information to the Commission on the relevant authority or any information required by the Annex.
+[EN-37] (14)
+[EN-38] While this Regulation does not apply to cross-border obstacles in border regions between Member States and third countries, it should be possible for Member States to set up equivalent procedural frameworks under national law to identify and resolve legal and administrative cross-border obstacles in their cooperation with third countries.
+[EN-39] (15)
+[EN-40] Several non-judicial tools exist at Union level to monitor and enforce Union law, including in particular those linked to the single market, such as SOLVIT (7). This Regulation should be without prejudice to such tools. The framework provided for by this Regulation should apply only to cross-border obstacles arising from legislative or administrative provisions or practices, including those provisions or practices that apply Union law correctly but in a divergent manner, which have the potential to unintentionally hinder the planning or implementation of cross-border public services or infrastructure. Cases involving a potential infringement of Union law by a public authority in a Member State should not be dealt with within the framework provided for by this Regulation. This Regulation is also without prejudice to the coordination mechanisms established for social security or taxation.
+[EN-41] (16)
+[EN-42] In order to identify possible cross-border obstacles that fall within the scope of this Regulation, it is necessary to define the situations which qualify as cross-border interactions. This Regulation should therefore apply to any infrastructure for cross-border activities or to cross-border public services. Infrastructure needed for cross-border activities can be affected by cross-border obstacles, for example where there are different technical standards for buildings or vehicles, including for related equipment. Cross-border public services are provided on a long term basis and aim to generate benefits for the general public or a specific target group in the border region in which the service is provided, thereby improving living conditions and territorial cohesion in those regions.
+[EN-43] (17)
+[EN-44] A cross-border file should be submitted by an initiator, an entity that can be private or public. In order to facilitate the handling of cross-border files and to establish a network of national bodies able to liaise with each other on the implementation of this Regulation, Member States should be able to establish one or more cross-border coordination points at national or regional level. Two or more neighbouring Member States should also be allowed to establish a joint cross-border coordination point competent for one or more of their cross-border regions.
+[EN-45] (18)
+[EN-46] A Member State should have the possibility to establish a cross-border coordination point as a part of an existing authority, public law body or permanent entity, irrespective of whether that authority, body or entity has legal personality, in particular by entrusting it with the tasks of a cross-border coordination point, or as a separate authority, public law body or permanent entity. Such authorities, bodies and entities could, for example, be cross-border cooperation committees or commissions, established in the framework of bilateral cooperation or friendship treaties; inter-governmental commissions for cross-border cooperation or their secretariats; councils, secretariats or general-secretariats, established in the framework of multinational agreements for cooperation; national coordination offices, national centres or contact points, or similar structures established in the framework of other sectoral European policies; and Interreg programme authorities and EGTCs.
+[EN-47] (19)
+[EN-48] In order to establish a framework for handling cross-border files that is common to all cross-border coordination points, it is necessary to define the tasks which each cross-border coordination point should carry out. A cross-border coordination point should act as a ‘one-stop shop’ for the initiators and should be the sole contact point for the initiator. Member States should ensure that the contact details of cross-border coordination points are publicly available, visible and accessible. In order to allow for a follow-up to the outcome of cross-border files and to increase transparency on resolving cross-border obstacles, cross-border coordination points should also be responsible for submitting information to the Commission. Moreover, this Regulation should set out obligations with regard to coordination, cooperation and exchange of information between the different cross-border coordination points in one Member State and between the cross-border coordination points of neighbouring Member States.
+[EN-49] (20)
+[EN-50] It should only be possible for an initiator to submit a cross-border file if the obstacle pertains to a border for which at least one cross-border coordination point has been established. A cross-border file should be submitted by the initiator only once. Where another initiator in another Member State also submits a cross-border file related to the same cross-border obstacle, the cross-border coordination points of those Member States should liaise with each other to avoid parallel procedures concerning the same cross-border obstacle.
+[EN-51] (21)
+[EN-52] The complexity of the applicable national law could make it difficult to identify the specific provision which constitutes a cross-border obstacle. Based on the experience with b-solutions, the initiator should therefore only describe the situation and the problem to be resolved.
+[EN-53] (22)
+[EN-54] In order to establish a procedural framework ensuring legal certainty to the initiator of a cross-border file, the cross-border coordination point should assess the cross-border file and respond to the initiator within a reasonable time limit, which, as a rule, should be that established under national law. Where national law does not provide for a standard time limit for a response to an equivalent request, this Regulation should provide for appropriate time limits. Those time limits should start from the date of receipt of a cross-border file or a revised cross-border file, including in cases where a file has been received following a transfer from another cross-border coordination point or competent authority.
+[EN-55] (23)
+[EN-56] The analysis of a cross-border file could conclude that there is no cross-border obstacle. In such a case, the cross-border file should be closed.
+[EN-57] (24)
+[EN-58] Once the existence of a cross-border obstacle has been confirmed, Member States should have discretion to choose the appropriate tool to resolve the cross-border obstacle in the cross-border region concerned. For that purpose, Member States should be able to rely on any international agreements in force or other procedures existing under the law of the Member State concerned. Where that Member State considers that the available instruments do not enable it to resolve the cross-border obstacle, it should be allowed to create ad hoc mechanisms for that purpose. It should be possible to do so either individually or, if necessary and agreed, jointly with the neighbouring Member State. Member States should provide the reasons for the assessment steps taken and indicate possible options of legal redress, including in cases where they conclude that the alleged obstacle identified in the cross-border file does not fall within the scope of this Regulation.
+[EN-59] (25)
+[EN-60] In addition, it should be possible for the cross-border coordination point or the competent authority to use the Cross-Border Facilitation Tool. As the outcome of the procedure might differ slightly, depending on whether the nature of the possible cross-border obstacle is administrative or legislative, this should be taken into account by the Cross-Border Facilitation Tool. Where the cross-border coordination point or the competent authority decides to resolve the cross-border obstacle identified by applying the Cross-Border Facilitation Tool, it might be necessary to coordinate with the neighbouring Member State. Where the Member State concerned and the neighbouring Member State are each willing to launch the necessary legislative procedure or to change their administrative provisions or practices, such coordination can take the form of a joint committee composed of representatives of the competent authorities and the cross-border coordination points of the Member States concerned.
+[EN-61] (26)
+[EN-62] In order to provide an effective procedural framework to handle cross-border files, this Regulation should set out the essential procedural steps irrespective of whether the obstacle is administrative or legislative in nature. The existence of different legal systems in neighbouring Member States can result in a cross-border obstacle qualifying as an administrative provision or practice in one Member State but as a legislative provision in the other. Each Member State should therefore choose to apply the appropriate procedure under its own legal system. Neighbouring Member States should coordinate their respective procedures as far as possible. Where a final position is taken on a file, that position should be communicated to the initiator, together with the reasons therefor.
+[EN-63] (27)
+[EN-64] This Regulation does not imply any obligation on the Member States to resolve a cross-border obstacle.
+[EN-65] (28)
+[EN-66] The Commission should be entrusted with tasks relevant to monitoring the application of this Regulation at Union level and to providing support to Member States, including capacity building. The Commission should, in particular, support the cross-border coordination points by promoting the exchange of experiences between those coordination points. It should be possible for that support to also consist of technical assistance-based tools such as b-solutions.
+[EN-67] (29)
+[EN-68] In order to allow for evidence-based policymaking, the Commission should review the implementation of this Regulation and submit a report to the European Parliament, the Council, the Committee of the Regions and the European Economic and Social Committee. In order to ensure that sufficient evidence is gathered regarding the application of this Regulation and of the Cross-Border Facilitation Tool, that report should be submitted five years from the entry into force of this Regulation.
+[EN-69] (30)
+[EN-70] This Regulation respects fundamental rights, observes the principles recognised by the Charter of Fundamental Rights of the European Union (the ‘Charter’) and has no negative impact on any of those fundamental rights. Since the Regulation aims to resolve cross-border obstacles, it can foster the right of access to services of general economic interest, as laid down in Article 36 of the Charter, and the freedom to conduct business, as laid down in Article 16 of the Charter. The wide range of such services can also foster the access to health care, as laid down in Article 35 of the Charter. More generally, as cross-border public transport services are very likely to benefit from the Cross-Border Facilitation Tool, this Regulation can have a positive impact on the freedom of movement and of residence, as laid down in Article 45 of the Charter.
+[EN-71] (31)
+[EN-72] Experience shows that Member States have undertaken individual, bilateral or even multilateral initiatives to resolve legal cross-border obstacles. However, those tools do not exist in all Member States or for all borders of a given Member State. Furthermore, since the objectives of this Regulation cannot be sufficiently achieved by the Member States but can rather, by reason of the cross-border nature of obstacles, be better achieved at Union level, the Union may adopt measures, in accordance with the principle of subsidiarity as set out in Article 5 of the Treaty on European Union.
+[EN-73] (32)
+[EN-74] In accordance with the principle of proportionality as set out in Article 5 of the Treaty on European Union, this Regulation does not go beyond what is necessary in order to achieve those objectives. The use of the Cross-Border Facilitation Tool under this Regulation is optional for each Member State. A Member State should decide, on a specific border with one or more neighbouring Member States, to resolve cross-border obstacles through existing tools it has set up at national level or with one or more neighbouring Member States. This Regulation does therefore not go beyond what is necessary in order to facilitate cooperation in cross-border regions,
+[EN-75] HAVE ADOPTED THIS REGULATION:
+[EN-76] (heading) CHAPTER I
+[EN-77] (heading) GENERAL PROVISIONS
+[EN-78] (heading) Article 1
+[EN-79] 1. This Regulation establishes a framework to facilitate identifying and resolving cross-border obstacles that hamper the establishment and functioning of any infrastructure necessary for public or private cross-border activities, or of any cross-border public service that is provided in a given cross-border region and that fosters economic, social and territorial cohesion in that cross-border region.
+[EN-80] 2. The framework referred to in paragraph 1 shall provide for the possibility to initiate a procedure with regard to a cross-border obstacle in a Member State which decides to establish a cross-border coordination point in accordance with this Regulation.
+[EN-81] 3. This Regulation also lays down rules on:
+[EN-82] (a)
+[EN-83] the organisation and tasks of cross-border coordination points in the Member States; and
+[EN-84] (b)
+[EN-85] the coordination tasks of the Commission.
+[EN-86] (heading) Article 2
+[EN-87] 1. This Regulation shall apply to cross-border obstacles in land or maritime border regions of neighbouring Member States.
+[EN-88] 2. This Regulation shall not apply to cross-border obstacles in border regions between Member States and third countries.
+[EN-89] 3. This Regulation shall be without prejudice to any other Union legal acts, in particular those applicable to the non-judicial resolution of legal issues arising from cross-border obstacles and to the correct interpretation or implementation of Union law.
+[EN-90] It shall also be without prejudice to the coordination mechanisms established for social security or taxation.
+[EN-91] 4. Without prejudice to the respective competences of the Union and its Member States, Member States may:
+[EN-92] (a)
+[EN-93] provide for procedures under national law to resolve cross-border obstacles; and
+[EN-94] (b)
+[EN-95] conclude new international agreements and modify existing agreements that lay down such procedures.
+[EN-96] Member States may also create ad hoc mechanisms.
+[EN-97] (heading) Article 3
+[EN-98] 1. For the purposes of this Regulation, the following definitions apply:
+[EN-99] (1)
+[EN-100] ‘cross-border interaction’ means:
+[EN-101] (a)
+[EN-102] any infrastructure necessary for public or private cross-border activities; or
+[EN-103] (b)
+[EN-104] the establishment, functioning or provision of any cross-border public service in a cross-border region;
+[EN-105] (2)
+[EN-106] ‘cross-border obstacle’ means any legislative or administrative provision in a Member State, or any administrative practice by a public authority in a Member State, that has the potential to negatively affect a cross-border interaction and thus the development of a cross-border region and which does not have the potential to infringe Union law;
+[EN-107] (3)
+[EN-108] ‘competent authority’ means a body at national, regional or local level that has the power to adopt legally binding and enforceable acts in a Member State that establishes one or more cross-border coordination points;
+[EN-109] (4)
+[EN-110] ‘cross-border file’ means a document that has been prepared by one or more initiators and submitted to a cross-border coordination point;
+[EN-111] (5)
+[EN-112] ‘cross-border public service’ means an activity that is carried out in the public interest to provide a service in, or to address common problems or the development potential of border regions located on different sides of one or more neighbouring Member States’ borders, and that fosters economic, social and territorial cohesion in the cross-border region concerned;
+[EN-113] (6)
+[EN-114] ‘initiator’ means any private or public entity involved in the provision, operation, establishment or functioning of any cross-border public service or of infrastructure on a border for which at least one cross-border coordination point is established;
+[EN-115] (7)
+[EN-116] ‘relevant authority’ means any authority, public law body or permanent entity within a Member State without any cross-border coordination point, which a cross-border coordination point from a neighbouring Member State can contact with regard to a cross-border file.
+[EN-117] 2. For the purposes of this Regulation, a reference to the ‘competent authority’ shall also cover situations where more than one competent authority within the same Member State is competent or has to be consulted.
+[EN-118] 3. For the purposes of this Regulation, the term ‘cross-border obstacle’ shall cover one or more cross-border obstacles linked to a cross-border file.
+[EN-119] (heading) CHAPTER II
+[EN-120] (heading) CROSS-BORDER COORDINATION POINTS AND RELEVANT AUTHORITIES
+[EN-121] (heading) Article 4
+[EN-122] 1. Member States may establish, on the basis of their institutional and legal framework, one or more cross-border coordination points at national or regional level in accordance with paragraphs 2 and 3.
+[EN-123] Where a Member State decides to establish one or more cross-border coordination points only for some of its border regions, it shall not be required to establish cross-border coordination points for its other border regions.
+[EN-124] Where a Member State has both land and maritime borders with another Member State and decides to establish one or more cross-border coordination points, it shall not be required to establish a cross-border coordination point for any of its maritime border shared with that Member State.
+[EN-125] 2. Two or more neighbouring Member States may decide to establish a joint cross-border coordination point competent for one or more of their cross-border regions.
+[EN-126] 3. Where a Member State decides to establish one or more cross-border coordination points, each cross-border coordination point shall be established either as:
+[EN-127] (a)
+[EN-128] a part of an existing authority, public law body or permanent entity, including by entrusting that authority, public law body or permanent entity with the additional tasks of the cross-border coordination point; or
+[EN-129] (b)
+[EN-130] a separate authority, public law body or permanent entity.
+[EN-131] 4. Member States shall ensure that, within two months of the adoption of a decision establishing a cross-border coordination point, its contact details and information relating to its tasks:
+[EN-132] (a)
+[EN-133] are made available on the website of the authority, public law body or permanent entity that has been established as a cross-border coordination point and on the websites of the relevant Interreg A programmes referred to in Article 36(2) of Regulation (EU) 2021/1059; and
+[EN-134] (b)
+[EN-135] are at the same time transmitted electronically to the Commission in accordance with the Annex to this Regulation.
+[EN-136] Member States shall ensure that those contact details and information are kept up to date.
+[EN-137] Member States shall ensure visibility and accessibility of the cross-border coordination point.
+[EN-138] (heading) Article 5
+[EN-139] 1. Each cross-border coordination point shall liaise with the initiator as provided for in Articles 9 and 10 and, where applicable, Articles 11 and 12.
+[EN-140] The cross-border coordination point to which the initiator submits its cross-border file, irrespective of whether it is national, regional or joint, shall constitute the sole contact point for the initiator with respect to the assessment of the cross-border file under Chapter III and, where applicable, Chapter IV.
+[EN-141] 2. Member States shall decide whether cross-border coordination points may act upon a cross-border file on their own behalf or whether they shall be responsible only for communicating with the initiator on behalf of the competent authority in accordance with paragraph 1.
+[EN-142] 3. Member States shall determine, either individually in the case referred to in Article 4(1) or jointly in the case referred to in Article 4(2), the distribution of the following tasks and procedures established under Chapters II and III and, where applicable, Chapter IV between the cross-border coordination point and the competent authority:
+[EN-143] (a)
+[EN-144] carrying out an assessment of all cross-border files, in accordance with Article 9;
+[EN-145] (b)
+[EN-146] ensuring transparency and access to the information referred to in Article 4(4) and the Annex;
+[EN-147] (c)
+[EN-148] preparation and implementation of solutions to cross-border obstacles concerning their territory in accordance with Articles 9 and 10 and, where applicable, Articles 11 and 12;
+[EN-149] (d)
+[EN-150] liaising with the cross-border coordination point or points or, in the absence thereof, with the relevant authority or authorities in the neighbouring Member State or States, in accordance with Article 9(4);
+[EN-151] (e)
+[EN-152] liaising with the Commission and supporting it in carrying out the coordination tasks referred to in Article 13, in particular the updating of the register as referred to in Article 13(1), point (a), by providing at least once a year information about each cross-border file processed, in accordance with the Annex.
+[EN-153] (heading) Article 6
+[EN-154] 1. Where a Member State has not established one or more cross-border coordination points, it shall submit information on the relevant authority to the Commission in accordance with Article 13(2) and the Annex.
+[EN-155] 2. Paragraph 1 of this Article shall apply only to those Member States that have land border regions as referred to in Article 2(1).
+[EN-156] (heading) CHAPTER III
+[EN-157] (heading) CROSS-BORDER FILES
+[EN-158] (heading) Article 7
+[EN-159] 1. The initiator shall prepare a cross-border file in accordance with Article 8.
+[EN-160] 2. The initiator shall submit the cross-border file to the cross-border coordination point in one of the Member States in the territory of which the geographical area concerned by the alleged cross-border obstacle is located.
+[EN-161] 3. Where cross-border files concerning the same cross-border obstacle are submitted in two or more neighbouring Member States, the respective cross-border coordination points shall liaise with each other to determine which one of them shall handle the cross-border file. The other cross-border coordination points shall transfer their cross-border files accordingly.
+[EN-162] (heading) Article 8
+[EN-163] 1. The cross-border file shall contain at least the following elements:
+[EN-164] (a)
+[EN-165] a description of the cross-border interaction and its context;
+[EN-166] (b)
+[EN-167] a description of the problem arising from a cross-border obstacle;
+[EN-168] (c)
+[EN-169] the reason for the need to resolve the cross-border obstacle;
+[EN-170] (d)
+[EN-171] where available, a description of the negative impact of the cross-border obstacle on the development of the cross-border region;
+[EN-172] (e)
+[EN-173] the geographical area concerned;
+[EN-174] (f)
+[EN-175] where known and relevant, the expected necessary duration of the application of a derogation from or exception to the cross-border obstacle or its removal;
+[EN-176] (g)
+[EN-177] where known, information on whether a cross-border file concerning the same alleged cross-border obstacle has been submitted to another cross-border coordination point.
+[EN-178] 2. The initiator may also identify the cross-border obstacle and, if possible, suggest the text for a derogation from or exception to the cross-border obstacle or for resolving the cross-border obstacle by way of an ad hoc legal solution.
+[EN-179] 3. The geographical area referred to in paragraph 1, point (e), shall be limited to the minimum necessary to resolve the cross-border obstacle in an effective manner.
+[EN-180] (heading) Article 9
+[EN-181] 1. The cross-border coordination point or the competent authority shall assess each cross-border file submitted pursuant to Articles 7 and 8 and shall identify the cross-border obstacle, if any.
+[EN-182] 2. Within two months of the date of submission of the cross-border file, the cross-border coordination point or the competent authority may request the initiator to clarify the cross-border file or to submit specific additional information.
+[EN-183] If, following the assessment steps referred to in paragraph 1 and the first subparagraph of this paragraph, of this Article, the cross-border file does not contain all the elements required by Article 8(1), the cross-border coordination point or the competent authority may close the file, setting out the reasons therefor, and the cross-border coordination point shall inform the initiator accordingly.
+[EN-184] 3. Where, after assessing a cross-border file, the cross-border coordination point or the competent authority concludes that there is no cross-border obstacle, the cross-border coordination point or the competent authority may close the file, setting out the reasons therefor, and the cross-border coordination point shall inform the initiator accordingly.
+[EN-185] 4. Where, after assessing a cross-border file, the cross-border coordination point or the competent authority concludes that the alleged cross-border obstacle falls within the competence of another Member State, it shall contact the cross-border coordination point in that other Member State or, in the absence thereof, the relevant authority in that Member State.
+[EN-186] Where that cross-border coordination point or relevant authority agrees, the cross-border coordination point shall transfer all relevant information to it, and immediately inform the initiator accordingly.
+[EN-187] 5. Where, after assessing a cross-border file, the cross-border coordination point or the competent authority concludes that there is a cross-border obstacle, it may contact either a cross-border coordination point or, in the absence thereof, the relevant authority of a neighbouring Member State or Member States.
+[EN-188] 6. The cross-border coordination point or the competent authority in the Member State concerned by the cross-border obstacle may proceed in one of the following ways:
+[EN-189] (a)
+[EN-190] where possible, rely on an international agreement in force, whether bilateral or multilateral, sector-specific or multi-sectoral, which provides for a mechanism to resolve such cross-border obstacles between the Member States party to such an agreement;
+[EN-191] (b)
+[EN-192] where applicable, rely on other procedures existing under the law of the Member State concerned;
+[EN-193] (c)
+[EN-194] create ad hoc mechanisms;
+[EN-195] (d)
+[EN-196] apply the Cross-Border Facilitation Tool laid down in Chapter IV, either individually or, if necessary and agreed, jointly with the neighbouring Member State;
+[EN-197] (e)
+[EN-198] choose not to resolve the obstacle and close the file.
+[EN-199] For the purposes of point (a), resolving the cross-border obstacle, including elements such as the actors involved and the procedure to be followed, in particular for liaising and cooperating with the neighbouring Member State, shall be governed exclusively by the provisions of that agreement.
+[EN-200] (heading) Article 10
+[EN-201] 1. The cross-border coordination point shall inform the initiator in writing of the assessment steps carried out in accordance with Article 9, within the standard time limit provided for by national law for a response to an equivalent request.
+[EN-202] 2. Where no such time limit is provided for by national law, the following time limits shall apply:
+[EN-203] (a)
+[EN-204] three months from the date of reception of the cross-border file by the cross-border coordination point for the assessment steps referred to in Article 9(2), second subparagraph;
+[EN-205] (b)
+[EN-206] six months from the date of reception of the cross-border file by the cross-border coordination point for the assessment steps referred to in Article 9(3), (4), (5) and (6).
+[EN-207] 3. The information to be provided under paragraph 1 shall indicate:
+[EN-208] (a)
+[EN-209] the assessment steps taken, the reasons therefor and, where available, conclusions reached; and
+[EN-210] (b)
+[EN-211] what means of legal redress are open to the initiator under national law against those assessment steps.
+[EN-212] The legal redress shall be limited to verifying the respect of procedural rights referred to in this Regulation.
+[EN-213] 4. The time limit referred to in paragraph 1 of this Article may be extended in accordance with the national rules applicable to similar procedures. In the absence of such national rules, the time limits under paragraph 2 of this Article may be extended by a maximum of three months where a cross-border coordination point or a competent authority concludes that more time is needed for legal analysis or for consultations inside the Member State or for coordination with the neighbouring Member State, pursuant to Article 9(1).
+[EN-214] (heading) CHAPTER IV
+[EN-215] (heading) CROSS-BORDER FACILITATION TOOL
+[EN-216] (heading) Article 11
+[EN-217] 1. If the cross-border coordination point or the competent authority decides to apply the Cross-Border Facilitation Tool, the procedure provided for in this Article shall apply.
+[EN-218] 2. Where the cross-border coordination point or the competent authority has concluded that there is a cross-border obstacle, it shall inform the initiator of:
+[EN-219] (a)
+[EN-220] the cross-border obstacle identified;
+[EN-221] (b)
+[EN-222] the next steps, whether leading to resolving the cross-border obstacle or not, and, if relevant, which of the procedures under paragraphs 4 and 5 applies.
+[EN-223] 3. After the assessment of the cross-border file and the identification of the cross-border obstacle, the cross-border coordination point shall share relevant information about that cross-border obstacle with the cross-border coordination point or, in the absence thereof, the relevant authority in the neighbouring Member State. The cross-border coordination points shall endeavour to avoid parallel procedures concerning the same cross-border obstacle.
+[EN-224] 4. Where the cross-border obstacle consists of an administrative provision or practice and the cross-border coordination point or competent authority considers that resolving the obstacle would not require an amendment to a legislative provision, either the cross-border coordination point or the competent authority shall contact the competent authority responsible for the administrative provision or practice to ascertain whether an amendment to that administrative provision or a change in practice would be sufficient to resolve the cross-border obstacle and whether that authority would be willing to amend or change it accordingly.
+[EN-225] The initiator shall be informed in writing within eight months of the date of the submission of the cross-border file pursuant to Article 7.
+[EN-226] 5. Where the cross-border obstacle consists of a legislative provision, the cross-border coordination point or competent authority shall contact the competent authority responsible for the legislative provision to ascertain whether an amendment, such as a derogation from or an exception to the applicable legislative provision, would enable the cross-border obstacle to be resolved and whether the competent authority would be willing to take the necessary steps to launch a legislative procedure to make such an amendment in accordance with the institutional and legal framework of the Member State concerned.
+[EN-227] The initiator shall be informed in writing within eight months of the date of the submission of the cross-border file pursuant to Article 7.
+[EN-228] 6. Where cross-border files concerning the same cross-border obstacle have been submitted to cross-border coordination points in two or more neighbouring Member States, each of those cross-border coordination points shall decide whether the procedure under paragraph 4 or 5 applies in their respective Member State and shall liaise with each other.
+[EN-229] 7. Where the cross-border coordination point is unable to respond to the initiator within the eight-month time limit laid down in paragraph 4, second subparagraph, or paragraph 5, second subparagraph, due to an ongoing legal analysis, consultations inside its Member State, coordination with the neighbouring Member State, or where the competent or relevant authority of the neighbouring Member State amends an administrative provision or changes a practice, or launches a legislative procedure, the initiator shall be informed in writing of the reason for the delay and the timeline of the response.
+[EN-230] (heading) Article 12
+[EN-231] 1. The cross-border coordination point shall, on the basis of its assessment carried out pursuant to Article 9 and in accordance with the information received under Article 11(3), inform the initiator in writing about the outcome of the procedure, namely:
+[EN-232] (a)
+[EN-233] the outcome of any procedure carried out under Article 11(4), including where relevant, the amendment to any administrative provision or change in practice;
+[EN-234] (b)
+[EN-235] the outcome of a procedure under Article 11(5), including where relevant, the launch of a legislative procedure or the amendment to any legislative provision;
+[EN-236] (c)
+[EN-237] that the cross-border obstacle will not be resolved;
+[EN-238] (d)
+[EN-239] the reasons for any position adopted under point (a), (b) or (c);
+[EN-240] (e)
+[EN-241] the time limit for legal redress under national law if any.
+[EN-242] For the purposes of point (e), in the absence of such a time limit under national law, the initiator shall be granted six months to request legal redress.
+[EN-243] The legal redress shall be limited to verifying the respect of procedural rights pursuant to this Regulation.
+[EN-244] 2. Where the cross-border coordination point or the competent authority has decided to resolve the cross-border obstacle by way of the procedure provided for in Article 11(5), it shall:
+[EN-245] (a)
+[EN-246] inform the cross-border coordination point of the neighbouring Member State;
+[EN-247] (b)
+[EN-248] inform the initiator of the most important steps with respect to the amendment to the legislative provision, including where relevant, to the legislative procedure launched to amend the legislative provision concerned in order to resolve the cross-border obstacle or the final decision closing the procedure.
+[EN-249] The cross-border coordination point shall also inform the initiator where the competent authority of the neighbouring Member State has launched a legislative procedure to amend a legislative provision.
+[EN-250] 3. Where the Member State concerned and the neighbouring Member State conclude that each of them is willing to launch a legislative procedure to amend their respective legislative provision, to amend their respective administrative provision or to change their respective practice, they shall do so in close coordination, in accordance with their respective institutional and legal frameworks. That coordination may cover the timing of the procedures and may lead to the establishment of a joint committee with representatives of the competent authorities and the cross-border coordination points, where relevant.
+[EN-251] (heading) CHAPTER V
+[EN-252] (heading) FINAL PROVISIONS
+[EN-253] (heading) Article 13
+[EN-254] 1. The Commission shall fulfil the following coordination tasks:
+[EN-255] (a)
+[EN-256] set up and maintain a single Union public register of cross-border files;
+[EN-257] (b)
+[EN-258] liaise with the cross-border coordination points;
+[EN-259] (c)
+[EN-260] support the enhancement of the institutional capacity in Member States that is necessary to implement this Regulation efficiently;
+[EN-261] (d)
+[EN-262] promote the exchange of experience between Member States and in particular between the cross-border coordination points;
+[EN-263] (e)
+[EN-264] publish and keep updated a list of all national and regional cross-border coordination points.
+[EN-265] 2. Member States shall support the Commission’s coordination tasks referred to in paragraph 1, point (d), of this Article either in accordance with Article 5(3), point (e), or by submitting information annually in accordance with the Annex.
+[EN-266] The first subparagraph of this paragraph shall apply only to Member States that have land border regions as referred to in Article 2(1).
+[EN-267] (heading) Article 14
+[EN-268] By 9 June 2030, the Commission shall review the implementation of this Regulation and shall submit a report to the European Parliament, the Council, the Committee of the Regions and the European Economic and Social Committee.
+[EN-269] (heading) Article 15
+[EN-270] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+[EN-271] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-272] Done at Strasbourg, 7 May 2025.
+[EN-273] (heading) ANNEX
+[EN-274] (heading) ELECTRONIC DATA EXCHANGE BETWEEN THE MEMBER STATES AND THE COMMISSION
+[EN-275] The information requested in this Annex is to be provided in one of the official languages of the institutions of the Union.
+[EN-276] (heading) Section 1
+[EN-277] (heading) Information provided by Member States with cross-border coordination points
+[EN-278] (heading) 1. List of cross-border coordination points
+[EN-279] The information provided by the Member States on each cross-border coordination point in the table below is included in the list of cross-border coordination points published online by the Commission.
+[EN-280] Basis: Article 4(4) and Article 13(1), point (e)
+[EN-281] (heading) 2. Contact details of cross-border coordination points
+[EN-282] The information provided by the Member States for each cross-border coordination point in the table below enables the Commission to carry out its tasks of coordination, capacity building and knowledge-sharing. This information is not made public.
+[EN-283] Basis: Article 4(4)
+[EN-284] (heading) 3. Information for the single Union public register of cross-border files
+[EN-285] The information provided by the cross-border coordination points or the competent authorities concerning each cross-border file in the table below is included in the single Union public register of cross-border files published online by the Commission. This information enables the Commission to carry out its coordination, capacity building and knowledge-sharing tasks.
+[EN-286] a)
+[EN-287] first submission;
+[EN-288] b)
+[EN-289] further submissions
+[EN-290] Basis: Article 5(3), point (e), and Article 13(1), point (a)
+[EN-291] (heading) 4. Contact details of initiators
+[EN-292] The information provided by the Member States for each cross-border file in the table below is optional. It enables the Commission to carry out its tasks of capacity building and knowledge-sharing. This information is only processed with the free and explicit permission of the person and is not to be made public.
+[EN-293] Basis: Article 5(3), point (e), and Article 13(1), point (a)
+[EN-294] (heading) Section 2
+[EN-295] (heading) Information provided by Member States without cross-border coordination points
+[EN-296] (heading) 1. List of relevant authorities
+[EN-297] The information provided by the Member States on each relevant authority in the table below is included in the list of relevant authorities published online by the Commission.
+[EN-298] Basis: Article 6(1)
+[EN-299] (heading) 2. Information from Member States without any cross-border coordination point, to be submitted annually by 31 December
+[EN-300] Basis: Article 13(1), point (a)
+[EN-301] ELI: http://data.europa.eu/eli/reg/2025/925/oj
+[EN-302] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32025R0925
+TITLE: 
+[DE-00] (heading) VERORDNUNG (EU) 2025/925 DES EUROPÄISCHEN PARLAMENTS UND DES RATES
+[DE-01] (heading) vom 7. Mai 2025
+[DE-02] (heading) über ein Instrument der Grenzregionen für Entwicklung und Wachstum (BRIDGEforEU)
+[DE-03] DAS EUROPÄISCHE PARLAMENT UND DER RAT DER EUROPÄISCHEN UNION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 175 Absatz 3,
+[DE-05] auf Vorschlag der Europäischen Kommission,
+[DE-06] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-07] nach Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses (1),
+[DE-08] nach Stellungnahme des Ausschusses der Regionen (2),
+[DE-09] gemäß dem ordentlichen Gesetzgebungsverfahren (3),
+[DE-10] in Erwägung nachstehender Gründe:
+[DE-11] (1)
+[DE-12] Zur Verwirklichung der Ziele nach Artikel 174 des Vertrags über die Arbeitsweise der Europäischen Union (AEUV) ist in Artikel 175 Absatz 3 AEUV die Möglichkeit vorgesehen, spezifische Aktionen außerhalb der Fonds nach Artikel 175 Absatz 1 AEUV zu beschließen. Auch die territoriale Zusammenarbeit trägt zur Verwirklichung der in Artikel 174 AEUV genannten Ziele bei. Daher sollten die erforderlichen Maßnahmen zur Verbesserung der Bedingungen für die Durchführung von Aktionen der territorialen Zusammenarbeit ergriffen werden.
+[DE-13] (2)
+[DE-14] In Artikel 174 Absatz 3 AEUV wird anerkannt, dass Grenzregionen sich bestimmten Herausforderungen stellen müssen, und es ist festgelegt, dass diesen Gebieten besondere Aufmerksamkeit gelten soll, wenn die Union ihre Politik zur Stärkung ihres wirtschaftlichen, sozialen und territorialen Zusammenhalts entwickelt und verfolgt.
+[DE-15] (3)
+[DE-16] In ihrer Mitteilung vom 20. September 2017 mit dem Titel „Stärkung von Wachstum und Zusammenhalt in den EU-Grenzregionen“ würdigt die Kommission die Fortschritte, die beim Wandel dieser Regionen von zumeist abgelegenen Gebieten hin zu Gegenden, die Wachstum und Chancen bieten, bereits erzielt wurden; sie weist jedoch auch darauf hin, dass in diesen Regionen nach wie vor rechtliche und sonstige Hindernisse bestehen, insbesondere in den Bereichen Gesundheitsversorgung, Arbeitsrecht, Steuern und Wirtschaftsförderung, sowie Hindernisse aufgrund von Unterschieden im nationalen Rechtsrahmen und in der Verwaltungskultur. Weder die insbesondere im Rahmen der mit der Verordnung (EU) 2021/1059 des Europäischen Parlaments und des Rates (4) eingeführten „Interreg“-Programme gewährte Unterstützung für die Europäische territoriale Zusammenarbeit noch die institutionelle Unterstützung der Zusammenarbeit durch die mit der Verordnung (EG) Nr. 1082/2006 des Europäischen Parlaments und des Rates (5) gegründeten Europäischen Verbünde für territoriale Zusammenarbeit (EVTZ) oder durch die 2018 von der Kommission eingeleitete Initiative „b-solutions“ reichen aus, um einige der administrativen und rechtlichen Hindernisse zu beseitigen, die einer wirksamen Kooperation im Wege stehen.
+[DE-17] (4)
+[DE-18] Es besteht die Gefahr, dass grenzübergreifende Regionen in Krisenzeiten unverhältnismäßig stark in Mitleidenschaft gezogen werden. Während der COVID-19-Pandemie waren die negativen wirtschaftlichen Auswirkungen auf grenzübergreifende Regionen aufgrund der von den Mitgliedstaaten ergriffenen grenzspezifischen Maßnahmen in Bezug auf den Rückgang des BIP mehr als doppelt so hoch wie die durchschnittlichen Auswirkungen auf alle Regionen der Union. Diese Erfahrung unterstreicht die Notwendigkeit, ein Mittel zur Überwindung grenzübergreifender Hindernisse bereitzustellen.
+[DE-19] (5)
+[DE-20] Hindernisse und Diskrepanzen rechtlicher oder administrativer Art, die an den Binnengrenzen der Union entstehen und die die grenzübergreifende Interaktion und die Entwicklung grenzübergreifender Regionen beeinträchtigen könnten, sind von den Mitgliedstaaten alleine nur schwer zu bewältigen. Folglich sollte die Suche nach Wegen zur Beseitigung dieser Hindernisse erleichtert werden, indem ein klarer und umfassender Rahmen auf Unionsebene erprobt wird, der es den Mitgliedstaaten ermöglicht, zusammenzuarbeiten und ihre Anstrengungen zu koordinieren. Es sollte den Mitgliedstaaten freistehen, auf den mit dieser Verordnung eingerichteten Rahmen zurückzugreifen.
+[DE-21] (6)
+[DE-22] Wenn Mitgliedstaaten beschließen, auf diesen Rahmen zurückzugreifen, sollten sie an gemeinsame Standards gebunden sein.
+[DE-23] (7)
+[DE-24] Die diesbezügliche Studie zur Bewertung des europäischen Mehrwerts (European Added Value Assessment) des Wissenschaftlichen Dienstes des Europäischen Parlaments, in der Daten aus den Jahren 2014-2019 ausgewertet wurden, hat ergeben, dass die Beseitigung von grenzübergreifenden Hindernissen erhebliche Vorteile für die NUTS-3-Grenzregionen und die gesamte Wirtschaft der Union mit sich bringen würde. Konkret würde der Gesamtnutzen für die Bruttowertschöpfung (BWS) bei einer Beseitigung aller rechtlichen und administrativen Hindernisse jährlich rund 457 Mrd. EUR betragen, was 3,8 % der gesamten BWS der EU aus dem Jahr 2019 entspricht. Die Beseitigung von 20 % der grenzübergreifenden Hindernisse in allen Grenzregionen würde einen Gesamtnutzen für die BWS in Höhe von jährlich 123 Mrd. EUR, d. h. rund 1 % der gesamten BWS der EU im Jahr 2019, sowie einen Gesamtnutzen für die Beschäftigung in Höhe von 1 Mio. Arbeitsplätzen, d. h. rund 0,5 % der Gesamtbeschäftigung in der EU, mit sich bringen.
+[DE-25] (8)
+[DE-26] In einigen Regionen der Union gibt es zwar bereits eine Reihe von Rechtsinstrumenten zur Beseitigung grenzübergreifender Hindernisse auf zwischenstaatlicher, nationaler, regionaler und lokaler Ebene, jedoch decken diese weder alle Grenzregionen der Union ab noch dienen sie unbedingt auf kohärente Weise der Lösung von Problemen im Zusammenhang mit der Entwicklung und der Stärkung des territorialen Zusammenhalts. Diese Verordnung ergänzt vorhandene Instrumente mittels eines im Wege des Unionsrechts geschaffenen Rahmens, der unter anderem das Instrument zur Erleichterung grenzübergreifender Lösungen umfasst.
+[DE-27] (9)
+[DE-28] Um die Bearbeitung von Dossiers in Bezug auf grenzübergreifende Hindernisse zu erleichtern, sollten Mitgliedstaaten, die beschlossen haben, den Rahmen anzuwenden, eine oder mehrere Stellen für grenzübergreifende Koordinierung einrichten, in deren Zuständigkeit eine oder mehrere Grenzregionen dieser Mitgliedstaaten fallen. Solche Stellen für grenzübergreifende Koordinierung sollten für die Entgegennahme grenzübergreifender Dossiers und die Information der Initiatoren zuständig sein. Die Stellen für grenzübergreifende Koordinierung sollten mit der Kommission in Kontakt stehen und sie in ihrer Koordinierungsfunktion unterstützen. Die Mitgliedstaaten sollten im Einklang mit ihrem eigenen rechtlichen, administrativen und institutionellen Rahmen entscheiden, ob der Stelle für grenzübergreifende Koordinierung zusätzliche Aufgaben, wie die Bewertung grenzübergreifender Dossiers, übertragen werden sollten oder ob diese Aufgaben von einer zuständigen Behörde wahrgenommen werden sollten.
+[DE-29] (10)
+[DE-30] Richtet ein Mitgliedstaat keine Stelle für grenzübergreifende Koordinierung ein, so sollte er der Kommission Informationen über die relevante Behörde vorlegen. Es sollte möglich sein, dass diese relevante Behörde von einer Stelle für grenzübergreifende Koordinierung eines benachbarten Mitgliedstaats, die ein grenzübergreifendes Dossier bearbeitet, kontaktiert wird und von dieser Informationen erhält. Wird eine relevante Behörde von einer Stelle für grenzübergreifende Koordinierung eines benachbarten Mitgliedstaats, die ein grenzübergreifendes Dossier bearbeitet, kontaktiert, oder erhält sie Informationen von einer solchen Stelle für grenzübergreifende Koordinierung, so sollte dies für die relevante Behörde nach dieser Verordnung keine Verpflichtung begründen, ein grenzübergreifendes Hindernis zu beseitigen. Insbesondere sollte diese Behörde nicht verpflichtet sein, das Dossier zu prüfen oder dem Initiator zu antworten.
+[DE-31] (11)
+[DE-32] Um die Einrichtung von Stellen für grenzübergreifende Koordinierung zu unterstützen, können die Mitgliedstaaten beschließen, Ressourcen aus dem Europäischen Fonds für regionale Entwicklung im Rahmen von Interreg-Programmen nach Artikel 14 Absatz 4 Buchstabe b der Verordnung (EU) 2021/1059 und Ressourcen aus dem Europäischen Fonds für regionale Entwicklung bzw. dem Kohäsionsfonds im Rahmen des Ziels „Investitionen in Beschäftigung und Wachstum“ nach Artikel 3 Absatz 4 Buchstabe c der Verordnung (EU) 2021/1058 des Europäischen Parlaments und des Rates (6) zuzuweisen.
+[DE-33] (12)
+[DE-34] Die Anwendung dieser Verordnung sollte die Anwendung nationaler Rechtsvorschriften oder internationaler Vereinbarungen zwischen den Mitgliedstaaten, die gleichwertige Verfahren betreffen, unberührt lassen.
+[DE-35] (13)
+[DE-36] Obwohl Regionen mit Seegrenzen aufgrund der eher eingeschränkten Möglichkeiten zu grenzübergreifenden Interaktionen sich dem Wesen nach von Regionen mit Landgrenzen unterscheiden, sollte diese Verordnung auch für Regionen mit Seegrenzen gelten. Ein Mitgliedstaat, der sowohl Land- als auch Seegrenzen mit anderen Mitgliedstaaten hat und beschließt, eine oder mehrere Stellen für grenzübergreifende Koordinierung einzurichten, sollte nicht verpflichtet sein, eine Stelle für grenzübergreifende Koordinierung für eine Seegrenze einzurichten, die er mit einem anderen Mitgliedstaat gemeinsam hat. Mitgliedstaaten, die ausschließlich Seegrenzen zu anderen Mitgliedstaaten haben, sollten weder dazu verpflichtet werden, eine Stelle für grenzübergreifende Koordinierung einzurichten, noch dazu, der Kommission Informationen über die relevante Behörde oder sonstige Informationen, die gemäß dem Anhang erforderlich sind, vorzulegen.
+[DE-37] (14)
+[DE-38] Wenngleich die vorliegende Verordnung nicht für grenzübergreifende Hindernisse zwischen Mitgliedstaaten und Drittländern gilt, sollte es den Mitgliedstaaten möglich sein, gleichwertige Verfahren nach nationalem Recht festzulegen, um rechtliche und administrative grenzübergreifende Hindernisse bei ihrer Zusammenarbeit mit Drittländern festzustellen und zu beseitigen.
+[DE-39] (15)
+[DE-40] Auf Unionsebene gibt es mehrere außergerichtliche Instrumente, mit denen Unionsrecht überwacht und durchgesetzt wird, darunter insbesondere Binnenmarkt-Instrumente wie SOLVIT (7). Diese Verordnung sollte solche Instrumente unberührt lassen. Der durch diese Verordnung vorgegebene Rahmen sollte nur für grenzübergreifende Hindernisse gelten, die sich aus Rechts- und Verwaltungsvorschriften oder -praktiken ergeben, unter anderem aus Vorschriften oder Praktiken zur — ordnungsgemäßen aber unterschiedlichen — Anwendung von Unionsrecht, die dazu führen können, dass die Planung oder Umsetzung grenzübergreifender öffentlicher Dienste oder Infrastrukturen unbeabsichtigt behindert wird. Fälle, bei denen es um einen potenziellen Verstoß gegen Unionsrecht durch eine Behörde in einem Mitgliedstaat geht, sollten nicht in dem durch diese Verordnung vorgegebenen Rahmen bearbeitet werden. Von der Verordnung unberührt bleiben auch die für soziale Sicherheit oder Steuern eingerichteten Koordinierungsmechanismen.
+[DE-41] (16)
+[DE-42] Um mögliche grenzübergreifende Hindernisse festzustellen, die in den Anwendungsbereich dieser Verordnung fallen, muss definiert werden, welche Situationen als grenzübergreifende Interaktionen einzustufen sind. Diese Verordnung sollte daher für alle Infrastrukturen für grenzübergreifende Tätigkeiten oder grenzübergreifende öffentliche Dienste gelten. Infrastruktur, die für grenzübergreifende Tätigkeiten erforderlich ist, kann durch grenzübergreifende Hindernisse, beispielsweise durch Unterschiede bei den technischen Normen für Gebäude oder für Fahrzeuge samt zugehöriger Ausrüstung, beeinträchtigt werden. Grenzübergreifende öffentliche Dienste werden langfristig erbracht und dienen dazu, für die allgemeine Bevölkerung oder eine bestimmte Zielgruppe in der Grenzregion, in der der Dienst erbracht wird, einen Mehrwert zu schaffen und so die Lebensbedingungen und den territorialen Zusammenhalt in diesen Regionen verbessern.
+[DE-43] (17)
+[DE-44] Ein grenzübergreifendes Dossier sollte von einem Initiator, d. h. von einer privaten oder öffentlichen Stelle, vorgelegt werden. Um die Bearbeitung grenzübergreifender Dossiers zu erleichtern und ein Netz nationaler Stellen aufzubauen, die bei der Umsetzung dieser Verordnung miteinander in Kontakt treten können, sollten die Mitgliedstaaten eine oder mehrere Stellen für grenzübergreifende Koordinierung auf nationaler oder regionaler Ebene einrichten können. Zwei oder mehrere benachbarte Mitgliedstaaten sollten zudem eine gemeinsame Stelle für grenzübergreifende Koordinierung einrichten dürfen, die für eine oder mehrere ihrer grenzübergreifenden Regionen zuständig ist.
+[DE-45] (18)
+[DE-46] Ein Mitgliedstaat sollte die Möglichkeit haben, eine Stelle für grenzübergreifende Koordinierung als Teil einer bestehenden Behörde, Einrichtung des öffentlichen Rechts oder ständigen Einrichtung zu errichten, unabhängig davon, ob diese Behörde, Einrichtung oder sonstige Stelle Rechtspersönlichkeit hat, insbesondere indem er sie mit den Aufgaben einer Stelle für grenzübergreifende Koordinierung betraut, oder als gesonderte Behörde, Einrichtung des öffentlichen Rechts oder ständige Einrichtung. Solche Behörden, Einrichtungen oder sonstigen Stellen könnten beispielsweise Ausschüsse oder Kommissionen für grenzübergreifende Zusammenarbeit sein, die im Rahmen der bilateralen Zusammenarbeit oder von Freundschaftsverträgen eingerichtet werden, oder zwischenstaatliche Kommissionen für grenzübergreifende Zusammenarbeit oder deren Sekretariate, Räte, Sekretariate oder Generalsekretariate, die im Rahmen multilateraler Kooperationsvereinbarungen eingerichtet werden, nationale Koordinierungsbüros, nationale Zentren oder Kontaktstellen oder ähnliche Strukturen, die im Rahmen sektorspezifischer Maßnahmen auf europäischer Ebene eingerichtet werden, und Interreg-Programmbehörden und EVTZ.
+[DE-47] (19)
+[DE-48] Damit ein Rahmen für die Bearbeitung grenzübergreifender Dossiers geschaffen werden kann, der allen Stellen für grenzübergreifende Koordinierung gemeinsam ist, müssen die Aufgaben festgelegt werden, die diese Stellen jeweils wahrnehmen sollen. Eine Stelle für grenzübergreifende Koordinierung sollte als einzige Anlaufstelle für den Initiator fungieren und der alleinige Ansprechpartner für den Initiator sein. Die Mitgliedstaaten sollten dafür sorgen, dass die Kontaktdaten der Stellen für grenzübergreifende Koordinierung öffentlich verfügbar, sichtbar und zugänglich sind. Um die Ergebnisse grenzübergreifender Dossiers nachverfolgbar zu machen und die Transparenz bei der Beseitigung grenzübergreifender Hindernisse zu erhöhen, sollten Stellen für grenzübergreifende Koordinierung für die Übermittlung von Informationen an die Kommission zuständig sein. Darüber hinaus sollten in dieser Verordnung die Verpflichtungen in Bezug auf die Koordinierung, die Zusammenarbeit und den Informationsaustausch zwischen den verschiedenen Stellen für grenzübergreifende Koordinierung in einem Mitgliedstaat sowie zwischen den Stellen für grenzübergreifende Koordinierung benachbarter Mitgliedstaaten festgelegt werden.
+[DE-49] (20)
+[DE-50] Ein Initiator sollte nur dann ein grenzübergreifendes Dossier vorlegen können, wenn das Hindernis zu einer Grenze gehört, für die mindestens eine Stelle für grenzübergreifende Koordinierung eingerichtet wurde. Ein grenzübergreifendes Dossier sollte vom Initiator nur einmal vorgelegt werden. Legt ein weiterer Initiator in einem anderen Mitgliedstaat ebenfalls ein grenzübergreifendes Dossier zu demselben grenzübergreifenden Hindernis vor, so sollten die Stellen für grenzübergreifende Koordinierung dieser Mitgliedstaaten sich untereinander abstimmen, um parallel laufende Verfahren für dasselbe grenzübergreifende Hindernis zu vermeiden.
+[DE-51] (21)
+[DE-52] Aufgrund der Komplexität in Bezug auf das anwendbare nationale Recht könnte es schwierig sein, die spezifische Bestimmung zu ermitteln, die ein grenzübergreifendes Hindernis darstellen könnte. Angesichts der Erfahrungen mit „b-solutions“ sollte der Initiator daher nur die Situation und das zu lösende Problem beschreiben.
+[DE-53] (22)
+[DE-54] Um einen Verfahrensrahmen zu schaffen, der dem Initiator eines grenzübergreifenden Dossiers Rechtssicherheit bietet, sollte die Stelle für grenzübergreifende Koordinierung das grenzübergreifende Dossier bewerten und dem Initiator innerhalb einer angemessenen Frist, die grundsätzlich der im nationalen Recht festgelegten Frist entsprechen sollte, antworten. Für den Fall, dass nach nationalem Recht keine standardisierte Frist für eine Antwort auf ein gleichwertiges Ersuchen festgelegt ist, sollte diese Verordnung angemessene Fristen vorsehen. Diese Fristen sollten mit dem Tag des Eingangs eines grenzübergreifenden Dossiers oder eines überarbeiteten grenzübergreifenden Dossiers beginnen, auch in Fällen, in denen ein Dossier nach einer Übermittlung von einer anderen Stelle für grenzübergreifende Koordinierung oder von einer zuständigen Behörde übernommen worden ist.
+[DE-55] (23)
+[DE-56] Die Prüfung eines grenzübergreifenden Dossiers könnte ergeben, dass kein grenzübergreifendes Hindernis vorliegt. In einem solchen Fall sollte das grenzübergreifende Dossier geschlossen werden.
+[DE-57] (24)
+[DE-58] Wird das Vorliegen eines grenzübergreifenden Hindernisses bestätigt, so sollten es im Ermessen der Mitgliedstaaten liegen, das geeignete Instrument zu wählen, um das grenzübergreifende Hindernis in der betreffenden grenzübergreifenden Region zu beseitigen. Zu diesem Zweck sollten die Mitgliedstaaten auf alle geltenden internationalen Vereinbarungen oder auf andere bestehende Verfahren nach dem Recht des betreffenden Mitgliedstaats zurückgreifen können. Gelangt der Mitgliedstaat zu dem Schluss, dass er das grenzübergreifende Hindernis mit den verfügbaren Instrumenten nicht beseitigen kann, so sollte er die Möglichkeit haben, Ad-hoc-Mechanismen zu diesem Zweck zu schaffen. Dies sollte entweder allein oder, wenn dies notwendig und so vereinbart ist, gemeinsam mit dem benachbarten Mitgliedstaat möglich sein. Die Mitgliedstaaten sollten die einzelnen Schritte der Bewertung begründen und Möglichkeiten für Rechtsbehelfe aufzeigen, auch in Fällen, in denen sie zu dem Schluss kommen, dass das mutmaßliche Hindernis, das in dem grenzübergreifenden Dossier festgestellt worden ist, nicht in den Anwendungsbereich dieser Verordnung fällt.
+[DE-59] (25)
+[DE-60] Zudem sollte es für die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde möglich sein, das Instrument zur Erleichterung grenzübergreifender Lösungen zu nutzen. Im Rahmen des Instruments zur Erleichterung grenzübergreifender Lösungen sollte berücksichtigt werden, dass das Verfahren je nachdem, ob das mögliche grenzübergreifende Hindernis administrativer oder legislativer Art ist, zu geringfügig abweichenden Ergebnissen führen kann. Beschließt die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde, das festgestellte grenzübergreifende Hindernis unter Anwendung des Instruments zur Erleichterung grenzübergreifender Lösungen zu beseitigen, so könnte es erforderlich sein, dies mit dem benachbarten Mitgliedstaat zu koordinieren. Sind sowohl der betreffende Mitgliedstaat als auch der benachbarte Mitgliedstaat bereit, das erforderliche Legislativverfahren einzuleiten oder ihre jeweiligen administrativen Bestimmungen oder Praktiken zu ändern, so kann eine solche Koordinierung im Wege eines gemeinsamen Ausschusses, bestehend aus Vertretern der zuständigen Behörden und der Stellen für grenzübergreifende Koordinierung der betreffenden Mitgliedstaaten, erfolgen.
+[DE-61] (26)
+[DE-62] Um einen wirksamen Verfahrensrahmen für die Bearbeitung grenzübergreifender Dossiers zu schaffen, sollten in dieser Verordnung die wesentlichen Verfahrensschritte festgelegt werden, unabhängig davon, ob das Hindernis administrativer oder legislativer Art ist. Die Unterschiedlichkeit der Rechtsordnungen in benachbarten Mitgliedstaaten kann dazu führen, dass ein grenzübergreifendes Hindernis vom einem Mitgliedstaat als Verwaltungsvorschrift oder -praxis und vom anderen Mitgliedstaat als Rechtsvorschrift eingestuft wird. Jeder Mitgliedstaat sollte daher das geeignete Verfahren auswählen und umsetzen, das gemäß seiner eigenen Rechtsordnung gilt. Benachbarte Mitgliedstaaten sollten ihre jeweiligen Verfahren so weit wie möglich koordinieren. Wird zu einem Dossier eine endgültige Position bezogen, so sollte diese zusammen mit den entsprechenden Gründen dem Initiator mitgeteilt werden.
+[DE-63] (27)
+[DE-64] Diese Verordnung verpflichtet die Mitgliedstaaten nicht dazu, ein grenzübergreifendes Hindernis zu beseitigen.
+[DE-65] (28)
+[DE-66] Der Kommission sollten Aufgaben übertragen werden, die für die Überwachung der Anwendung dieser Verordnung auf Unionsebene sowie für die Unterstützung der Mitgliedstaaten, unter anderem beim Aufbau von Kapazitäten, relevant sind. Die Kommission sollte die Stellen für grenzübergreifende Koordinierung insbesondere dadurch unterstützen, dass sie den Erfahrungsaustausch zwischen diesen Koordinierungsstellen fördert. Diese Unterstützung sollte auch in Form technischer Hilfsmittel, wie „b-solutions“, erfolgen können.
+[DE-67] (29)
+[DE-68] Im Sinne einer evidenzbasierten Politikgestaltung sollte die Kommission die Durchführung dieser Verordnung überprüfen und dem Europäischen Parlament, dem Rat, dem Ausschuss der Regionen und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht vorlegen. Der Bericht sollte fünf Jahre nach Inkrafttreten dieser Verordnung vorgelegt werden, damit gewährleistet ist, dass in Bezug auf die Anwendung der Verordnung und die Nutzung des Instruments zur Erleichterung grenzübergreifender Lösungen genügend Fakten vorliegen.
+[DE-69] (30)
+[DE-70] Diese Verordnung steht im Einklang mit Grundrechten und Grundsätzen, die in der Charta der Grundrechte der Europäischen Union (im Folgenden „Charta“) verankert sind, und hat keinerlei negative Auswirkungen auf diese Grundrechte. Da diese Verordnung auf die Beseitigung grenzübergreifender Hindernisse abzielt, kann sie dem Recht auf Zugang zu Dienstleistungen von allgemeinem wirtschaftlichem Interesse nach Artikel 36 der Charta sowie der unternehmerischen Freiheit nach Artikel 16 der Charta zuträglich sein. Das Spektrum solcher Dienstleistungen ist breit; daher kann auch der Zugang zur Gesundheitsversorgung nach Artikel 35 der Charta gefördert werden. Da grenzübergreifende öffentliche Verkehrsdienste sehr wahrscheinlich vom Instrument zur Erleichterung grenzübergreifender Lösungen profitieren werden, kann sich diese Verordnung generell positiv auf die Freizügigkeit und Aufenthaltsfreiheit nach Artikel 45 der Charta auswirken.
+[DE-71] (31)
+[DE-72] Mitgliedstaaten haben oft bereits individuelle, bilaterale oder gar multilaterale Initiativen zur Überwindung rechtlicher Hindernisse an den Grenzen eingeleitet. Allerdings existieren solche Instrumente nicht in allen Mitgliedstaaten oder nicht für alle Grenzen eines bestimmten Mitgliedstaats. Da außerdem die Ziele dieser Verordnung von den Mitgliedstaaten nicht ausreichend verwirklicht werden können, sondern wegen des grenzübergreifenden Charakters der Hindernisse besser auf Unionsebene zu verwirklichen sind, kann die Union im Einklang mit dem in Artikel 5 des Vertrags über die Europäische Union verankerten Subsidiaritätsprinzip tätig werden.
+[DE-73] (32)
+[DE-74] Entsprechend dem in Artikel 5 des Vertrags über die Europäische Union genannten Grundsatz der Verhältnismäßigkeit geht diese Verordnung nicht über das für die Verwirklichung dieser Ziele erforderliche Maß hinaus. Der Rückgriff auf das mit dieser Verordnung eingerichtete Instrument zur Erleichterung grenzübergreifender Lösungen ist für jeden Mitgliedstaat freiwillig. Ein Mitgliedstaat sollte beschließen, an einer bestimmten Grenze mit einem oder mehreren Nachbarmitgliedstaaten grenzübergreifende Hindernisse durch Instrumente zu überwinden, die er bereits auf nationaler Ebene oder zusammen mit einem oder mehreren Nachbarmitgliedstaaten eingerichtet hat. Diese Verordnung geht daher nicht über das Maß hinaus, das für eine Erleichterung der Zusammenarbeit in grenzübergreifenden Regionen erforderlich ist —
+[DE-75] HABEN FOLGENDE VERORDNUNG ERLASSEN:
+[DE-76] (heading) KAPITEL I
+[DE-77] (heading) ALLGEMEINE BESTIMMUNGEN
+[DE-78] (heading) Artikel 1
+[DE-79] (1) Mit dieser Verordnung wird ein Rahmen zur Erleichterung der Feststellung und Beseitigung grenzübergreifender Hindernisse eingerichtet, die die Einführung und das Funktionieren von Infrastruktur beeinträchtigen, die notwendig ist für öffentliche oder private grenzübergreifende Tätigkeiten oder für einen in einer grenzübergreifenden Region erbrachten grenzübergreifenden öffentlichen Dienst, der den wirtschaftlichen, sozialen und territorialen Zusammenhalt in der grenzübergreifenden Region fördert.
+[DE-80] (2) Der Rahmen nach Absatz 1 sieht für einen Mitgliedstaat, der beschließt, eine Stelle für grenzübergreifende Koordinierung gemäß dieser Verordnung einzurichten, die Möglichkeit vor, in Bezug auf ein grenzübergreifendes Hindernis ein Verfahren einzuleiten.
+[DE-81] (3) Ferner regelt diese Verordnung
+[DE-82] a)
+[DE-83] die Organisation und die Aufgaben der Stellen für grenzübergreifende Koordinierung in den Mitgliedstaaten und
+[DE-84] b)
+[DE-85] die Koordinierungsaufgaben der Kommission.
+[DE-86] (heading) Artikel 2
+[DE-87] (1) Diese Verordnung gilt für grenzübergreifende Hindernisse in Regionen mit Land- oder Seegrenzen zwischen benachbarten Mitgliedstaaten.
+[DE-88] (2) Diese Verordnung gilt nicht für grenzübergreifende Hindernisse in Regionen mit Grenzen zwischen Mitgliedstaaten und Drittländern.
+[DE-89] (3) Diese Verordnung berührt keine anderen Rechtsakte der Union, insbesondere nicht diejenigen, die die außergerichtliche Beilegung von rechtlichen Problemen aufgrund grenzübergreifender Hindernisse sowie die ordnungsgemäße Auslegung bzw. Umsetzung des Unionsrechts regeln.
+[DE-90] Sie lässt auch die im Bereich der sozialen Sicherheit oder der Besteuerung eingerichteten Koordinierungsmechanismen unberührt.
+[DE-91] (4) Unbeschadet der jeweiligen Zuständigkeiten der Union und ihrer Mitgliedstaaten können die Mitgliedstaaten
+[DE-92] a)
+[DE-93] nach nationalem Recht Verfahren vorsehen, um grenzübergreifende Hindernisse zu überwinden, und
+[DE-94] b)
+[DE-95] neue internationale Vereinbarungen schließen sowie bestehende Vereinbarungen ändern, in denen solche Verfahren festgelegt sind.
+[DE-96] Die Mitgliedstaaten können auch Ad-hoc-Mechanismen schaffen.
+[DE-97] (heading) Artikel 3
+[DE-98] (1) Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+[DE-99] 1.
+[DE-100] „grenzübergreifende Interaktion“
+[DE-101] a)
+[DE-102] jede für öffentliche oder private grenzübergreifende Tätigkeiten erforderliche Infrastruktur oder
+[DE-103] b)
+[DE-104] die Einrichtung, das Funktionieren oder die Erbringung eines grenzübergreifenden öffentlichen Dienstes in einer grenzübergreifenden Region;
+[DE-105] 2.
+[DE-106] „grenzübergreifendes Hindernis“ jede Rechtsvorschrift oder Verwaltungsvorschrift in einem Mitgliedstaat oder jede Verwaltungspraxis einer Behörde in einem Mitgliedstaat, die sich negativ auf eine grenzübergreifende Interaktion und somit auf die Entwicklung einer grenzübergreifenden Region auswirken kann, jedoch keinen potenziellen Verstoß gegen das Unionsrecht darstellt;
+[DE-107] 3.
+[DE-108] „zuständige Behörde“ eine Stelle auf nationaler, regionaler oder lokaler Ebene, die befugt ist, rechtsverbindliche und durchsetzbare Rechtsakte in einem Mitgliedstaat zu erlassen, der eine oder mehrere Stellen für grenzübergreifende Koordinierung einrichtet;
+[DE-109] 4.
+[DE-110] „grenzübergreifendes Dossier“ ein von einem oder mehreren Initiatoren erstelltes Dokument, das einer Stelle für grenzübergreifende Koordinierung vorgelegt wird;
+[DE-111] 5.
+[DE-112] „grenzübergreifender öffentlicher Dienst“ eine Tätigkeit, die im öffentlichen Interesse zur Erbringung einer Dienstleistung, zur Bewältigung gemeinsamer Probleme oder zur Ausschöpfung des Entwicklungspotenzials von Grenzregionen auf verschiedenen Seiten einer oder mehrerer Grenzen zwischen benachbarten Mitgliedstaaten durchgeführt wird und die den wirtschaftlichen, sozialen und territorialen Zusammenhalt in der betreffenden Grenzregion fördert;
+[DE-113] 6.
+[DE-114] „Initiator“ jede private oder öffentliche Stelle, die an der Bereitstellung, dem Betrieb, der Einrichtung oder dem Funktionieren eines grenzübergreifenden öffentlichen Dienstes oder einer Infrastruktur an einer Grenze beteiligt ist, für die mindestens eine Stelle für grenzübergreifende Koordinierung eingerichtet ist;
+[DE-115] 7.
+[DE-116] „relevante Behörde“ jede Behörde, Einrichtung des öffentlichen Rechts oder ständige Einrichtung innerhalb eines Mitgliedstaats ohne eine Stelle für grenzübergreifende Koordinierung, die eine Stelle für grenzübergreifende Koordinierung aus einem benachbarten Mitgliedstaat in Bezug auf ein grenzübergreifendes Dossier kontaktieren kann.
+[DE-117] (2) Für die Zwecke dieser Verordnung deckt der Verweis auf die „zuständige Behörde“ auch Situationen ab, in denen mehr als eine Behörde innerhalb desselben Mitgliedstaats zuständig ist oder konsultiert werden muss.
+[DE-118] (3) Für die Zwecke dieser Verordnung umfasst der Begriff „grenzübergreifendes Hindernis“ ein grenzübergreifendes Hindernis oder mehrere grenzübergreifende Hindernisse, die mit einem grenzübergreifenden Dossier in Zusammenhang stehen.
+[DE-119] (heading) KAPITEL II
+[DE-120] (heading) STELLEN FÜR GRENZÜBERGREIFENDE KOORDINIERUNG UND RELEVANTE BEHÖRDEN
+[DE-121] (heading) Artikel 4
+[DE-122] (1) Auf der Grundlage ihrer jeweiligen institutionellen und rechtlichen Rahmen können die Mitgliedstaaten gemäß den Absätzen 2 und 3 auf nationaler oder regionaler Ebene eine oder mehrere Stellen für grenzübergreifende Koordinierung einrichten.
+[DE-123] Beschließt ein Mitgliedstaat, eine oder mehrere Stellen für grenzübergreifende Koordinierung nur für einige seiner Grenzregionen einzurichten, so ist er nicht verpflichtet, Stellen für grenzübergreifende Koordinierung für seine übrigen Grenzregionen einzurichten.
+[DE-124] Ein Mitgliedstaat, der sowohl Land- als auch Seegrenzen mit einem anderen Mitgliedstaat hat und beschließt, eine oder mehrere Stellen für grenzübergreifende Koordinierung einzurichten, ist nicht verpflichtet, eine Stelle für grenzübergreifende Koordinierung für seine Seegrenzen einzurichten, die er mit dem anderen Mitgliedstaat gemeinsam hat.
+[DE-125] (2) Zwei oder mehrere benachbarte Mitgliedstaaten können beschließen, eine gemeinsame Stelle für grenzübergreifende Koordinierung einzurichten, die für eine oder mehrere ihrer grenzübergreifenden Regionen zuständig ist.
+[DE-126] (3) Beschließt ein Mitgliedstaat, eine oder mehrere Stellen für grenzübergreifende Koordinierung einzurichten, so wird jede dieser Stellen eingerichtet
+[DE-127] a)
+[DE-128] als Teil einer bestehenden Behörde, Einrichtung des öffentlichen Rechts oder ständigen Einrichtung, wobei dieser Behörde, Einrichtung des öffentlichen Rechts oder ständigen Einrichtung die zusätzlichen Aufgaben der Stellen für grenzübergreifende Koordinierung zu übertragen sind oder
+[DE-129] b)
+[DE-130] als gesonderte Behörde, Einrichtung des öffentlichen Rechts oder ständigen Einrichtung.
+[DE-131] (4) Die Mitgliedstaaten stellen sicher, dass innerhalb von zwei Monaten nach dem Erlass des Beschlusses zur Einrichtung der Stelle für grenzübergreifende Koordinierung die Kontaktdaten dieser Stelle sowie Informationen zu ihren Aufgaben
+[DE-132] a)
+[DE-133] auf der Website der Behörde, Einrichtung des öffentlichen Rechts oder der ständigen Einrichtung, die als Stelle für grenzübergreifende Koordinierung eingerichtet worden ist, sowie auf den Websites der relevanten Interreg-A-Programme nach Artikel 36 Absatz 2 der Verordnung (EU) 2021/1059 verfügbar gemacht werden und
+[DE-134] b)
+[DE-135] zur gleichen Zeit elektronisch gemäß dem Anhang dieser Verordnung an die Kommission übermittelt werden.
+[DE-136] Die Mitgliedstaaten stellen sicher, dass diese Kontaktdaten und Informationen aktuell gehalten werden.
+[DE-137] Die Mitgliedstaaten gewährleisten die Sichtbarkeit und Zugänglichkeit der Stelle für grenzübergreifende Koordinierung.
+[DE-138] (heading) Artikel 5
+[DE-139] (1) Jede Stelle für grenzübergreifende Koordinierung steht mit dem Initiator gemäß Artikel 9 und Artikel 10 und, sofern anwendbar, gemäß Artikel 11 und Artikel 12, in Kontakt.
+[DE-140] Die Stelle für grenzübergreifende Koordinierung, der der Initiator das grenzübergreifende Dossier vorlegt, unabhängig davon, ob es sich dabei um ein nationales, ein regionales oder ein gemeinsames Dossier handelt, dient als einzige Kontaktstelle für den Initiator in Bezug auf die Bewertung des grenzübergreifenden Dossiers nach Kapitel III und, sofern anwendbar, nach Kapitel IV.
+[DE-141] (2) Die Mitgliedstaaten entscheiden, ob Stellen für grenzübergreifende Koordinierung im eigenen Namen bei grenzübergreifenden Dossiers tätig werden können oder ob sie, gemäß Absatz 1, nur im Namen der zuständigen Behörde für die Kommunikation mit dem Initiator zuständig sind.
+[DE-142] (3) Die Mitgliedstaaten legen entweder einzeln, in dem in Artikel 4 Absatz 1 genannten Fall, oder gemeinsam, in dem in Artikel 4 Absatz 2 genannten Fall, die Verteilung der folgenden Aufgaben und Verfahren nach den Kapiteln II und III sowie, sofern anwendbar, nach Kapitel IV, zwischen der Stelle für grenzübergreifende Koordinierung und der zuständigen Behörde fest:
+[DE-143] a)
+[DE-144] Durchführung der Bewertung aller grenzübergreifenden Dossiers nach Artikel 9;
+[DE-145] b)
+[DE-146] Gewährleistung von Transparenz und Zugang zu den Informationen gemäß Artikel 4 Absatz 4 und gemäß dem Anhang;
+[DE-147] c)
+[DE-148] Erarbeitung und Umsetzung von Lösungen für grenzübergreifende Hindernisse, die ihr Hoheitsgebiet betreffen, nach den Artikeln 9 und 10 und, sofern anwendbar, nach den Artikeln 11 und 12;
+[DE-149] d)
+[DE-150] Pflege der Kontakte zu der Stelle oder zu den Stellen für grenzübergreifende Koordinierung oder, wenn es keine solche gibt, zu der relevanten Behörde oder den relevanten Behörden in dem benachbarten Mitgliedstaat oder in den benachbarten Mitgliedstaaten nach Artikel 9 Absatz 4;
+[DE-151] e)
+[DE-152] Pflege der Kontakte zur Kommission und deren Unterstützung bei den Koordinierungsaufgaben nach Artikel 13, insbesondere bei der Aktualisierung des Registers nach Artikel 13 Absatz 1 Buchstabe a durch mindestens jährliches Bereitstellen von Informationen über jedes grenzübergreifende Dossier gemäß dem Anhang.
+[DE-153] (heading) Artikel 6
+[DE-154] (1) Hat ein Mitgliedstaat nicht eine oder mehrere Stellen für grenzübergreifende Koordinierung eingerichtet, so legt er Informationen über die relevante Behörde gemäß Artikel 13 Absatz 2 sowie gemäß dem Anhang vor.
+[DE-155] (2) Absatz 1 des vorliegenden Artikels gilt nur für diejenigen Mitgliedstaaten, die Regionen mit Landgrenzen nach Artikel 2 Absatz 1 haben.
+[DE-156] (heading) KAPITEL III
+[DE-157] (heading) GRENZÜBERGREIFENDE DOSSIERS
+[DE-158] (heading) Artikel 7
+[DE-159] (1) Der Initiator stellt ein grenzübergreifendes Dossier gemäß Artikel 8 zusammen.
+[DE-160] (2) Der Initiator reicht das grenzübergreifende Dossier bei der Stelle für grenzübergreifende Koordinierung in einem der Mitgliedstaaten ein, in denen sich das geografische Gebiet befindet, das von dem mutmaßlichen grenzübergreifenden Hindernis betroffen ist.
+[DE-161] (3) Werden grenzübergreifende Dossiers zu demselben grenzübergreifenden Hindernis in zwei oder mehr benachbarten Mitgliedstaaten eingereicht, so legen die jeweiligen Stellen für grenzübergreifende Koordinierung im gegenseitigen Benehmen fest, welche von ihnen das grenzübergreifende Dossier bearbeitet. Entsprechend übermitteln die anderen Stellen für grenzübergreifende Koordinierung ihre grenzübergreifenden Dossiers.
+[DE-162] (heading) Artikel 8
+[DE-163] (1) Das grenzübergreifende Dossier enthält mindestens folgende Elemente:
+[DE-164] a)
+[DE-165] eine Beschreibung der grenzübergreifenden Interaktion und ihres Kontexts;
+[DE-166] b)
+[DE-167] eine Beschreibung des Problems, das sich aus einem grenzübergreifenden Hindernis ergibt;
+[DE-168] c)
+[DE-169] die Begründung für die Notwendigkeit, das grenzübergreifende Hindernis zu beseitigen;
+[DE-170] d)
+[DE-171] gegebenenfalls eine Beschreibung der negativen Auswirkungen des grenzübergreifenden Hindernisses auf die Entwicklung der grenzübergreifenden Region;
+[DE-172] e)
+[DE-173] Angaben zum betreffenden geografischen Gebiet;
+[DE-174] f)
+[DE-175] sofern bekannt und relevant, Angaben zu dem Zeitraum, in dem eine Abweichung oder Ausnahme von dem grenzübergreifenden Hindernis gelten sollte oder der erwartungsgemäß zur Beseitigung des Hindernisses erforderlich ist;
+[DE-176] g)
+[DE-177] sofern bekannt, Informationen darüber, ob ein grenzübergreifendes Dossier zu demselben mutmaßlichen grenzübergreifenden Hindernis bei einer anderen Stelle für grenzübergreifende Koordinierung eingereicht worden ist.
+[DE-178] (2) Der Initiator kann auch das grenzübergreifende Hindernis benennen und, soweit möglich, einen Vorschlag für den Wortlaut für eine Abweichung oder Ausnahme von dem grenzübergreifenden Hindernis oder für eine Beseitigung des grenzübergreifenden Hindernisses im Wege einer rechtlichen Ad-hoc-Lösung vorlegen.
+[DE-179] (3) Das in Absatz 1 Buchstabe e genannte geografische Gebiet wird auf die für die wirksame Beseitigung des grenzübergreifenden Hindernisses erforderliche Mindestgröße begrenzt.
+[DE-180] (heading) Artikel 9
+[DE-181] (1) Die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde bewertet jedes eingereichte grenzübergreifende Dossier gemäß den Artikeln 7 und 8 und stellt das grenzübergreifende Hindernis fest, sofern ein solches vorliegt.
+[DE-182] (2) Innerhalb von zwei Monaten nach dem Tag der Einreichung des grenzübergreifenden Dossiers kann die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde den Initiator auffordern, Klarstellungen zu dem grenzübergreifenden Dossier oder zusätzliche spezifische Informationen vorzulegen.
+[DE-183] Enthält nach den Bewertungsschritten nach Absatz 1 und Unterabsatz 1 des vorliegenden Absatzes das grenzübergreifende Dossier nicht alle nach Artikel 8 Absatz 1 erforderlichen Elemente, so kann die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde unter Angabe der Gründe das Dossier schließen, und die Stelle für grenzübergreifende Koordinierung informiert den Initiator entsprechend.
+[DE-184] (3) Kommt die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde nach Bewertung eines grenzübergreifenden Dossiers zu dem Schluss, dass kein grenzübergreifendes Hindernis vorliegt, so kann die Stelle für grenzübergreifende Koordinierung unter Angabe der Gründe das Dossier schließen, und die Stelle für grenzübergreifende Koordinierung setzt den Initiator davon in Kenntnis.
+[DE-185] (4) Kommt die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde nach Bewertung eines grenzübergreifenden Dossiers zu dem Schluss, dass das mutmaßliche grenzübergreifende Hindernis in die Zuständigkeit eines anderen Mitgliedstaats fällt, so kontaktiert sie die Stelle für grenzübergreifende Koordinierung in jenem anderen Mitgliedstaat oder, wenn es keine solche gibt, die relevante Behörde in jenem Mitgliedstaat.
+[DE-186] Stimmt jene Stelle für grenzübergreifende Koordinierung oder jene relevante Behörde zu, so kann die Stelle für grenzübergreifende Koordinierung alle relevanten Informationen an diese weitergeben und den Initiator unverzüglich davon in Kenntnis setzen.
+[DE-187] (5) Kommt die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde nach Bewertung eines grenzübergreifenden Dossiers zu dem Schluss, dass ein grenzübergreifendes Hindernis vorliegt, so kann sie entweder eine Stelle für grenzübergreifende Koordinierung oder, wenn es keine solche gibt, die relevante Behörde bzw. die relevanten Behörden eines benachbarten Mitgliedstaats bzw. benachbarter Mitgliedstaaten kontaktieren.
+[DE-188] (6) Die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde in dem von dem grenzübergreifenden Hindernis betreffenden Mitgliedstaat kann auf eine der folgenden Arten vorgehen:
+[DE-189] a)
+[DE-190] sofern möglich, auf eine geltende internationale — bilaterale oder multilaterale, sektorspezifische oder sektorübergreifende — Vereinbarung zurückgreifen, die einen Mechanismus zur Beseitigung von grenzübergreifenden Hindernissen zwischen den Mitgliedstaaten, die Vertragsparteien einer solchen Vereinbarung sind, vorsieht;
+[DE-191] b)
+[DE-192] sofern anwendbar, auf andere bestehende Verfahren nach dem Recht des betreffenden Mitgliedstaats zurückgreifen;
+[DE-193] c)
+[DE-194] Ad-hoc-Mechanismen schaffen;
+[DE-195] d)
+[DE-196] das Instrument zur Erleichterung grenzübergreifender Lösungen nach Kapitel IV entweder allein oder, wenn dies notwendig und so vereinbart ist, gemeinsam mit dem benachbarten Mitgliedstaat anwenden;
+[DE-197] e)
+[DE-198] beschließen, das Hindernis nicht zu beseitigen, und das Dossier schließen.
+[DE-199] Für die Zwecke von Buchstabe a sind für die Beseitigung grenzübergreifender Hindernisse, auch in Bezug auf Elemente beispielsweise betreffend die beteiligten Akteure und das anzuwendende Verfahren, und insbesondere für die Kontakte und die Zusammenarbeit mit dem benachbarten Mitgliedstaat, ausschließlich die Bestimmungen jener Vereinbarung maßgeblich.
+[DE-200] (heading) Artikel 10
+[DE-201] (1) Die Stelle für grenzübergreifende Koordinierung informiert den Initiator schriftlich über den Verlauf der Bewertung nach Artikel 9, und zwar innerhalb der nach nationalem Recht vorgesehenen Standardfrist für die Beantwortung eines gleichwertigen Ersuchens.
+[DE-202] (2) Ist eine solche Frist nach nationalem Recht nicht vorgesehen, so gelten folgende Fristen:
+[DE-203] a)
+[DE-204] drei Monate ab dem Datum des Eingangs des grenzübergreifenden Dossiers bei der Stelle für grenzübergreifende Koordinierung für die Bewertungsschritte nach Artikel 9 Absatz 2 Unterabsatz 2.
+[DE-205] b)
+[DE-206] sechs Monate ab dem Datum des Eingangs des grenzübergreifenden Dossiers bei der Stelle für grenzübergreifende Koordinierung für die Bewertungsschritte nach Artikel 9 Absätze 3, 4, 5 und 6.
+[DE-207] (3) Die gemäß Absatz 1 zu übermittelnden Informationen enthalten ferner Angaben zu
+[DE-208] a)
+[DE-209] den durchgeführten Bewertungsschritten, den entsprechenden Gründen und, gegebenenfalls, den gezogenen Schlüssen und
+[DE-210] b)
+[DE-211] den Rechtsbehelfen, die dem Initiator nach nationalem Recht gegen diese Bewertungsschritte zur Verfügung stehen.
+[DE-212] Die Rechtsbehelfe beschränken sich auf eine Prüfung der Einhaltung der Verfahrensvorschriften nach dieser Verordnung.
+[DE-213] (4) Die Frist nach Absatz 1 dieses Artikels kann gemäß den nationalen Vorschriften, die für ähnliche Verfahren gelten, verlängert werden. In Ermangelung solcher nationaler Vorschriften kann die Frist nach Absatz 2 des vorliegenden Artikels um maximal drei Monate verlängert werden, wenn eine Stelle für grenzübergreifende Koordinierung oder eine zuständige Behörde nach Artikel 9 Absatz 1 zu dem Schluss gelangt, dass mehr Zeit für eine rechtliche Prüfung oder für Konsultationen innerhalb des Mitgliedstaats oder für die Koordinierung mit dem benachbarten Mitgliedstaat erforderlich ist.
+[DE-214] (heading) KAPITEL IV
+[DE-215] (heading) INSTRUMENT ZUR ERLEICHTERUNG GRENZÜBERGREIFENDER LÖSUNGEN
+[DE-216] (heading) Artikel 11
+[DE-217] (1) Beschließt die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde, das Instrument zur Erleichterung grenzübergreifender Lösungen anzuwenden, so ist das in diesem Artikel vorgesehene Verfahren anzuwenden.
+[DE-218] (2) Kommt die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde zu dem Schluss, dass ein grenzübergreifendes Hindernis besteht, so informiert sie den Initiator über
+[DE-219] a)
+[DE-220] das festgestellte grenzübergreifende Hindernis;
+[DE-221] b)
+[DE-222] die nächsten Schritte, die zur Beseitigung bzw. Nichtbeseitigung des grenzübergreifenden Hindernisses führen, und das anzuwendende Verfahren nach den Absätzen 4 bzw. 5.
+[DE-223] (3) Nach der Bewertung des grenzübergreifenden Dossiers und nach der Feststellung des grenzübergreifenden Hindernisses tauscht die Stelle für grenzübergreifende Koordinierung mit der Stelle für grenzübergreifende Koordinierung oder, wenn es keine solche gibt, mit der relevanten Behörde im benachbarten Mitgliedstaat relevante Informationen über dieses grenzübergreifende Hindernis aus. Die Stellen für grenzübergreifende Koordinierung sind bestrebt, parallel laufende Verfahren, die dasselbe grenzübergreifende Hindernis betreffen, zu vermeiden.
+[DE-224] (4) Handelt es sich bei dem grenzübergreifenden Hindernis um eine Verwaltungsvorschrift oder -praxis und ist die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde der Ansicht, dass für eine Beseitigung des Hindernisses keine Änderung einer Rechtsvorschrift erforderlich wäre, so wendet sich entweder die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde an die für die Verwaltungsvorschrift oder -praxis zuständige Behörde, um zu prüfen, ob eine Änderung dieser Verwaltungsvorschrift oder -praxis ausreichen würde, um das grenzübergreifende Hindernis zu beseitigen, und ob diese Behörde bereit wäre, die entsprechende Änderung vorzunehmen.
+[DE-225] Der Initiator wird davon innerhalb von acht Monaten nach dem Tag der Einreichung des grenzübergreifenden Dossiers nach Artikel 7 schriftlich in Kenntnis gesetzt.
+[DE-226] (5) Handelt es sich bei dem grenzübergreifenden Hindernis um eine Rechtsvorschrift, so wendet sich die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde an die für die Rechtsvorschrift verantwortliche Behörde, um zu prüfen, ob das grenzübergreifende Hindernis durch eine Änderung — wie eine Abweichung oder eine Ausnahme von der geltenden Rechtsvorschrift — beseitigt werden könnte und ob die zuständige Behörde bereit wäre, die erforderlichen Schritte zu unternehmen, um im Einklang mit dem institutionellen und rechtlichen Rahmen des betreffenden Mitgliedstaats ein Gesetzgebungsverfahren einzuleiten und eine solche Änderung vorzunehmen.
+[DE-227] Der Initiator wird davon innerhalb von acht Monaten nach dem Tag der Einreichung des grenzübergreifenden Dossiers nach Artikel 7 schriftlich in Kenntnis gesetzt.
+[DE-228] (6) Werden grenzübergreifende Dossiers in Bezug auf dasselbe grenzübergreifende Hindernis bei Stellen für grenzübergreifende Koordinierung in zwei oder mehr benachbarten Mitgliedstaaten eingereicht, so entscheidet jede dieser Stellen für grenzübergreifende Koordinierung, ob das Verfahren nach Absatz 4 oder Absatz 5 in ihrem Fall anwendbar ist, und diese Stellen treten miteinander in Kontakt.
+[DE-229] (7) Kann eine Stelle für grenzübergreifende Koordinierung dem Initiator aufgrund einer laufenden rechtlichen Prüfung, von Konsultationen innerhalb des Mitgliedstaats oder einer Abstimmung mit dem benachbarten Mitgliedstaat nicht innerhalb der Frist von acht Monaten nach Absatz 4 Unterabsatz 2 oder Absatz 5 Unterabsatz 2 antworten, oder ändert die zuständige oder die relevante Behörde des benachbarten Mitgliedstaats die Verwaltungsvorschrift oder -praxis, oder leitet sie ein Gesetzgebungsverfahren ein, so wird der Initiator schriftlich über die Gründe für die Verzögerung und den Zeitplan für die Antwort informiert.
+[DE-230] (heading) Artikel 12
+[DE-231] (1) Die Stelle für grenzübergreifende Koordinierung informiert den Initiator auf der Grundlage ihrer gemäß Artikel 9 durchgeführten Bewertung und entsprechend den gemäß Artikel 11 Absatz 3 erhaltenen Informationen schriftlich über das Ergebnis des Verfahrens, d. h. über
+[DE-232] a)
+[DE-233] das Ergebnis eines Verfahrens nach Artikel 11 Absatz 4, gegebenenfalls einschließlich der Änderung einer Verwaltungsvorschrift oder -praxis;
+[DE-234] b)
+[DE-235] das Ergebnis eines Verfahrens nach Artikel 11 Absatz 5, gegebenenfalls einschließlich der Einleitung eines Gesetzgebungsverfahrens bzw. der Änderung einer Rechtsvorschrift;
+[DE-236] c)
+[DE-237] die Nichtbeseitigung des grenzübergreifenden Hindernisses;
+[DE-238] d)
+[DE-239] die Gründe, die zu einer Position gemäß Buchstabe a, b oder c geführt haben;
+[DE-240] e)
+[DE-241] gegebenenfalls die Frist für Rechtsbehelfe nach nationalem Recht.
+[DE-242] Für die Zwecke von Buchstabe e werden dem Initiator in Ermangelung einer Frist nach nationalem Recht für die Inanspruchnahme eines Rechtsbehelfs sechs Monate gewährt.
+[DE-243] Die Rechtsbehelfe beschränken sich auf eine Prüfung der Einhaltung der Verfahrensvorschriften nach dieser Verordnung.
+[DE-244] (2) Hat die Stelle für grenzübergreifende Koordinierung oder die zuständige Behörde beschlossen, das grenzübergreifende Hindernis im Wege des Verfahrens gemäß Artikel 11 Absatz 5 zu beseitigen, so
+[DE-245] a)
+[DE-246] unterrichtet sie die Stelle für grenzübergreifende Koordinierung des benachbarten Mitgliedstaats;
+[DE-247] b)
+[DE-248] informiert sie den Initiator über die wichtigsten Schritte im Verfahren zur Änderung der Rechtsvorschrift, gegebenenfalls einschließlich des Gesetzgebungsverfahrens, das zur Änderung der betreffenden Rechtsvorschrift eingeleitet wurde, um das grenzübergreifende Hindernisse zu beseitigen, oder über die endgültige Entscheidung zur Einstellung des Verfahrens.
+[DE-249] Die Stelle für grenzübergreifende Koordinierung informiert den Initiator auch dann, wenn die zuständige Behörde des benachbarten Mitgliedstaats ein Gesetzgebungsverfahren eingeleitet hat, um eine Rechtsvorschrift zu ändern.
+[DE-250] (3) Kommen der betreffende Mitgliedstaat und der benachbarte Mitgliedstaat zu dem Schluss, dass jeder von ihnen bereit ist, ein Gesetzgebungsverfahren zur Änderung seiner jeweiligen Rechtsvorschrift bzw. seiner jeweiligen Verwaltungsvorschrift oder seiner jeweiligen Praxis einzuleiten, so stimmen sie sich hierbei — im Einklang mit ihren jeweiligen institutionellen und rechtlichen Rahmen — eng miteinander ab. Diese Abstimmung kann sich auf den Zeitplan für die Verfahren erstrecken und kann die Einrichtung eines gemeinsamen Ausschusses mit Vertretern der zuständigen Behörden und der Stellen für grenzübergreifende Koordinierung umfassen, sofern relevant.
+[DE-251] (heading) KAPITEL V
+[DE-252] (heading) SCHLUSSBESTIMMUNGEN
+[DE-253] (heading) Artikel 13
+[DE-254] (1) Die Kommission hat folgende Koordinierungsaufgaben:
+[DE-255] a)
+[DE-256] Einrichtung und Führung eines einzigen öffentlichen Registers der Union für grenzübergreifende Dossiers;
+[DE-257] b)
+[DE-258] Pflege der Kontakte zu den Stellen für grenzübergreifende Koordinierung;
+[DE-259] c)
+[DE-260] Unterstützung des Ausbaus der für eine effiziente Durchführung dieser Verordnung benötigten institutionellen Kapazitäten in den Mitgliedstaaten;
+[DE-261] d)
+[DE-262] Förderung des Erfahrungsaustauschs zwischen den Mitgliedstaaten, insbesondere zwischen den Stellen für grenzübergreifende Koordinierung;
+[DE-263] e)
+[DE-264] Veröffentlichung und Aktualisierung einer Liste aller nationalen und regionalen Stellen für grenzübergreifende Koordinierung;
+[DE-265] (2) Die Mitgliedstaaten unterstützen die Koordinierungsaufgaben der Kommission nach Absatz 1 Buchstabe d des vorliegenden Artikels entweder nach Artikel 5 Absatz 3 Buchstabe e oder durch jährliche Vorlage von Informationen gemäß dem Anhang.
+[DE-266] Unterabsatz 1 gilt nur für diejenigen Mitgliedstaaten, die Regionen mit Landgrenzen nach Artikel 2 Absatz 1 haben.
+[DE-267] (heading) Artikel 14
+[DE-268] Bis zum 9. Juni 2030 überprüft die Kommission die Durchführung dieser Verordnung und legt dem Europäischen Parlament, dem Rat, dem Ausschuss der Regionen und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht vor.
+[DE-269] (heading) Artikel 15
+[DE-270] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-271] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-272] Geschehen zu Straßburg am 7. Mai 2025.
+[DE-273] (heading) ANHANG
+[DE-274] (heading) ELEKTRONISCHER DATENAUSTAUSCH ZWISCHEN DEN MITGLIEDSTAATEN UND DER KOMMISSION
+[DE-275] Die in diesem Anhang erbetenen Informationen sind in einer der Amtssprachen der Unionsorgane anzugeben.
+[DE-276] (heading) Abschnitt 1
+[DE-277] (heading) Informationen von Mitgliedstaaten mit Stellen für grenzübergreifende Koordinierung
+[DE-278] (heading) 1. Liste der Stellen für grenzübergreifende Koordinierung
+[DE-279] Die von den Mitgliedstaaten in der nachstehenden Tabelle zu den Stellen für grenzübergreifende Koordinierung bereitgestellten Informationen werden in die Liste der Stellen für grenzübergreifende Koordinierung aufgenommen, die von der Kommission online veröffentlicht wird.
+[DE-280] Grundlage: Artikel 4 Absatz 4 und Artikel 13 Absatz 1 Buchstabe e.
+[DE-281] (heading) 2. Kontaktdaten der Stellen für grenzübergreifende Koordinierung
+[DE-282] Die von den Mitgliedstaaten in der nachstehenden Tabelle zu den Stellen für grenzübergreifende Koordinierung bereitgestellten Informationen ermöglichen es der Kommission, ihre Aufgaben in den Bereichen Koordinierung, Kapazitätsaufbau und Wissensaustausch wahrzunehmen. Diese Informationen werden nicht veröffentlicht.
+[DE-283] Grundlage: Artikel 4 Absatz 4
+[DE-284] (heading) 3. Informationen für das einzige öffentliche Register der Union für grenzübergreifende Dossiers
+[DE-285] Die von den Mitgliedstaaten in der nachstehenden Tabelle zu den Stellen für grenzübergreifende Koordinierung bereitgestellten Informationen werden in das einzige öffentliche Register der Union für grenzübergreifende Dossiers aufgenommen, das von der Kommission online veröffentlicht wird. Diese Informationen ermöglichen es der Kommission, ihre Aufgaben in den Bereichen Koordinierung, Kapazitätsaufbau und Wissensaustausch wahrzunehmen.
+[DE-286] a)
+[DE-287] erste Vorlage
+[DE-288] b)
+[DE-289] weitere Vorlagen
+[DE-290] Grundlage: Artikel 5 Absatz 3 Buchstabe e und Artikel 13 Absatz 1 Buchstabe a
+[DE-291] (heading) 4. Kontaktdaten der Initiatoren
+[DE-292] Die von den Mitgliedstaaten zu jedem grenzübergreifenden Dossier in der nachstehenden Tabelle bereitgestellten Informationen sind optional. Sie ermöglichen es der Kommission, ihre Aufgaben in den Bereichen Kapazitätsaufbau und Wissensaustausch wahrzunehmen. Diese Informationen werden nur mit ausdrücklicher und freiwilliger Zustimmung der betroffenen Person verarbeitet und dürfen nicht veröffentlicht werden.
+[DE-293] Grundlage: Artikel 5 Absatz 3 Buchstabe e und Artikel 13 Absatz 1 Buchstabe a
+[DE-294] (heading) Abschnitt 2
+[DE-295] (heading) Informationen von Mitgliedstaaten ohne Stellen für grenzübergreifende Koordinierung
+[DE-296] (heading) 1. Liste relevanter Behörden
+[DE-297] Die von den Mitgliedstaaten in der nachstehenden Tabelle zu den relevanten Behörden bereitgestellten Informationen werden in die Liste relevanter Behörden aufgenommen, die von der Kommission online veröffentlicht wird.
+[DE-298] Grundlage: Artikel 6 Absatz 1
+[DE-299] (heading) 2. Informationen von Mitgliedstaaten ohne Stelle für grenzübergreifende Koordinierung, jährlich bis zum 31. Dezember vorzulegen
+[DE-300] Grundlage: Artikel 13 Absatz 1 Buchstabe a
+[DE-301] ELI: http://data.europa.eu/eli/reg/2025/925/oj
+[DE-302] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32025R0925
+TITLE: 
+[FR-00] (heading) RÈGLEMENT (UE) 2025/925 DU PARLEMENT EUROPÉEN ET DU CONSEIL
+[FR-01] (heading) du 7 mai 2025
+[FR-02] (heading) relatif à un instrument pour le développement et la croissance des régions frontalières (BRIDGEforEU)
+[FR-03] LE PARLEMENT EUROPÉEN ET LE CONSEIL DE L’UNION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 175, troisième alinéa,
+[FR-05] vu la proposition de la Commission européenne,
+[FR-06] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-07] vu les avis du Comité économique et social européen (1),
+[FR-08] vu les avis du Comité des régions (2),
+[FR-09] statuant conformément à la procédure législative ordinaire (3),
+[FR-10] considérant ce qui suit:
+[FR-11] (1)
+[FR-12] Afin d’atteindre les objectifs visés à l’article 174 du traité sur le fonctionnement de l’Union européenne, l’article 175, troisième alinéa, dudit traité prévoit la possibilité d’arrêter des actions spécifiques en dehors des fonds visés à l’article 175, premier alinéa, dudit traité. En outre, la coopération territoriale contribue aux objectifs visés à l’article 174 du traité sur le fonctionnement de l’Union européenne. Il convient donc d’adopter les mesures nécessaires pour améliorer les conditions dans lesquelles sont mises en œuvre les actions de coopération territoriale.
+[FR-13] (2)
+[FR-14] L’article 174, troisième alinéa, du traité sur le fonctionnement de l’Union européenne reconnaît que les régions transfrontalières sont confrontées à certaines difficultés et dispose que l’Union doit accorder une attention particulière à ces régions lorsqu’elle développe et poursuit son action tendant au renforcement de sa cohésion économique, sociale et territoriale.
+[FR-15] (3)
+[FR-16] Dans sa communication du 20 septembre 2017 intitulée «Stimuler la croissance et la cohésion des régions frontalières de l’Union européenne», la Commission a reconnu les progrès qui avaient été accomplis jusqu’alors pour faire de ces régions, qui étaient des zones essentiellement périphériques, des zones de croissance et d’ouvertures, tout en mettant l’accent sur les obstacles de nature juridique et autre qui subsistent dans ces régions, en particulier les obstacles liés aux services de santé, à la réglementation du travail, à la fiscalité et au développement des entreprises, ainsi que les obstacles liés aux différences entre les cadres juridiques nationaux et les cultures administratives. Ni le financement de la coopération territoriale européenne, prévu notamment dans le cadre des programmes Interreg établis au titre du règlement (UE) 2021/1059 du Parlement européen et du Conseil (4), ni le soutien institutionnel à la coopération apporté soit par les groupements européens de coopération territoriale (GECT) établis par le règlement (CE) no 1082/2006 du Parlement européen et du Conseil (5), soit par l’initiative «b-solutions» lancée en 2018 par la Commission, ne sont suffisants pour lever certains des obstacles administratifs et juridiques qui entravent l’efficacité de la coopération.
+[FR-17] (4)
+[FR-18] Les régions transfrontalières risquent d’être touchées de manière disproportionnée en temps de crise. Pendant la pandémie de COVID-19, l’incidence économique négative sur les régions transfrontalières due aux mesures liées aux frontières prises par les États membres a représenté plus du double de l’incidence moyenne sur toutes les régions de l’Union en termes de perte de PIB. Cette expérience renforce la nécessité de fournir un moyen de remédier aux obstacles transfrontaliers.
+[FR-19] (5)
+[FR-20] Il est difficile pour les États membres de remédier seuls aux obstacles et aux divergences de nature juridique ou administrative qui surviennent aux frontières intérieures de l’Union et compromettent potentiellement les interactions transfrontalières et le développement des régions transfrontalières. Par conséquent, il convient de faciliter la recherche d’un moyen de lever ces obstacles en expérimentant un cadre clair et complet au niveau de l’Union qui permette aux États membres de coopérer et de coordonner leurs efforts. Le recours au cadre établi par le présent règlement devrait être facultatif pour les États membres.
+[FR-21] (6)
+[FR-22] Lorsque les États membres décident de recourir à ce cadre, ils devraient être liés par des normes communes.
+[FR-23] (7)
+[FR-24] Dans son analyse des données recueillies pour la période allant de 2014 à 2019 aux fins de l’étude correspondante portant sur l’évaluation de la valeur ajoutée européenne, le service de recherche du Parlement européen a montré que la levée des obstacles transfrontaliers serait très bénéfique pour les régions frontalières de niveau NUTS 3 et pour l’ensemble de l’économie de l’Union. Plus précisément, la valeur ajoutée brute (VAB) totale résultant de la levée de l’ensemble des obstacles juridiques et administratifs atteindrait environ 457 milliards d’euros par an, ce qui correspond à 3,8 % de la VAB totale de l’Union en 2019. La levée de 20 % des obstacles transfrontaliers pour toutes les régions frontalières permettrait d’obtenir une VAB totale de 123 milliards d’euros par an, ce qui correspond à environ 1 % de la VAB totale de l’Union en 2019, et de créer un million d’emplois représentant environ 0,5 % du nombre total d’emplois au niveau de l’Union.
+[FR-25] (8)
+[FR-26] Même si plusieurs instruments juridiques visant à lever les obstacles transfrontaliers existent déjà au niveau intergouvernemental, national, régional et local dans certaines régions de l’Union, ils ne couvrent pas toutes les régions frontalières de l’Union et ne répondent pas nécessairement aux questions liées au développement et au renforcement de la cohésion territoriale de manière cohérente. Le présent règlement complète les outils existants au moyen d’un cadre supplémentaire établi par le droit de l’Union, qui comprend l’outil de facilitation transfrontalière.
+[FR-27] (9)
+[FR-28] Afin de faciliter le traitement des dossiers relatifs aux obstacles transfrontaliers, les États membres qui ont décidé d’appliquer le cadre devraient mettre en place un ou plusieurs points de coordination transfrontalière, compétents pour une ou plusieurs régions frontalières de ces États membres. Ces points de coordination transfrontalière devraient être chargés de recevoir les dossiers transfrontaliers et d’informer les initiateurs. Les points de coordination transfrontalière devraient se concerter avec la Commission et soutenir son rôle de coordination. Les États membres devraient décider, conformément à leur propre cadre juridique, administratif et institutionnel, si le point de coordination transfrontalière devrait se voir confier des tâches supplémentaires, telles que l’examen de dossiers transfrontaliers, ou si ces tâches devraient être traitées par une autorité compétente.
+[FR-29] (10)
+[FR-30] Lorsqu’un État membre ne met pas en place de point de coordination transfrontalière, il devrait transmettre à la Commission des informations sur l’autorité pertinente. Cette autorité pertinente devrait pouvoir être contactée et recevoir des informations de la part d’un point de coordination transfrontalière d’un État membre voisin qui traite un dossier transfrontalier. Lorsqu’une autorité pertinente est contactée par un point de coordination transfrontalière d’un État membre voisin qui traite un dossier transfrontalier ou reçoit des informations d’un tel point de coordination transfrontalière, cela ne devrait pas donner lieu, dans le cadre du présent règlement, à une obligation pour l’autorité pertinente de lever un obstacle transfrontalier. En particulier, cette autorité ne devrait pas être tenue d’examiner le dossier ou de répondre à l’initiateur.
+[FR-31] (11)
+[FR-32] Afin de soutenir la mise en place de points de coordination transfrontalière, les États membres pourraient décider d’allouer des ressources du Fonds européen de développement régional au titre des programmes Interreg conformément à l’article 14, paragraphe 4, point b), du règlement (UE) 2021/1059 et des ressources du Fonds européen de développement régional ou du Fonds de cohésion, selon le cas, au titre de l’objectif «Investissement pour l’emploi et la croissance», conformément à l’article 3, paragraphe 4, point c), du règlement (UE) 2021/1058 du Parlement européen et du Conseil (6).
+[FR-33] (12)
+[FR-34] L’application du présent règlement devrait être sans préjudice de l’application du droit national ou des accords internationaux conclus entre les États membres qui prévoient des procédures équivalentes.
+[FR-35] (13)
+[FR-36] Bien que les régions frontalières maritimes et les régions frontalières terrestres soient de nature différente en raison de possibilités d’interactions transfrontalières plus limitées, le présent règlement devrait également s’appliquer aux régions frontalières maritimes. Lorsqu’un État membre a à la fois des frontières terrestres et maritimes avec d’autres États membres et décide de mettre en place un ou plusieurs points de coordination transfrontalière, ledit État membre ne devrait pas être tenu de mettre en place un point de coordination transfrontalière pour une frontière maritime partagée avec un autre État membre. Les États membres qui n’ont que des frontières maritimes avec d’autres États membres ne devraient pas être tenus de mettre en place un point de coordination transfrontalière ni de soumettre à la Commission des informations sur l’autorité pertinente ni aucune des informations requises par l’annexe.
+[FR-37] (14)
+[FR-38] Bien que le présent règlement ne s’applique pas aux obstacles transfrontaliers dans les régions frontalières entre des États membres et des pays tiers, il devrait être possible pour les États membres de mettre en place des cadres procéduraux équivalents conformément au droit national afin de déterminer et de lever les obstacles juridiques et administratifs transfrontaliers dans le cadre de leur coopération avec les pays tiers.
+[FR-39] (15)
+[FR-40] Il existe, au niveau de l’Union, plusieurs outils non judiciaires permettant de contrôler et de faire respecter le droit de l’Union, y compris, en particulier, ceux liés au marché unique, tels que SOLVIT (7). Le présent règlement devrait s’entendre sans préjudice de tels outils. Le cadre prévu par le présent règlement ne devrait s’appliquer qu’aux obstacles transfrontaliers découlant de dispositions ou de pratiques législatives ou administratives, notamment les dispositions ou pratiques qui appliquent correctement le droit de l’Union mais de manière divergente, qui sont susceptibles d’entraver de manière non intentionnelle la planification ou la mise en œuvre d’infrastructures ou de services publics transfrontaliers. Les cas qui concernent une violation potentielle du droit de l’Union par une autorité publique d’un État membre ne devraient pas être traités dans le cadre prévu par le présent règlement. Le présent règlement est également sans préjudice des mécanismes de coordination établis en matière de sécurité sociale ou de fiscalité.
+[FR-41] (16)
+[FR-42] Afin de déterminer les éventuels obstacles transfrontaliers qui relèvent du champ d’application du présent règlement, il est nécessaire de définir les situations considérées comme des interactions transfrontalières. Le présent règlement devrait donc s’appliquer à toute infrastructure destinée à des activités transfrontalières ou à des services publics transfrontaliers. Les infrastructures nécessaires aux activités transfrontalières peuvent être affectées par des obstacles transfrontaliers, par exemple lorsqu’il existe des normes techniques différentes pour les bâtiments ou les véhicules, y compris pour les équipements qui y sont liés. Les services publics transfrontaliers sont fournis sur le long terme et ont pour objectif de bénéficier au grand public ou à un groupe cible spécifique dans la région frontalière où le service est dispensé, et ainsi d’améliorer les conditions de vie et la cohésion territoriale de ces régions.
+[FR-43] (17)
+[FR-44] Un dossier transfrontalier devrait être soumis par un initiateur, c’est-à-dire une entité qui peut être privée ou publique. Afin de faciliter le traitement des dossiers transfrontaliers et d’établir un réseau d’organismes nationaux capables de se concerter en ce qui concerne la mise en œuvre du présent règlement, les États membres devraient pouvoir mettre en place un ou plusieurs points de coordination transfrontalière au niveau national ou régional. Deux États membres voisins ou plus devraient également être autorisés à mettre en place un point de coordination transfrontalière commun compétent pour une ou plusieurs de leurs régions transfrontalières.
+[FR-45] (18)
+[FR-46] Un État membre devrait avoir la possibilité de mettre en place un point de coordination transfrontalière faisant partie d’une autorité, d’un organisme de droit public ou d’une entité permanente existants, que cette autorité, cet organisme ou cette entité soit ou non doté de la personnalité juridique, notamment en lui confiant les tâches d’un point de coordination transfrontalière, ou sous la forme d’une autorité, d’un organisme de droit public distinct ou d’une entité permanente distincte. Ces autorités, organismes et entités pourraient, par exemple, être des comités ou des commissions de coopération transfrontalière, établis dans le cadre de traités bilatéraux de coopération ou d’amitié; des commissions intergouvernementales de coopération transfrontalière ou leurs secrétariats; des conseils, des secrétariats ou des secrétariats généraux, établis dans le cadre d’accords multinationaux de coopération; des bureaux nationaux de coordination, des centres ou des points de contact nationaux, ou des structures similaires établies dans le cadre d’autres politiques sectorielles européennes; et des autorités chargées des programmes Interreg et des GECT.
+[FR-47] (19)
+[FR-48] Afin d’établir un cadre pour le traitement des dossiers transfrontaliers qui soit commun à tous les points de coordination transfrontalière, il est nécessaire de définir les tâches que chaque point de coordination transfrontalière devrait accomplir. Un point de coordination transfrontalière devrait faire office de «guichet unique» pour les initiateurs et devrait être l’unique point de contact pour ceux-ci. Les États membres devraient veiller à ce que les coordonnées des points de coordination transfrontalière soient mises à la disposition du public, visibles et accessibles. Afin de permettre un suivi de l’issue donnée aux dossiers transfrontaliers et d’accroître la transparence en ce qui concerne la levée des obstacles transfrontaliers, il convient que les points de coordination transfrontalière soient également chargés de transmettre des informations à la Commission. En outre, le présent règlement devrait fixer des obligations en matière de coordination, de coopération et d’échange d’informations entre les différents points de coordination transfrontalière d’un État membre et entre les points de coordination transfrontalière d’États membres voisins.
+[FR-49] (20)
+[FR-50] Un initiateur ne devrait pouvoir soumettre un dossier transfrontalier que si l’obstacle concerne une frontière pour laquelle au moins un point de coordination transfrontalière a été établi. Un dossier transfrontalier ne devrait être présenté par l’initiateur qu’une seule fois. Lorsqu’un autre initiateur dans un autre État membre soumet également un dossier transfrontalier portant sur le même obstacle transfrontalier, les points de coordination transfrontalière de ces États membres devraient se concerter afin d’éviter des procédures parallèles concernant le même obstacle transfrontalier.
+[FR-51] (21)
+[FR-52] En raison de la complexité du droit national applicable, il pourrait être difficile de déterminer la disposition spécifique qui est à l’origine de l’obstacle transfrontalier. Sur la base de l’expérience acquise dans le domaine des «b-solutions», l’initiateur devrait donc se cantonner à décrire la situation et le problème à résoudre.
+[FR-53] (22)
+[FR-54] Afin d’établir un cadre procédural garantissant une sécurité juridique à l’initiateur d’un dossier transfrontalier, il convient que le point de coordination transfrontalière examine le dossier transfrontalier et réponde à l’initiateur dans un délai raisonnable, qui, en règle générale, devrait être celui établi en vertu du droit national. Pour les cas où le droit national ne prévoit pas de délai standard pour la réponse à une demande équivalente, le présent règlement devrait prévoir des délais appropriés. Ces délais devraient commencer à courir à compter de la date de réception d’un dossier transfrontalier ou d’un dossier transfrontalier révisé, y compris dans les cas où un dossier a été reçu à la suite d’un transfert provenant d’un autre point de coordination transfrontalière ou d’une autre autorité compétente.
+[FR-55] (23)
+[FR-56] Il se peut que l’analyse d’un dossier transfrontalier conclue à l’absence d’obstacle transfrontalier. Dans ce cas, le dossier transfrontalier devrait être clos.
+[FR-57] (24)
+[FR-58] Lorsque l’existence d’un obstacle transfrontalier a été confirmée, les États membres devraient avoir toute latitude pour choisir l’outil approprié pour lever l’obstacle transfrontalier dans la région transfrontalière concernée. À cette fin, les États membres devraient pouvoir se fonder sur tout accord international en vigueur ou toute autre procédure applicable en vertu du droit de l’État membre concerné. Lorsque cet État membre estime que les instruments disponibles ne lui permettent pas de lever l’obstacle transfrontalier, il devrait être autorisé à créer des mécanismes ad hoc à cette fin. Il devrait pouvoir le faire soit de manière individuelle, soit, si nécessaire et convenu, de manière conjointe avec l’État membre voisin. Les États membres devraient justifier les étapes de l’examen effectuées et indiquer les possibilités de recours, y compris dans les cas où ils concluent que l’obstacle allégué déterminé dans le dossier transfrontalier ne relève pas du champ d’application du présent règlement.
+[FR-59] (25)
+[FR-60] En outre, le point de coordination transfrontalière ou l’autorité compétente devrait avoir la possibilité d’utiliser l’outil de facilitation transfrontalière. Étant donné que l’issue de la procédure est susceptible de varier légèrement selon que l’éventuel obstacle transfrontalier est de nature juridique, administrative ou législative, l’outil de facilitation transfrontalière devrait en tenir compte. Lorsque le point de coordination transfrontalière ou l’autorité compétente décide de lever l’obstacle transfrontalier déterminé en utilisant l’outil de facilitation transfrontalière, il pourrait être nécessaire d’assurer une coordination avec l’État membre voisin. Lorsque l’État membre concerné et l’État membre voisin sont tous deux disposés à lancer la procédure législative nécessaire ou à changer leurs dispositions ou pratiques administratives, cette coordination peut prendre la forme d’un comité mixte composé de représentants des autorités compétentes et des points de coordination transfrontalière des États membres concernés.
+[FR-61] (26)
+[FR-62] Aux fins de la mise en place d’un cadre procédural efficace permettant de traiter les dossiers transfrontaliers, le présent règlement devrait définir les étapes procédurales essentielles, indépendamment du fait que l’obstacle soit de nature administrative ou législative. L’existence de systèmes juridiques différents dans des États membres voisins peut conduire à considérer qu’un obstacle transfrontalier découle d’une disposition ou pratique administrative dans un État membre, mais d’une disposition législative dans l’autre. Chaque État membre devrait donc choisir d’appliquer la procédure appropriée dans le cadre de son propre système juridique. Les États membres voisins devraient coordonner leurs procédures respectives autant que possible. Lorsqu’une position définitive est prise à l’égard d’un dossier, cette position devrait être communiquée à l’initiateur conjointement avec les raisons qui la motivent.
+[FR-63] (27)
+[FR-64] Le présent règlement n’implique nullement l’obligation pour les États membres de lever un obstacle transfrontalier.
+[FR-65] (28)
+[FR-66] Il convient de confier à la Commission les tâches nécessaires pour contrôler l’application du présent règlement au niveau de l’Union et pour apporter un soutien aux États membres, y compris en ce qui concerne le renforcement des capacités. La Commission devrait en particulier soutenir les points de coordination transfrontalière en favorisant le partage d’expériences entre ces points de coordination. Ce soutien devrait également pouvoir prendre la forme d’outils fondés sur une assistance technique, tels que les «b-solutions».
+[FR-67] (29)
+[FR-68] Afin de permettre l’élaboration de politiques fondées sur des données probantes, la Commission devrait examiner la mise en œuvre du présent règlement et soumettre un rapport au Parlement européen, au Conseil, au Comité des régions et au Comité économique et social européen. Afin de garantir qu’un nombre suffisant de données probantes sont recueillies en ce qui concerne l’application du présent règlement et de l’outil de facilitation transfrontalière, ledit rapport devrait être présenté cinq ans après l’entrée en vigueur du présent règlement.
+[FR-69] (30)
+[FR-70] Le présent règlement respecte les droits fondamentaux ainsi que les principes reconnus par la Charte des droits fondamentaux de l’Union européenne (ci-après dénommée «Charte») et n’a aucune incidence négative sur ces droits fondamentaux. Étant donné que le règlement a pour objectif de lever les obstacles transfrontaliers, il peut renforcer le droit d’accès aux services d’intérêt économique général, énoncé à l’article 36 de la Charte, et la liberté d’entreprise, consacrée à l’article 16 de la Charte. Le large éventail de services de ce type peut également favoriser l’accès aux soins de santé, établi à l’article 35 de la Charte. De manière plus générale, étant donné qu’il est fort probable que les services de transport public transfrontalier bénéficieront de l’outil de facilitation transfrontalière, le présent règlement peut avoir une incidence positive sur la liberté de circulation et de séjour consacrée à l’article 45 de la Charte.
+[FR-71] (31)
+[FR-72] L’expérience montre que les États membres ont pris des initiatives individuelles, bilatérales, voire multilatérales, pour lever les obstacles juridiques transfrontaliers. Toutefois, ces outils n’existent pas dans tous les États membres, ou pas pour toutes les frontières d’un État membre donné. En outre, étant donné que les objectifs du présent règlement ne peuvent pas être atteints de manière suffisante par les États membres mais peuvent, en raison de la nature transfrontalière des obstacles, l’être mieux au niveau de l’Union, celle-ci peut prendre des mesures, conformément au principe de subsidiarité consacré à l’article 5 du traité sur l’Union européenne.
+[FR-73] (32)
+[FR-74] Conformément au principe de proportionnalité énoncé à l’article 5 du traité sur l’Union européenne, le présent règlement n’excède pas ce qui est nécessaire pour atteindre ces objectifs. L’utilisation de l’outil de facilitation transfrontalière au titre du présent règlement est facultative pour chaque État membre. Un État membre devrait décider, à l’égard d’une frontière spécifique avec un ou plusieurs États membres voisins, de lever des obstacles transfrontaliers au moyen des outils existants qu’il a mis en place au niveau national ou qu’il a créés avec un ou plusieurs États membres voisins. Par conséquent, le présent règlement n’excède pas ce qui est nécessaire pour faciliter la coopération dans les régions transfrontalières,
+[FR-75] ONT ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-76] (heading) CHAPITRE I
+[FR-77] (heading) DISPOSITIONS GÉNÉRALES
+[FR-78] (heading) Article premier
+[FR-79] 1. Le présent règlement établit un cadre visant à faciliter la détermination et la levée des obstacles transfrontaliers qui entravent la mise en place et le fonctionnement de toute infrastructure nécessaire aux activités transfrontalières publiques ou privées, ou de tout service public transfrontalier qui est fourni dans une région transfrontalière donnée et qui favorise la cohésion économique, sociale et territoriale dans cette région transfrontalière.
+[FR-80] 2. Le cadre visé au paragraphe 1 prévoit la possibilité d’engager une procédure en ce qui concerne un obstacle transfrontalier dans un État membre qui décide de mettre en place un point de coordination transfrontalière conformément au présent règlement.
+[FR-81] 3. Le présent règlement fixe également des règles concernant:
+[FR-82] a)
+[FR-83] l’organisation et les tâches des points de coordination transfrontalière dans les États membres; et
+[FR-84] b)
+[FR-85] les tâches de coordination de la Commission.
+[FR-86] (heading) Article 2
+[FR-87] 1. Le présent règlement s’applique aux obstacles transfrontaliers dans les régions frontalières terrestres ou maritimes d’États membres voisins.
+[FR-88] 2. Le présent règlement ne s’applique pas aux obstacles transfrontaliers dans les régions frontalières entre États membres et pays tiers.
+[FR-89] 3. Le présent règlement est sans préjudice de tout autre acte juridique de l’Union, en particulier les actes qui sont applicables à la résolution extrajudiciaire de questions juridiques découlant d’obstacles transfrontaliers et à l’interprétation ou à la mise en œuvre correcte du droit de l’Union.
+[FR-90] Il est également sans préjudice des mécanismes de coordination établis en matière de sécurité sociale ou de fiscalité.
+[FR-91] 4. Sans préjudice des compétences respectives de l’Union et de ses États membres, les États membres peuvent:
+[FR-92] a)
+[FR-93] prévoir des procédures dans le cadre du droit national pour lever les obstacles transfrontaliers; et
+[FR-94] b)
+[FR-95] conclure de nouveaux accords internationaux et modifier les accords existants qui établissent de telles procédures.
+[FR-96] Les États membres peuvent également créer des mécanismes ad hoc.
+[FR-97] (heading) Article 3
+[FR-98] 1. Aux fins du présent règlement, on entend par:
+[FR-99] 1)
+[FR-100] «interaction transfrontalière»:
+[FR-101] a)
+[FR-102] toute infrastructure nécessaire à l’exercice d’activités transfrontalières publiques ou privées; ou
+[FR-103] b)
+[FR-104] la mise en place, le fonctionnement ou la fourniture de tout service public transfrontalier dans une région transfrontalière;
+[FR-105] 2)
+[FR-106] «obstacle transfrontalier»: toute disposition législative ou administrative dans un État membre, ou toute pratique administrative d’une autorité publique dans un État membre, qui est susceptible d’avoir une incidence négative sur une interaction transfrontalière et, partant, sur le développement d’une région transfrontalière, et qui n’est pas susceptible d’enfreindre le droit de l’Union;
+[FR-107] 3)
+[FR-108] «autorité compétente»: un organisme au niveau national, régional ou local habilité à adopter des actes juridiquement contraignants et exécutoires dans un État membre qui met en place un ou plusieurs points de coordination transfrontalière;
+[FR-109] 4)
+[FR-110] «dossier transfrontalier»: un document qui a été élaboré par un ou plusieurs initiateurs et soumis à un point de coordination transfrontalière;
+[FR-111] 5)
+[FR-112] «service public transfrontalier»: une activité qui est menée dans l’intérêt public afin de fournir un service dans des régions frontalières situées de part et d’autre des frontières d’un ou de plusieurs États membres voisins, de répondre à des problèmes communs ou d’exploiter le potentiel de développement de ces régions, et qui favorise la cohésion économique, sociale et territoriale dans la région transfrontalière concernée;
+[FR-113] 6)
+[FR-114] «initiateur»: toute entité privée ou publique participant à la fourniture, à l’exploitation, à la mise en place ou au fonctionnement d’un service public transfrontalier ou d’une infrastructure sur une frontière pour laquelle au moins un point de coordination transfrontalière a été mis en place;
+[FR-115] 7)
+[FR-116] «autorité pertinente»: toute autorité, tout organisme de droit public ou toute entité permanente au sein d’un État membre ne disposant d’aucun point de coordination transfrontalière, qui peut être contacté par un point de coordination transfrontalière d’un État membre voisin en ce qui concerne un dossier transfrontalier.
+[FR-117] 2. Aux fins du présent règlement, toute référence à l’«autorité compétente» couvre également les situations dans lesquelles plusieurs autorités compétentes d’un même État membre sont compétentes ou doivent être consultées.
+[FR-118] 3. Aux fins du présent règlement, le terme «obstacle transfrontalier» englobe un ou plusieurs obstacles transfrontaliers liés à un dossier transfrontalier.
+[FR-119] (heading) CHAPITRE II
+[FR-120] (heading) POINTS DE COORDINATION TRANSFRONTALIÈRE ET AUTORITÉS PERTINENTES
+[FR-121] (heading) Article 4
+[FR-122] 1. Les États membres peuvent mettre en place, sur la base de leur cadre institutionnel et juridique, un ou plusieurs points de coordination transfrontalière au niveau national ou régional conformément aux paragraphes 2 et 3.
+[FR-123] Lorsqu’un État membre décide de mettre en place un ou plusieurs points de coordination transfrontalière pour certaines de ses régions frontalières uniquement, il n’est pas tenu de mettre en place des points de coordination transfrontalière pour ses autres régions frontalières.
+[FR-124] Lorsqu’un État membre a des frontières terrestres et maritimes avec un autre État membre et décide de mettre en place un ou plusieurs points de coordination transfrontalière, il n’est pas tenu de mettre en place un point de coordination transfrontalière pour l’une ou l’autre de ses frontières maritimes qu’il partage avec cet État membre.
+[FR-125] 2. Deux États membres voisins ou plus peuvent décider de mettre en place un point de coordination transfrontalière commun compétent pour une ou plusieurs de leurs régions transfrontalières.
+[FR-126] 3. Lorsqu’un État membre décide de mettre en place un ou plusieurs points de coordination transfrontalière, chacun de ceux-ci est établi:
+[FR-127] a)
+[FR-128] soit faisant partie d’une autorité, d’un organisme de droit public ou d’une entité permanente existants, y compris en confiant à cette autorité, à cet organisme de droit public ou à cette entité permanente les tâches supplémentaires du point de coordination transfrontalière;
+[FR-129] b)
+[FR-130] soit sous la forme d’une autorité distincte, d’un organisme de droit public distinct ou d’une entité permanente distincte.
+[FR-131] 4. Les États membres veillent à ce que, dans un délai de deux mois à compter de l’adoption d’une décision portant mise en place d’un point de coordination transfrontalière, ses coordonnées et les informations relatives à ses tâches:
+[FR-132] a)
+[FR-133] soient mises à disposition sur le site internet de l’autorité, de l’organisme de droit public ou de l’entité permanente qui ont été mis en place en tant que point de coordination transfrontalière, ainsi que sur les sites internet des programmes Interreg A pertinents visés à l’article 36, paragraphe 2, du règlement (UE) 2021/1059; et
+[FR-134] b)
+[FR-135] soient transmises simultanément par voie électronique à la Commission, conformément à l’annexe du présent règlement.
+[FR-136] Les États membres veillent à ce que ces coordonnées et informations soient tenues à jour.
+[FR-137] Les États membres assurent la visibilité et l’accessibilité du point de coordination transfrontalière.
+[FR-138] (heading) Article 5
+[FR-139] 1. Chaque point de coordination transfrontalière se concerte avec l’initiateur conformément aux articles 9 et 10 et, le cas échéant, aux articles 11 et 12.
+[FR-140] Le point de coordination transfrontalière auquel l’initiateur soumet son dossier transfrontalier, qu’il soit national, régional ou commun, constitue le seul point de contact pour l’initiateur en ce qui concerne l’examen du dossier transfrontalier au titre du chapitre III et, le cas échéant, du chapitre IV.
+[FR-141] 2. Les États membres décident si les points de coordination transfrontalière peuvent donner suite à un dossier transfrontalier pour leur propre compte ou s’ils sont uniquement chargés de communiquer avec l’initiateur pour le compte de l’autorité compétente conformément au paragraphe 1.
+[FR-142] 3. Les États membres déterminent, soit individuellement dans le cas visé à l’article 4, paragraphe 1, soit conjointement dans le cas visé à l’article 4, paragraphe 2, la répartition des tâches et procédures suivantes établies en vertu des chapitres II et III et, le cas échéant, du chapitre IV, entre le point de coordination transfrontalière et l’autorité compétente:
+[FR-143] a)
+[FR-144] procéder à un examen de tous les dossiers transfrontaliers, conformément à l’article 9;
+[FR-145] b)
+[FR-146] garantir la transparence et l’accès aux informations visées à l’article 4, paragraphe 4, et à l’annexe;
+[FR-147] c)
+[FR-148] élaborer et mettre en œuvre des solutions permettant de lever les obstacles transfrontaliers concernant leur territoire, conformément aux articles 9 et 10 et, le cas échéant, aux articles 11 et 12;
+[FR-149] d)
+[FR-150] se concerter avec le ou les points de coordination transfrontalière ou, à défaut, avec l’autorité ou les autorités pertinentes de l’État membre voisin ou des États membres voisins, conformément à l’article 9, paragraphe 4;
+[FR-151] e)
+[FR-152] se concerter avec la Commission et la soutenir dans l’exécution des tâches de coordination visées à l’article 13, en particulier la mise à jour du registre visé à l’article 13, paragraphe 1, point a), en fournissant au moins une fois par an des informations sur chaque dossier transfrontalier traité, conformément à l’annexe.
+[FR-153] (heading) Article 6
+[FR-154] 1. Lorsqu’un État membre n’a pas établi un ou plusieurs points de coordination transfrontalière, il transmet à la Commission des informations sur l’autorité pertinente conformément à l’article 13, paragraphe 2, et à l’annexe.
+[FR-155] 2. Le paragraphe 1 du présent article ne s’applique qu’aux États membres qui ont des régions frontalières terrestres telles qu’elles sont visées à l’article 2, paragraphe 1.
+[FR-156] (heading) CHAPITRE III
+[FR-157] (heading) DOSSIERS TRANSFRONTALIERS
+[FR-158] (heading) Article 7
+[FR-159] 1. L’initiateur élabore un dossier transfrontalier conformément à l’article 8.
+[FR-160] 2. L’initiateur soumet le dossier transfrontalier au point de coordination transfrontalière de l’un des États membres sur le territoire duquel se situe la zone géographique concernée par l’obstacle transfrontalier allégué.
+[FR-161] 3. Lorsque des dossiers transfrontaliers concernant le même obstacle transfrontalier sont soumis dans deux États membres voisins ou plus, les points de coordination transfrontalière respectifs se concertent afin de déterminer lequel d’entre eux traitera le dossier transfrontalier. Les autres points de coordination transfrontalière transfèrent leurs dossiers transfrontaliers en conséquence.
+[FR-162] (heading) Article 8
+[FR-163] 1. Le dossier transfrontalier comporte au moins les éléments suivants:
+[FR-164] a)
+[FR-165] une description de l’interaction transfrontalière et de son contexte;
+[FR-166] b)
+[FR-167] une description du problème découlant d’un obstacle transfrontalier;
+[FR-168] c)
+[FR-169] la raison pour laquelle il est nécessaire de lever l’obstacle transfrontalier;
+[FR-170] d)
+[FR-171] le cas échéant, une description de l’incidence négative de l’obstacle transfrontalier sur le développement de la région transfrontalière;
+[FR-172] e)
+[FR-173] la zone géographique concernée;
+[FR-174] f)
+[FR-175] si elle est connue et pertinente, la durée nécessaire escomptée de l’application d’une dérogation ou d’une exception à l’obstacle transfrontalier ou de sa suppression;
+[FR-176] g)
+[FR-177] si elles sont connues, des informations indiquant si un dossier transfrontalier concernant le même obstacle transfrontalier allégué a été présenté à un autre point de coordination transfrontalière.
+[FR-178] 2. L’initiateur peut également déterminer l’obstacle transfrontalier et, si possible, proposer le texte visant à établir une dérogation ou une exception à l’obstacle transfrontalier ou à lever l’obstacle transfrontalier par la voie d’une solution juridique ad hoc.
+[FR-179] 3. La zone géographique visée au paragraphe 1, point e), est limitée au minimum nécessaire pour lever l’obstacle transfrontalier de manière efficace.
+[FR-180] (heading) Article 9
+[FR-181] 1. Le point de coordination transfrontalière ou l’autorité compétente examine chaque dossier transfrontalier soumis conformément aux articles 7 et 8 et détermine l’obstacle transfrontalier, le cas échéant.
+[FR-182] 2. Dans un délai de deux mois à compter de la date de soumission du dossier transfrontalier, le point de coordination transfrontalière ou l’autorité compétente peut demander à l’initiateur d’apporter des précisions sur le dossier transfrontalier ou de soumettre des informations spécifiques supplémentaires.
+[FR-183] Si, à la suite des étapes de l’examen visées au paragraphe 1, et au premier alinéa du présent paragraphe, du présent article, le dossier transfrontalier ne contient pas tous les éléments requis par l’article 8, paragraphe 1, le point de coordination transfrontalière ou l’autorité compétente peut clore le dossier, en exposant les raisons de sa décision, et le point de coordination transfrontalière en informe l’initiateur.
+[FR-184] 3. Lorsque, après avoir examiné un dossier transfrontalier, le point de coordination transfrontalière ou l’autorité compétente conclut à l’absence d’obstacle transfrontalier, le point de coordination transfrontalière ou l’autorité compétente peut clore le dossier, en exposant les raisons de sa décision, et le point de coordination transfrontalière en informe l’initiateur.
+[FR-185] 4. Lorsque, après avoir examiné un dossier transfrontalier, le point de coordination transfrontalière ou l’autorité compétente conclut que l’obstacle transfrontalier allégué relève de la compétence d’un autre État membre, il prend contact avec le point de coordination transfrontalière de cet autre État membre ou, à défaut, avec l’autorité pertinente dudit État membre.
+[FR-186] Lorsque ce point de coordination transfrontalière ou l’autorité pertinente est d’accord, le point de coordination transfrontalière lui transmet toutes les informations pertinentes et en informe immédiatement l’initiateur.
+[FR-187] 5. Lorsque, après avoir examiné un dossier transfrontalier, le point de coordination transfrontalière ou l’autorité compétente conclut qu’il existe un obstacle transfrontalier, il peut contacter soit un point de coordination transfrontalière, soit, à défaut, l’autorité pertinente d’un ou de plusieurs États membres voisins.
+[FR-188] 6. Le point de coordination transfrontalière ou l’autorité compétente de l’État membre concerné par l’obstacle transfrontalier peut procéder de l’une des manières suivantes:
+[FR-189] a)
+[FR-190] lorsque cela est possible, s’appuyer sur un accord international en vigueur, qu’il soit bilatéral ou multilatéral, sectoriel ou multisectoriel, qui prévoit un mécanisme visant à lever ces obstacles transfrontaliers entre les États membres parties à un tel accord;
+[FR-191] b)
+[FR-192] le cas échéant, s’appuyer sur d’autres procédures existant en vertu du droit de l’État membre concerné;
+[FR-193] c)
+[FR-194] créer des mécanismes ad hoc;
+[FR-195] d)
+[FR-196] appliquer l’outil de facilitation transfrontalière prévu au chapitre IV, soit de manière individuelle, soit, si nécessaire et convenu, de manière conjointe avec l’État membre voisin;
+[FR-197] e)
+[FR-198] choisir de ne pas lever l’obstacle et clore le dossier.
+[FR-199] Aux fins du point a), la levée de l’obstacle transfrontalier, y compris les éléments tels que les acteurs concernés et la procédure à suivre, notamment pour la concertation et la coopération avec l’État membre voisin, est régie exclusivement par les dispositions de cet accord.
+[FR-200] (heading) Article 10
+[FR-201] 1. Le point de coordination transfrontalière informe par écrit l’initiateur des étapes de l’examen effectuées conformément à l’article 9, dans le délai standard prévu par le droit national pour répondre à une demande équivalente.
+[FR-202] 2. Lorsque le droit national ne prévoit pas de délai de ce type, les délais suivants s’appliquent:
+[FR-203] a)
+[FR-204] trois mois à compter de la date de réception du dossier transfrontalier par le point de coordination transfrontalière pour les étapes de l’examen visées à l’article 9, paragraphe 2, deuxième alinéa;
+[FR-205] b)
+[FR-206] six mois à compter de la date de réception du dossier transfrontalier par le point de coordination transfrontalière pour les étapes de l’examen visées à l’article 9, paragraphes 3, 4, 5 et 6.
+[FR-207] 3. Les informations à fournir au titre du paragraphe 1 indiquent:
+[FR-208] a)
+[FR-209] les étapes de l’examen effectuées, les raisons qui les motivent et, si elles sont disponibles, les conclusions auxquelles elles ont abouti; et
+[FR-210] b)
+[FR-211] les recours ouverts à l’initiateur en vertu du droit national contre ces étapes de l’examen.
+[FR-212] Les recours se limitent à la vérification du respect des droits procéduraux visés par le présent règlement.
+[FR-213] 4. Le délai visé au paragraphe 1 du présent article peut être prolongé conformément aux règles nationales applicables à des procédures similaires. En l’absence de telles règles nationales, les délais visés au paragraphe 2 du présent article peuvent être prolongés de trois mois au maximum lorsqu’un point de coordination transfrontalière ou une autorité compétente conclut qu’un délai supplémentaire est nécessaire pour l’analyse juridique, les consultations au sein de l’État membre ou la coordination avec l’État membre voisin, conformément à l’article 9, paragraphe 1.
+[FR-214] (heading) CHAPITRE IV
+[FR-215] (heading) L’OUTIL DE FACILITATION TRANSFRONTALIÈRE
+[FR-216] (heading) Article 11
+[FR-217] 1. Si le point de coordination transfrontalière ou l’autorité compétente décide d’appliquer l’outil de facilitation transfrontalière, la procédure prévue au présent article s’applique.
+[FR-218] 2. Lorsque le point de coordination transfrontalière ou l’autorité compétente a conclu à l’existence d’un obstacle transfrontalier, il informe l’initiateur:
+[FR-219] a)
+[FR-220] de l’obstacle transfrontalier déterminé;
+[FR-221] b)
+[FR-222] des étapes suivantes, qu’elles conduisent ou non à la levée de l’obstacle transfrontalier, et précise, le cas échéant, quelle procédure, parmi celles prévues aux paragraphes 4 et 5, est applicable.
+[FR-223] 3. Après l’examen du dossier transfrontalier et la détermination de l’obstacle transfrontalier, le point de coordination transfrontalière partage des informations pertinentes concernant ledit obstacle transfrontalier avec le point de coordination transfrontalière ou, à défaut, avec l’autorité pertinente de l’État membre voisin. Les points de coordination transfrontalière s’efforcent d’éviter des procédures parallèles concernant le même obstacle transfrontalier.
+[FR-224] 4. Lorsque l’obstacle transfrontalier consiste en une disposition ou pratique administrative et que le point de coordination transfrontalière ou l’autorité compétente estime que la levée de l’obstacle ne nécessiterait pas d’apporter une modification à une disposition législative, soit le point de coordination transfrontalière, soit l’autorité compétente contacte l’autorité compétente responsable de la disposition ou pratique administrative pour vérifier si une modification de cette disposition administrative ou un changement de pratique administrative serait suffisant(e) pour lever l’obstacle transfrontalier et si cette autorité serait disposée à la modifier ou à en changer en conséquence.
+[FR-225] L’initiateur est informé par écrit dans un délai de huit mois à compter de la date de soumission du dossier transfrontalier conformément à l’article 7.
+[FR-226] 5. Lorsque l’obstacle transfrontalier consiste en une disposition législative, le point de coordination transfrontalière ou l’autorité compétente prend contact avec l’autorité compétente responsable de la disposition législative pour vérifier si une modification, telle qu’une dérogation ou une exception à la disposition législative applicable, permettrait de lever l’obstacle transfrontalier et si l’autorité compétente serait disposée à prendre les mesures nécessaires pour lancer une procédure législative en vue de procéder à une telle modification conformément au cadre institutionnel et juridique de l’État membre concerné.
+[FR-227] L’initiateur est informé par écrit dans un délai de huit mois à compter de la date de la soumission du dossier transfrontalier conformément à l’article 7.
+[FR-228] 6. Lorsque des dossiers transfrontaliers concernant le même obstacle transfrontalier ont été soumis à des points de coordination transfrontalière dans deux États membres voisins ou plus, chacun de ces points de coordination transfrontalière décide si la procédure prévue au paragraphe 4 ou 5 est applicable dans son État membre, et ces points de coordination transfrontalière se concertent.
+[FR-229] 7. Lorsque le point de coordination transfrontalière n’est pas en mesure de répondre à l’initiateur dans le délai de huit mois prévu au paragraphe 4, deuxième alinéa, ou au paragraphe 5, deuxième alinéa, en raison d’une analyse juridique en cours, de consultations au sein de son État membre, d’une coordination avec l’État membre voisin, ou lorsque l’autorité compétente ou pertinente de l’État membre voisin modifie une disposition administrative ou opère un changement de pratique, ou lance une procédure législative, l’initiateur est informé par écrit de la raison du retard et du délai de réponse.
+[FR-230] (heading) Article 12
+[FR-231] 1. Sur la base de l’examen effectué conformément à l’article 9 et des informations reçues en vertu de l’article 11, paragraphe 3, le point de coordination transfrontalière informe l’initiateur par écrit de l’issue de la procédure, à savoir:
+[FR-232] a)
+[FR-233] de l’issue de toute procédure effectuée au titre de l’article 11, paragraphe 4, y compris, le cas échéant, la modification de toute disposition administrative ou un changement de pratique;
+[FR-234] b)
+[FR-235] de l’issue d’une procédure effectuée au titre de l’article 11, paragraphe 5, y compris, le cas échéant, le lancement d’une procédure législative ou la modification de toute disposition législative;
+[FR-236] c)
+[FR-237] du fait que l’obstacle transfrontalier ne sera pas levé;
+[FR-238] d)
+[FR-239] des raisons motivant toute position adoptée au titre du point a), b) ou c);
+[FR-240] e)
+[FR-241] du délai de recours prévu par le droit national, le cas échéant.
+[FR-242] Aux fins du point e), et en l’absence d’un tel délai prévu par le droit national, l’initiateur dispose d’un délai de six mois pour exercer un recours.
+[FR-243] Les recours se limitent à la vérification du respect des droits procéduraux en vertu du présent règlement.
+[FR-244] 2. Lorsque le point de coordination transfrontalière ou l’autorité compétente a décidé de lever l’obstacle transfrontalier au moyen de la procédure prévue à l’article 11, paragraphe 5:
+[FR-245] a)
+[FR-246] il informe le point de coordination transfrontalière de l’État membre voisin;
+[FR-247] b)
+[FR-248] il informe l’initiateur des étapes les plus importantes en ce qui concerne la modification de la disposition législative, y compris, le cas échéant, de la procédure législative lancée pour modifier la disposition législative concernée en vue de lever l’obstacle transfrontalier, ou de la décision finale clôturant la procédure.
+[FR-249] Le point de coordination transfrontalière informe également l’initiateur lorsque l’autorité compétente de l’État membre voisin a lancé une procédure législative visant à modifier une disposition législative.
+[FR-250] 3. Lorsque l’État membre concerné et l’État membre voisin concluent que chacun d’entre eux souhaite engager une procédure législative afin de modifier leur propre disposition législative, de modifier leur propre disposition administrative ou de changer leur propre pratique, ils procèdent en étroite coordination, conformément à leurs cadres institutionnels et juridiques respectifs. Cette coordination peut concerner le calendrier des procédures et conduire à la création d’une commission mixte composée de représentants des autorités compétentes et des points de coordination transfrontalière, le cas échéant.
+[FR-251] (heading) CHAPITRE V
+[FR-252] (heading) DISPOSITIONS FINALES
+[FR-253] (heading) Article 13
+[FR-254] 1. La Commission assure les tâches de coordination suivantes:
+[FR-255] a)
+[FR-256] elle met en place et tient un registre public unique de l’Union des dossiers transfrontaliers;
+[FR-257] b)
+[FR-258] elle se concerte avec les points de coordination transfrontalière;
+[FR-259] c)
+[FR-260] elle soutient le renforcement de la capacité institutionnelle des États membres nécessaire à la mise en œuvre efficace du présent règlement;
+[FR-261] d)
+[FR-262] elle encourage l’échange d’expériences entre les États membres et, en particulier, entre les points de coordination transfrontalière;
+[FR-263] e)
+[FR-264] elle publie et tient à jour une liste de tous les points de coordination transfrontaliers nationaux et régionaux.
+[FR-265] 2. Les États membres soutiennent les tâches de coordination de la Commission visées au paragraphe 1, point d), du présent article, soit conformément à l’article 5, paragraphe 3, point e), soit en communiquant des informations chaque année conformément à l’annexe.
+[FR-266] Le premier alinéa du présent paragraphe ne s’applique qu’aux États membres qui ont des régions frontalières terrestres visés à l’article 2, paragraphe 1.
+[FR-267] (heading) Article 14
+[FR-268] Au plus tard le 9 juin 2030, la Commission examine la mise en œuvre du présent règlement et soumet un rapport au Parlement européen, au Conseil, au Comité des régions et au Comité économique et social européen.
+[FR-269] (heading) Article 15
+[FR-270] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-271] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-272] Fait à Strasbourg, le 7 mai 2025.
+[FR-273] (heading) ANNEXE
+[FR-274] (heading) ÉCHANGE ÉLECTRONIQUE DE DONNÉES ENTRE LES ÉTATS MEMBRES ET LA COMMISSION
+[FR-275] Les informations demandées dans la présente annexe doivent être fournies dans l’une des langues officielles des institutions de l’Union.
+[FR-276] (heading) Section 1
+[FR-277] (heading) Informations fournies par les États membres disposant de points de coordination transfrontalière
+[FR-278] (heading) 1. Liste des points de coordination transfrontalière
+[FR-279] Les informations fournies par les États membres sur chaque point de coordination transfrontalière et figurant dans le tableau ci-dessous sont reprises dans la liste des points de coordination transfrontalière publiée en ligne par la Commission.
+[FR-280] Base: article 4, paragraphe 4, et article 13, paragraphe 1, point e).
+[FR-281] (heading) 2. Coordonnées des points de coordination transfrontalière
+[FR-282] Les informations fournies par les États membres sur chaque point de coordination transfrontalière et figurant dans le tableau ci-dessous permettent à la Commission d’accomplir ses tâches de coordination, de renforcement des capacités et de partage des connaissances. Ces informations ne sont pas rendues publiques.
+[FR-283] Base: article 4, paragraphe 4.
+[FR-284] (heading) 3. Informations pour le registre public unique de l’Union des dossiers transfrontaliers
+[FR-285] Les informations fournies par les points de coordination transfrontalière ou les autorités compétentes sur chaque dossier transfrontalier et figurant dans le tableau ci-dessous sont reprises dans le registre public unique de l’Union des dossiers transfrontaliers publié en ligne par la Commission. Ces informations permettent à la Commission d’accomplir ses tâches de coordination, de renforcement des capacités et de partage des connaissances.
+[FR-286] a)
+[FR-287] première soumission
+[FR-288] b)
+[FR-289] soumissions ultérieures
+[FR-290] Base: article 5, paragraphe 3, point e), et article 13, paragraphe 1, point a).
+[FR-291] (heading) 4. Coordonnées des initiateurs
+[FR-292] Les informations fournies par les États membres pour chaque dossier transfrontalier dans le tableau ci-dessous sont facultatives. Elles permettent à la Commission d’accomplir ses tâches de renforcement des capacités et de partage des connaissances. Ces informations ne sont traitées qu’avec l’autorisation libre et explicite de la personne et ne sont pas rendues publiques.
+[FR-293] Base: article 5, paragraphe 3, point e), et article 13, paragraphe 1, point a).
+[FR-294] (heading) Section 2
+[FR-295] (heading) Informations fournies par les États membres ne disposant pas de points de coordination transfrontalière
+[FR-296] (heading) 1. Liste des autorités pertinentes
+[FR-297] Les informations fournies par les États membres sur chaque autorité pertinente et figurant dans le tableau ci-dessous sont reprises dans la liste des autorités pertinentes publiée en ligne par la Commission.
+[FR-298] Base: article 6, paragraphe 1.
+[FR-299] (heading) 2. Informations communiquées par les États membres ne disposant pas de point de coordination transfrontalière, à soumettre chaque année le 31 décembre au plus tard
+[FR-300] Base: article 13, paragraphe 1, point a).
+[FR-301] ELI: http://data.europa.eu/eli/reg/2025/925/oj
+[FR-302] ISSN 1977-0693 (electronic edition)

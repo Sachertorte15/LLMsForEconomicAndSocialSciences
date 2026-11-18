@@ -1,0 +1,286 @@
+# RELEASE celex_52026PC0069
+
+## EN  http://publications.europa.eu/resource/celex/52026PC0069
+TITLE: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2019/1753 as regards amendments adopted by the Assembly of the Lisbon Union on 14 July 2025 to the Common Regulations under the Lisbon Agreement on Appellations of Origin and Geographical Indications
+[EN-00] (heading) amending Regulation (EU) 2019/1753 as regards amendments adopted by the Assembly of the Lisbon Union on 14 July 2025 to the Common Regulations under the Lisbon Agreement on Appellations of Origin and Geographical Indications
+[EN-01] (heading) 1.CONTEXT OF THE PROPOSAL
+[EN-02] (heading) •Reasons for and objectives of the proposal
+[EN-03] The aim of this Commission proposal is to ensure the alignment of the relevant EU legislation to the amended Common Regulations for the WIPO Lisbon System of Geographical Indications in the World Intellectual Property Organization (WIPO).
+[EN-04] On 14 July 2025, in the Sixty-Sixth Series of Meetings of the Assemblies of the Member States of WIPO the Assembly of the Lisbon Union adopted the amendments to the Common Regulations under the Lisbon Agreement for the Protection of Appellations of Origin and their International Registration and the Geneva Act of the Lisbon Agreement on Appellations of Origin and Geographical Indications (hereinafter “the Common Regulations”), as recommended by the Working Group on the Development of the Lisbon System in its sixth session on 20 March 2025 for adoption by the Assembly of the Lisbon Union, and as set out in the Annex to document LI/A/42/2, with 1 July 2026, as their date of entry into force.
+[EN-05] The Union is a Contracting Party to the Geneva Act of the Lisbon Agreement on Appellations of Origin and Geographical Indications. Regulation (EU) 2019/1753 of the European Parliament and of the Council of 23 October 2019 on the action of the Union following its accession to the Geneva Act of the Lisbon Agreement on Appellations of Origin and Geographical Indications establishes the rules and procedures concerning actions of the Union following its accession to the Geneva Act. As a consequence of the adoption of the amendments to the Common Regulations by the Assembly of the Lisbon Union on 14 July 2025, several provisions of Regulation (EU) 2019/1753 will have to be amended by the date of entry into force of the amendments to the Common Regulations to ensure the consistency and coherence of Regulation (EU) 2019/1753 with the updated Common Regulations, and thus to enable the Union to continue to be fully operational as a Contracting Party to the Geneva Act.
+[EN-06] The Union supported those amendments on the basis of Council Decision (EU) 2025/1415 of 8 July 2025 on the position to be taken on behalf of the Union within the Assembly of the Special Union established by the Lisbon Agreement for the Protection of Appellations of Origin and their International Registration with regard to the proposed amendments to the Common Regulations under the Lisbon Agreement and the Geneva Act of that Agreement.
+[EN-07] (heading) •Consistency with other Union policies
+[EN-08] The proposal is consistent with the general policy of the Union to promote and enhance the protection of geographical indications through bilateral, regional and multilateral agreements.
+[EN-09] (heading) 2.LEGAL BASIS, SUBSIDIARITY AND PROPORTIONALITY
+[EN-10] (heading) •Legal basis
+[EN-11] Considering the subject matter of the Regulation, the Regulation should be based on Article 207 of the Treaty on the Functioning of the European Union.
+[EN-12] (heading) •Subsidiarity (for non-exclusive competence)
+[EN-13] The Union has exclusive competence for the Geneva Act of the Lisbon Agreement. This follows from the ruling of the European Court of Justice of 25 October 2017 in case C-389/15, Commission vs. Council, which clarified that the draft revised Lisbon Agreement, i.e. the Geneva Act, is essentially intended to facilitate and govern trade between the Union and third States and, secondly, that it is such as to have direct and immediate effects on such trade, so that its negotiation fell within the exclusive competence which Article 3(1) TFEU confers on the Union in the field of the common commercial policy envisaged in Article 207(1) TFEU.
+[EN-14] According to Article 5(3) of the Treaty of the European Union (TEU), the subsidiarity principle does not apply to areas of exclusive competence of the Union.
+[EN-15] (heading) •Proportionality
+[EN-16] The proposed measures do not go beyond what is necessary to achieve the objective of enabling the Union to continue to participate in the Lisbon Union in a way which will ensure efficient protection of EU geographical indications.
+[EN-17] (heading) •Choice of the instrument
+[EN-18] A Regulation of the European Parliament and of the Council is the appropriate legal instrument for the amendment of Regulation (EU) 2019/1753 as it ensures the legislative prerogatives of both institutions in the same way as for the original Regulation.
+[EN-19] (heading) 3.RESULTS OF EX-POST EVALUATIONS, STAKEHOLDER CONSULTATIONS AND IMPACT ASSESSMENTS
+[EN-20] (heading) •Ex-post evaluations/fitness checks of existing legislation
+[EN-21] Not applicable
+[EN-22] (heading) •Stakeholder consultations
+[EN-23] Not applicable
+[EN-24] (heading) •Collection and use of expertise
+[EN-25] Not applicable
+[EN-26] (heading) •Impact assessment
+[EN-27] The amendments to Regulation (EU) 2019/1753 are technical in nature; they do not go beyond making reference to the EU legislation on geographical indications adopted in 2024, and implementing the amendments to the Common Regulations adopted in 2025.
+[EN-28] The Guidelines on Better Regulation clarify that an impact assessment should be carried out only when it is useful, to be assessed on a case-by-case basis. In principle, no impact assessment is needed, when there is little or no choice available for the Commission. This is the case here as the proposed amendments are necessary as part of the legal obligations of the Union under the Geneva Act in order to reflect amendments to the Common Regulations which will enter into force by 1 July 2026. Political validation was given having regard to this context.
+[EN-29] (heading) •Regulatory fitness and simplification
+[EN-30] According to the digital assessment carried out, the current proposal has no digital dimensions as there is no digital relevance. The proposal aims at aligning EU legislation to the amended Common Regulations for the WIPO Lisbon System of Geographical Indications.
+[EN-31] Digital means or data exchange are not under the scope of the proposal. The proposal does not involve the collection, processing, generation, exchange or sharing of data; the automation or digitalisation of stakeholders’ processes; the use of new or existing digital solutions; or concern digital public services.
+[EN-32] (heading) •Fundamental rights
+[EN-33] Ensuring the continued full participation of the Union in the Lisbon Union as a Contracting Party to the Geneva Act is in accordance with Article 17 (2) of the Charter of Fundamental Right of the Union, which provides that intellectual property shall be protected.
+[EN-34] (heading) 4.BUDGETARY IMPLICATIONS
+[EN-35] The proposed legislative initiative has no budgetary implications.
+[EN-36] (heading) 5.OTHER ELEMENTS
+[EN-37] (heading) •Implementation plans and monitoring, evaluation and reporting arrangements
+[EN-38] Not applicable
+[EN-39] (heading) •Explanatory documents (for directives)
+[EN-40] Not applicable
+[EN-41] (heading) •Detailed explanation of the specific provisions of the proposal
+[EN-42] As of 1 July 2026, following the new Rule 15 of the Common Regulations, Contracting Parties shall be allowed to submit requests to encode new types of modifications: modification of the name of an Appellation of Origin or Geographical Indication registered under the Geneva Act, modification of the type of good or product and modification of the description of the particulars concerning the quality, reputation or characteristics of the Appellation of Origin or Geographical Indication concerned as laid down in Rule 5(3) of the Common Regulations.
+[EN-43] At present, the procedures set out in Regulation (EU) 2019/1753 apply only to the submissions of applications for registration of Appellations of Origin or Geographical Indications of the Union (Article 2 of Regulation (EU) 2019/1753), to the decisions to protect or refuse the protection to the Appellations of Origin or Geographical Indications registered by the other Contracting Parties (Articles 4 to 7 of that same Regulation) and to the authorisation to Member States, members of the Lisbon Agreement and joining the Geneva, Act to notify to the International Bureau their Appellations of Origin.
+[EN-44] It is therefore essential to define the procedures to facilitate the submission by the Union of modifications to Appellations of Origin or Geographical Indications, of the Union and of its Member States, which are relevant for the protection in the Geneva Act of such Appellations of Origin or Geographical Indications. On the other hand, procedures should also be set out to allow the Union to assess whether to protect appellations of origin or geographical indications originating in the territory of contracting parties other than Member States for which a modification has been encoded in the International Register.
+[EN-45] In the light of the above, it is necessary to set out the appropriate procedures under Regulation (EU) 2019/1753 to adapt it to the new rules of the Geneva Act.
+[EN-46] These amendments are necessary to allow the Union to meet its obligations under the Geneva Act.
+[EN-47] In addition, in view of simplification and economy of the procedures, the obligation for Member States which were party of the Lisbon Agreement before the accession of the Union to the Geneva Act to transmit to the Commission any notification made by the International Bureau under the Lisbon Agreement and the obligation for the Commission to transmit those notifications to all other Member States should be deleted.
+[EN-48] Moreover, the amendment should also take into account the recent reform of the EU’s legislation on geographical indications resulting in the adoption of Regulation (EU) 2024/1143, which has established a unified framework for geographical indications in the Union, enhancing the protection and recognition of products like wine, spirit drinks, and agricultural products as well as craft and industrial products. The development of the applicable legislation should be reflected in the text of Regulation (EU) 2019/1753. In particular, the references to the relevant Committees of the repealed Regulations on geographical indications should be replaced with the reference to the unique Committee for geographical indications set out by Regulation (EU) 2024/1143.
+[EN-49] (heading) amending Regulation (EU) 2019/1753 as regards amendments adopted by the Assembly of the Lisbon Union on 14 July 2025 to the Common Regulations under the Lisbon Agreement on Appellations of Origin and Geographical Indications
+[EN-50] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 207 thereof,
+[EN-51] Having regard to the proposal from the European Commission,
+[EN-52] After transmission of the draft legislative act to the national parliaments,
+[EN-53] Having regard to the opinion of the European Economic and Social Committee,
+[EN-54] Acting in accordance with the ordinary legislative procedure,
+[EN-55] Whereas:
+[EN-56] (heading) Article 1
+[EN-57] Amendments to Regulation (EU) No 2019/1753
+[EN-58] Regulation (EU) No 2019/1753 is amended as follows:
+[EN-59] (1) in Article 1, paragraph 2 is replaced by the following:
+[EN-60] ‘2. For the purposes of this Regulation, the term “geographical indications” covers:
+[EN-61] appellations of origin within the meaning of the Geneva Act, including designations of origin and geographical indications for wine, spirit drinks and agricultural products within the meaning of Regulation (EU) 2024/1143 of the European Parliament and of the Council*; and
+[EN-62] geographical indications for craft and industrial products within the meaning of Regulation (EU) 2023/2411.
+[EN-63] ______________
+[EN-64] * Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012 (OJ L, 23.04.2024, p. 75, ELI: http://data.europa.eu/eli/reg/2024/1143/oj).’;
+[EN-65] (2) the following Article 2a is added:
+[EN-66] ‘Article 2a
+[EN-67] Modifications of geographical indications in the International Register
+[EN-68] 1. Following the adoption, in accordance with Union law, of an amendment of the name, of the classification of the product or of the geographical area of protected designations of origin, protected geographical indications or geographical indications originating in the Union and protected in accordance with Regulation (EU) 2024/1143 or Regulation (EU) 2023/2411, the Commission or, in respect of geographical indications for craft and industrial products, the Office, shall present to the International Bureau requests for modifications of the name, of the type of product or of the geographical area of :
+[EN-69] (a) the corresponding appellation of origin or geographical indication which has been registered in the International Register upon request of the Commission or the Office;
+[EN-70] (b) the corresponding appellation of origin or geographical indication which has been registered in the International Register upon request of a Member State.
+[EN-71] 2. Upon request of a Member State, following the adoption, in accordance with Union law, of an amendment of protected designations of origin, protected geographical indications or geographical indications originating in the Union and protected in accordance with Regulation (EU) 2024/1143 or Regulation (EU) 2023/2411, the Commission or, in respect of geographical indications for craft and industrial products, the Office, may present to the International Bureau requests for modifications of the particulars concerning the quality, reputation or characteristics, as laid down in Rule 5(3) of the Common Regulations, of the corresponding appellation of origin or geographical indication registered in the International Register and referred to in points a) and b) of paragraph 1.’;
+[EN-72] (3) in Article 7, paragraph 2 is replaced by the following:
+[EN-73] ‘2. Where, based on the assessment carried out pursuant to Article 5, the conditions laid down in that Article are not fulfilled or an admissible opposition as set out in Article 6(2) has been received, the Commission shall, by means of an implementing act, decide whether to grant protection of a geographical indication registered in the International Register. That implementing act shall be adopted in accordance with the examination procedure referred to in Article 15(2). In respect of geographical indications for craft and industrial products, the decision whether to grant protection shall be adopted by the Office.’
+[EN-74] (4) the following Article 7a is added:
+[EN-75] ‘Article 7a
+[EN-76] Modifications of third country geographical indications registered in the International Register
+[EN-77] ‘1. Articles 4 to 7 shall apply, mutatis mutandis, to a modification of the name or a modification of the type of product or a modification of the geographical area of appellations of origin or geographical indications registered in the International Register in respect of which the Contracting Party of Origin, as defined in point (xv) of Article 1 of the Geneva Act, is not a Member State, notified to the Commission or, in respect of geographical indications for craft and industrial products, to the Office, pursuant to Rule 15(3) of the Common Regulations.’;
+[EN-78] (5) in Article 8, paragraph 1 is replaced by the following:
+[EN-79] ‘1. The implementing acts adopted by the Commission pursuant to Article 7 and 7a shall apply without prejudice to other specific Union provisions relating to the placing of products on the market and, in particular, to the common organisation of agricultural markets, sanitary and phytosanitary standards, and food labelling.
+[EN-80] In respect of geographical indications for craft and industrial products, the first subparagraph shall apply mutatis mutandis to the decisions of the Office.’;
+[EN-81] (6) paragraph 5 of Article 12 is deleted;
+[EN-82] (7) the following Article 12a is added:
+[EN-83] ‘Article 12a
+[EN-84] Application of Article 30 of Regulation (EU) 2023/2411
+[EN-85] Paragraphs 1 to 5 of Article 30 of Regulation (EU) 2023/2411 shall apply mutatis mutandis to the procedures set out in this Regulation in respect of geographical indications for craft and industrial products.’;
+[EN-86] (8) in Article 15, paragraph 1 is replaced by the following:
+[EN-87] ‘1. The Commission shall be assisted by the following committees within the meaning of Regulation (EU) No 182/2011, in respect of the following products:
+[EN-88] (a) for wine, spirit drinks and agricultural products, falling within the scope of Article 5(1) of Regulation (EU) 2024/1143, by the Quality Policy Committee for agricultural products, wine and spirit drinks established by Article 88 of that Regulation;
+[EN-89] (b) for craft and industrial products falling within the scope of Regulation (EU) 2023/2411, by the Committee for Craft and Industrial Geographical Indications established by Article 68 of that Regulation.’.
+[EN-90] Article 2 Entry into force
+[EN-91] This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
+
+## DE  http://publications.europa.eu/resource/celex/52026PC0069
+TITLE: 
+[DE-00] (heading) zur Änderung der Verordnung (EU) 2019/1753 hinsichtlich von der Versammlung des Lissabonner Verbands am 14. Juli 2025 angenommener Änderungen der gemeinsamen Ausführungsordnung zum Lissabonner Abkommen über Ursprungsbezeichnungen und geografische Angaben
+[DE-01] (heading) 1.KONTEXT DES VORSCHLAGS
+[DE-02] (heading) •Gründe und Ziele des Vorschlags
+[DE-03] Ziel dieses Kommissionsvorschlags ist es, die Angleichung der einschlägigen EU-Rechtsvorschriften an die geänderten gemeinsamen Ausführungsordnung für das Lissabonner System geografischer Angaben der Weltorganisation für geistiges Eigentum (WIPO) in der WIPO sicherzustellen.
+[DE-04] Am 14. Juli 2025 nahm die Versammlung des Lissabonner Verbands in der 66. Sitzungsreihe der Versammlungen der WIPO-Mitgliedstaaten die Änderungen der gemeinsamen Ausführungsordnung zum Lissabonner Abkommen über den Schutz der Ursprungsbezeichnungen und ihre internationale Registrierung und zur Genfer Akte des Lissabonner Abkommens über Ursprungsbezeichnungen und geografische Angaben (im Folgenden „gemeinsame Ausführungsordnung“) an, wie von der Arbeitsgruppe zur Entwicklung des Lissabon-Systems in ihrer sechsten Sitzung am 20. März 2025 zur Annahme durch die Versammlung des Lissabonner Verbands empfohlen und im Anhang des Dokuments LI/A/42/2 dargelegt, und zwar mit Wirkung vom 1. Juli 2026.
+[DE-05] Die Union ist eine Vertragspartei der Genfer Akte des Lissabonner Abkommens über Ursprungsbezeichnungen und geografische Angaben. In der Verordnung (EU) 2019/1753 des Europäischen Parlaments und des Rates vom 23. Oktober 2019 über die Maßnahmen der Union nach ihrem Beitritt zur Genfer Akte des Lissabonner Abkommens über Ursprungsbezeichnungen und geografische Angaben sind die Vorschriften und Verfahren für die Maßnahmen der Union nach ihrem Beitritt zur Genfer Akte festgelegt. Infolge der Annahme der Änderungen der gemeinsamen Ausführungsordnung durch die Versammlung des Lissabonner Verbands vom 14. Juli 2025 müssen mehrere Bestimmungen der Verordnung (EU) 2019/1753 bis zum Tag des Inkrafttretens der Änderungen der gemeinsamen Ausführungsordnung geändert werden, um die Einheitlichkeit und Kohärenz der Verordnung (EU) 2019/1753 mit der aktualisierten gemeinsamen Ausführungsordnung zu gewährleisten und es der Union somit zu ermöglichen, als Vertragspartei der Genfer Akte weiterhin voll einsatzfähig zu sein.
+[DE-06] Die Union befürwortete diese Änderungen auf der Grundlage des Beschlusses (EU) 2025/1415 des Rates vom 8. Juli 2025 über den Standpunkt, der im Namen der Europäischen Union in der durch das Lissabonner Abkommen über den Schutz der Ursprungsbezeichnungen und ihre internationale Registrierung geschaffenen Versammlung des besonderen Verbands in Bezug auf die vorgeschlagenen Änderungen an der gemeinsamen Ausführungsordnung zum Lissabonner Abkommen und zur Genfer Akte dieses Abkommens zu vertreten ist.
+[DE-07] (heading) •Kohärenz mit der Politik der Union in anderen Bereichen
+[DE-08] Der Vorschlag steht im Einklang mit der allgemeinen Politik der Union zur Förderung und Verbesserung des Schutzes geografischer Angaben durch bilaterale, regionale und multilaterale Abkommen.
+[DE-09] (heading) 2.RECHTSGRUNDLAGE, SUBSIDIARITÄT UND VERHÄLTNISMÄẞIGKEIT
+[DE-10] (heading) •Rechtsgrundlage
+[DE-11] In Anbetracht des Gegenstands der Verordnung sollte Artikel 207 des Vertrags über die Arbeitsweise der Europäischen Union Rechtsgrundlage sein.
+[DE-12] (heading) •Subsidiarität (bei nicht ausschließlicher Zuständigkeit)
+[DE-13] Die Union verfügt über die ausschließliche Zuständigkeit für die Genfer Akte des Lissabonner Abkommens. Dies folgt aus dem Urteil des Europäischen Gerichtshofs vom 25. Oktober 2017 in der Rechtssache C-389/15 – Kommission gegen Rat – in dem klargestellt wurde, dass der Entwurf des überarbeiteten Lissabonner Abkommens, d. h. die Genfer Akte, im Wesentlichen den Handelsverkehr zwischen der Union und Drittstaaten erleichtern und regeln soll, und dass er direkte und sofortige Auswirkungen auf diesen Handelsverkehr haben kann, sodass seine Aushandlung in die ausschließliche Zuständigkeit fällt, die Artikel 3 Absatz 1 Vertrags über die Arbeitsweise der Europäischen Union (AEUV) der Union im Bereich der gemeinsamen Handelspolitik im Sinne von Artikel 207 Absatz 1 AEUV überträgt.
+[DE-14] Nach Artikel 5 Absatz 3 des Vertrags über die Europäische Union (EUV) gilt das Subsidiaritätsprinzip nicht für Bereiche, die in die ausschließliche Zuständigkeit der Union fallen.
+[DE-15] (heading) •Verhältnismäßigkeit
+[DE-16] Die vorgeschlagenen Maßnahmen gehen nicht über das hinaus, was erforderlich ist, um das Ziel zu erreichen, die Union in die Lage zu versetzen, weiterhin in einer Weise am Lissabonner Verband teilzunehmen, die einen wirksamen Schutz der geografischen Angaben der EU gewährleistet.
+[DE-17] (heading) •Wahl des Instruments
+[DE-18] Eine Verordnung des Europäischen Parlaments und des Rates ist das geeignete Rechtsinstrument für die Änderung der Verordnung (EU) 2019/1753, da sie in gleicher Weise wie die ursprüngliche Verordnung die legislativen Befugnisse beider Organe gewährleistet.
+[DE-19] (heading) 3.ERGEBNISSE DER EX-POST-BEWERTUNG, DER KONSULTATION DER INTERESSENTRÄGER UND DER FOLGENABSCHÄTZUNG
+[DE-20] (heading) •Ex-post-Bewertung/Eignungsprüfungen bestehender Rechtsvorschriften
+[DE-21] Entfällt.
+[DE-22] (heading) •Konsultation der Interessenträger
+[DE-23] Entfällt.
+[DE-24] (heading) •Einholung und Nutzung von Expertenwissen
+[DE-25] Entfällt.
+[DE-26] (heading) •Folgenabschätzung
+[DE-27] Die Änderungen der Verordnung (EU) 2019/1753 sind technischer Art; sie gehen nicht über Verweise auf die 2024 angenommenen EU-Rechtsvorschriften über geografische Angaben und die Umsetzung der 2025 angenommenen Änderungen der gemeinsamen Ausführungsordnung hinaus.
+[DE-28] In den Leitlinien für eine bessere Rechtsetzung wird präzisiert, dass eine Folgenabschätzung nur dann durchgeführt werden sollte, wenn dies sinnvoll ist, was von Fall zu Fall zu prüfen ist. Eine Folgenabschätzung ist grundsätzlich nicht erforderlich, wenn die Kommission über keinen oder einen nur geringen Entscheidungsspielraum verfügt. Dies ist hier der Fall, da die vorgeschlagenen Änderungen als Teil der rechtlichen Verpflichtungen der Union im Rahmen der Genfer Akte erforderlich sind, um Änderungen der gemeinsamen Ausführungsordnung Rechnung zu tragen, die bis zum 1. Juli 2026 in Kraft treten werden. Vor diesem Hintergrund wurde eine politische Validierung vorgenommen.
+[DE-29] (heading) •Effizienz der Rechtsetzung und Vereinfachung
+[DE-30] Der durchgeführten Bewertung zur Digitalisierung zufolge hat der vorliegende Vorschlag keine digitale Dimension, da keine digitale Relevanz besteht. Mit dem Vorschlag sollen die EU-Rechtsvorschriften an die geänderte gemeinsame Ausführungsordnung für das Lissabonner System geografischer Angaben der WIPO angeglichen werden.
+[DE-31] Digitales oder der Datenaustausch fallen nicht in den Anwendungsbereich des Vorschlags. Der Vorschlag umfasst nicht die Erhebung, Verarbeitung, Generierung, den Austausch oder die gemeinsame Nutzung von Daten; die Automatisierung oder Digitalisierung der Prozesse der Interessenträger; die Nutzung neuer oder vorhandener digitaler Lösungen; und betrifft nicht digitale öffentliche Dienste.
+[DE-32] (heading) •Grundrechte
+[DE-33] Die Gewährleistung der Fortsetzung der uneingeschränkten Beteiligung der Union am Lissabonner Verband als Vertragspartei der Genfer Akte steht im Einklang mit Artikel 17 Absatz 2 der Charta der Grundrechte der Union, wo festgelegt ist, dass geistiges Eigentum geschützt werden muss.
+[DE-34] (heading) 4.AUSWIRKUNGEN AUF DEN HAUSHALT
+[DE-35] Die vorgeschlagene Gesetzgebungsinitiative hat keine Auswirkungen auf den Haushalt.
+[DE-36] (heading) 5.WEITERE ANGABEN
+[DE-37] (heading) •Durchführungspläne sowie Monitoring-, Bewertungs- und Berichterstattungsmodalitäten
+[DE-38] Entfällt.
+[DE-39] (heading) •Erläuternde Dokumente (bei Richtlinien)
+[DE-40] Entfällt.
+[DE-41] (heading) •Ausführliche Erläuterung einzelner Bestimmungen des Vorschlags
+[DE-42] Nach der neuen Regel 15 der gemeinsamen Ausführungsordnung dürfen die Vertragsparteien ab dem 1. Juli 2026 Anträge auf Eintragung der folgenden neuen Arten von Änderungen stellen: Änderung des Namens der gemäß der Genfer Akte eingetragenen Ursprungsbezeichnung oder geografischen Angabe, Änderung der Art der Ware oder des Erzeugnisses und Änderung der Beschreibung der Einzelheiten zu Qualität, Ansehen oder Merkmalen der betreffenden Ursprungsbezeichnung oder geografischen Angabe gemäß Regel 5 Absatz 3 der gemeinsamen Ausführungsordnung.
+[DE-43] Derzeit gelten die in der Verordnung (EU) 2019/1753 festgelegten Verfahren nur für die Einreichung von Anträgen auf Eintragung von Ursprungsbezeichnungen oder geografischen Angaben der Union (Artikel 2 der Verordnung (EU) 2019/1753), für Entscheidungen über den Schutz oder die Verweigerung des Schutzes der von den anderen Vertragsparteien eingetragenen Ursprungsbezeichnungen oder geografischen Angaben (Artikel 4 bis 7 der genannten Verordnung) und für die Ermächtigung der Mitgliedstaaten, die Mitglieder des Lissabonner Abkommens sind und der Genfer Akte beitreten, dem Internationalen Büro ihre Ursprungsbezeichnungen zu notifizieren.
+[DE-44] Daher ist es von wesentlicher Bedeutung, die Verfahren festzulegen, die es der Union erleichtern, Änderungen von Ursprungsbezeichnungen oder geografischen Angaben der Union und ihrer Mitgliedstaaten einzureichen, die für den Schutz solcher Ursprungsbezeichnungen oder geografischen Angaben in der Genfer Akte relevant sind. Es sollten jedoch auch Verfahren festgelegt werden, die es der Union ermöglichen, zu beurteilen, ob Ursprungsbezeichnungen oder geografische Angaben mit Ursprung im Hoheitsgebiet anderer Vertragsparteien als der Mitgliedstaaten, für die eine Änderung in das internationale Register eingegeben wurde, geschützt werden sollten.
+[DE-45] In Anbetracht der vorstehenden Ausführungen ist es erforderlich, die geeigneten Verfahren in der Verordnung (EU) 2019/1753 festzulegen, um sie an die neuen Vorschriften der Genfer Akte anzupassen.
+[DE-46] Es bedarf dieser Änderung, damit die Union ihren Verpflichtungen aus der Genfer Akte nachkommen kann.
+[DE-47] Ferner sollte für die Vereinfachung und Wirtschaftlichkeit der Verfahren die Verpflichtung der Mitgliedstaaten, die vor dem Beitritt der Union zur Genfer Akte Vertragsparteien des Lissabonner Abkommens waren, der Kommission alle Mitteilungen des Internationalen Büros gemäß dem Lissabonner Abkommen zu übermitteln, und die Verpflichtung der Kommission, diese Mitteilungen allen anderen Mitgliedstaaten zu übermitteln, gestrichen werden.
+[DE-48] Darüber hinaus sollte die Änderung auch der jüngsten Reform der EU-Rechtsvorschriften über geografische Angaben Rechnung tragen, die zur Annahme der Verordnung (EU) 2024/1143 geführt hat, mit der ein einheitlicher Rahmen für geografische Angaben in der Union geschaffen wurde, um den Schutz und die Anerkennung von Erzeugnissen wie Wein, Spirituosen und landwirtschaftlichen Erzeugnissen sowie handwerklichen und industriellen Erzeugnissen zu verbessern. Die Entwicklung der geltenden Rechtsvorschriften sollte sich im Wortlaut der Verordnung (EU) 2019/1753 widerspiegeln. Insbesondere sollten die Verweise auf die einschlägigen Ausschüsse der aufgehobenen Verordnungen über geografische Angaben durch den Verweis auf den mit der Verordnung (EU) 2024/1143 eingerichteten einzigen Ausschuss für geografische Angaben ersetzt werden.
+[DE-49] (heading) zur Änderung der Verordnung (EU) 2019/1753 hinsichtlich von der Versammlung des Lissabonner Verbands am 14. Juli 2025 angenommener Änderungen der gemeinsamen Ausführungsordnung zum Lissabonner Abkommen über Ursprungsbezeichnungen und geografische Angaben
+[DE-50] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 207,
+[DE-51] auf Vorschlag der Europäischen Kommission,
+[DE-52] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-53] nach Stellungnahme des Europäischen Wirtschafts- und Sozialausschusses,
+[DE-54] gemäß dem ordentlichen Gesetzgebungsverfahren,
+[DE-55] in Erwägung nachstehender Gründe:
+[DE-56] (heading) Artikel 1
+[DE-57] Änderungen der Verordnung (EU) 2019/1753
+[DE-58] Die Verordnung (EU) 2019/1753 wird wie folgt geändert:
+[DE-59] 1. Artikel 1 Absatz 2 erhält folgende Fassung:
+[DE-60] „(2) Für die Zwecke dieser Verordnung umfasst der Begriff ‚geografische Angaben‘
+[DE-61] Ursprungsbezeichnungen im Sinne der Genfer Akte, einschließlich Ursprungsbezeichnungen und geografische Angaben für Wein, Spirituosen und landwirtschaftliche Erzeugnisse im Sinne der Verordnung (EU) 2024/1143 des Europäischen Parlaments und des Rates* und
+[DE-62] geografische Angaben für handwerkliche und industrielle Erzeugnisse im Sinne der Verordnung (EU) 2023/2411.
+[DE-63] ______________
+[DE-64] * Verordnung (EU) 2024/1143 des Europäischen Parlaments und des Rates vom 11. April 2024 über geografische Angaben für Wein, Spirituosen und landwirtschaftliche Erzeugnisse und über garantiert traditionelle Spezialitäten und fakultative Qualitätsangaben für landwirtschaftliche Erzeugnisse sowie zur Änderung der Verordnungen (EU) Nr. 1308/2013, (EU) 2019/787 und (EU) 2019/1753 und zur Aufhebung der Verordnung (EU) Nr. 1151/2012 (ABl. L, 2024/1143, 23.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1143/oj).“
+[DE-65] 2. Folgender Artikel 2a wird eingefügt:
+[DE-66] „Artikel 2a
+[DE-67] Änderungen der geografischen Angaben im internationalen Register
+[DE-68] (1) Nach Annahme – im Einklang mit dem Unionsrecht – einer Änderung des Namens, der Klassifizierung des Erzeugnisses oder des geografischen Gebiets von geschützten Ursprungsbezeichnungen, geschützten geografischen Angaben oder geografischen Angaben mit Ursprung in der Union, die gemäß der Verordnung (EU) 2024/1143 oder der Verordnung (EU) 2023/2411 geschützt sind, legt die Kommission oder – bei geografischen Angaben für handwerkliche und industrielle Erzeugnisse – das Amt dem Internationalen Büro Anträge vor, und zwar solche auf Änderung des Namens, der Art des Erzeugnisses oder des geografischen Gebiets
+[DE-69] a) der entsprechenden Ursprungsbezeichnung oder geografischen Angabe, die auf Antrag der Kommission oder des Amtes in das internationale Register eingetragen wurde;
+[DE-70] b) der entsprechenden Ursprungsbezeichnung oder geografischen Angabe, die auf Antrag eines Mitgliedstaats in das internationale Register eingetragen wurde.
+[DE-71] (2) Auf Ersuchen eines Mitgliedstaats und nachdem im Einklang mit dem Unionsrecht eine Änderung von geschützten Ursprungsbezeichnungen, geschützten geografischen Angaben oder geografischen Angaben mit Ursprung in der Union, die gemäß der Verordnung (EU) 2024/1143 oder der Verordnung (EU) 2023/2411 geschützt sind, angenommen wurde, kann die Kommission oder – bei geografischen Angaben für handwerkliche und industrielle Erzeugnisse – das Amt beim Internationalen Büro gemäß Regel 5 Absatz 3 der gemeinsamen Ausführungsordnung Änderungen der Einzelheiten zu Qualität, Ansehen oder Merkmalen der entsprechenden, im internationalen Register eingetragenen Ursprungsbezeichnung oder geografischen Angabe gemäß Absatz 1 Buchstaben a und b beantragen.“
+[DE-72] 3. Artikel 7 Absatz 2 erhält folgende Fassung:
+[DE-73] „(2) Wenn die gemäß Artikel 5 durchgeführte Prüfung ergibt, dass die in dem genannten Artikel festgelegten Bedingungen nicht erfüllt sind, oder ein zulässiger Einspruch gemäß Artikel 6 Absatz 2 eingegangen ist, beschließt die Kommission im Wege eines Durchführungsrechtsakts über die Gewährung des Schutzes einer im internationalen Register eingetragenen geografischen Angabe. Dieser Durchführungsrechtsakt wird gemäß dem in Artikel 15 Absatz 2 genannten Prüfverfahren erlassen. In Bezug auf geografische Angaben für handwerkliche und industrielle Erzeugnisse wird die Entscheidung über die Gewährung des Schutzes vom Amt erlassen.“
+[DE-74] 4. Folgender Artikel 7a wird eingefügt:
+[DE-75] „Artikel 7a
+[DE-76] Änderungen von im internationalen Register eingetragenen geografischen Angaben von Drittstaaten
+[DE-77] „(1) Die Artikel 4 bis 7 gelten entsprechend für eine Änderung des Namens oder der Art des Erzeugnisses oder eine Änderung des geografischen Gebiets von im internationalen Register eingetragenen Ursprungsbezeichnungen oder geografischen Angaben, deren Ursprungsvertragspartei im Sinne von Artikel 1 Ziffer xv der Genfer Akte kein Mitgliedstaat ist, die der Kommission oder – bei geografischen Angaben für handwerkliche und industrielle Erzeugnisse – dem Amt gemäß Regel 15 Absatz 3 der gemeinsamen Ausführungsordnung mitgeteilt wurde.“
+[DE-78] 5. Artikel 8 Absatz 1 erhält folgende Fassung:
+[DE-79] „(1) Die von der Kommission nach Artikel 7 und 7a erlassenen Durchführungsrechtsakte gelten unbeschadet anderer spezifischer Vorschriften des Unionsrechts für das Inverkehrbringen von Erzeugnissen und insbesondere für die gemeinsame Organisation der Agrarmärkte, Gesundheits- und Pflanzenschutznormen und die Kennzeichnung von Lebensmitteln.
+[DE-80] In Bezug auf geografische Angaben für handwerkliche und industrielle Erzeugnisse gilt Unterabsatz 1 entsprechend für die Entscheidungen des Amtes.“
+[DE-81] 6. Artikel 12 Absatz 5 wird gestrichen.
+[DE-82] 7. Folgender Artikel 12a wird eingefügt:
+[DE-83] „Artikel 12a
+[DE-84] Anwendung von Artikel 30 der Verordnung (EU) 2023/2411
+[DE-85] Artikel 30 Absätze 1 bis 5 der Verordnung (EU) 2023/2411 gilt entsprechend für die in der vorliegenden Verordnung festgelegten Verfahren in Bezug auf geografische Angaben für handwerkliche und industrielle Erzeugnisse.“
+[DE-86] 8. Artikel 15 Absatz 1 erhält folgende Fassung:
+[DE-87] „(1) Die Kommission wird bei den nachstehenden Erzeugnissen von den folgenden Ausschüssen im Sinne der Verordnung (EU) Nr. 182/2011 unterstützt:
+[DE-88] a) bei Wein, Spirituosen und landwirtschaftlichen Erzeugnissen, die unter Artikel 5 Absatz 1 der Verordnung (EU) 2024/1143 fallen, durch den mit Artikel 88 der genannten Verordnung eingesetzten Ausschuss für Qualitätspolitik für landwirtschaftliche Erzeugnisse, Wein und Spirituosen;
+[DE-89] b) bei handwerklichen und industriellen Erzeugnissen gemäß der Verordnung (EU) 2023/2411 durch den mit Artikel 68 der genannten Verordnung eingesetzten Ausschuss für geografische Angaben für handwerkliche und industrielle Erzeugnisse.“
+[DE-90] Artikel 2 Inkrafttreten
+[DE-91] Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+
+## FR  http://publications.europa.eu/resource/celex/52026PC0069
+TITLE: 
+[FR-00] (heading) modifiant le règlement (UE) 2019/1753 en ce qui concerne les modifications du règlement d’exécution commun à l’arrangement de Lisbonne sur les appellations d’origine et les indications géographiques adoptées par l’Assemblée de l’Union de Lisbonne le 14 juillet 2025
+[FR-01] (heading) 1.CONTEXTE DE LA PROPOSITION
+[FR-02] (heading) •Justification et objectifs de la proposition
+[FR-03] L’objectif de la présente proposition de la Commission est d’assurer l’alignement de la législation pertinente de l’UE sur le règlement d’exécution commun modifié du système de Lisbonne de l’OMPI pour les indications géographiques au sein de l’Organisation mondiale de la propriété intellectuelle (OMPI).
+[FR-04] Le 14 juillet 2025, lors de la soixante-sixième série de réunions des assemblées des États membres de l’OMPI, l’Assemblée de l’Union de Lisbonne a adopté les modifications du règlement d'exécution commun à l'arrangement de Lisbonne concernant la protection des appellations d'origine et leur enregistrement international et à l'acte de Genève de l'arrangement de Lisbonne sur les appellations d'origine et les indications géographiques (ci-après le «règlement d’exécution commun»), telles que recommandées par le groupe de travail sur le développement du système de Lisbonne lors de sa sixième session, le 20 mars 2025, en vue de leur adoption par l’Assemblée de l’Union de Lisbonne, et telles qu’elles figurent à l’annexe du document LI/A/42/2, avec pour date d’entrée en vigueur le 1er juillet 2026.
+[FR-05] L’Union est une partie contractante à l’acte de Genève de l’arrangement de Lisbonne sur les appellations d’origine et les indications géographiques. Le règlement (UE) 2019/1753 du Parlement européen et du Conseil du 23 octobre 2019 relatif à l’action de l’Union à la suite de son adhésion à l’acte de Genève de l’arrangement de Lisbonne sur les appellations d’origine et les indications géographiques établit les règles et procédures relatives aux actions de l’Union à la suite de son adhésion à l’acte de Genève. À la suite de l’adoption des modifications du règlement d’exécution commun par l’Assemblée de l’Union de Lisbonne le 14 juillet 2025, plusieurs dispositions du règlement (UE) 2019/1753 devront être modifiées d’ici à la date d’entrée en vigueur des modifications du règlement d’exécution commun afin de garantir l’homogénéité et la cohérence du règlement (UE) 2019/1753 avec le règlement d’exécution commun actualisé et, partant, de permettre à l’Union de continuer à être pleinement opérationnelle en tant que partie contractante à l’acte de Genève.
+[FR-06] L’Union a soutenu ces amendements sur la base de la décision (UE) 2025/1415 du Conseil du 8 juillet 2025 relative à la position à prendre, au nom de l’Union, au sein de l’Assemblée de l’Union particulière instituée par l’arrangement de Lisbonne concernant la protection des appellations d’origine et leur enregistrement international en ce qui concerne les modifications proposées au règlement d’exécution commun à l’arrangement de Lisbonne et à l’acte de Genève de l’arrangement de Lisbonne.
+[FR-07] (heading) •Cohérence avec les autres politiques de l'Union
+[FR-08] La proposition est conforme à la politique générale de l’Union visant à promouvoir et à renforcer la protection des indications géographiques au moyen d’accords bilatéraux, régionaux et multilatéraux.
+[FR-09] (heading) 2.BASE JURIDIQUE, SUBSIDIARITÉ ET PROPORTIONNALITÉ
+[FR-10] (heading) •Base juridique
+[FR-11] Eu égard à l’objet du règlement, le règlement se fondera sur l’article 207 du traité sur le fonctionnement de l’Union européenne.
+[FR-12] (heading) •Subsidiarité (en cas de compétence non exclusive)
+[FR-13] L’Union dispose d’une compétence exclusive en ce qui concerne l’acte de Genève de l’arrangement de Lisbonne. Cette décision fait suite à l’arrêt rendu par la Cour de justice de l’Union européenne, le 25 octobre 2017, dans l’affaire C-389/15, Commission/Conseil, qui a précisé que le projet d’arrangement de Lisbonne révisé, à savoir l’acte de Genève, est essentiellement destiné à faciliter et à régir les échanges commerciaux entre l’Union et des États tiers, et, d’autre part, qu’il est de nature à avoir des effets directs et immédiats sur ces échanges, de sorte que sa négociation relève de la compétence exclusive que l’article 3, paragraphe 1, TFUE attribue à l’Union dans le domaine de la politique commerciale commune visée à l’article 207, paragraphe 1, TFUE.
+[FR-14] Conformément à l’article 5, paragraphe 3, du traité sur l’Union européenne (TUE), le principe de subsidiarité ne s’applique pas aux domaines relevant de la compétence exclusive de l’Union.
+[FR-15] (heading) •Proportionnalité
+[FR-16] Les mesures proposées ne vont pas au-delà de ce qui est nécessaire aux fins de permettre à l’Union de continuer à participer à l’Union de Lisbonne d’une manière qui garantira une protection efficace des indications géographiques de l’Union.
+[FR-17] (heading) •Choix de l'instrument
+[FR-18] Un règlement du Parlement européen et du Conseil est l’instrument juridique approprié pour modifier le règlement (UE) 2019/1753, car il garantit les prérogatives législatives des deux institutions de la même manière que pour le règlement initial.
+[FR-19] (heading) 3.RÉSULTATS DES ÉVALUATIONS EX POST, DES CONSULTATIONS DES PARTIES INTÉRESSÉES ET DES ANALYSES D'IMPACT
+[FR-20] (heading) •Évaluations ex post/bilans de qualité de la législation existante
+[FR-21] Sans objet
+[FR-22] (heading) •Consultation des parties intéressées
+[FR-23] Sans objet
+[FR-24] (heading) •Obtention et utilisation d'expertise
+[FR-25] Sans objet
+[FR-26] (heading) •Analyse d'impact
+[FR-27] Les modifications du règlement (UE) 2019/1753 sont de nature technique; elles ne vont pas au-delà de la référence à la législation de l’UE sur les indications géographiques adoptée en 2024 et de la mise en œuvre des modifications apportées aux règlement d’exécution commun adopté en 2025.
+[FR-28] Les lignes directrices pour l’amélioration de la réglementation précisent qu’une analyse d’impact devrait être menée uniquement lorsque cela s’avère nécessaire, ce qui doit être évalué au cas par cas. En principe, une analyse d’impact n’est pas nécessaire lorsque la Commission n’a pas, ou peu, d’options à sa disposition. Tel est le cas en l’espèce, étant donné que les modifications proposées sont nécessaires dans le cadre des obligations juridiques de l’Union au titre de l’acte de Genève afin de tenir compte des modifications du règlement d’exécution commun qui entreront en vigueur d’ici le 1er juillet 2026. La validation politique a été donnée en tenant compte de ce contexte.
+[FR-29] (heading) •Réglementation affûtée et simplification
+[FR-30] Selon l’évaluation numérique réalisée, la proposition actuelle ne comporte aucune dimension numérique, faute de pertinence en la matière. La proposition vise à aligner la législation de l’UE sur le règlement d’exécution commun modifié du système de Lisbonne de l’OMPI pour les indications géographiques.
+[FR-31] Les moyens numériques ou l’échange de données ne relèvent pas du champ d’application de la proposition. La proposition n’implique pas la collecte, le traitement, la production, l’échange ni le partage de données; ni l’automatisation ni la numérisation des processus des parties prenantes; ni l’utilisation de solutions numériques nouvelles ou existantes; et n’a pas trait à des services publics numériques.
+[FR-32] (heading) •Droits fondamentaux
+[FR-33] Veiller à la pleine adhésion de l’Union à l’Union de Lisbonne en tant que partie contractante à l’acte de Genève est conforme à l’article 17, paragraphe 2, de la charte des droits fondamentaux de l’Union, qui dispose que la propriété intellectuelle est protégée.
+[FR-34] (heading) 4.INCIDENCE BUDGÉTAIRE
+[FR-35] L’initiative législative proposée n’a pas d’incidence budgétaire.
+[FR-36] (heading) 5.AUTRES ÉLÉMENTS
+[FR-37] (heading) •Plans de mise en œuvre et modalités de suivi, d'évaluation et d'information
+[FR-38] Sans objet
+[FR-39] (heading) •Documents explicatifs (pour les directives)
+[FR-40] Sans objet
+[FR-41] (heading) •Explication détaillée de certaines dispositions de la proposition
+[FR-42] À partir du 1er juillet 2026, conformément à la nouvelle règle 15 du règlement d’exécution commun, les parties contractantes sont autorisées à présenter des demandes d’enregistrement de nouveaux types de modifications: modification de la dénomination d’une appellation d’origine ou d’une indication géographique enregistrée au titre de l’acte de Genève, modification du type de marchandise ou de produit et modification de la description des indications concernant la qualité, la réputation ou les caractéristiques de l’appellation d’origine ou de l’indication géographique concernée, conformément à la règle 5.3 du règlement d’exécution commun.
+[FR-43] À l’heure actuelle, les procédures énoncées dans le règlement (UE) 2019/1753 s’appliquent uniquement à la présentation de demandes d’enregistrement d’appellations d’origine ou d’indications géographiques de l’Union [article 2 du règlement (UE) 2019/1753], aux décisions de protéger ou de refuser la protection des appellations d’origine ou des indications géographiques enregistrées par les autres parties contractantes (articles 4 à 7 dudit règlement) et à l’autorisation donnée aux États membres, membres de l’arrangement de Lisbonne et adhérant à l’acte de Genève, de notifier au Bureau international leurs appellations d’origine.
+[FR-44] Il est donc essentiel de définir les procédures visant à faciliter la présentation, par l’Union, de modifications des appellations d’origine ou des indications géographiques, de l’Union et de ses États membres, qui sont pertinentes pour la protection, dans l’acte de Genève, desdites appellations d’origine ou indications géographiques. D’autre part, il convient également d’établir des procédures permettant à l’Union d’évaluer si les appellations d’origine ou les indications géographiques originaires du territoire de parties contractantes autres que les États membres pour lesquelles une modification a été encodée dans le registre international doivent être protégées.
+[FR-45] À la lumière de ce qui précède, il est nécessaire de définir les procédures appropriées conformément au règlement (UE) 2019/1753 pour l’adapter aux nouvelles règles de l’acte de Genève.
+[FR-46] Ces modifications sont nécessaires afin de permettre à l’Union de remplir les obligations qui lui incombent en vertu de l’acte de Genève.
+[FR-47] En outre, compte tenu de la simplification et de l’économie des procédures, il convient de supprimer l’obligation pour les États membres qui étaient parties à l’arrangement de Lisbonne avant l’adhésion de l’Union à l’acte de Genève de transmettre à la Commission toute notification faite par le Bureau international au titre de l’arrangement de Lisbonne et l’obligation pour la Commission de transmettre ces notifications à tous les autres États membres.
+[FR-48] En outre, la modification devrait également tenir compte de la récente réforme de la législation de l’UE sur les indications géographiques qui a abouti à l’adoption du règlement (UE) 2024/1143, lequel a établi un cadre unifié pour les indications géographiques dans l’Union, renforçant la protection et la reconnaissance des produits tels que le vin, les boissons spiritueuses et les produits agricoles ainsi que les produits artisanaux et industriels. L’évolution de la législation applicable devrait être prise en compte dans le texte du règlement (UE) 2019/1753. En particulier, les références aux comités compétents des règlements abrogés relatifs aux indications géographiques devraient être remplacées par la référence au comité unique des indications géographiques établi par le règlement (UE) 2024/1143.
+[FR-49] (heading) modifiant le règlement (UE) 2019/1753 en ce qui concerne les modifications du règlement d’exécution commun à l’arrangement de Lisbonne sur les appellations d’origine et les indications géographiques adoptées par l’Assemblée de l’Union de Lisbonne le 14 juillet 2025
+[FR-50] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 207,
+[FR-51] vu la proposition de la Commission européenne,
+[FR-52] après transmission du projet d'acte législatif aux parlements nationaux,
+[FR-53] vu l’avis du Comité économique et social européen,
+[FR-54] statuant conformément à la procédure législative ordinaire,
+[FR-55] considérant ce qui suit:
+[FR-56] (heading) Article premier
+[FR-57] Modifications du règlement (UE) no 2019/1753
+[FR-58] Le règlement (UE) no 2019/1753 est modifié comme suit:
+[FR-59] 1) à l’article 1er, le paragraphe 2 est remplacé par le texte suivant:
+[FR-60] «2. Aux fins du présent règlement, le terme «indications géographiques» couvre:
+[FR-61] les appellations d’origine au sens de l’acte de Genève, y compris les appellations d’origine et les indications géographiques relatives au vin, aux boissons spiritueuses et aux produits agricoles au sens du règlement (UE) 2024/1143 du Parlement européen et du Conseil*; et
+[FR-62] les indications géographiques pour les produits artisanaux et industriels au sens du règlement (UE) 2023/2411.
+[FR-63] ______________
+[FR-64] * Règlement (UE) 2024/1143 du Parlement européen et du Conseil du 11 avril 2024 concernant les indications géographiques relatives au vin, aux boissons spiritueuses et aux produits agricoles, ainsi que les spécialités traditionnelles garanties et les mentions de qualité facultatives pour les produits agricoles, modifiant les règlements (UE) nº 1308/2013, (UE) 2019/787 et (UE) 2019/1753 et abrogeant le règlement (UE) nº 1151/2012 (JO L, 2024/1143, 23.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1143/oj).»;
+[FR-65] 2) l’article 2 bis suivant est inséré:
+[FR-66] «Article 2 bis
+[FR-67] Modifications des indications géographiques dans le registre international
+[FR-68] 1. À la suite de l’adoption, conformément au droit de l’Union, d’une modification de la dénomination, du classement du produit ou de l’aire géographique d’appellations d’origine protégée, indications géographiques protégées ou indications géographiques originaires de l’Union et protégées en application du règlement (UE) 2024/1143 ou au règlement (UE) 2023/2411, la Commission ou, en ce qui concerne les indications géographiques pour les produits artisanaux et industriels, l’Office, présente au Bureau international des demandes de modification de la dénomination, du type de produit ou de l’aire géographique de:
+[FR-69] a) l’appellation d’origine ou l’indication géographique correspondante qui a été enregistrée au registre international à la demande de la Commission ou de l’Office;
+[FR-70] b) l’appellation d’origine ou l’indication géographique correspondante qui a été enregistrée au registre international à la demande d’un État membre.
+[FR-71] 2. À la demande d’un État membre, à la suite de l’adoption, conformément au droit de l’Union, d’une modification des appellations d’origine protégées, indications géographiques protégées ou indications géographiques originaires de l’Union et protégées conformément au règlement (UE) 2024/1143 ou au règlement (UE) 2023/2411, la Commission ou, en ce qui concerne les indications géographiques pour les produits artisanaux et industriels, l’Office peut présenter au Bureau international des demandes de modification des indications relatives à la qualité, à la réputation ou aux caractéristiques, telles que prévues à la règle 5.3 du règlement d’exécution commun, de l’appellation d’origine ou de l’indication géographique correspondante enregistrée au registre international et visée au paragraphe 1, points a) et b).»;
+[FR-72] 3) à l’article 7, le paragraphe 2 est remplacé par le texte suivant:
+[FR-73] «2. Lorsque l’examen réalisé en vertu de l’article 5 fait apparaître que les conditions fixées audit article ne sont pas remplies ou qu’une opposition recevable au sens de l’article 6, paragraphe 2, a été formée, la Commission décide, par voie d’un acte d’exécution, d’accorder ou non la protection à une indication géographique enregistrée au registre international. Cet acte d’exécution est adopté en conformité avec la procédure d’examen visée à l’article 15, paragraphe 2. En ce qui concerne les indications géographiques pour les produits artisanaux et industriels, la décision d’accorder ou non la protection est adoptée par l’Office.»
+[FR-74] 4) l’article 7 bis suivant est inséré:
+[FR-75] «Article 7 bis
+[FR-76] Modifications des indications géographiques de pays tiers enregistrées au registre international
+[FR-77] «1. Les articles 4 à 7 s’appliquent, mutatis mutandis, à une modification de la dénomination ou à une modification du type de produit ou à une modification de l’aire géographique des appellations d’origine ou des indications géographiques enregistrées au registre international pour lesquelles la partie contractante d’origine, telle que définie à l’article 1, point xv), de l’acte de Genève, n’est pas un État membre, notifiée à la Commission ou, en ce qui concerne les indications géographiques pour les produits artisanaux et industriels, à l’Office, conformément à la règle 15.3 du règlement d’exécution commun.»;
+[FR-78] 5) à l’article 8, le paragraphe 1 est remplacé par le texte suivant:
+[FR-79] «1. Les actes d’exécution adoptés par la Commission en vertu de l’article 7 et de l’article 7 bis s’appliquent sans préjudice d’autres dispositions spécifiques de l’Union relatives à la mise sur le marché de produits et, en particulier, à l’organisation commune des marchés agricoles, aux normes sanitaires et phytosanitaires et à l’étiquetage alimentaire.
+[FR-80] En ce qui concerne les indications géographiques pour les produits artisanaux et industriels, le premier alinéa s’applique mutatis mutandis aux décisions de l’Office.’;
+[FR-81] 6) à l’article 12, le paragraphe 5 est supprimé;
+[FR-82] 7) l’article 12 bis suivant est inséré:
+[FR-83] «Article 12 bis
+[FR-84] Application de l’article 30 du règlement (UE) 2023/2411
+[FR-85] L’article 30, paragraphes 1 à 5, du règlement (UE) 2023/2411 s’applique mutatis mutandis aux procédures établies dans le présent règlement en ce qui concerne les indications géographiques pour les produits artisanaux et industriels.»;
+[FR-86] 8) à l’article 15, le paragraphe 1 est remplacé par le texte suivant:
+[FR-87] «1. La Commission est assistée par les comités ci-après, au sens du règlement (UE) no 182/2011, à l’égard des produits suivants:
+[FR-88] a) pour le vin, les boissons spiritueuses et les produits agricoles, relevant du champ d’application de l’article 5, paragraphe 1, du règlement (UE) 2024/1143, par le comité de la politique de qualité des produits agricoles, du vin et des boissons spiritueuses institué par l’article 88 dudit règlement;
+[FR-89] b) pour les produits artisanaux et industriels relevant du champ d’application du règlement (UE) 2023/2411, par le comité des indications géographiques pour les produits artisanaux et industriels institué par l’article 68 dudit règlement.».
+[FR-90] Article 2 Entrée en vigueur
+[FR-91] Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.

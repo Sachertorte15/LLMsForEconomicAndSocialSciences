@@ -1,0 +1,442 @@
+# RELEASE celex_32026R1455
+
+## EN  http://publications.europa.eu/resource/celex/32026R1455
+TITLE: Regulation (EU) 2026/1455 of the European Parliament and of the Council of 25 June 2026 on the adjustment of customs duties on imports of certain goods originating in the United States of America and opening of tariff quotas for imports of certain goods originating in the United States of America
+[EN-00] (heading) REGULATION (EU) 2026/1455 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+[EN-01] (heading) of 25 June 2026
+[EN-02] (heading) on the adjustment of customs duties on imports of certain goods originating in the United States of America and opening of tariff quotas for imports of certain goods originating in the United States of America
+[EN-03] THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION,
+[EN-04] Having regard to the Treaty on the Functioning of the European Union, and in particular Article 207(2) thereof,
+[EN-05] Having regard to the proposal from the European Commission,
+[EN-06] After transmission of the draft legislative act to the national parliaments,
+[EN-07] Acting in accordance with the ordinary legislative procedure (1),
+[EN-08] Whereas:
+[EN-09] (1)
+[EN-10] The Union and the United States of America (the ‘United States’) have the largest and deepest bilateral trade and investment relationship in the world and have highly integrated economies. The total two-way trade between them was worth more than EUR 1,6 trillion in 2024. That deep and comprehensive partnership is underpinned by significant mutual investments in each other’s markets, worth approximately EUR 5,3 trillion. Ensuring the continued integration of those economies, which underpins the broader partnership between the Union and the United States, is a strategic imperative, particularly at a time when Russia’s war of aggression against Ukraine threatens the Union’s essential security interests.
+[EN-11] (2)
+[EN-12] The Union reiterates its unwavering commitment to a transparent, fair and rules-based multilateral trading system grounded in the principles of the World Trade Organization (WTO). In line with the Treaties, the Union remains devoted to advancing its values and interests on the global stage, particularly through the promotion of open and equitable trade and the reinforcement of international law. The WTO remains the cornerstone of the global trading order and the primary forum for developing, implementing and enforcing international trade rules. Close cooperation with like-minded partners is essential to upholding and strengthening that system, to safeguarding a predictable and rules-based global trading environment, to advancing necessary WTO reforms and to establishing a well-functioning dispute settlement mechanism.
+[EN-13] (3)
+[EN-14] The Union remains committed to ensuring that the trade and investment relationship between the Union and the United States evolves in line with the principles of free and fair trade between the parties and in line with the WTO rules-based trading system without undermining other Union trade policy measures, including in the area of trade defence.
+[EN-15] (4)
+[EN-16] In the course of 2025, the United States imposed a series of tariff measures affecting the Union. With effect from 12 March 2025, the United States imposed additional tariffs of 25 % on imports of steel and aluminium and their derivative products. With effect from 3 April 2025, the United States imposed an additional tariff of 25 % on imports of automobiles. With effect from 5 April 2025, the United States imposed an additional tariff on all imports from all trading partners, with the possibility of exceptions. That additional tariff included a baseline tariff of 10 % on all imports. Depending on bilateral trade balances, that baseline tariff could be replaced by country-specific tariffs. For the Union, the announced country-specific tariff was 20 %. On 9 April 2025, the United States announced a 90-day deferral of the imposition of the country-specific tariffs, maintaining the baseline tariff of 10 % in place for all partners. With effect from 3 May 2025, the United States imposed an additional tariff of 25 % on imports of automobile parts. With effect from 4 June 2025, the United States’ tariffs on imports of steel and aluminium and their derivative products were raised to 50 %. On 12 July 2025, the President of the United States announced that the baseline tariff of 10 % on Union goods would be replaced with a country-specific tariff of 30 % with effect from 1 August 2025. With effect from 1 August 2025, the United States imposed additional tariffs of 50 % on imports of copper and its derivative products.
+[EN-17] (5)
+[EN-18] In such a context, and with a view to establishing a stable framework for trade between the Union and the United States, the President of the Commission and the President of the United States reached a political agreement on 27 July 2025 (the ‘political agreement of 27 July 2025’), which was subsequently reflected in the Joint Statement on a European Union – United States Framework on an Agreement on Reciprocal, Fair and Balanced Trade of 21 August 2025 (the ‘Joint Statement’).
+[EN-19] (6)
+[EN-20] In the Joint Statement, the United States committed to modifying certain tariffs applicable to imports from the Union to the United States, in line with the political agreement of 27 July 2025, reducing the applicable rate to an all-inclusive tariff ceiling of 15 %. The United States also committed to applying only the Most Favoured Nation (MFN) tariff to certain Union products such as unavailable natural resources, including cork, all aircraft and aircraft parts, generic pharmaceuticals and their ingredients and chemical precursors. The Union and the United States committed to considering other sectors and products that are important for their economies and value chains for inclusion in the list of products for which only the MFN tariffs would apply.
+[EN-21] (7)
+[EN-22] The Union and the United States intend the Joint Statement to be a first step in a process that can be further expanded over time to cover additional areas and continue to improve market access and increase their trade and investment relationship. The Union remains committed to continuing to engage in negotiations with the United States with a view to reaching a mutually beneficial agreement for other important sectors of its economy, such as the agri-food sector, as well the industrial goods sector.
+[EN-23] (8)
+[EN-24] In the Joint Statement, the Union committed to eliminating customs duties on all United States industrial goods and to providing preferential market access for a wide range of United States seafood and agricultural goods, including tree nuts, dairy products, fresh and processed fruits and vegetables, processed foods, planting seeds, soybean oil, and pork and bison meat. The Union and the United States committed to negotiating rules of origin that would apply to those trade benefits.
+[EN-25] (9)
+[EN-26] Therefore, the Union should adjust the customs duties on imports of certain goods and open tariff quotas for imports of certain goods originating in the United States, by adopting preferential tariff measures as referred to in Regulation (EU) No 952/2013 of the European Parliament and of the Council (2).
+[EN-27] (10)
+[EN-28] This Regulation does not prejudice the ability of the Union, in accordance with Union law, and in particular Regulation (EU) 2023/2675 of the European Parliament and of the Council (3), also known as ‘the Anti-Coercion Instrument’, and Regulation (EU) No 654/2014 of the European Parliament and of the Council (4), also known as ‘the Enforcement Regulation’, and in accordance with international law, to apply measures in response to measures adopted by the United States.
+[EN-29] (11)
+[EN-30] The main objective of the Joint Statement is to establish a clear framework for transatlantic trade that provides much-needed stability and predictability for Union exporters. Where actions by the United States threaten to undermine such stability and predictability, including by diverging or threatening to diverge from its commitments under the Joint Statement, for example if the United States fails, in the context of the expiry or replacement of the temporary import surcharge imposed by Proclamation of the President of the United States of 20 February 2026 on Union exports to the United States pursuant to Section 122 of the Trade Act of 1974, to address the Union’s concerns regarding the tariff treatment of those Union exports which, until 24 February 2026, benefitted from the 15 % all-inclusive tariff ceiling or were exempted from additional tariffs, in accordance with the Joint Statement, the Commission should be empowered to suspend, in whole or in part, the Union’s commitments under the Joint Statement as implemented by this Regulation. Likewise, where the United States otherwise undermines the objectives of the Joint Statement, the Commission should be empowered to suspend, in whole or in part, the Union’s commitments under the Joint Statement as implemented by this Regulation.
+[EN-31] (12)
+[EN-32] The Joint Statement does not provide for the application of the 15 % tariff ceiling to steel and aluminium; therefore the tariffs of 50 % imposed by the United States in 2025 remain in place. The Union and the United States have, however, expressed their intention, in the Joint Statement, to consider the possibility of cooperating on ring-fencing their respective domestic markets from steel and aluminium overcapacity, while ensuring secure supply chains between each other, including through tariff quota solutions.
+[EN-33] (13)
+[EN-34] On 19 August 2025, the United States Department of Commerce announced the addition of 407 product categories to the list of steel and aluminium derivative products covered by Section 232 sectoral tariffs. As a result, the steel and aluminium content of those additional products is subject to a tariff of 50 %. On 2 April 2026, the list of steel and aluminium derivative products subject to those tariffs and the methodology of application of those tariffs were further amended.
+[EN-35] (14)
+[EN-36] The imposition of those tariffs, together with the cumbersome administrative and customs requirements introduced following the political agreement of 27 July 2025, have increased instability in trade between the Union and the United States and has led to serious economic consequences for the Union companies concerned and for their workers. Those tariffs also disproportionately affect the Union’s small and medium-sized enterprises and downstream industries, undermining their competitiveness in the United States market and leading to potential long-term loss of market share and to lasting damage to transatlantic industrial supply chains. The Union and the United States should therefore reach a swift and mutually beneficial conclusion to the ongoing negotiations aimed at resolving those tariff issues and restoring stable transatlantic trade relations. In that context, the Commission should be empowered to adopt an implementing act suspending the application of this Regulation in relation to the goods falling under chapters 72, 73 and 76 of the Combined Nomenclature as laid down in Council Regulation (EEC) No 2658/87 (5), where, on 31 December 2026, the United States continues to apply a tariff higher than 15 % on steel and aluminium derivative products imported from the Union to the United States.
+[EN-37] (15)
+[EN-38] This Regulation grants the United States broad and exceptional tariff preferences and tariff quotas, which could potentially lead to increases in imports of the goods covered by those preferences and quotas, which could in turn have a significant impact on Union industry. A safeguard mechanism should therefore be established, with the aim of protecting Union industry, including in the agricultural sector, in the event that the tariff preferences and tariff quotas provided for in this Regulation would lead to such increases of imports of certain goods as to cause or threaten to cause serious injury to Union industry.
+[EN-39] (16)
+[EN-40] In order to ensure uniform conditions for the implementation of this Regulation, implementing powers should be conferred on the Commission to suspend, in whole or in part, the application of the adjusted customs duties and of the tariff quotas provided for in this Regulation, in specific circumstances. Those powers should be exercised in accordance with Regulation (EU) No 182/2011 of the European Parliament and of the Council (6).
+[EN-41] (17)
+[EN-42] The origin of goods should be determined in accordance with applicable Union law, in particular the rules on non-preferential origin as laid down in Title II, Chapter 2, Section 1 of Regulation (EU) No 952/2013, until rules on preferential origin as referred to in that Regulation have been adopted to implement the outcome of the negotiations on rules of origin referred to in the Joint Statement.
+[EN-43] (18)
+[EN-44] This Regulation is not accompanied by an impact assessment and the potential economic impact of this Regulation is difficult to estimate prior to its adoption. The Commission should therefore monitor the economic effects in the Union of the adjustment of customs duties and the opening of tariff quotas provided for in this Regulation. The Commission should inform the European Parliament and the Council at regular intervals of the changes in trade volumes and values of imports into the Union of goods originating in the United States and covered by this Regulation. By 30 June 2029, the Commission should present a comprehensive assessment of the effects of this Regulation, accompanied, where appropriate, by a legislative proposal to extend the period of application of this Regulation.
+[EN-45] (19)
+[EN-46] Access to the Union market is conditional on compliance with applicable Union law.
+[EN-47] (20)
+[EN-48] The European Parliament and the Council will be kept fully and regularly informed, in a timely manner, of relevant developments in the application of this Regulation, and will be duly consulted, as appropriate, in accordance with the Treaties.
+[EN-49] (21)
+[EN-50] In view of the importance of avoiding disruption of the trade and investment relationship between the Union and the United States, this Regulation should enter into force on the day following that of its publication,
+[EN-51] HAVE ADOPTED THIS REGULATION:
+[EN-52] (heading) Article 1
+[EN-53] 1. The applicable customs duties of the Common Customs Tariff established by Regulation (EEC) No 2658/87 on imports into the Union of the goods classified under the Combined Nomenclature (CN) codes listed in Annex I to this Regulation and originating in the United States shall be 0 %.
+[EN-54] 2. The ad valorem component of the Common Customs Tariff shall not be applied to imports into the Union of the goods classified under the CN codes listed in Annex II to this Regulation and originating in the United States. The specific duty on those goods, that applies in a situation where the import price falls below the entry price, shall be maintained.
+[EN-55] (heading) Article 2
+[EN-56] 1. Tariff quotas of the Union shall be opened for imports into the Union of the goods classified under the CN codes listed in Annex III and originating in the United States.
+[EN-57] 2. Within the tariff quotas referred to in paragraph 1 of this Article, preferential duty rates within the meaning of Article 56(2), point (e), of Regulation (EU) No 952/2013 shall apply. Those rates shall be the duty rates specified in the column entitled ‘In-quota rate’ of the table set out in Annex III to this Regulation, and shall apply up to the volumes specified in the column entitled ‘Quota volume’ of that table.
+[EN-58] The quota volumes set out in Annex III to this Regulation shall apply for consecutive periods of 12 months, with the first of those periods starting on 1 July 2026.
+[EN-59] 3. The quota volumes set out in Annex III to this Regulation shall be managed by the Commission and the Member States in accordance with the management system for tariff quotas provided for in Articles 49 to 54 of Commission Implementing Regulation (EU) 2015/2447 (7).
+[EN-60] (heading) Article 3
+[EN-61] 1. The Commission is empowered to adopt an implementing act suspending in whole or in part the application of Articles 1 and 2 in any of the following circumstances, after having carried out an examination on the basis of substantiated information gathered on its own initiative or received from any reliable source, including a Member State or the European Parliament:
+[EN-62] (a)
+[EN-63] where the United States fails to implement the Joint Statement on a European Union – United States Framework on an Agreement on Reciprocal, Fair and Balanced Trade of 21 August 2025 (the ‘Joint Statement’), for example if, in the context of the expiry or replacement of the temporary import surcharge imposed by Proclamation of the President of the United States of 20 February 2026 on Union exports to the United States pursuant to Section 122 of the Trade Act of 1974, the United States fails to address the Union’s concerns regarding the tariff treatment of those Union exports which, until 24 February 2026, benefitted from the 15 % all-inclusive tariff ceiling or were exempted from additional tariffs, in line with the Joint Statement;
+[EN-64] (b)
+[EN-65] where the United States otherwise undermines the objectives of improving the trade and investment relationship between the Union and the United States and the objectives pursued by the Joint Statement to promote reciprocal, fair and balanced trade, or undermines access of Union economic operators to the United States’ market, discriminates against or targets Union economic operators aiming to operate, or already operating, in the United States, or otherwise disrupts the trade and investment relationship between the Union and the United States;
+[EN-66] (c)
+[EN-67] where there is sufficient indication that the United States will act in the manner referred to in point (a) or (b) in the future; or
+[EN-68] (d)
+[EN-69] where a change of objective circumstances has occurred with regard to those existing on the date of the Joint Statement.
+[EN-70] 2. The Commission is empowered to adopt an implementing act suspending the application of Article 1 in relation to the goods falling under CN chapters 72, 73 and 76 as listed in Annex I, where, on 31 December 2026, the United States continues to apply a tariff rate higher than 15 % on steel and aluminium derivative products imported from the Union to the United States.
+[EN-71] By 1 December 2026, the Commission shall report to the European Parliament and to the Council on the United States’ tariff treatment of steel and aluminium derivative products imported from the Union to the United States.
+[EN-72] 3. The implementing acts referred to in paragraphs 1 and 2 of this Article shall be adopted in accordance with the examination procedure referred to in Article 5(2).
+[EN-73] Those implementing acts shall apply for as long as the circumstances referred to in paragraph 1 or 2, respectively, persist.
+[EN-74] (heading) Article 4
+[EN-75] 1. Where there is sufficient evidence that, as a result of the adjustment of customs duties pursuant to Article 1 or the opening of tariff quotas pursuant to Article 2, a good originating in the United States is imported into the Union in such increased quantities, in absolute terms or relative to Union production, and under such conditions, as to cause or threaten to cause serious injury to the Union industry, the Commission may adopt an implementing act suspending in whole or in part the application of Article 1 or 2. That implementing act shall be adopted in accordance with the examination procedure referred to in Article 5(2).
+[EN-76] 2. Upon a duly substantiated request by three or more Member States, the Commission shall investigate whether the circumstances referred to in paragraph 1 exist.
+[EN-77] The Commission shall initiate such an investigation also at the request of the Union industry, or any natural or legal person that is acting on behalf of the Union industry, or any association without legal personality that is acting on behalf of the Union industry or on behalf of trade unions, where there is sufficient prima facie evidence of serious injury or the threat of serious injury to the Union industry.
+[EN-78] The Commission may initiate such an investigation also on its own initiative, including on the basis of information provided by one or more Member States or by the European Parliament.
+[EN-79] 3. The Commission shall inform the Member States and the European Parliament of the outcome of any investigation pursuant to paragraph 2.
+[EN-80] 4. The implementing act referred to in paragraph 1 shall apply for as long as the circumstances which led to its adoption persist.
+[EN-81] 5. For the purpose of this Article:
+[EN-82] (a)
+[EN-83] ‘Union industry’ means either the Union producers as a whole of the like or directly competitive product that operate within the territory of the Union, or Union producers whose collective output of the like or directly competitive product normally constitutes more than 50 % and in exceptional circumstances not less than 25 % of the total Union production of such product;
+[EN-84] (b)
+[EN-85] ‘Union producers’ means Union producers of industrial goods, as well as Union producers of seafood or agricultural goods covered by this Regulation.
+[EN-86] (heading) Article 5
+[EN-87] 1. The Commission shall be assisted by the Trade Barriers Committee established by Regulation (EU) 2015/1843 of the European Parliament and of the Council (8). That committee shall be a committee within the meaning of Regulation (EU) No 182/2011.
+[EN-88] 2. Where reference is made to this paragraph, Article 5 of Regulation (EU) No 182/2011 shall apply.
+[EN-89] (heading) Article 6
+[EN-90] For the purposes of this Regulation, the origin of goods shall be determined in accordance with the rules on non-preferential origin as referred to in Title II, Chapter 2, Section 1 of Regulation (EU) No 952/2013, until rules on preferential origin as referred to in Article 64(2) or (3) of that Regulation have been adopted.
+[EN-91] (heading) Article 7
+[EN-92] 1. The Commission shall monitor the economic effects in the Union of the adjustment of customs duties pursuant to Article 1 and the opening of tariff quotas pursuant to Article 2. By 2 January 2027 and every three months thereafter, the Commission shall inform the European Parliament and the Council of the changes in trade volumes and values of imports into the Union of goods originating in the United States and falling within the scope of this Regulation.
+[EN-93] 2. By 30 June 2029, the Commission shall present a comprehensive assessment of the effects of this Regulation (the ‘comprehensive assessment’). The comprehensive assessment shall cover, inter alia:
+[EN-94] (a)
+[EN-95] the impact of the application of this Regulation on all imports and exports between the Union and the United States;
+[EN-96] (b)
+[EN-97] changes in trade flows across Member States and industrial and agricultural sectors;
+[EN-98] (c)
+[EN-99] how Union trade patterns have changed with respect to trade with third countries;
+[EN-100] (d)
+[EN-101] the impact of this Regulation on revenues collected from customs duties;
+[EN-102] (e)
+[EN-103] the impact of this Regulation on small and medium-sized enterprises.
+[EN-104] The Commission shall make the data and methodology used for the comprehensive assessment available to the public.
+[EN-105] Where appropriate, the comprehensive assessment shall be accompanied by a legislative proposal to extend the period of application of this Regulation.
+[EN-106] (heading) Article 8
+[EN-107] This Regulation shall enter into force on the day following that of its publication in the Official Journal of the European Union.
+[EN-108] It shall apply from 1 July 2026 until 31 December 2029.
+[EN-109] Where appropriate, the Commission shall submit together with the comprehensive assessment a legislative proposal to extend the period of application of this Regulation.
+[EN-110] This Regulation shall be binding in its entirety and directly applicable in all Member States.
+[EN-111] Done at Brussels, 25 June 2026.
+[EN-112] (heading) ANNEX I
+[EN-113] (heading) List of goods referred to in Article 1(1)
+[EN-114] Notwithstanding the rules for the interpretation of the Combined Nomenclature (‘CN’), the description of the products is to be considered as indicative, the tariff preferences being determined by the CN codes. Where ‘ex’ CN codes are indicated, the tariff preferences are to be determined by the CN code and the description, together.
+[EN-115] (heading) ANNEX II
+[EN-116] (heading) List of goods referred to in Article 1(2)
+[EN-117] Notwithstanding the rules for the interpretation of the Combined Nomenclature (‘CN’), the description of the products is to be considered as indicative, the tariff preferences being determined by the CN codes.
+[EN-118] (heading) ANNEX III
+[EN-119] (heading) List of goods referred to in Article 2(1)
+[EN-120] Notwithstanding the rules for the interpretation of the Combined Nomenclature (‘CN’), the description of the products is to be considered as indicative, the tariff preferences being determined by the CN codes. Where ‘ex’ CN codes are indicated, the tariff preferences are to be determined by the CN code and the description, together.
+[EN-121] (heading) 1. Tariff quota for pigmeat
+[EN-122] (heading) 2. Tariff quota for bison
+[EN-123] (heading) 3. Tariff quota for dairy products
+[EN-124] (heading) 4. Tariff quota for cheeses
+[EN-125] (heading) 5. Tariff quota for nuts
+[EN-126] (heading) 6. Tariff quota for soybean oil
+[EN-127] (heading) 7. Tariff quota for certain animal feed preparations
+[EN-128] (heading) 8. Tariff quota for Alaska pollock
+[EN-129] (heading) 9. Tariff quota for squid
+[EN-130] (heading) 10. Tariff quota for unprocessed salmon
+[EN-131] (heading) 11. Tariff quota for processed salmon
+[EN-132] (heading) 12. Tariff quota for prepared shrimps
+[EN-133] (heading) 13. Tariff quota for hake and dogfish
+[EN-134] (heading) 14. Tariff quota for cocoa powder and chocolates
+[EN-135] (heading) 15. Tariff quota for food preparations of Chapter 19
+[EN-136] (heading) 16. Tariff quota for food preparations of Chapter 21
+[EN-137] (heading) 17. Tariff quota for certain non-alcoholic beverages
+[EN-138] (heading) 18. Tariff quota for mannitol and sorbitol
+[EN-139] (heading) 19. Tariff quota for odoriferous substances
+[EN-140] (heading) 20. Tariff quota for dextrins
+[EN-141] Two statements have been made with regard to this Regulation and can be found in OJ C, C/2026/3482, 30.6.2026, ELI: http://data.europa.eu/eli/C/2026/3482/oj and in OJ C, C/2026/3483, 30.6.2026, ELI: http://data.europa.eu/eli/C/2026/3483/oj.
+[EN-142] ELI: http://data.europa.eu/eli/reg/2026/1455/oj
+[EN-143] ISSN 1977-0677 (electronic edition)
+
+## DE  http://publications.europa.eu/resource/celex/32026R1455
+TITLE: 
+[DE-00] (heading) VERORDNUNG (EU) 2026/1455 DES EUROPÄISCHEN PARLAMENTS UND DES RATES
+[DE-01] (heading) vom 25. Juni 2026
+[DE-02] (heading) zur Anpassung der Einfuhrzölle auf bestimmte Waren mit Ursprung in den Vereinigten Staaten von Amerika und zur Eröffnung von Zollkontingenten für die Einfuhr bestimmter Waren mit Ursprung in den Vereinigten Staaten von Amerika
+[DE-03] DAS EUROPÄISCHE PARLAMENT UND DER RAT DER EUROPÄISCHEN UNION —
+[DE-04] gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 207 Absatz 2,
+[DE-05] auf Vorschlag der Europäischen Kommission,
+[DE-06] nach Zuleitung des Entwurfs des Gesetzgebungsakts an die nationalen Parlamente,
+[DE-07] gemäß dem ordentlichen Gesetzgebungsverfahren (1),
+[DE-08] in Erwägung nachstehender Gründe:
+[DE-09] (1)
+[DE-10] Die Union und die Vereinigten Staaten von Amerika (im Folgenden „Vereinigte Staaten“) haben die umfassendsten und tiefsten bilateralen Handels- und Investitionsbeziehungen der Welt und ihre Volkswirtschaften sind eng miteinander verzahnt. Der bilaterale Handel zwischen ihnen belief sich 2024 auf insgesamt mehr als 1,6 Billionen EUR. Diese vertiefte und umfassende Partnerschaft stützt sich auf erhebliche gegenseitige Investitionen in Höhe von rund 5,3 Billionen EUR in den Markt der jeweils anderen Seite. Die Gewährleistung der weiteren Integration dieser Volkswirtschaften, die die Grundlage der umfassenderen Partnerschaft zwischen der Union und den Vereinigten Staaten bildet, ist ein strategisches Gebot, insbesondere zu einer Zeit, in der der Angriffskrieg Russlands gegen die Ukraine die wesentlichen Sicherheitsinteressen der Union bedroht.
+[DE-11] (2)
+[DE-12] Die Union bekräftigt ihr unerschütterliches Bekenntnis zu einem transparenten, fairen und regelbasierten multilateralen Handelssystem, das auf den Grundsätzen der Welthandelsorganisation (WTO) beruht. Im Einklang mit den Verträgen setzt sich die Union weiterhin dafür ein, ihre Werte und Interessen auf globaler Ebene zu fördern, insbesondere durch die Unterstützung eines offenen und gerechten Handels und die Stärkung des Völkerrechts. Die WTO ist nach wie vor der Eckpfeiler der globalen Handelsordnung und das wichtigste Forum für die Entwicklung, Umsetzung und Durchsetzung internationaler Handelsregeln. Eine enge Zusammenarbeit mit gleich gesinnten Partnern ist von entscheidender Bedeutung, um dieses System aufrechtzuerhalten und zu stärken, für ein berechenbares und regelbasiertes globales Handelsumfeld zu sorgen, notwendige Reformen der WTO voranzubringen und einen gut funktionierenden Streitbeilegungsmechanismus zu schaffen.
+[DE-13] (3)
+[DE-14] Die Union ist nach wie vor entschlossen, dafür zu sorgen, dass sich die Handels- und Investitionsbeziehungen zwischen der Union und den Vereinigten Staaten im Einklang mit den Grundsätzen des freien und fairen Handels zwischen den Vertragsparteien und im Einklang mit dem regelbasierten Handelssystem der WTO entwickeln, ohne andere handelspolitische Maßnahmen der Union, einschließlich solcher im Bereich des handelspolitischen Schutzes, zu beeinträchtigen.
+[DE-15] (4)
+[DE-16] Im Laufe des Jahres 2025 führten die Vereinigten Staaten eine Reihe von Zollmaßnahmen ein, die sich auf die Union auswirkten. Mit Wirkung vom 12. März 2025 führten die Vereinigten Staaten zusätzliche Zölle von 25 % auf Einfuhren von Stahl und Aluminium und ihren Folgeerzeugnissen ein. Mit Wirkung vom 3. April 2025 führten die Vereinigten Staaten einen zusätzlichen Zoll von 25 % auf Einfuhren von Kraftfahrzeugen ein. Mit Wirkung vom 5. April 2025 führten die Vereinigten Staaten einen zusätzlichen Zoll auf alle Einfuhren von allen Handelspartnern ein, wobei Ausnahmen möglich waren. Zu diesem zusätzlichen Zoll gehörte ein Basiszollsatz von 10 % für alle Einfuhren. Abhängig von den bilateralen Handelsbilanzen könnte dieser Basiszollsatz durch länderspezifische Zollsätze ersetzt werden. Für die Union betrug der angekündigte länderspezifische Zollsatz 20 %. Am 9. April 2025 kündigten die Vereinigten Staaten einen 90-tägigen Aufschub der Einführung der länderspezifischen Zollsätze an, wobei der Basissatz von 10 % für alle Partner beibehalten wurde. Mit Wirkung vom 3. Mai 2025 führten die Vereinigten Staaten einen zusätzlichen Zoll von 25 % auf die Einfuhr von Kraftfahrzeugteilen ein. Mit Wirkung vom 4. Juni 2025 wurden die die Zollsätze der Vereinigten Staaten auf die Einfuhr von Stahl und Aluminium und ihren Folgeerzeugnissen auf 50 % angehoben. Am 12. Juli 2025 kündigte der Präsident der Vereinigten Staaten an, dass der Basiszollsatz von 10 % für Unionswaren mit Wirkung vom 1. August 2025 durch einen länderspezifischen Zollsatz von 30 % ersetzt wird. Mit Wirkung vom 1. August 2025 führten die Vereinigten Staaten zusätzliche Zölle in Höhe von 50 % auf Einfuhren von Kupfer und seinen Folgeerzeugnissen ein.
+[DE-17] (5)
+[DE-18] Vor diesem Hintergrund und im Hinblick darauf, einen stabilen Rahmen für den Handel zwischen der Union und den Vereinigten Staaten zu schaffen, haben die Präsidentin der Kommission und der Präsident der Vereinigten Staaten am 27. Juli 2025 eine politische Einigung (im Folgenden „politische Einigung vom 27. Juli 2025“) erzielt, die anschließend in der Gemeinsamen Erklärung über einen Rahmen für ein Abkommen zwischen der Europäischen Union und den Vereinigten Staaten über einen auf Gegenseitigkeit beruhenden, gerechten und ausgewogenen Handel vom 21. August 2025 (im Folgenden „Gemeinsame Erklärung“) zum Ausdruck kam.
+[DE-19] (6)
+[DE-20] In der Gemeinsamen Erklärung verpflichteten sich die Vereinigten Staaten, bestimmte Zölle auf Einfuhren aus der Union in die Vereinigten Staaten im Einklang mit der politischen Einigung vom 27. Juli 2025 zu ändern und die anwendbaren Zollsätze auf einen pauschalen Höchstzollsatz von 15 % zu senken. Die Vereinigten Staaten verpflichteten sich auch, nur den Meistbegünstigungszollsatz auf bestimmte Unionserzeugnisse wie nicht verfügbare natürliche Ressourcen, einschließlich Kork, alle Luftfahrzeuge und Teile davon, Generika und deren Inhaltsstoffe sowie chemische Ausgangsstoffe anwenden. Die Union und die Vereinigten Staaten haben sich auch verpflichtet zu erwägen, andere für ihre Volkswirtschaften und Wertschöpfungsketten wichtige Sektoren und Waren in die Liste der Waren aufzunehmen, für die nur die Meistbegünstigungszollsätze gelten würden.
+[DE-21] (7)
+[DE-22] Die Union und die Vereinigten Staaten betrachten die Gemeinsame Erklärung als ersten Schritt in einem Prozess, der im Laufe der Zeit um zusätzliche Bereiche erweitert werden kann, um den Marktzugang weiter zu verbessern und die Handels- und Investitionsbeziehungen zu intensivieren. Die Union ist nach wie vor entschlossen, Verhandlungen mit den Vereinigten Staaten aufzunehmen, um eine Einigung von gegenseitigem Nutzen für andere wichtige Sektoren ihrer Wirtschaft, wie etwa dem Agrar- und Lebensmittelsektor, sowie den Sektor der Industriegüter zu erzielen.
+[DE-23] (8)
+[DE-24] In der Gemeinsamen Erklärung hat sich die Union verpflichtet, Zölle auf alle Industriegüter der Vereinigten Staaten abzuschaffen und für ein breites Spektrum von Meereserzeugnissen und landwirtschaftlichen Erzeugnissen aus den Vereinigten Staaten — darunter Schalenfrüchte, Milchprodukte, frisches und verarbeitetes Obst und Gemüse, verarbeitete Lebensmittel, Pflanzsaatgut, Sojabohnenöl sowie Schweinefleisch und Bisonfleisch — einen präferenziellen Marktzugang zu gewähren. Die Union und die Vereinigten Staaten haben sich verpflichtet, Ursprungsregeln auszuhandeln, die für diese Handelsvorteile gelten würden.
+[DE-25] (9)
+[DE-26] Daher sollte die Union die Zölle auf die Einfuhren bestimmter Waren anpassen und Zollkontingente für die Einfuhren bestimmter Waren mit Ursprung in den Vereinigten Staaten eröffnen, indem sie gemäß der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates (2) Zollpräferenzmaßnahmen festlegt.
+[DE-27] (10)
+[DE-28] Diese Verordnung berührt nicht die Fähigkeit der Union, im Einklang mit dem Unionsrecht, insbesondere der Verordnung (EU) 2023/2675 des Europäischen Parlaments und des Rates (3), die auch als „Instrument gegen Zwangsmaßnahmen“ bekannt ist, und der Verordnung (EU) Nr. 654/2014 des Europäischen Parlaments und des Rates (4), die auch als „Durchsetzungsverordnung“ bekannt ist, und im Einklang mit dem Völkerrecht Maßnahmen als Reaktion auf die Maßnahmen der Vereinigten Staaten anzuwenden.
+[DE-29] (11)
+[DE-30] Hauptziel der Gemeinsamen Erklärung ist es, einen klaren Rahmen für den transatlantischen Handel zu schaffen, durch den den Ausführern in der Union die dringend benötigte Stabilität und Berechenbarkeit geboten wird. Wenn die Handlungen der Vereinigten Staaten eine Gefahr für diese Stabilität und Berechenbarkeit darstellen, auch indem sie von ihren Verpflichtungen im Rahmen der Gemeinsamen Erklärung abweichen oder dies androhen, wie beispielsweise wenn die Vereinigten Staaten — im Zusammenhang mit dem Auslaufen oder der Ersetzung des befristeten Zuschlags zur Einfuhrabgabe, die per Bekanntmachung des Präsidenten der Vereinigten Staaten vom 20. Februar 2026 gemäß Paragraph 122 des Handelsgesetzes von 1974 („Section 122 of the Trade Act of 1974“) für Ausfuhren aus der Union in die Vereinigten Staaten auferlegt wurden — nicht auf die Bedenken der Union hinsichtlich der Zollbehandlung dieser Ausfuhren aus der Union eingehen, für die im Einklang mit der Gemeinsamen Erklärung bis zum 24. Februar 2026 der pauschale Höchstzollsatz von 15 % galt oder die von zusätzlichen Zöllen ausgenommen waren, sollte der Kommission die Befugnis übertragen werden, die Verpflichtungen der Union im Rahmen der mit dieser Verordnung umgesetzten Gemeinsamen Erklärung ganz oder teilweise auszusetzen. Ebenso sollte der Kommission die Befugnis übertragen werden, die Verpflichtungen der Union im Rahmen der mit dieser Verordnung umgesetzten Gemeinsamen Erklärung ganz oder teilweise auszusetzen, wenn die Vereinigten Staaten die Ziele der Gemeinsamen Erklärung auf andere Weise untergraben.
+[DE-31] (12)
+[DE-32] In der Gemeinsamen Erklärung ist keine Anwendung des Höchstzollsatzes von 15 % auf Stahl und Aluminium vorgesehen; daher werden die von den Vereinigten Staaten im Jahr 2025 eingeführten Zölle in Höhe von 50 % beibehalten. Die Union und die Vereinigten Staaten haben in der Gemeinsamen Erklärung jedoch ihre Absicht bekundet, die Möglichkeit einer Zusammenarbeit zu prüfen, um ihre jeweiligen Inlandsmärkte vor Überkapazitäten bei Stahl und Aluminium abzuschirmen und gleichzeitig untereinander sichere Lieferketten zu gewährleisten, auch durch Lösungen in Form von Zollkontingenten.
+[DE-33] (13)
+[DE-34] Das Handelsministerium der Vereinigten Staaten kündigte am 19. August 2025 die Aufnahme von 407 Warenkategorien in die Liste der unter branchenspezifische Zölle gemäß Paragraph 232 („Section 232 sectoral tariffs“) fallenden Folgeerzeugnisse aus Stahl und Aluminium an. Folglich unterliegt der Stahl- und Aluminiumgehalt dieser zusätzlichen Waren einem Zollsatz von 50 %. Am 2. April 2026 wurden die Liste der diesen Zöllen unterliegenden Folgeerzeugnisse aus Stahl und Aluminium sowie die Methode für die Anwendung dieser Zölle weiter geändert.
+[DE-35] (14)
+[DE-36] Die Einführung dieser Zölle zusammen mit den umständlichen Verwaltungs- und Zollvorschriften, die nach der politischen Einigung vom 27. Juli 2025 eingeführt wurden, hat zu einer erhöhten Instabilität im Handel zwischen der Union und den Vereinigten Staaten geführt und schwerwiegende wirtschaftliche Folgen für die betreffenden Unternehmen der Union und ihre Arbeitnehmer verursacht. Diese Zölle wirken sich auch unverhältnismäßig stark auf kleine und mittlere Unternehmen und nachgelagerte Wirtschaftszweige in der Union aus, schwächen ihre Wettbewerbsfähigkeit auf dem Markt der Vereinigten Staaten und führen zu einem potenziellen langfristigen Verlust von Marktanteilen und zu einer dauerhaften Schädigung der transatlantischen industriellen Lieferketten. Die Union und die Vereinigten Staaten sollten daher zu einem raschen und für beide Seiten vorteilhaften Abschluss der laufenden Verhandlungen gelangen, die auf die Klärung dieser Zollfragen und die Wiederherstellung stabiler transatlantischer Handelsbeziehungen abzielen. In diesem Zusammenhang sollte der Kommission die Befugnis übertragen werden, einen Durchführungsrechtsakt zu erlassen, um die Anwendung dieser Verordnung in Bezug auf Waren, die von den Kapiteln 72, 73 und 76 der Kombinierten Nomenklatur gemäß der Verordnung (EWG) Nr. 2658/87 des Rates (5) erfasst werden, auszusetzen, wenn die Vereinigten Staaten aus der Union in die Vereinigten Staaten eingeführte Folgeerzeugnisse aus Stahl und Aluminium am 31. Dezember 2026 weiterhin mit einem Zollsatz von mehr als 15 % belegen.
+[DE-37] (15)
+[DE-38] Mit dieser Verordnung werden den Vereinigten Staaten weitreichende und außergewöhnliche Zollpräferenzen und Zollkontingente gewährt, was zu einem Anstieg der Einfuhren der unter diese Präferenzen und Kontingente fallenden Waren führen könnte, was wiederum erhebliche Auswirkungen auf die Wirtschaftszweige der Union haben könnte. Daher sollte ein Schutzmechanismus eingeführt werden, mit dem die Wirtschaftszweige der Union, einschließlich des Agrarsektors, geschützt werden, falls die mit dieser Verordnung gewährten Zollpräferenzen und Zollkontingente zu einem Anstieg der Einfuhren bestimmter Waren führen würden, der den Wirtschaftszweigen der Union ernsthaften Schaden zufügt oder zuzufügen droht.
+[DE-39] (16)
+[DE-40] Damit einheitliche Bedingungen für die Durchführung dieser Verordnung gewährleistet sind, sollten der Kommission Durchführungsbefugnisse übertragen werden, um die Anwendung der angepassten Zölle und der Zollkontingente gemäß dieser Verordnung unter bestimmten Umständen ganz oder teilweise auszusetzen. Diese Befugnisse sollten gemäß der Verordnung (EU) Nr. 182/2011 des Europäischen Parlaments und des Rates (6) ausgeübt werden.
+[DE-41] (17)
+[DE-42] Der Ursprung einer Ware sollte im Einklang mit den geltenden Rechtsvorschriften der Union, insbesondere den Vorschriften zum nichtpräferenziellen Ursprung gemäß Titel II Kapitel 2 Abschnitt 1 der Verordnung (EU) Nr. 952/2013, bestimmt werden, bis die Präferenzursprungsregeln gemäß der genannten Verordnung erlassen wurden, um das Ergebnis der in der Gemeinsamen Erklärung genannten Verhandlungen zu den Ursprungsregeln umzusetzen.
+[DE-43] (18)
+[DE-44] Diese Verordnung geht nicht mit einer Folgenabschätzung einher, und die potenziellen wirtschaftlichen Auswirkungen dieser Verordnung sind vor ihrer Annahme schwer abzuschätzen. Daher sollte die Kommission die wirtschaftlichen Auswirkungen der Anpassung der Zölle und der Eröffnung von Zollkontingenten gemäß dieser Verordnung in der Union überwachen. Die Kommission sollte das Europäische Parlament und den Rat regelmäßig über die Veränderungen des Handelsvolumens und des Handelswerts der Einfuhren von unter diese Verordnung fallenden Waren mit Ursprung in den Vereinigten Staaten in die Union unterrichten. Bis zum 30. Juni 2029 sollte die Kommission eine umfassende Bewertung der Auswirkungen der vorliegenden Verordnung vorlegen, und — wo angemessen — zusammen mit einem Gesetzgebungsvorschlag zur Verlängerung des Anwendungszeitraums dieser Verordnung.
+[DE-45] (19)
+[DE-46] Der Zugang zum Unionsmarkt ist an die Einhaltung der geltenden Unionsvorschriften geknüpft.
+[DE-47] (20)
+[DE-48] Das Europäische Parlament und der Rat werden in vollem Umfang und regelmäßig und rechtzeitig über relevante Entwicklungen im Zuge der Anwendung dieser Verordnung unterrichtet und, wo angemessen, ordnungsgemäß konsultiert, und zwar nach Maßgabe der Verträge.
+[DE-49] (21)
+[DE-50] Da es wichtig ist, Störungen der Handels- und Investitionsbeziehungen zwischen der Union und den Vereinigten Staaten zu vermeiden, sollte diese Verordnung am Tag nach ihrer Veröffentlichung in Kraft treten —
+[DE-51] HABEN FOLGENDE VERORDNUNG ERLASSEN:
+[DE-52] (heading) Artikel 1
+[DE-53] (1) Die auf die Einfuhren der Waren, die in die in Anhang I dieser Verordnung aufgeführten Codes der Kombinierten Nomenklatur (KN) eingereiht werden, mit Ursprung in den Vereinigten Staaten von Amerika in die Union geltenden Zölle des mit der Verordnung (EWG) Nr. 2658/87 eingeführten Gemeinsamen Zolltarifs betragen 0 %.
+[DE-54] (2) Der auf den Wertzoll entfallende Teil des Gemeinsamen Zolltarifs wird nicht auf die Einfuhren von Waren der in Anhang II aufgeführten KN-Codes mit Ursprung in den Vereinigten Staaten in die Union angewendet. Der spezifische Zoll auf diese Waren, der dann angewendet wird, wenn der Einfuhrpreis die Einfuhrpreisregelung unterschreitet, wird beibehalten.
+[DE-55] (heading) Artikel 2
+[DE-56] (1) Für die Einfuhren der Waren der in Anhang III aufgeführten KN-Codes mit Ursprung in den Vereinigten Staaten in die Union werden Zollkontingente der Union eröffnet.
+[DE-57] (2) Im Rahmen der in Absatz 1 dieses Artikels genannten Zollkontingente gelten Präferenzzollsätze im Sinne von Artikel 56 Absatz 2 Buchstabe e der Verordnung (EU) Nr. 952/2013. Diese Zollsätze entsprechen den in der Spalte „Kontingentzollsatz“ der Tabelle in Anhang III der vorliegenden Verordnung angegebenen Zollsätzen und gelten bis zu den in der Spalte „Kontingentsmenge“ dieser Tabelle angegebenen Mengen.
+[DE-58] Die Kontingentsmengen gemäß Anhang III dieser Verordnung gelten für aufeinander folgende Zeiträume von zwölf Monaten, wobei der erste dieser Zeiträume am 1. Juli 2026 beginnt.
+[DE-59] (3) Die Kontingentsmengen gemäß Anhang III dieser Verordnung werden von der Kommission und den Mitgliedstaaten gemäß dem in den Artikeln 49 bis 54 der Durchführungsverordnung (EU) 2015/2447 der Kommission (7) vorgesehenen System für die Verwaltung von Zollkontingenten verwaltet.
+[DE-60] (heading) Artikel 3
+[DE-61] (1) Der Kommission wird die Befugnis übertragen, einen Durchführungsrechtsakt zu erlassen, um nach einer Prüfung auf der Grundlage fundierter Informationen, die auf eigene Initiative erhoben wurden oder aus einer zuverlässigen Quelle — etwa von einem Mitgliedstaat oder dem Europäischen Parlament — stammen, die Anwendung der Artikel 1 und 2 ganz oder teilweise auszusetzen, wenn einer der folgenden Umstände vorliegt:
+[DE-62] a)
+[DE-63] die Vereinigten Staaten setzen die Gemeinsame Erklärung über einen Rahmen für ein Abkommen zwischen der Europäischen Union und den Vereinigten Staaten über einen auf Gegenseitigkeit beruhenden, gerechten und ausgewogenen Handel vom 21. August 2025 (im Folgenden „Gemeinsame Erklärung“) nicht um, wie beispielsweise wenn die Vereinigten Staaten — im Zusammenhang mit dem Auslaufen oder der Ersetzung des befristeten Zuschlags zur Einfuhrabgabe, die per Bekanntmachung des Präsidenten der Vereinigten Staaten vom 20. Februar 2026 gemäß Paragraph 122 des Handelsgesetzes von 1974 („Section 122 of the Trade Act of 1974“) für Ausfuhren aus der Union in die Vereinigten Staaten auferlegt wurden — nicht auf die Bedenken der Union hinsichtlich der Zollbehandlung dieser Ausfuhren aus der Union eingehen, für die im Einklang mit der Gemeinsamen Erklärung bis zum 24. Februar 2026 der pauschale Höchstzollsatz von 15 % galt oder die von zusätzlichen Zöllen ausgenommen waren;
+[DE-64] b)
+[DE-65] die Vereinigten Staaten untergraben die Ziele zur Verbesserung der Handels- und Investitionsbeziehungen zwischen der Union und den Vereinigten Staaten und die mit der Gemeinsamen Erklärung verfolgten Ziele zur Förderung eines auf Gegenseitigkeit beruhenden, gerechten und ausgewogenen Handels auf andere Weise, untergraben den Zugang von Wirtschaftsteilnehmern aus der Union zum Markt der Vereinigten Staaten, diskriminieren Wirtschaftsteilnehmer aus der Union, die in den Vereinigten Staaten wirtschaftlich tätig sein wollen oder bereits tätig sind, oder nehmen sie ins Visier oder stören die Handels- und Investitionsbeziehungen zwischen der Union und den Vereinigten Staaten anderweitig;
+[DE-66] c)
+[DE-67] es gibt hinreichende Hinweise darauf, dass die Vereinigten Staaten künftig in der in Buchstabe a oder Buchstabe b genannten Weise handeln werden; oder
+[DE-68] d)
+[DE-69] die objektiven Umstände gegenüber den zum Zeitpunkt der Gemeinsamen Erklärung herrschenden Umständen haben sich geändert.
+[DE-70] (2) Der Kommission wird die Befugnis übertragen, einen Durchführungsrechtsakt zu erlassen, um die Anwendung des Artikels 1 in Bezug auf die in Anhang I aufgeführten Waren, die von den Kapiteln 72, 73 und 76 der KN erfasst werden, auszusetzen, wenn die Vereinigten Staaten aus der Union in die Vereinigten Staaten eingeführte Folgeerzeugnisse aus Stahl und Aluminium am 31. Dezember 2026 weiterhin mit einem Zollsatz von mehr als 15 % belegen.
+[DE-71] Bis zum 1. Dezember 2026 erstattet die Kommission dem Europäischen Parlament und dem Rat Bericht über die Zollbehandlung von aus der Union in die Vereinigten Staaten eingeführten Folgeerzeugnissen aus Stahl und Aluminium durch die Vereinigten Staaten.
+[DE-72] (3) Die Durchführungsrechtsakte gemäß den Absätzen 1 und 2 des vorliegenden Artikels werden gemäß dem in Artikel 5 Absatz 2 genannten Prüfverfahren erlassen.
+[DE-73] Diese Durchführungsrechtsakte gelten, solange die in Absatz 1 oder 2 genannten Umstände andauern.
+[DE-74] (heading) Artikel 4
+[DE-75] (1) Liegen hinreichende Nachweise dafür vor, dass infolge der Anpassung der Zölle gemäß Artikel 1 oder der Eröffnung von Zollkontingenten gemäß Artikel 2 eine Ware mit Ursprung in den Vereinigten Staaten in absoluten Zahlen oder im Verhältnis zur Produktion in der Union in einer derart erhöhten Menge und unter solchen Bedingungen in die Union eingeführt wird, dass dem Wirtschaftszweig der Union ein ernsthafter Schaden entsteht oder zu entstehen droht, so kann die Kommission einen Durchführungsrechtsakt erlassen, um die Anwendung des Artikels 1 oder des Artikels 2 ganz oder teilweise auszusetzen. Dieser Durchführungsrechtsakt wird nach dem in Artikel 5 Absatz 2 genannten Prüfverfahren erlassen.
+[DE-76] (2) Auf hinreichend begründeten Antrag von drei oder mehr Mitgliedstaaten untersucht die Kommission, ob die in Absatz 1 genannten Umstände vorliegen.
+[DE-77] Die Kommission leitet eine solche Untersuchung auch auf Antrag des Wirtschaftszweigs der Union oder einer im Namen des Wirtschaftszweigs der Union handelnden natürlichen oder juristischen Person oder einer im Namen des Wirtschaftszweigs der Union oder im Namen von Gewerkschaften handelnden Organisation ohne Rechtspersönlichkeit ein, wenn hinreichende Anscheinsbeweise für einen ernsthaften Schaden oder die Gefahr eines ernsthaften Schadens für den Wirtschaftszweig der Union vorliegen.
+[DE-78] Die Kommission kann eine solche Untersuchung auch auf eigene Initiative, unter anderem auf der Grundlage von Informationen von einem oder mehreren Mitgliedstaaten oder des Europäischen Parlaments, einleiten.
+[DE-79] (3) Die Kommission unterrichtet die Mitgliedstaaten und das Europäische Parlament über die Ergebnisse aller Untersuchungen gemäß Absatz 2.
+[DE-80] (4) Der in Absatz 1 genannte Durchführungsrechtsakt gilt, solange die Umstände, die zu seiner Annahme geführt haben, andauern.
+[DE-81] (5) Für die Zwecke dieses Artikels bezeichnet der Ausdruck
+[DE-82] a)
+[DE-83] „Wirtschaftszweig der Union“ entweder die Gesamtheit der Unionshersteller einer gleichartigen oder unmittelbar konkurrierenden Ware, die im Gebiet der Union tätig sind, oder Unionshersteller, deren Produktion einer gleichartigen oder unmittelbar konkurrierenden Ware zusammengenommen in der Regel mehr als 50 % und unter außergewöhnlichen Umständen mindestens 25 % der Gesamtproduktion in der Union dieser Ware ausmacht,
+[DE-84] b)
+[DE-85] „Unionshersteller“ die Unionshersteller von Industriegütern sowie die unter diese Verordnung fallenden Unionshersteller von Meereserzeugnissen oder landwirtschaftlichen Erzeugnissen.
+[DE-86] (heading) Artikel 5
+[DE-87] (1) Die Kommission wird von dem mit der Verordnung (EU) 2015/1843 des Europäischen Parlaments und des Rates (8) eingesetzten Ausschuss „Handelshemmnisse“ unterstützt. Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.
+[DE-88] (2) Wird auf diesen Absatz Bezug genommen, so gilt Artikel 5 der Verordnung (EU) Nr. 182/2011.
+[DE-89] (heading) Artikel 6
+[DE-90] Für die Zwecke dieser Verordnung wird der Ursprung von Waren im Einklang mit den Vorschriften zum nichtpräferenziellen Ursprung gemäß Titel II Kapitel 2 Abschnitt 1 der Verordnung (EU) Nr. 952/2013 bestimmt, bis die Präferenzursprungsregeln gemäß Artikel 64 Absatz 2 oder 3 der genannten Verordnung erlassen worden sind.
+[DE-91] (heading) Artikel 7
+[DE-92] (1) Die Kommission überwacht die wirtschaftlichen Auswirkungen der Anpassung der Zölle gemäß Artikel 1 und der Eröffnung von Zollkontingenten gemäß Artikel 2 in der Union. Bis zum 2. Januar 2027 und danach alle drei Monate unterrichtet die Kommission das Europäische Parlament und den Rat über die Veränderungen des Handelsvolumens und des Handelswerts der Einfuhren der in den Anwendungsbereich dieser Verordnung fallenden Waren mit Ursprung in den Vereinigten Staaten in die Union.
+[DE-93] (2) Bis zum 30. Juni 2029 legt die Kommission eine umfassende Bewertung der Auswirkungen dieser Verordnung (im Folgenden „umfassende Bewertung“) vor. Die umfassende Bewertung umfasst unter anderem Folgendes:
+[DE-94] a)
+[DE-95] die Auswirkungen der Anwendung dieser Verordnung auf alle Ein- und Ausfuhren zwischen der Union und den Vereinigten Staaten,
+[DE-96] b)
+[DE-97] Veränderungen der Handelsströme in den Mitgliedstaaten und in den Sektoren der Industrie und der Landwirtschaft,
+[DE-98] c)
+[DE-99] Veränderungen der Handelsströme der Union in Bezug auf den Handel mit Drittländern,
+[DE-100] d)
+[DE-101] die Auswirkungen dieser Verordnung auf die Zolleinnahmen,
+[DE-102] e)
+[DE-103] die Auswirkungen dieser Verordnung auf kleine und mittlere Unternehmen.
+[DE-104] Die Kommission macht die für die umfassende Bewertung verwendeten Daten und Methoden der Öffentlichkeit zugänglich.
+[DE-105] Der umfassenden Bewertung wird, wo angemessen, ein Gesetzgebungsvorschlag zur Verlängerung des Anwendungszeitraums dieser Verordnung beigefügt.
+[DE-106] (heading) Artikel 8
+[DE-107] Diese Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
+[DE-108] Sie gilt vom 1. Juli 2026 bis zum 31. Dezember 2029.
+[DE-109] Die Kommission legt, wo angemessen, einen Gesetzgebungsvorschlag zur Verlängerung des Anwendungszeitraums dieser Verordnung zusammen mit der umfassenden Bewertung vor.
+[DE-110] Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+[DE-111] Geschehen zu Brüssel am 25. Juni 2026.
+[DE-112] (heading) ANHANG I
+[DE-113] (heading) Liste der Waren nach Artikel 1 Absatz 1
+[DE-114] Ungeachtet der Vorschriften für die Auslegung der Kombinierten Nomenklatur (im Folgenden „KN“) dient die Warenbezeichnung nur als Anhaltspunkt, da für die Gewährung der Zollpräferenzen die KN-Codes maßgebend sind. Bei KN-Codes mit dem Präfix „ex“ ist sowohl der KN-Code als auch die entsprechende Warenbezeichnung für die Gewährung der Zollpräferenzen maßgebend.
+[DE-115] (heading) ANHANG II
+[DE-116] (heading) Liste der Waren nach Artikel 1 Absatz 2
+[DE-117] Ungeachtet der Vorschriften für die Auslegung der Kombinierten Nomenklatur (im Folgenden „KN“) dient die Warenbezeichnung nur als Anhaltspunkt, da für die Gewährung der Zollpräferenzen die KN-Codes maßgebend sind.
+[DE-118] (heading) ANHANG III
+[DE-119] (heading) Liste der Waren nach Artikel 2 Absatz 1
+[DE-120] Ungeachtet der Vorschriften für die Auslegung der Kombinierten Nomenklatur (im Folgenden „KN“) dient die Warenbezeichnung nur als Anhaltspunkt, da für die Gewährung der Zollpräferenzen die KN-Codes maßgebend sind. Bei KN-Codes mit dem Präfix „ex“ ist sowohl der KN-Code als auch die entsprechende Warenbezeichnung für die Gewährung der Zollpräferenzen maßgebend.
+[DE-121] (heading) 1. Zollkontingent für Schweinefleisch
+[DE-122] (heading) 2. Zollkontingent für Bisons
+[DE-123] (heading) 3. Zollkontingent für Milcherzeugnisse
+[DE-124] (heading) 4. Zollkontingent für Käsesorten
+[DE-125] (heading) 5. Zollkontingent für Nüsse
+[DE-126] (heading) 6. Zollkontingent für Sojaöl
+[DE-127] (heading) 7. Zollkontingent für bestimmte Tierfutterzubereitungen
+[DE-128] (heading) 8. Zollkontingent für Pazifischen Pollack
+[DE-129] (heading) 9. Zollkontingent für Kalmare
+[DE-130] (heading) 10. Zollkontingent für unverarbeiteten Lachs
+[DE-131] (heading) 11. Zollkontingent für verarbeiteten Lachs
+[DE-132] (heading) 12. Zollkontingent für zubereitete Garnelen
+[DE-133] (heading) 13. Zollkontingent für Seehechte und Dornhaie
+[DE-134] (heading) 14. Zollkontingent für Kakaopulver und Schokolade
+[DE-135] (heading) 15. Zollkontingent für Lebensmittelzubereitungen des Kapitels 19
+[DE-136] (heading) 16. Zollkontingent für Lebensmittelzubereitungen des Kapitels 21
+[DE-137] (heading) 17. Zollkontingent für bestimmte nicht alkoholhaltige Getränke
+[DE-138] (heading) 18. Zollkontingent für Mannitol und Sorbit
+[DE-139] (heading) 19. Zollkontingent für Riechstoffe
+[DE-140] (heading) 20. Zollkontingent für Dextrine
+[DE-141] Zu dieser Verordnung wurden zwei Erklärungen abgegeben, die in ABl. C, C/2026/3482, 30.6.2026, ELI: http://data.europa.eu/eli/C/2026/3482/oj, und in ABl. C, C/2026/3483, 30.6.2026, ELI: http://data.europa.eu/eli/C/2026/3483/oj, zu finden sind.
+[DE-142] ELI: http://data.europa.eu/eli/reg/2026/1455/oj
+[DE-143] ISSN 1977-0642 (electronic edition)
+
+## FR  http://publications.europa.eu/resource/celex/32026R1455
+TITLE: 
+[FR-00] (heading) RÈGLEMENT (UE) 2026/1455 DU PARLEMENT EUROPÉEN ET DU CONSEIL
+[FR-01] (heading) du 25 juin 2026
+[FR-02] (heading) relatif à l’ajustement des droits de douane sur les importations de certaines marchandises originaires des États-Unis d’Amérique et à l’ouverture de contingents tarifaires pour les importations de certaines marchandises originaires des États-Unis d’Amérique
+[FR-03] LE PARLEMENT EUROPÉEN ET LE CONSEIL DE L’UNION EUROPÉENNE,
+[FR-04] vu le traité sur le fonctionnement de l’Union européenne, et notamment son article 207, paragraphe 2,
+[FR-05] vu la proposition de la Commission européenne,
+[FR-06] après transmission du projet d’acte législatif aux parlements nationaux,
+[FR-07] statuant conformément à la procédure législative ordinaire (1),
+[FR-08] considérant ce qui suit:
+[FR-09] (1)
+[FR-10] L’Union et les États-Unis d’Amérique (ci-après dénommés «États-Unis») entretiennent les relations bilatérales les plus importantes et les plus profondément ancrées au monde en matière de commerce et d’investissement et leurs économies sont fortement intégrées. Le total des échanges bilatéraux entre les deux partenaires représentait plus de 1 600 milliards d’EUR en 2024. Ce partenariat approfondi et global s’appuie sur d’importants investissements mutuels sur les marchés de l’autre partie, d’une valeur approximative de 5 300 milliards d’EUR. Assurer la poursuite de l’intégration de ces économies, qui sous-tend le partenariat plus large entre l’Union et les États-Unis, constitue un impératif stratégique, en particulier à un moment où la guerre d’agression menée par la Russie contre l’Ukraine menace les intérêts essentiels de l’Union en matière de sécurité.
+[FR-11] (2)
+[FR-12] L’Union réaffirme son attachement indéfectible à un système commercial multilatéral transparent, équitable et fondé sur des règles, qui repose sur les principes de l’Organisation mondiale du commerce (OMC). Conformément aux traités, l’Union reste déterminée à promouvoir ses valeurs et ses intérêts sur la scène mondiale, notamment en encourageant un commerce ouvert et équitable et en renforçant le droit international. L’OMC reste la pierre angulaire de l’ordre commercial mondial et la principale enceinte pour l’élaboration et la mise en œuvre des règles commerciales internationales ainsi que pour le contrôle de leur respect. Une coopération étroite avec des partenaires partageant les mêmes valeurs est essentielle pour maintenir et renforcer ce système, préserver un environnement commercial mondial prévisible et fondé sur des règles, faire avancer les réformes nécessaires de l’OMC et mettre en place un mécanisme de règlement des différends qui soit performant.
+[FR-13] (3)
+[FR-14] L’Union reste déterminée à faire en sorte que les relations en matière de commerce et d’investissement entre l’Union et les États-Unis évoluent conformément aux principes du commerce libre et équitable entre les parties ainsi qu’au système commercial fondé sur des règles de l’OMC, sans compromettre les autres mesures de politique commerciale, notamment dans le domaine de la défense commerciale.
+[FR-15] (4)
+[FR-16] Au cours de l’année 2025, les États-Unis ont imposé une série de mesures tarifaires affectant l’Union. Avec effet au 12 mars 2025, les États-Unis ont imposé un droit de douane supplémentaire de 25 % sur les importations d’acier et d’aluminium et leurs produits dérivés. Avec effet au 3 avril 2025, les États-Unis ont imposé un droit de douane supplémentaire de 25 % sur les importations de véhicules automobiles. Avec effet au 5 avril 2025, les États-Unis ont imposé un droit de douane supplémentaire sur l’ensemble des importations en provenance de tous les partenaires commerciaux, certaines exceptions étant possibles. Ces droits de douane supplémentaires comportaient un droit de douane de base de 10 % sur l’ensemble des importations. En fonction des balances commerciales bilatérales, ce droit de douane de base pouvait être remplacé par d’éventuels droits de douane par pays. Pour l’Union, les droits de douane par pays annoncés étaient de 20 %. Le 9 avril 2025, les États-Unis ont annoncé reporter de 90 jours l’imposition des droits de douane par pays, maintenant le droit de base de 10 % pour tous les partenaires. Avec effet au 3 mai 2025, les États-Unis ont imposé un droit de douane supplémentaire de 25 % sur les importations de pièces pour automobiles. Avec effet au 4 juin 2025, les droits de douane des États-Unis sur les importations d’acier et d’aluminium ainsi que de leurs produits dérivés ont été portés à 50 %. Le 12 juillet 2025, le président des États-Unis a annoncé que le droit de douane de base de 10 % sur les marchandises de l’Union serait remplacé par un droit de douane par pays de 30 %, avec effet au 1er août 2025. Avec effet au 1er août 2025, les États-Unis ont imposé des droits de douane supplémentaires de 50 % sur les importations de produits en cuivre et de leurs produits dérivés.
+[FR-17] (5)
+[FR-18] Dans ce contexte, et en vue d’établir un cadre stable pour les échanges commerciaux entre l’Union et les États-Unis, la présidente de la Commission et le président des États-Unis sont parvenus, le 27 juillet 2025, à un accord politique (ci-après dénommé «accord politique du 27 juillet 2025»), qui a ensuite été inclus dans la déclaration conjointe du 21 août 2025 sur un accord-cadre entre l’Union européenne et les États-Unis concernant un commerce réciproque, équitable et équilibré (ci-après dénommée «déclaration conjointe»).
+[FR-19] (6)
+[FR-20] Dans la déclaration conjointe, les États-Unis se sont engagés à modifier, en cohérence avec l’accord politique du 27 juillet 2025, certains droits de douane applicables aux importations aux États-Unis depuis l’Union, en abaissant le taux applicable à un plafond tarifaire global de 15 %. Les États-Unis se sont également engagés à appliquer uniquement le droit de la nation la plus favorisée (NPF) à certains produits de l’Union tels que des ressources naturelles indisponibles, dont le liège, tous les aéronefs et toutes les pièces d’aéronefs, les produits pharmaceutiques génériques et leurs ingrédients ainsi que les précurseurs chimiques. L’Union et les États-Unis se sont engagés à envisager d’inscrire d’autres secteurs et produits importants pour leurs économies et leurs chaînes de valeur sur la liste des produits auxquels seul le droit NPF s’appliquerait.
+[FR-21] (7)
+[FR-22] L’Union et les États-Unis entendent que la déclaration conjointe constitue la première étape d’un processus que l’on pourra élargir au fil du temps en vue d’englober d’autres domaines et de continuer à améliorer l’accès au marché et à renforcer leurs relations en matière de commerce et d’investissement. L’Union reste déterminée à poursuivre les négociations avec les États-Unis en vue de parvenir à un accord mutuellement avantageux pour d’autres secteurs importants de son économie, tels que le secteur agroalimentaire et le secteur des produits industriels.
+[FR-23] (8)
+[FR-24] Dans la déclaration conjointe, l’Union s’est engagée à supprimer les droits de douane sur tous les produits industriels des États-Unis et à accorder un accès préférentiel au marché pour un large éventail de produits de la mer et de produits agricoles des États-Unis, comprenant les fruits à coque, les produits laitiers, les fruits et légumes frais ou transformés, les aliments transformés, les semences destinées à la plantation, l’huile de soja ainsi que la viande de porc et de bison. L’Union et les États-Unis se sont engagés à négocier des règles d’origine qui s’appliqueraient à ces avantages commerciaux.
+[FR-25] (9)
+[FR-26] En conséquence, l’Union devrait ajuster les droits de douane sur les importations de certaines marchandises et ouvrir des contingents tarifaires pour les importations de certaines marchandises originaires des États-Unis, en adoptant les mesures tarifaires préférentielles visées dans le règlement (UE) no 952/2013 du Parlement européen et du Conseil (2).
+[FR-27] (10)
+[FR-28] Le présent règlement ne porte pas atteinte à la capacité de l’Union, conformément au droit de l’Union, et en particulier le règlement (UE) 2023/2675 du Parlement européen et du Conseil (3), également appelé «instrument anticoercition», et le règlement (UE) no 654/2014 du Parlement européen et du Conseil (4), également connu comme «règlement d’exécution», et conformément au droit international, à appliquer des mesures en réaction à des mesures adoptées par les États-Unis.
+[FR-29] (11)
+[FR-30] Le principal objectif de la déclaration conjointe est d’établir un cadre clair pour le commerce transatlantique qui apporte aux exportateurs de l’Union la stabilité et la prévisibilité qui leur font cruellement défaut. Lorsque les États-Unis menacent, par leurs actions, de compromettre la stabilité et la prévisibilité, y compris en s’écartant ou en menaçant de s’écarter de leurs engagements au titre de la déclaration conjointe, par exemple si les États-Unis, dans le contexte de la caducité ou du remplacement de la surtaxe temporaire à l’importation imposée par la proclamation du président des États-Unis du 20 février 2026 sur les exportations de l’Union vers les États-Unis en vertu de l’article 122 de la loi de 1974 sur le commerce extérieur, ils ne répondent pas aux préoccupations de l’Union en ce qui concerne le traitement tarifaire des exportations de l’Union qui, jusqu’au 24 février 2026, bénéficiaient du plafond tarifaire global de 15 % ou étaient exemptées de droits de douane supplémentaires, conformément à la déclaration conjointe, la Commission devrait être habilitée à suspendre, en totalité ou en partie, les engagements pris par l’Union au titre de la déclaration conjointe qui sont mis en œuvre dans le présent règlement. De même, lorsque les États-Unis nuisent d’une autre manière aux objectifs de la déclaration conjointe, la Commission devrait être habilitée à suspendre, en totalité ou en partie, les engagements pris par l’Union au titre de la déclaration conjointe qui sont mis en œuvre dans le présent règlement.
+[FR-31] (12)
+[FR-32] La déclaration conjointe ne prévoit pas l’application du plafond tarifaire de 15 % à l’acier et à l’aluminium, de sorte que les droits de douane de 50 % imposés par les États-Unis en 2025 restent en vigueur. L’Union et les États-Unis ont toutefois fait part, dans la déclaration conjointe, de leur intention d’envisager la possibilité de coopérer pour protéger leurs marchés nationaux respectifs contre toute surcapacité d’acier et d’aluminium, tout en garantissant la sécurité des chaînes d’approvisionnement entre eux, y compris au moyen de solutions de contingents tarifaires.
+[FR-33] (13)
+[FR-34] Le 19 août 2025, le ministère du commerce des États-Unis a annoncé l’ajout de 407 catégories de produits à la liste des produits dérivés en acier et en aluminium couverts par les droits de douane sectoriels prévus par l’article 232 de la loi sur le commerce extérieur. Par conséquent, la teneur en acier et en aluminium des produits nouvellement ajoutés fait l’objet d’un droit de douane de 50 %. Le 2 avril 2026, la liste des produits dérivés en acier et en aluminium soumis à ces droits de douane et la méthode d’application de ces droits de douane ont encore été modifiées.
+[FR-35] (14)
+[FR-36] L’imposition de ces droits de douane, conjointement avec de lourdes exigences administratives et douanières introduites après la conclusion de l’accord politique du 27 juillet 2025, a augmenté l’instabilité des relations commerciales entre l’Union et les États-Unis et a eu des conséquences économiques graves pour les entreprises de l’Union concernées et pour leurs travailleurs. Ces droits de douane touchent également de manière disproportionnée les petites et moyennes entreprises et les industries de l’Union en aval en plombant leur compétitivité sur le marché des États-Unis et en entraînant une perte potentielle à long terme de parts de marché ainsi que des dommages durables aux chaînes d’approvisionnement industrielles transatlantiques. L’Union et les États-Unis devraient donc parvenir rapidement à une conclusion mutuellement avantageuse des négociations en cours visant à résoudre ces questions tarifaires et à rétablir des relations commerciales transatlantiques stables. Dans ce contexte, la Commission devrait être habilitée à adopter un acte d’exécution suspendant l’application du présent règlement en ce qui concerne les marchandises relevant des chapitres 72, 73 et 76 de la nomenclature combinée telle qu’elle est établie dans le règlement (CEE) no 2658/87 du Conseil (5), si, le 31 décembre 2026, les États-Unis continuent d’appliquer un droit de douane supérieur à 15 % aux produits dérivés en acier et en aluminium importés aux États-Unis depuis l’Union.
+[FR-37] (15)
+[FR-38] Le présent règlement accorde aux États-Unis des préférences tarifaires et des contingents tarifaires considérables et exceptionnels susceptibles de se traduire par une hausse des importations des marchandises couvertes par ces préférences et ces contingents, ce qui pourrait avoir des effets notables sur l’industrie de l’Union. Il y a donc lieu d’établir un mécanisme de sauvegarde, dans le but de protéger l’industrie de l’Union, y compris dans le secteur agricole, dans le cas où les préférences tarifaires et les contingents tarifaires accordés par le présent règlement entraîneraient des hausses des importations de certaines marchandises telles qu’un préjudice grave serait causé ou menacerait d’être causé à l’industrie de l’Union.
+[FR-39] (16)
+[FR-40] Afin d’assurer des conditions uniformes d’exécution du présent règlement, il convient de conférer des compétences d’exécution à la Commission lui permettant de suspendre, en totalité ou en partie, l’application des droits de douane sur les marchandises couvertes par le présent règlement dans des circonstances particulières. Ces compétences devraient être exercées conformément au règlement (UE) no 182/2011 du Parlement européen et du Conseil (6).
+[FR-41] (17)
+[FR-42] L’origine d’une marchandise devrait être déterminée conformément au droit applicable de l’Union, notamment les règles d’origine non préférentielle établies dans le titre II, chapitre 2, section 1, du règlement (UE) no 952/2013, jusqu’à ce que les règles d’origine préférentielle visées au règlement aient été adoptées pour concrétiser l’aboutissement des négociations sur les règles d’origine dont il est fait mention dans la déclaration conjointe.
+[FR-43] (18)
+[FR-44] Le présent règlement n’est pas accompagné d’une analyse d’impact; il est difficile d’estimer l’incidence économique potentielle du présent règlement au moment de son adoption. La Commission devrait donc surveiller les effets économiques dans l’Union des de l’ajustement des droits de douane et de l’ouverture de contingents tarifaires prévus dans le présent règlement. La Commission devrait informer le Parlement européen et le Conseil à intervalles réguliers de toute variation, en volume et en valeur des échanges, des importations dans l’Union de marchandises originaires des États-Unis et couvertes par le présent règlement. Au plus tard le 30 juin 2029, la Commission devrait présenter une évaluation complète des effets du présent règlement, accompagnée, le cas échéant, d’une proposition législative visant à prolonger la période d’application du présent règlement.
+[FR-45] (19)
+[FR-46] L’accès au marché de l’Union est subordonné au respect du droit de l’Union applicable.
+[FR-47] (20)
+[FR-48] Le Parlement européen et le Conseil seront pleinement et régulièrement informe, en temps utile, des évolutions pertinentes concernant l’application du présent règlement et seront dûment consultés, ainsi qu’il convient, conformément aux traités.
+[FR-49] (21)
+[FR-50] Étant donné qu’il importe d’éviter toute perturbation des relations en matière de commerce et d’investissement entre l’Union et les États-Unis, il convient que le présent règlement entre en vigueur le jour suivant celui de sa publication,
+[FR-51] ONT ADOPTÉ LE PRÉSENT RÈGLEMENT:
+[FR-52] (heading) Article premier
+[FR-53] 1. Les droits de douane du tarif douanier commun applicables établis par le règlement (CEE) no 2658/87 aux importations dans l’Union de marchandises qui relèvent des codes de la nomenclature combinée (NC) énumérés à l’annexe I du présent règlement et qui sont originaires des États-Unis sont de 0 %.
+[FR-54] 2. L’élément ad valorem du tarif douanier commun n’est pas appliqué aux importations dans l’Union de marchandises qui relèvent des codes NC énumérés à l’annexe II du présent règlement et qui sont originaires des États-Unis. Le droit spécifique sur ces marchandises qui s’applique lorsque le prix à l’importation devient inférieur au prix d’entrée est maintenu.
+[FR-55] (heading) Article 2
+[FR-56] 1. Des contingents tarifaires de l’Union sont ouverts pour les importations dans l’Union de marchandises qui relèvent des codes NC énumérés à l’annexe III et qui sont originaires des États-Unis.
+[FR-57] 2. Dans le cadre des contingents tarifaires prévus au paragraphe 1 du présent article, les droits préférentiels au sens de l’article 56, paragraphe 2, point e), du règlement (UE) no 952/2013 s’appliquent. Ces droits sont les taux de droit spécifiés dans la colonne intitulée «Taux contingentaire» du tableau figurant à l’annexe III du présent règlement, et s’appliquent dans la limite des volumes spécifiés dans la colonne intitulée «volume contingentaire» dudit tableau.
+[FR-58] Les volumes contingentaires fixés à l’annexe III du présent règlement s’appliquent pour des périodes consécutives de douze mois, la première de ces périodes débutant le 1er juillet 2026.
+[FR-59] 3. Les volumes contingentaires fixés à l’annexe III du présent règlement sont gérés par la Commission et les États membres conformément au système de gestion des contingents tarifaires prévu aux articles 49 à 54 du règlement d’exécution (UE) 2015/2447 de la Commission (7).
+[FR-60] (heading) Article 3
+[FR-61] 1. La Commission est habilitée à adopter un acte d’exécution suspendant, en totalité ou en partie, l’application des articles 1er et 2, dans l’une des circonstances suivantes, à la suite d’un examen fondé sur des informations étayées qu’elle a recueillies de sa propre initiative ou reçues de toute source fiable, y compris un État membre ou le Parlement européen:
+[FR-62] a)
+[FR-63] lorsque les États-Unis ne mettent pas en œuvre la déclaration conjointe pour un accord-cadre entre l’Union européenne et les États-Unis concernant un commerce réciproque, équitable et équilibré du 21 août 2025 (ci-après dénommée «déclaration conjointe»), par exemple si, dans le contexte de la caducité ou du remplacement de la surtaxe temporaire à l’importation imposée par la proclamation du président des États-Unis du 20 février 2026 sur les exportations de l’Union vers les États-Unis en vertu de l’article 122 de la loi de 1974 sur le commerce extérieur, les États-Unis ne répondent pas aux préoccupations de l’Union en ce qui concerne le traitement tarifaire des exportations de l’Union qui, jusqu’au 24 février 2026, bénéficiaient du plafond tarifaire global de 15 % ou étaient exemptées de droits de douane supplémentaires, conformément à la déclaration conjointe;
+[FR-64] b)
+[FR-65] lorsque les États-Unis compromettent d’une autre manière les objectifs d’amélioration des relations en matière de commerce et d’investissement entre l’Union et les États-Unis et les objectifs poursuivis par la déclaration conjointe visant à promouvoir des échanges commerciaux réciproques, équitables et équilibrés, ou compromettent l’accès des opérateurs économiques de l’Union au marché des États-Unis, discriminent ou ciblent les opérateurs économiques de l’Union souhaitant exercer ou exerçant déjà des activités aux États-Unis ou perturbent d’une autre manière les relations en matière de commerce et d’investissement entre l’Union et les États-Unis;
+[FR-66] c)
+[FR-67] s’il existe suffisamment d’éléments indiquant que les États-Unis agiront à l’avenir de la manière visée au point a) ou b); ou
+[FR-68] d)
+[FR-69] en cas de changement de circonstances objectives par rapport à celles existant au moment de la publication de la déclaration conjointe.
+[FR-70] 2. La Commission est habilitée à adopter un acte d’exécution suspendant l’application de l’article 1er en ce qui concerne les marchandises relevant des chapitres 72, 73 et 76 figurant à l’annexe I de la nomenclature combinée si, le 31 décembre 2026, les États-Unis continuent d’appliquer un droit de douane supérieur à 15 % aux produits dérivés en acier et en aluminium importés aux États-Unis depuis l’Union.
+[FR-71] Au plus tard le 1er décembre 2026, la Commission fait rapport au Parlement européen et au Conseil sur le traitement tarifaire par les États-Unis des produits dérivés en acier et aluminium importés aux États-Unis depuis l’Union.
+[FR-72] 3. Les actes d’exécution prévus aux paragraphes 1 et 2 sont adoptés conformément à la procédure d’examen visée à l’article 5, paragraphe 2.
+[FR-73] Ces actes d’exécution s’appliquent aussi longtemps que les circonstances visées au paragraphe 1 ou 2, respectivement, persistent.
+[FR-74] (heading) Article 4
+[FR-75] 1. Lorsqu’il existe des preuves suffisantes qu’en raison de l’ajustement des droits de douane au titre de l’article 1er ou de l’ouverture de contingents tarifaires au titre de l’article 2, une marchandise spécifique originaire des États-Unis est importée dans l’Union en quantités tellement accrues — en valeur absolue ou par rapport à la production intérieure — et dans des conditions telles qu’un préjudice grave est causé ou menace d’être causé à l’industrie de l’Union, la Commission peut adopter un acte d’exécution suspendant, en totalité ou en partie, l’application de l’article 1er ou de l’article 2. Cet acte d’exécution est adopté en conformité avec la procédure d’examen visée à l’article 5, paragraphe 2.
+[FR-76] 2. À la demande dûment justifiée de trois États membres ou plus, la Commission peut mener une enquête pour déterminer si les circonstances visées au paragraphe 1 existent.
+[FR-77] La Commission ouvre une enquête à la demande de l’industrie de l’Union, de toute personne physique ou morale agissant au nom de l’industrie de l’Union, de toute association n’ayant pas la personnalité juridique agissant au nom de l’industrie de l’Union, ou au nom de syndicats, lorsqu’il existe des éléments de preuve suffisants attestant à première vue d’un préjudice grave ou de la menace d’un préjudice grave à l’industrie de l’Union.
+[FR-78] La Commission peut également ouvrir une telle enquête de sa propre initiative, y compris sur la base d’informations fournies par un ou plusieurs États membres ou par le Parlement européen.
+[FR-79] 3. La Commission informe les États membres et le Parlement européen du résultat de toute enquête au titre du paragraphe 2.
+[FR-80] 4. L’acte d’exécution visé au paragraphe 1 s’applique aussi longtemps que les circonstances ayant mené à son adoption persistent.
+[FR-81] 5. Aux fins du présent article, on entend par:
+[FR-82] a)
+[FR-83] «industrie de l’Union»: l’ensemble des producteurs de l’Union qui fabriquent des produits similaires ou directement concurrents et qui exercent leur activité sur le territoire de l’Union ou les producteurs de l’Union dont les productions additionnées de produits similaires ou directement concurrents représentent normalement plus de 50 % et, dans des circonstances exceptionnelles, pas moins de 25 % de la production totale de ces produits;
+[FR-84] b)
+[FR-85] «producteurs de l’Union»: les producteurs de produits industriels de l’Union ainsi que les producteurs de produits de la mer ou de produits agricoles de l’Union couverts par le présent règlement.
+[FR-86] (heading) Article 5
+[FR-87] 1. La Commission est assistée par le comité des barrières commerciales institué en vertu du règlement (UE) 2015/1843 du Parlement européen et du Conseil (8). Ledit comité est un comité au sens du règlement (UE) no 182/2011.
+[FR-88] 2. Lorsqu’il est fait référence au présent paragraphe, l’article 5 du règlement (UE) no 182/2011 s’applique.
+[FR-89] (heading) Article 6
+[FR-90] Aux fins du présent règlement, l’origine des marchandises est déterminée conformément aux règles d’origine non préférentielle visées au titre II, chapitre 2, section 1, du règlement (UE) no 952/2013, jusqu’à ce que les règles d’origine préférentielle visées à l’article 64, paragraphe 2 ou 3, dudit règlement aient été adoptées.
+[FR-91] (heading) Article 7
+[FR-92] 1. La Commission surveille les effets économiques dans l’Union de l’ajustement des droits de douane en vertu de l’article 1er et l’ouverture des contingents tarifaires en vertu de l’article 2. Au plus tard le 2 janvier 2027 et tous les trois mois par la suite, la Commission informe le Parlement européen et le Conseil des variations, en volume et en valeur des importations dans l’Union de marchandises originaires des États-Unis et relevant du champ d’application du présent règlement.
+[FR-93] 2. Au plus tard le 30 juin 2029, la Commission présente une évaluation complète des effets du présent règlement (ci-après dénommée «évaluation complète»). L’évaluation complète porte notamment sur:
+[FR-94] a)
+[FR-95] l’incidence de l’application du présent règlement sur l’ensemble des importations et des exportations entre l’Union et les États-Unis;
+[FR-96] b)
+[FR-97] les changements dans les flux commerciaux dans l’ensemble des États membres et dans les secteurs de l’industrie et de l’agriculture;
+[FR-98] c)
+[FR-99] la façon dont la structure des échanges de l’Union avec les pays tiers a évolué;
+[FR-100] d)
+[FR-101] l’incidence du présent règlement sur les recettes provenant des droits de douane;
+[FR-102] e)
+[FR-103] l’incidence du présent règlement sur les petites et moyennes entreprises.
+[FR-104] La Commission met à la disposition du public les données et la méthode utilisée pour l’évaluation complète.
+[FR-105] Le cas échéant, l’évaluation complète est accompagnée d’une proposition législative visant à prolonger la période d’application du présent règlement.
+[FR-106] (heading) Article 8
+[FR-107] Le présent règlement entre en vigueur le jour suivant celui de sa publication au Journal officiel de l’Union européenne.
+[FR-108] Il s’applique du 1er juillet 2026 au 31 décembre 2029.
+[FR-109] Le cas échéant, la Commission présente, accompagnée de l’évaluation complète, une proposition législative visant à prolonger la période d’application du présent règlement.
+[FR-110] Le présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.
+[FR-111] Fait à Bruxelles, le 25 juin 2026.
+[FR-112] (heading) ANNEXE I
+[FR-113] (heading) Liste des marchandises visées à l’article 1er, paragraphe 1
+[FR-114] Nonobstant les règles d’interprétation de la nomenclature combinée (NC), le libellé de la désignation des marchandises doit être considéré comme n’ayant qu’une valeur indicative, le régime préférentiel étant déterminé par les codes NC. Là où un «ex» figure devant le code NC, le régime préférentiel doit être déterminé à la fois par le code NC et par la description correspondante.
+[FR-115] (heading) ANNEXE II
+[FR-116] (heading) Liste des marchandises visées à l’article 1er, paragraphe 2
+[FR-117] Nonobstant les règles d’interprétation de la nomenclature combinée (NC), le libellé de la désignation des marchandises doit être considéré comme n’ayant qu’une valeur indicative, le régime préférentiel étant déterminé par les codes NC.
+[FR-118] (heading) ANNEXE III
+[FR-119] (heading) Liste des marchandises visées à l’article 2, paragraphe 1
+[FR-120] Nonobstant les règles d’interprétation de la nomenclature combinée (NC), le libellé de la désignation des marchandises doit être considéré comme n’ayant qu’une valeur indicative, le régime préférentiel étant déterminé par les codes NC. Là où un «ex» figure devant le code NC, le régime préférentiel doit être déterminé à la fois par le code NC et par la description correspondante.
+[FR-121] (heading) 1. Contingent tarifaire pour la viande de porc
+[FR-122] (heading) 2. Contingent tarifaire pour le bison
+[FR-123] (heading) 3. Contingent tarifaire pour les produits laitiers
+[FR-124] (heading) 4. Contingent tarifaire pour le fromage
+[FR-125] (heading) 5. Contingent tarifaire pour les fruits à coque
+[FR-126] (heading) 6. Contingent tarifaire pour l’huile de soja
+[FR-127] (heading) 7. Contingent tarifaire pour certaines préparations destinées à l’alimentation animale
+[FR-128] (heading) 8. Contingent tarifaire pour les lieus d’Alaska
+[FR-129] (heading) 9. Contingent tarifaire pour les calmars et encornets
+[FR-130] (heading) 10. Contingent tarifaire pour le saumon non transformé
+[FR-131] (heading) 11. Contingent tarifaire pour le saumon transformé
+[FR-132] (heading) 12. Contingent tarifaire pour les crevettes préparées
+[FR-133] (heading) 13. Contingent tarifaire pour le merlu et l’aiguillat commun
+[FR-134] (heading) 14. Contingent tarifaire pour la poudre de cacao et les chocolats
+[FR-135] (heading) 15. Contingent tarifaire pour les préparations alimentaires du chapitre 19
+[FR-136] (heading) 16. Contingent tarifaire pour les préparations alimentaires du chapitre 21
+[FR-137] (heading) 17. Contingent tarifaire pour certaines boissons non alcooliques
+[FR-138] (heading) 18. Contingent tarifaire pour le mannitol et le sorbitol
+[FR-139] (heading) 19. Contingent tarifaire pour les substances odoriférantes
+[FR-140] (heading) 20. Contingent tarifaire pour la dextrine
+[FR-141] Deux déclarations ont été faites au sujet du présent règlement, qui figurent au JO C, C/2026/3482, 30.6.2026, ELI: http://data.europa.eu/eli/C/2026/3482/oj et au JO C, C/2026/3483, 30.6.2026, ELI: http://data.europa.eu/eli/C/2026/3483/oj.
+[FR-142] ELI: http://data.europa.eu/eli/reg/2026/1455/oj
+[FR-143] ISSN 1977-0693 (electronic edition)
