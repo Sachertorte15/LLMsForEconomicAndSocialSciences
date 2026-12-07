@@ -1,0 +1,59 @@
+{
+    "total_items": 797,
+    "languages": {
+        "en": {
+            "pos_orig_para": {
+                "count": 797,
+                "mean": 0.5815,
+                "median": 0.5833,
+                "std": 0.1173,
+                "min": 0.2353,
+                "max": 0.9189
+            },
+            "neg_swap_para": {
+                "count": 797,
+                "mean": 0.5807,
+                "median": 0.5833,
+                "std": 0.1172,
+                "min": 0.2353,
+                "max": 0.9189
+            }
+        },
+        "de": {
+            "pos_orig_para": {
+                "count": 797,
+                "mean": 0.4673,
+                "median": 0.4615,
+                "std": 0.1264,
+                "min": 0.0909,
+                "max": 0.881
+            },
+            "neg_swap_para": {
+                "count": 797,
+                "mean": 0.4625,
+                "median": 0.4545,
+                "std": 0.1256,
+                "min": 0.1786,
+                "max": 0.881
+            }
+        },
+        "fr": {
+            "pos_orig_para": {
+                "count": 797,
+                "mean": 0.5516,
+                "median": 0.5517,
+                "std": 0.1103,
+                "min": 0.2128,
+                "max": 0.8222
+            },
+            "neg_swap_para": {
+                "count": 797,
+                "mean": 0.5468,
+                "median": 0.5484,
+                "std": 0.1106,
+                "min": 0.2128,
+                "max": 0.8222
+            }
+        }
+    }
+}
